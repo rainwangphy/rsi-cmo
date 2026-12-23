@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RSI-CMO</title>
+<meta name="description" content="一个只看屏幕、只用键盘鼠标的程序，自动打通《Command: Modern Operations》水面战教程 1–3，全部拿到最高评级 Triumph。">
+<meta property="og:title" content="RSI-CMO：程序自己打通 CMO 水面战教程">
+<meta property="og:description" content="只看屏幕，只用键盘鼠标。教程 1–3 全部 Triumph。">
+<meta property="og:image" content="https://rainwangphy.github.io/rsi-cmo/media/poster.jpg">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1a20);--ink:light-dark(#10242c,#e6f0f2);--dim:light-dark(#4b626b,#9db4bb);--sea:light-dark(#8fd0e6,#0f4557);--shoal:light-dark(#b9e3f0,#165a70);--line:light-dark(#4b9ab5,#3b8aa3);--land:light-dark(#f3dc9b,#6a5a2c);--mag:light-dark(#b0107a,#ff7cc8);--rule:light-dark(#cfdde1,#28404a)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,5vw,68px) max(5vw,16px)}
+.in{max-width:1160px;margin:0 auto}
+header{background:var(--sea);position:relative;overflow:hidden;padding-bottom:clamp(20px,3vw,40px)}
+header>svg{position:absolute;inset:0;width:100%;height:100%}
+header .in{position:relative}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h2{font-size:clamp(25px,3vw,34px);line-height:1.25;margin:0 0 14px;text-wrap:balance}
+h3{font-size:20px;margin:0 0 6px}
+p{margin:0 0 12px;max-width:40em}
+header p{font-size:18px}
+video{display:block;width:100%;aspect-ratio:16/9;background:#06121a;margin-top:26px}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px;align-items:center}
+button{font:inherit;font-size:16px;min-height:44px;padding:6px 16px;border:2px solid var(--ink);background:var(--bg);color:var(--ink);cursor:pointer}
+button:hover{background:var(--ink);color:var(--bg)}
+:focus-visible{outline:3px solid var(--mag);outline-offset:3px}
+.note{color:var(--dim);font-size:15px}
+.row{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) 120px;gap:8px 24px;align-items:center;padding:20px 0;border-top:1px solid var(--rule)}
+.row p{margin:0;font-size:15px;color:var(--dim)}
+.row b{font-size:30px;line-height:1.1;text-align:right;font-variant-numeric:tabular-nums}
+.row b small{display:block;font-size:14px;font-weight:400;color:var(--dim)}
+.track{position:relative;height:34px;background:linear-gradient(var(--rule),var(--rule)) 0 50%/100% 2px no-repeat}
+.track i{position:absolute;top:5px;width:3px;height:24px;margin-left:-1.5px;background:var(--mag)}
+.axis{display:grid;grid-template-columns:minmax(0,250px) minmax(0,1fr) 120px;gap:0 24px;font-size:14px;color:var(--dim)}
+.axis div{grid-column:2;position:relative;height:24px}.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
+.shoal{background:var(--shoal)}
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px}
+.how p{margin:0}
+.stops{list-style:none;margin:22px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
+.stops li{position:relative;padding:34px 14px 0 0;font-size:16px}
+.stops li::before{content:"";position:absolute;left:0;right:0;top:9px;border-top:3px solid var(--mag)}
+.stops li::after{content:"";position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;background:var(--mag);border:3px solid var(--mag)}
+.stops .todo::before{border-top-style:dashed}.stops .todo::after{background:var(--bg)}
+.stops li:last-child::before{display:none}
+.stops span{display:block;color:var(--dim);font-size:15px}
+footer{background:var(--land)}footer p{margin:0;font-size:15px;max-width:60em}
+a{color:inherit;text-decoration-color:var(--mag);text-decoration-thickness:2px;text-underline-offset:4px}
+@media(max-width:720px){.row,.axis{grid-template-columns:minmax(0,1fr) 110px}.row .track{grid-column:1/-1;grid-row:2}.axis div{grid-column:1/-1}.how{grid-template-columns:1fr;gap:24px}
+.stops{grid-template-columns:1fr}.stops li{padding:0 0 22px 36px}.stops li::before{left:8px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid var(--mag)}.stops .todo::before{border-left-style:dashed}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band">
+<svg viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+<path d="M760 0C740 90 820 150 900 190S1060 330 1200 330V0Z" fill="var(--shoal)"/>
+<path d="M930 0C920 60 980 100 1040 120S1130 210 1200 205V0Z" fill="var(--land)" stroke="var(--line)" stroke-width="2"/>
+<g fill="none" stroke="var(--line)" stroke-width="1.5" opacity=".7"><path d="M760 0C740 90 820 150 900 190S1060 330 1200 330"/><path d="M600 0C590 130 690 220 800 270S1030 460 1200 450"/><path d="M0 610C180 560 300 660 470 690S760 700 860 800"/><path d="M0 700C130 670 250 730 380 800"/></g>
+<g fill="var(--line)" font-size="17" font-style="italic" font-family="Georgia,serif"><text x="850" y="120">12</text><text x="960" y="255">9</text><text x="1090" y="390">41</text><text x="800" y="330">57</text><text x="60" y="560">63</text><text x="30" y="760">14</text></g>
+</svg>
+<div class="in">
+<h1>程序自己打通了 CMO 前三关教程</h1>
+<p>游戏是现代海空战模拟 <i lang="en">Command: Modern Operations</i>。程序只看屏幕画面，只用键盘和鼠标操作，水面战教程 1–3 全部拿到最高评级 Triumph。</p>
+<video id="v" controls playsinline preload="metadata" poster="media/poster.jpg" src="media/cmo_tutorials_1-3.mp4"></video>
+<div class="jump" id="jump"><button data-t="3.5">教程 1</button><button data-t="36.3">教程 2</button><button data-t="98.2">教程 3</button><span>2 分 10 秒，实时速度，未加速</span></div>
+</div>
+</header>
+<main>
+<section class="band"><div class="in">
+<h2>每关连跑 5 局，15 局全部通关</h2>
+<p>每条竖线是一局的真实用时，右侧是最慢的一局，也就是该关成绩。</p>
+<div id="runs"></div>
+<div class="axis"><div><span style="left:0">0 秒</span><span style="left:25%">20</span><span style="left:50%">40</span><span style="left:75%">60</span><span style="left:100%">80 秒</span></div></div>
+<p class="note" style="margin-top:20px">用时从关卡开局算到评级窗口出现，不含载入。视频是另外录制的单局，三关分别为 26.3、55.3、20.3 秒；录制用的是开发时的运行器，不是评测程序，两组数字不能直接比较。</p>
+</div></section>
+<section class="band shoal"><div class="in">
+<h2>和人一样，只有屏幕和键鼠</h2>
+<div class="how">
+<div><h3>看</h3><p>程序拿到的只有截图。它按颜色认船：黄色不明，绿色无害，橙色或红色是敌人。</p></div>
+<div><h3>动</h3><p>所有命令都是鼠标点击和按键：设航线、开雷达、放直升机、下令攻击、调时间压缩。</p></div>
+<div><h3>判</h3><p>输赢也从屏幕上读。结算窗口必须显示 Triumph，其他评级一律算失败。</p></div>
+</div>
+</div></section>
+<section class="band"><div class="in">
+<h2>目标：水面战教程 1–5 全部 Triumph，总用时越短越好</h2>
+<ol class="stops"><li>教程 1<span>追击海盗快艇</span></li><li>教程 2<span>直升机搜索海盗</span></li><li>教程 3<span>驱逐舰防空</span></li><li class="todo">教程 4<span>反潜，进行中</span></li><li class="todo">教程 5<span>编队护航，未开始</span></li></ol>
+<p class="note" style="margin-top:26px">目前是起点版本：策略代码由 Claude Code 编写和调试，运行时不调用任何模型。开发时读过游戏自带的教程文档，策略本身不读。让系统自动反复改写策略、越打越快的循环还没有开始跑。</p>
+</div></section>
+</main>
+<footer class="band"><div class="in"><p>非官方项目，与游戏开发商和发行商无关。游戏画面版权归其权利人所有。<a href="https://github.com/rainwangphy/rsi-cmo">本页仓库</a>。</p></div></footer>
+<script>
+{
+const R=[["教程 1","找到并击沉逃跑的海盗船",[36.3,36.1,35.6,34.2,36.8]],["教程 2","在不明船只中认出海盗船并击沉",[77.9,74.2,75.9,76.1,75.6]],["教程 3","击落 6 架靶机，不误击侦察机",[26.6,25.3,27.2,25.0,24.6]]];
+document.getElementById("runs").innerHTML=R.map(([n,g,t])=>`<div class="row"><div><h3>${n}</h3><p>${g}</p></div><div class="track" role="img" aria-label="5 局用时：${t.join("、")} 秒">${t.map(x=>`<i style="left:${x/.8}%"></i>`).join("")}</div><b>${Math.max(...t).toFixed(1)}<small>秒，5/5 通关</small></b></div>`).join("");
+const v=document.getElementById("v");
+document.getElementById("jump").onclick=e=>{const t=e.target.dataset.t;if(t){v.currentTime=+t;v.play()}};
+}
+</script>
+</body>
+</html>
