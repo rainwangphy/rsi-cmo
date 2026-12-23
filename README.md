@@ -2,7 +2,7 @@
 
 用大模型反复改写一段代码，由这段代码自己打《Command: Modern Operations》。程序只看屏幕，只用键盘鼠标，对局中不调用大模型。
 
-目前的程序由 Claude Code 编写和调试，自动改进循环还没有在 CMO 上启动。本项目属于 [Recursive Self-Improvement for Game Speedrun](https://smu-diga.github.io/rsi-game-speedrun-programme/)。
+目前的程序由 Claude Code 编写和调试，自动改进循环还没有在 CMO 上启动。
 
 - 主页：<https://rainwangphy.github.io/rsi-cmo/>
 - 视频：[教程 1–3 全自动通关](media/surface_tutorials_1-3.mp4)（2 分 10 秒，实时速度，英文字幕）

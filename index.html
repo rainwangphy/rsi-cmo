@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RSI-CMO</title>
 <meta name="description" content="RSI-CMO：让大模型反复改写一段代码，由这段代码自己打《Command: Modern Operations》。只看屏幕，只用键盘鼠标。水面战教程 1–3 已全部拿到最高评级。">
-<meta property="og:title" content="RSI-CMO：让代码自己学会打海战">
+<meta property="og:title" content="RSI-CMO：让代码自己学会指挥作战">
 <meta property="og:description" content="只看屏幕，只用键盘鼠标。水面战教程 1–3 全部 Triumph。">
 <meta property="og:image" content="https://rainwangphy.github.io/rsi-cmo/media/poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -81,10 +81,6 @@ video{width:100%;aspect-ratio:16/9;background:#000;margin-top:40px}
 .stops .todo::before{border-top:3px dashed var(--unk)}.stops .todo::after{background:var(--deep);border-color:var(--unk)}
 .stops li:last-child::before{display:none}
 .stops span{display:block;font-weight:500;color:var(--dim);font-size:16px}
-.games{margin-top:40px;border-top:1px solid var(--line)}
-.games a{display:grid;grid-template-columns:200px minmax(0,1fr) auto;gap:4px 28px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}
-.games a:hover{background:var(--shoal)}
-.games b{font-size:20px}.games span{color:var(--dim)}.games i{font-style:normal;color:var(--own)}
 footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px;padding-block:36px!important}
 @media(max-width:860px){
 nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:last-child{display:none}
@@ -93,17 +89,16 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 .loop,.why,.cases{grid-template-columns:minmax(0,1fr)}.loop{gap:44px}.loop>div:not(:nth-child(3)):not(.back)::after{right:50%;top:auto;bottom:-34px;margin:0 -16px 0 0;transform:rotate(90deg)}
 .loop .back{border-width:3px;margin:0}.loop .back::before{display:none}
 .row{grid-template-columns:minmax(0,1fr) 130px}.row .track{grid-column:1/-1;grid-row:2}.axis div{grid-column:1/-1}
-.stops{grid-template-columns:minmax(0,1fr)}.stops li{padding:0 0 26px 44px}.stops li::before,.stops .todo::before{left:11px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid var(--ok)}.stops .todo::before{border-left:3px dashed var(--unk)}
-.games a{grid-template-columns:minmax(0,1fr)}}
+.stops{grid-template-columns:minmax(0,1fr)}.stops li{padding:0 0 26px 44px}.stops li::before,.stops .todo::before{left:11px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid var(--ok)}.stops .todo::before{border-left:3px dashed var(--unk)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="in"><a href="#top">RSI-CMO</a><a href="#project">项目</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#next">进度</a><a href="#family">其他游戏</a><a href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
+<nav><div class="in"><a href="#top">RSI-CMO</a><a href="#project">项目</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#next">进度</a><a href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
 <header class="hero band" id="top" style="padding-block:0"><div class="in">
 <div class="txt">
-<h1>让代码自己<br>学会打海战</h1>
-<p>RSI-CMO 用大模型反复改写一段代码，由这段代码自己打现代海空战模拟 <span lang="en">Command: Modern Operations</span>。它和人一样，只看屏幕，只用键盘鼠标。</p>
+<h1>让代码自己<br>学会指挥作战</h1>
+<p>RSI-CMO 用大模型反复改写一段代码，由这段代码自己打现代战争模拟 <span lang="en">Command: Modern Operations</span>。它和人一样，只看屏幕，只用键盘鼠标。</p>
 <div class="go"><a class="btn f" href="#video">看它打三关</a><a class="btn" href="#project">了解项目</a></div>
 </div>
 <div class="plotbox">
@@ -136,7 +131,7 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 </div>
 <div class="why">
 <div><h3>只用玩家有的信息</h3><p>对局中不读内存，不走脚本接口，也不读关卡文件。船是敌是友，靠图标颜色判断。</p></div>
-<div><h3>为什么选 CMO</h3><p>它考验的不是手速，而是侦察、识别、机动和交战的先后决策，和动作游戏很不一样。</p></div>
+<div><h3>为什么选 CMO</h3><p>空战、海战、反潜、对地打击都在同一张地图上。它考验的不是手速，而是侦察、识别、机动和交战的决策。</p></div>
 <div><h3>现在走到哪一步</h3><p>起点程序已经能打通三关，由 Claude Code 编写和调试。自动改进循环还没有在 CMO 上启动。</p></div>
 </div>
 </div></section>
@@ -155,13 +150,7 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 <section class="band sea" id="next"><div class="in">
 <h2>第一个目标：五关教程全部 Triumph，总用时越短越好</h2>
 <ol class="stops"><li>追击快艇<span>教程 1，已打通</span></li><li>直升机搜索<span>教程 2，已打通</span></li><li>驱逐舰防空<span>教程 3，已打通</span></li><li class="todo">反潜<span>教程 4，正在攻关</span></li><li class="todo">编队护航<span>教程 5，未开始</span></li></ol>
-<p class="lead" style="margin-top:44px">教程之后，计划挑战完整战役级的单场想定，例如 1988 年的“螳螂行动”。</p>
-</div></section>
-<section class="band" id="family"><div class="in">
-<h2>同一套方法，已经在打五款游戏</h2>
-<p class="lead">RSI-CMO 是 Recursive Self-Improvement for Game Speedrun 项目的新成员。下面是其他游戏在公开天梯上的进展，截至 2026 年 12 月 22 日。</p>
-<div class="games" id="games"></div>
-<p style="margin-top:32px"><a class="btn" href="https://smu-diga.github.io/rsi-game-speedrun-programme/">查看完整天梯</a></p>
+<p class="lead" style="margin-top:44px">先从水面战教程入手，因为它短、有明确评级。之后会扩展到空战和对地打击，并挑战完整的大型想定，例如 1988 年的“螳螂行动”。</p>
 </div></section>
 </main>
 <footer class="band"><div class="in">非官方项目，与游戏开发商和发行商无关。游戏画面版权归其权利人所有。<a href="https://github.com/rainwangphy/rsi-cmo">GitHub 仓库</a></div></footer>
@@ -174,8 +163,6 @@ const C=[["教程 1","追击海盗快艇","开雷达向南搜索。海盗船向�
 $("cases").innerHTML=C.map(([n,t,d,i,s])=>`<article><img src="media/${i}.jpg" alt="${n}的游戏画面" loading="lazy"><div class="b"><h3>${n}：${t}</h3><p>${d}</p><button data-t="${s}">从这一关播放</button></div></article>`).join("");
 $("cases").onclick=e=>{const t=e.target.dataset.t;if(t){const v=$("v");v.currentTime=+t;v.play();v.scrollIntoView({block:"center"})}};
 $("runs").innerHTML=C.map(([n,t,,,,r])=>{const m=Math.max(...r);return `<div class="row"><div><h3>${n}</h3><p>${t}</p></div><div class="track" role="img" aria-label="5 局用时：${r.join("、")} 秒">${r.map(x=>`<i${x==m?' class="w"':""} style="left:${x/.8}%"></i>`).join("")}</div><b>${m.toFixed(1)}<small> 秒</small></b></div>`}).join("");
-const L="https://smu-diga.github.io/rsi-game-speedrun-programme/games/";
-$("games").innerHTML=[["超级马里奥兄弟","32 关都有通过，在没见过的随机变体上平均通过率 77%","mario"],["蔚蓝经典版","31 个房间都有通过，平均通过率 99.6%","celeste"],["我的世界","带开局装备，三次从出生点一局打死末影龙","minecraft"],["星露谷物语","从新档打到矿井底层 120 层，之后结婚、登上姜岛","stardew"],["只狼","从新档打到苇名弦一郎，最好一次进入第三阶段，还没击败他","sekiro"]].map(([n,d,u])=>`<a href="${L}${u}.html"><b>${n}</b><span>${d}</span><i>详情</i></a>`).join("");
 // hero plot: positions from one run of tutorial 2
 const N=[[745,267,130],[1010,349,15],[929,373,160],[957,428,10],[1022,474,100],[838,480,5],[990,512,110],[853,583,55],[872,447,150]],P=[812,278,90];
 const G="M0 -19C5 -11 5 -5 5 17H-5C-5 -5 -5 -11 0 -19Z";
