@@ -4,207 +4,286 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>RSI-CMO</title>
-<meta name="description" content="RSI-CMO：让大模型反复改写一段代码，由这段代码自己打《Command: Modern Operations》。只看屏幕，只用键盘鼠标。水面战教程 1、2、3、5 已拿到最高评级。">
+<meta name="description" content="RSI-CMO：让大模型改写一段代码，由这段代码自己打《Command: Modern Operations》。只看屏幕，只用键盘鼠标。水面战教程 1、2、3、5 已拿到最高评级。">
 <meta property="og:title" content="RSI-CMO：让代码自己学会指挥作战">
 <meta property="og:description" content="只看屏幕，只用键盘鼠标。水面战教程 1、2、3、5 全部 Triumph。">
 <meta property="og:image" content="https://rainwangphy.github.io/rsi-cmo/media/poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Saira+Semi+Condensed:wght@500;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
 <style>
-:root{color-scheme:dark;--deep:#04121b;--sea:#072433;--shoal:#0c3548;--line:#1d5067;--ink:#eaf6f8;--dim:#a3c0ca;--own:#80e0ff;--unk:#fefe80;--ok:#88fe88;--foe:#ff5a3c}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:var(--deep);color:var(--ink);font:17px/1.75 "Saira Semi Condensed",system-ui,"PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;overflow-x:clip}
-img,video{max-width:100%;display:block}
-a{color:inherit}
-p{margin:0}
-h1,h2,h3{margin:0;text-wrap:balance;line-height:1.25}
-h2{font-size:clamp(28px,3.6vw,44px);max-width:20em;word-break:keep-all;overflow-wrap:anywhere}
-h3{font-size:22px}
-:focus-visible{outline:3px solid var(--unk);outline-offset:3px}
-.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
-.in{max-width:1200px;margin:0 auto}
-.lead{font-size:19px;color:var(--dim);max-width:36em;margin-top:18px}
-.sea{background:var(--sea)}
-nav{position:sticky;top:0;z-index:5;background:var(--deep);border-bottom:1px solid var(--line);padding:0 max(5vw,18px)}
-nav .in{display:flex;gap:26px;align-items:center;overflow-x:auto;scrollbar-width:none}
-nav a{flex:none;text-decoration:none;padding:16px 0;font-size:16px;color:var(--dim)}
+:root{color-scheme:dark;--bg:#0a0c0f;--panel:#101318;--line:#232930;--line2:#36404b;--ink:#eceef0;--dim:#99a3ae;--accent:#80e0ff;--good:#2fbf4a;--warn:#fbb315;--bad:#e5534b;
+--mono:"IBM Plex Mono",ui-monospace,Consolas,"PingFang SC","Microsoft YaHei",monospace}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:60px}
+body{background:var(--bg);color:var(--ink);font:15px/1.7 Inter,"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;line-break:strict;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit;text-decoration:none}
+p{text-wrap:pretty}
+h1,h2,h3{font-weight:600;line-height:1.3;text-wrap:balance}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:28px}
+.mono{font-family:var(--mono);font-variant-numeric:tabular-nums}
+.dim{color:var(--dim)}
+
+nav{position:sticky;top:0;z-index:5;background:rgba(10,12,15,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:28px;height:52px}
+nav .brand{margin-right:auto;font:600 15px/1 var(--mono);letter-spacing:.06em;color:var(--ink)}
+nav a{font-size:14px;color:var(--dim);white-space:nowrap}
 nav a:hover{color:var(--ink)}
-nav a:first-child{font-weight:700;font-size:20px;color:var(--ink);margin-right:auto;padding-right:20px}
-.hero{position:relative;overflow:hidden;background:var(--sea)}
-.hero .in{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);align-items:center;min-height:min(720px,86vh)}
-.hero .txt{padding:56px 0;position:relative;z-index:1}
-h1{font-size:clamp(38px,5.4vw,68px);line-height:1.12}
-.hero p{font-size:19px;color:var(--dim);margin-top:22px;max-width:27em}
-.go{display:flex;flex-wrap:wrap;gap:14px;margin-top:32px}
-.btn,button{font:inherit;font-weight:700;min-height:48px;padding:9px 24px;border:2px solid var(--own);background:none;color:var(--own);cursor:pointer;text-decoration:none;display:inline-block}
-.btn.f,button:hover,.btn:hover{background:var(--own);color:var(--deep)}
-.btn.f:hover{background:var(--ink);border-color:var(--ink)}
-#plot{width:100%;height:auto;overflow:visible;display:block}
-#plot text{font-size:15px;fill:var(--dim)}
-.cap{position:absolute;right:0;bottom:16px;font-size:14px!important;color:var(--dim);margin:0!important}
-.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--own);color:var(--deep);padding:0 max(5vw,18px,calc((100% - 1200px)/2))}
-.facts div{padding:26px 20px 26px 0}
-.facts b{display:block;font-size:clamp(34px,4.4vw,56px);line-height:1.05}
-.facts span{font-size:16px}
-.loop{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:48px;gap:0 56px}
-.loop>div{background:var(--sea);padding:28px;position:relative}
-.loop>div:not(:nth-child(3)):not(.back)::after{content:"";position:absolute;right:-44px;top:50%;width:32px;height:22px;margin-top:-11px;background:var(--own);clip-path:polygon(0 36%,58% 36%,58% 0,100% 50%,58% 100%,58% 64%,0 64%)}
-.loop svg{width:64px;height:64px;margin-bottom:16px;display:block}
-.loop h3 small{display:block;font-size:15px;font-weight:500;color:var(--own);margin-bottom:4px}
-.loop p{color:var(--dim);margin-top:10px;font-size:16px}
-.loop .back{grid-column:1/-1;background:none;border:solid var(--own);border-width:0 3px 3px;padding:18px 24px 20px;margin:0 14% 0;text-align:center}
-.loop .back p{color:var(--ink);margin:0}
-.loop .back::before{content:"";position:absolute;left:-12.5px;top:-2px;border:11px solid transparent;border-bottom:16px solid var(--own);border-top:0}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px;margin-top:56px}
-.why p{color:var(--dim);margin-top:8px;font-size:16px}
-video{width:100%;aspect-ratio:16/9;background:#000;margin-top:40px}
-.cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
-.cases .todo{border-top:4px solid var(--unk)}.cases .wait{margin-top:auto;color:var(--unk);font-weight:700}.cases .wait+button{margin-top:10px}
-.cases article{display:flex;flex-direction:column;background:var(--shoal)}
-.cases img{width:100%;aspect-ratio:8/5;object-fit:cover}
-.cases .b{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
-.cases p{color:var(--dim);font-size:16px;margin:10px 0 20px}
-.cases button{margin-top:auto;align-self:start}
-.row{display:grid;grid-template-columns:200px minmax(0,1fr) 150px;gap:8px 28px;align-items:center;padding:22px 0;border-bottom:1px solid var(--line)}
-.row p{font-size:16px;color:var(--dim)}
-.row b{font-size:40px;line-height:1;text-align:right}.row b small{font-size:17px;font-weight:500;color:var(--dim)}
-.track{position:relative;height:36px;background:linear-gradient(var(--line),var(--line)) 0 50%/100% 2px no-repeat}
-.track i{position:absolute;top:4px;width:4px;height:28px;margin-left:-2px;background:var(--own)}
-.track i.w{background:var(--unk)}
-.track i.x{top:0;width:auto;height:36px;margin-left:-7px;background:none;color:var(--foe);font:700 30px/34px system-ui,sans-serif}
-.axis{padding:8px 0 0;border:0;font-size:15px;color:var(--dim)}
-.axis div{grid-column:2;position:relative;height:24px}.axis span{position:absolute;transform:translateX(-50%);white-space:nowrap}.axis span:first-child{transform:none}.axis span:last-child{transform:translateX(-100%)}
-.note{color:var(--dim);font-size:15px;max-width:52em;margin-top:26px}
-.stops{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr))}
-.stops li{position:relative;padding:40px 14px 0 0;font-weight:700;font-size:19px}
-.stops li::before{content:"";position:absolute;left:0;right:0;top:11px;border-top:3px solid var(--ok)}
-.stops li::after{content:"";position:absolute;left:0;top:0;width:25px;height:25px;border-radius:50%;background:var(--ok);border:3px solid var(--ok)}
-.stops .todo::before{border-top:3px dashed var(--unk)}.stops .todo::after{background:var(--deep);border-color:var(--unk)}
-.stops li:last-child::before{display:none}
-.stops span{display:block;font-weight:500;color:var(--dim);font-size:16px}
-footer{border-top:1px solid var(--line);color:var(--dim);font-size:15px;padding-block:36px!important}
-@media(max-width:1100px){.cases{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:860px){
-nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:last-child{display:none}
-.hero .in{grid-template-columns:minmax(0,1fr);min-height:0}.hero .txt{padding:44px 0 8px}.hero .plotbox{margin:0 -5vw;padding-bottom:44px}.cap{right:5vw}
-.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts div{padding:18px 12px 18px 0}
-.loop,.why,.cases{grid-template-columns:minmax(0,1fr)}.loop{gap:44px}.loop>div:not(:nth-child(3)):not(.back)::after{right:50%;top:auto;bottom:-34px;margin:0 -16px 0 0;transform:rotate(90deg)}
-.loop .back{border-width:3px;margin:0}.loop .back::before{display:none}
-.row{grid-template-columns:minmax(0,1fr) 130px}.row .track{grid-column:1/-1;grid-row:2}.axis div{grid-column:1/-1}
-.stops{grid-template-columns:minmax(0,1fr)}.stops li{padding:0 0 26px 44px}.stops li::before,.stops .todo::before{left:11px;right:auto;top:0;bottom:0;border-top:0;border-left:3px solid var(--ok)}.stops .todo::before{border-left:3px dashed var(--unk)}}
+
+.hero{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:48px;align-items:center;padding-block:24px 22px}
+.eyebrow{font:500 12px/1 var(--mono);letter-spacing:.16em;color:var(--accent);margin-bottom:14px}
+h1{font-size:40px;letter-spacing:.01em}
+.hero p+p,.hero h1+p{margin-top:12px;color:var(--dim);font-size:16px}
+.stats{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line)}
+.stats div{padding:14px 18px 13px}
+.stats div:nth-child(odd){border-right:1px solid var(--line)}
+.stats div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+.stats b{display:block;font:500 28px/1.25 var(--mono);font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.stats span{display:block;font-size:13px;color:var(--dim);line-height:1.5}
+
+section{border-top:1px solid var(--line);padding-block:22px 36px}
+.head{display:flex;align-items:baseline;gap:14px;margin-bottom:14px}
+.head i{font:500 12px/1 var(--mono);color:var(--accent)}
+.head h2{font-size:19px}
+.head span{margin-left:auto;font-size:13px;color:var(--dim);text-align:right}
+
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) 368px;gap:14px}
+.frame{border:1px solid var(--line);background:var(--panel)}
+.bar{display:flex;justify-content:space-between;gap:16px;align-items:center;height:40px;padding-inline:14px;border-bottom:1px solid var(--line);font-size:14px;white-space:nowrap}
+.bar strong{font-weight:600;overflow:hidden;text-overflow:ellipsis}
+.bar span{font:400 12px/1 var(--mono);color:var(--dim)}
+video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.cap{padding:12px 14px 13px;border-top:1px solid var(--line);font-size:14px;color:var(--dim);min-height:74px}
+.list{display:flex;flex-direction:column;border:1px solid var(--line)}
+.list h3{font:500 11px/1 var(--mono);letter-spacing:.14em;color:var(--dim);padding:11px 14px;border-bottom:1px solid var(--line)}
+.list button{flex:1;display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:8px 14px 8px 12px;border-bottom:1px solid var(--line);border-left:2px solid transparent}
+.list button:last-child{border-bottom:0}
+.list button:hover{background:var(--panel)}
+.list button[aria-current=true]{background:#141a21;border-left-color:var(--accent)}
+.list img{width:72px;height:45px;object-fit:cover;display:block;border:1px solid var(--line2);filter:saturate(.8)}
+.list button[aria-current=true] img{border-color:var(--accent);filter:none}
+.list em{display:block;font:400 11px/1.4 var(--mono);color:var(--dim)}
+.list strong{display:block;font-size:14px;font-weight:500;line-height:1.45}
+.list .t{font:500 13px/1 var(--mono);white-space:nowrap}
+.list .t.w{color:var(--warn)}
+
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{font:500 11px/1 var(--mono);letter-spacing:.1em;color:var(--dim);text-align:left;padding:0 12px 10px 0;border-bottom:1px solid var(--line2)}
+td{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:middle;white-space:nowrap}
+td:first-child strong{font-weight:500}
+td:first-child em{display:inline-block;width:68px;font:400 12px/1 var(--mono);color:var(--dim)}
+td.score{font:600 20px/1 var(--mono)}
+td.score small{font-size:12px;font-weight:400;color:var(--dim);margin-left:3px}
+td.runs{font:400 12.5px/1.5 var(--mono);color:var(--dim);white-space:normal}
+td.runs b{font-weight:500;color:var(--accent)}
+td.runs s{text-decoration:none;color:var(--bad)}
+.dots{display:inline-flex;gap:3px;margin-right:10px;vertical-align:-1px}
+.dots i{width:9px;height:12px;background:var(--good)}
+.dots i.x{background:none;border:1px solid var(--bad)}
+.dots+span{font:400 13px/1 var(--mono)}
+.tag{display:inline-block;font-size:12px;line-height:1;padding:5px 8px;border:1px solid;white-space:nowrap}
+.tag.ok{color:var(--good);border-color:rgba(47,191,74,.45)}
+.tag.no{color:var(--warn);border-color:rgba(251,179,21,.5)}
+.plain{margin-top:14px;font-size:14px}
+details{margin-top:10px;font-size:13px;color:var(--dim)}
+summary{cursor:pointer;color:var(--accent);font-size:13px;width:max-content;max-width:100%}
+details ul{columns:2;column-gap:48px;margin-top:12px;padding-left:16px}
+details li{break-inside:avoid;margin-bottom:6px}
+
+.split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
+.nw{white-space:nowrap}.line{display:block}
+.split h3.big{font-size:24px;margin-bottom:12px}
+.split p{color:var(--dim)}
+.btn{display:inline-block;margin-top:18px;padding:9px 18px;border:1px solid var(--line2);font-size:14px;font-weight:500}
+.btn:hover{border-color:var(--accent);color:var(--accent)}
+.spec{border-top:1px solid var(--line)}
+.spec>div{display:grid;grid-template-columns:44px 150px minmax(0,1fr);gap:14px;padding-block:14px;border-bottom:1px solid var(--line)}
+.spec i{font:500 12px/1.9 var(--mono);color:var(--accent)}
+.spec strong{font-weight:600}
+.spec span{color:var(--dim)}
+.spec .loop{padding:12px 0 12px 58px;border-bottom:1px solid var(--line);color:var(--ink);font-size:14px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
+.three div{background:var(--bg);padding:18px 20px 20px}
+.three h3{font-size:15px;margin-bottom:6px}
+.three p{font-size:14px;color:var(--dim)}
+
+footer{border-top:1px solid var(--line);padding-block:22px 30px;font-size:13px;color:var(--dim)}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+
+@media(max-width:1080px){
+.hero{grid-template-columns:minmax(0,1fr);gap:22px}
+.viewer{grid-template-columns:minmax(0,1fr)}
+.split{grid-template-columns:minmax(0,1fr);gap:24px}
+}
+@media(max-width:760px){
+.wrap{padding-inline:16px}
+nav .wrap{gap:16px}nav a.ext{display:none}
+h1{font-size:30px}
+.head span{display:none}
+.bar span{display:none}
+table,tbody,tr,td{display:block}thead{display:none}
+tr{display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"name tag" "wins score" "runs runs";gap:8px 12px;align-items:center;padding-block:14px;border-bottom:1px solid var(--line)}
+td{border:0;padding:0;white-space:normal}
+td:nth-child(1){grid-area:name}td:nth-child(2){grid-area:wins}td.score{grid-area:score;text-align:right}
+td.runs{grid-area:runs}td:nth-child(5){grid-area:tag;text-align:right}
+details ul{columns:1}
+.spec>div{grid-template-columns:32px minmax(0,1fr)}.spec span{grid-column:2}.spec .loop{padding-left:0}
+.three{grid-template-columns:minmax(0,1fr)}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<nav><div class="in"><a href="#top">RSI-CMO</a><a href="#project">项目</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#next">进度</a><a href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
-<header class="hero band" id="top" style="padding-block:0"><div class="in">
-<div class="txt">
-<h1>让代码自己<br>学会指挥作战</h1>
-<p>RSI-CMO 用大模型反复改写一段代码，由这段代码自己打现代战争模拟 <span lang="en">Command: Modern Operations</span>。它和人一样，只看屏幕，只用键盘鼠标。</p>
-<div class="go"><a class="btn f" href="#video">看它打五关</a><a class="btn" href="#project">了解项目</a></div>
+<nav><div class="wrap"><a class="brand" href="#top">RSI-CMO</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#project">原理</a><a class="ext" href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
+
+<header class="wrap hero" id="top">
+<div>
+<div class="eyebrow">COMMAND: MODERN OPERATIONS</div>
+<h1>让代码自己学会指挥作战</h1>
+<p>RSI-CMO 让大模型改写一段程序，由这段程序自己打现代战争模拟。<span class="line">它和人一样，只看屏幕，只用键盘鼠标。</span></p>
 </div>
-<div class="plotbox">
-<svg id="plot" viewBox="640 170 440 470" role="img" aria-label="战术示意图：直升机飞过一群不明船只，认出海盗船，巡逻舰随后将其击沉">
-<defs><linearGradient id="sw" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#80e0ff" stop-opacity="0"/><stop offset="1" stop-color="#80e0ff" stop-opacity=".28"/></linearGradient></defs>
-<g fill="none" stroke="#1d5067" stroke-width="1"><path d="M560 250C660 210 700 330 800 340S960 250 1140 300M560 400C680 380 760 470 870 450S1040 400 1140 430M560 560C680 520 760 610 880 580S1050 540 1140 580" opacity=".75"/></g>
-<g id="ring" fill="none" stroke="#80e0ff"><circle r="60" opacity=".55"/><circle r="120" opacity=".35"/><circle r="180" opacity=".2"/><path id="sweep" d="M0 0L-47 -174A180 180 0 0 1 0 -180Z" fill="url(#sw)" stroke="none"/></g>
-<path id="route" d="M960 554L820 284" stroke="#80e0ff" stroke-dasharray="3 6" fill="none" opacity=".7"/>
-<g id="cs"></g>
-<g id="shots" stroke="#fefe80" stroke-width="2.5" stroke-linecap="round"></g>
-<g id="lock" fill="none" stroke="#ff5a3c" stroke-width="2.5"><path d="M-24 -13V-24H-13M13 -24H24V-13M24 13V24H13M-13 24H-24V13"/></g>
-<g id="boom"><circle r="26" fill="#ff5a3c" opacity=".35"/><circle r="15" fill="#fefe80"/></g>
-<g id="ship"><path d="M0 -24C6 -14 6 -6 6 22H-6C-6 -6 -6 -14 0 -24Z" fill="#80e0ff"/></g>
-<g id="heli"><path d="M0 -9V14M-5 14H5" stroke="#eaf6f8" stroke-width="3"/><g id="rotor"><path d="M-14 0H14M0 -14V14" stroke="#eaf6f8" stroke-width="2"/></g><ellipse rx="4.5" ry="8" fill="#eaf6f8"/></g>
-<text id="lab" x="664" y="212" style="font-size:19px;font-weight:700"></text>
-</svg>
-<p class="cap">按教程 2 其中一局的船位重绘，有简化</p>
+<div class="stats">
+<div><b>4 / 5</b><span>水面战教程打通</span></div>
+<div><b>228.0 s</b><span>打通的四关总用时</span></div>
+<div><b>5 / 5</b><span>贝尔格拉诺复盘评测</span></div>
+<div><b>0 次</b><span>对局中调用大模型</span></div>
 </div>
-</div></header>
-<div class="facts"><div><b>4 / 5</b><span>水面战教程已打通</span></div><div><b>20 / 20</b><span>打通的四关，评测局全部最高评级</span></div><div><b>228.0 秒</b><span>四关总用时，按最慢一局算</span></div><div><b>0 次</b><span>对局中调用大模型</span></div></div>
+</header>
+
 <main>
-<section class="band" id="project"><div class="in">
-<h2>大模型不下场打，它负责改代码</h2>
-<p class="lead">RSI 是递归自我改进（Recursive Self-Improvement）。大模型本身不训练、不改变，变强的是它写的那段程序：打一局，看哪里出了问题，改代码，再打。目标是通关，然后越打越快。</p>
-<div class="loop">
-<div><svg viewBox="0 0 64 64" fill="none" stroke="#80e0ff" stroke-width="3"><path d="M22 18L8 32L22 46M42 18L56 32L42 46M36 12L28 52"/></svg><h3><small>两局之间</small>大模型改写代码</h3><p>读对局记录和录像，找出失败或变慢的原因，改写打游戏的程序。</p></div>
-<div><svg viewBox="0 0 64 64" fill="none" stroke="#80e0ff" stroke-width="3"><path d="M6 10H46V40H6ZM18 50H34M26 40V50"/><path d="M44 30L60 45L52 46L48 54Z" fill="#80e0ff"/></svg><h3><small>一局之中</small>程序自己打</h3><p>看截图，决定下一步，点鼠标、按键盘。全程不调用大模型。</p></div>
-<div><svg viewBox="0 0 64 64" fill="none" stroke="#80e0ff" stroke-width="3"><circle cx="32" cy="37" r="22"/><path d="M32 37V24M26 6H38M32 6V15M48 18L53 13"/></svg><h3><small>一局之后</small>裁判看画面打分</h3><p>结算窗口必须显示最高评级 Triumph 才算赢，成绩取几局里最慢的一局。</p></div>
-<div class="back"><p>输了就分析原因再改；赢得更快，就成为新纪录</p></div>
-</div>
-<div class="why">
-<div><h3>只用玩家有的信息</h3><p>对局中不读内存，不走脚本接口，也不读关卡文件。船是敌是友，靠图标颜色判断。</p></div>
-<div><h3>为什么选 CMO</h3><p>空战、海战、反潜、对地打击都在同一张地图上。它考验的不是手速，而是侦察、识别、机动和交战的决策。</p></div>
-<div><h3>现在走到哪一步</h3><p>起点程序已经能打通四关，由 Claude Code 编写和调试。自动改进循环还没有在 CMO 上启动。</p></div>
-</div>
-</div></section>
-<section class="band sea" id="video"><div class="in">
-<h2>五关实录，画面没有加速</h2>
+<section id="video"><div class="wrap">
+<div class="head"><i>01</i><h2>实战录像</h2><span>实时速度，没有加速；程序只通过屏幕和键鼠操作</span></div>
+<div class="viewer">
+<div class="frame">
+<div class="bar"><strong id="vt">教程 1 · 追击海盗快艇</strong><span id="vr">录像单局 26.3 s</span></div>
 <video id="v" controls playsinline preload="metadata" poster="media/poster.jpg" src="media/surface_tutorials_12345.mp4"></video>
-<p class="note">教程 4 还不稳定：视频里这一局是第三次录制，前两局输了。</p>
-<div class="cases" id="cases"></div>
-</div></section>
-<section class="band" id="result"><div class="in">
-<h2>打通的四关，每关 5 局全胜</h2>
-<p class="lead" style="margin-bottom:28px">每条竖线是一局的真实用时，黄色是最慢的一局，也就是该关成绩。</p>
-<div id="runs"></div>
-<div class="row axis"><div><span style="left:0">0 秒</span><span style="left:25%">30</span><span style="left:50%">60</span><span style="left:75%">90</span><span style="left:100%">120 秒</span></div></div>
-<p class="note">用时从关卡开局算到评级窗口出现，不含载入。教程 1–3 的程序没有改，比上次公布的时间短，是因为截屏和裁判判定变快了。视频是另外录制的单局，五关依次为 26.3、55.3、20.3、248.7、123.7 秒，用的是开发时的运行器，不能和这里的评测成绩直接比较。开发时读过游戏自带的教程文档，程序本身不读。</p>
-<h3 style="margin-top:56px">教程 4：还没打通</h3>
-<p class="lead" style="margin:12px 0 16px">最好的一次评测，5 局过了 4 局。蓝线是通关的局，红叉是输掉的局。超过 600 秒也算输：这个时限是我们自己定的，不是游戏给的。原来定的是 300 秒，按那个标准这次只能过 2 局。</p>
-<div class="row"><div><h3>教程 4</h3><p>反潜</p></div><div class="track" role="img" aria-label="5 局：4 局通关，用时 228.1、454.2、226.5、577.9 秒；1 局在 177.4 秒时输掉"><i style="left:38%"></i><i style="left:75.7%"></i><i style="left:37.75%"></i><i style="left:96.3%"></i><i class="x" style="left:29.6%">×</i></div><b>4<small> / 5 局</small></b></div>
-<div class="row axis"><div><span style="left:0">0 秒</span><span style="left:25%">150</span><span style="left:50%">300</span><span style="left:75%">450</span><span style="left:100%">600 秒</span></div></div>
-<p class="note">四局通关用时为 228.1、454.2、226.5、577.9 秒（前后两条几乎重合）。同一打法紧接着再测一轮，第一局就输了，随即停掉。</p>
-</div></section>
-<section class="band sea" id="history"><div class="in">
-<h2>历史复盘：1982 年 5 月 2 日，贝尔格拉诺号</h2>
-<p class="lead">1982 年马岛战争中，英国核潜艇“征服者”号击沉了阿根廷巡洋舰“贝尔格拉诺将军”号，323 名阿根廷官兵丧生。开火时该舰在英方划定的禁区之外，这次攻击至今有争议。这里复盘这场遭遇：程序指挥潜艇，找到巡洋舰并击沉它，同时尽量不被护航舰发现。</p>
-<video controls playsinline preload="metadata" poster="media/belgrano.jpg" src="media/belgrano.mp4"></video>
-<p class="note">实时速度，英文字幕。视频挑的是一局没被发现的录像，用时 74.5 秒。被发现的局并不少见，那样要把三艘舰全部击沉才能拿到最高评级。关卡出自社区想定包（Community Scenario Pack），作者 CASSIOM。</p>
-<div class="why">
-<div><h3>从深处接近</h3><p>下潜到温跃层以下，打开主动声呐找目标，朝舰队前方的相遇点全速冲刺，冲一段就减速听一次。</p></div>
-<div><h3>认出目标</h3><p>在地图上，三艘船起初只是编号接触。进到约 2.6 海里后逐个点开查看，认出巡洋舰，再下令自动攻击。</p></div>
-<div><h3>打完藏好</h3><p>用的是线导鱼雷，发射后保持低速。潜艇只要没被发现，击沉巡洋舰就拿到关卡的最高评级。</p></div>
+<p class="cap" id="vd" aria-live="polite">开雷达向南搜索。海盗船向东北逃跑时改航线截击，进入射程后下令自动攻击。</p>
 </div>
-<p class="note">正式评测 5 局全部通关，各局用时 80.5、180.7、330.1、87.7、96.4 秒，按最慢一局记 330.1 秒；最慢那局第一盘超时没赢，程序自己重开后赢下。此前两版程序 5 局只过了 1 局和 3 局。</p>
+<div class="list" id="list">
+<h3>水面战教程</h3>
+</div>
+</div>
 </div></section>
-<section class="band" id="next"><div class="in">
-<h2>第一个目标：五关教程全部 Triumph，总用时越短越好</h2>
-<ol class="stops"><li>追击快艇<span>教程 1，已打通</span></li><li>直升机搜索<span>教程 2，已打通</span></li><li>驱逐舰防空<span>教程 3，已打通</span></li><li class="todo">反潜<span>教程 4，能通关，还不稳定</span></li><li>编队护航<span>教程 5，已打通</span></li></ol>
-<p class="note">教程 4 能从头打通，但 5 局评测最好只过了 4 局，所以不算打通。现在这套打法单局大约七成能过（累计 34 局赢 23 局），输法主要有三种：第二艘潜艇回射鱼雷，船躲不开；首轮齐射打空后追不上，超过 10 分钟上限；或者直到关卡时间用完也没听到它。教程 5 的打法让护卫舰留在补给舰后面，关卡里考核阶段的空袭因此不会触发。</p>
-<p class="lead" style="margin-top:44px">先从水面战教程入手，因为它短、有明确评级。之后会扩展到空战和对地打击，并挑战完整的大型想定，例如 1988 年的“螳螂行动”。第一个历史想定见上面的复盘。</p>
+
+<section id="result"><div class="wrap">
+<div class="head"><i>02</i><h2>评测成绩</h2><span>每关连打 5 局，成绩取最慢的一局</span></div>
+<table>
+<thead><tr><th>关卡</th><th>5 局结果</th><th>成绩</th><th>各局用时（秒）</th><th>状态</th></tr></thead>
+<tbody id="rows"></tbody>
+</table>
+<p class="plain">教程 4 能通关但不稳定：评测最好 4/5，累计 34 局赢 23 局，所以不算打通。超过 10 分钟判负，这个时限是我们自己定的，不是游戏给的。</p>
+<details><summary>评测口径与已知局限</summary>
+<ul>
+<li>用时从关卡开局算到评级窗口出现，不含载入；结算窗口显示最高评级 Triumph 才算赢。</li>
+<li>教程 4 的输法主要有三种：第二艘潜艇回射鱼雷，船躲不开；首轮齐射打空后追不上，超过 10 分钟上限；直到关卡时间用完也没听到它。</li>
+<li>教程 4 的时限原来定的是 300 秒，按那个标准最好一次评测只能过 2 局。同一打法紧接着再测一轮，第一局就输了，随即停掉。</li>
+<li>教程 5 的打法让护卫舰留在补给舰后面，关卡里考核阶段的空袭因此不会触发。</li>
+<li>贝尔格拉诺此前两版程序 5 局只过了 1 局和 3 局。最慢那局第一盘超时没赢，程序自己重开后赢下。</li>
+<li>教程 1–3 的程序没有改，比早先公布的时间短，是因为截屏和裁判判定变快了。</li>
+<li>录像是另外录制的单局，用的是开发时的运行器，用时不能和评测成绩直接比较。</li>
+<li>开发时读过游戏自带的教程文档，程序本身不读。</li>
+</ul>
+</details>
+</div></section>
+
+<section id="history"><div class="wrap">
+<div class="head"><i>03</i><h2>历史复盘</h2><span>社区想定包（Community Scenario Pack），作者 CASSIOM</span></div>
+<div class="split">
+<div>
+<h3 class="big">1982 年 5 月 2 日，贝尔格拉诺号</h3>
+<p>马岛战争中，阿根廷巡洋舰<span class="nw">“贝尔格拉诺将军”号</span>被英国核潜艇<span class="nw">“征服者”号</span>击沉，323 名阿根廷官兵丧生。开火时该舰在英方划定的禁区之外，这次攻击至今有争议。程序在这一关指挥潜艇，找到并击沉巡洋舰，同时尽量不被护航舰发现。</p>
+<button class="btn" id="play6">播放复盘录像</button>
+</div>
+<div class="spec">
+<div><i>A</i><strong>从深处接近</strong><span>下潜到温跃层以下，打开主动声呐找目标，朝舰队前方的相遇点全速冲刺，冲一段就减速听一次。</span></div>
+<div><i>B</i><strong>认出目标</strong><span>三艘船起初只是编号接触。进到约 2.6 海里后逐个点开查看，认出巡洋舰，再下令自动攻击。</span></div>
+<div><i>C</i><strong>打完藏好</strong><span>发射线导鱼雷后保持低速。潜艇没被发现时，击沉巡洋舰就拿到最高评级；被发现了，就要把三艘舰全部击沉。</span></div>
+</div>
+</div>
+</div></section>
+
+<section id="project"><div class="wrap">
+<div class="head"><i>04</i><h2>原理</h2><span>RSI：递归自我改进（Recursive Self-Improvement）</span></div>
+<div class="split">
+<div>
+<h3 class="big">大模型不下场打，它负责改代码</h3>
+<p>大模型本身不训练、不改变，变强的是它写的那段程序：打一局，看哪里出了问题，改代码，再打。目标是通关，然后越打越快。</p>
+</div>
+<div class="spec">
+<div><i>01</i><strong>两局之间改代码</strong><span>大模型读对局记录和录像，找出输掉或变慢的原因，改写程序。</span></div>
+<div><i>02</i><strong>一局之中自己打</strong><span>程序看截图，决定下一步，点鼠标、按键盘。全程不调用大模型。</span></div>
+<div><i>03</i><strong>一局之后看画面</strong><span>裁判只认结算窗口里的最高评级，成绩取几局里最慢的一局。</span></div>
+<p class="loop">输了就分析原因再改；赢得更快，就成为新纪录。</p>
+</div>
+</div>
+<div class="three">
+<div><h3>只用玩家有的信息</h3><p>对局中不读内存，不走脚本接口，也不读关卡文件。敌我靠图标颜色判断，和玩家一样。</p></div>
+<div><h3>为什么选 CMO</h3><p>空战、海战、反潜、对地打击都在同一张地图上。考验的不是手速，而是侦察、识别、机动和交战决策。</p></div>
+<div><h3>现在走到哪一步</h3><p>起点程序由 Claude Code 编写和调试，自动改进循环还没在 CMO 上启动。下一步是空战和对地打击。</p></div>
+</div>
 </div></section>
 </main>
-<footer class="band"><div class="in">非官方项目，与游戏开发商和发行商无关。游戏画面版权归其权利人所有。<a href="https://github.com/rainwangphy/rsi-cmo">GitHub 仓库</a></div></footer>
+
+<footer><div class="wrap"><span>非官方项目，与游戏开发商和发行商无关。游戏画面版权归其权利人所有。</span><a href="https://github.com/rainwangphy/rsi-cmo">GitHub 仓库 →</a></div></footer>
+
 <script>
 {
 const $=i=>document.getElementById(i);
-const C=[["教程 1","追击海盗快艇","开雷达向南搜索。海盗船向东北逃跑时改航线截击，进入射程后下令自动攻击。","t1",3.5,[28.9,30.8,31.4,29.1,27.3]],
-["教程 2","直升机搜索海盗","放出小艇和直升机，在一群不明船只里认出海盗船，再引导巡逻舰过去击沉。中立船的位置每局都不一样。","t2",36.3,[60.9,60.9,59.6,59.8,60.6]],
-["教程 3","驱逐舰防空","6 架靶机从北面飞来，由舰上人员自动迎击；程序负责推进时间、处理剧情消息，不误击侦察机。","t3",98.2,[21.5,19.0,19.0,20.6,19.9]],
-["教程 4","反潜","三轮演习：鱼雷击沉一艘拆了武器的旧潜艇，反潜火箭打掉一艘会还击的潜艇，再指挥直升机攻击第三个目标。","t4",125],
-["教程 5","火力支援与护航","护卫舰先行，击沉伏击的潜艇，再把补给舰开到目的地。","t5",380.3,[112.8,110.4,110.0,112.0,114.2]]];
-$("cases").innerHTML=C.map(([n,t,d,i,s,r])=>`<article${r?"":' class="todo"'}><img src="media/${i}.jpg" alt="${n}的游戏画面" loading="lazy"><div class="b"><h3>${n}：${t}</h3><p>${d}</p>${r?"":'<span class="wait">能通关，还不算打通</span>'}<button data-t="${s}">从这一关播放</button></div></article>`).join("");
-$("cases").onclick=e=>{const t=e.target.dataset.t;if(t){const v=$("v");v.currentTime=+t;v.play();v.scrollIntoView({block:"center"})}};
-$("runs").innerHTML=C.filter(c=>c[5]).map(([n,t,,,,r])=>{const m=Math.max(...r);return `<div class="row"><div><h3>${n}</h3><p>${t}</p></div><div class="track" role="img" aria-label="5 局用时：${r.join("、")} 秒">${r.map(x=>`<i${x==m?' class="w"':""} style="left:${x/1.2}%"></i>`).join("")}</div><b>${m.toFixed(1)}<small> 秒</small></b></div>`}).join("");
-// hero plot: positions from one run of tutorial 2
-const N=[[745,267,130],[1010,349,15],[929,373,160],[957,428,10],[1022,474,100],[838,480,5],[990,512,110],[853,583,55],[872,447,150]],P=[812,278,90];
-const G="M0 -19C5 -11 5 -5 5 17H-5C-5 -5 -5 -11 0 -19Z";
-$("cs").innerHTML=[...N,P].map(([x,y,a])=>`<path d="${G}" transform="translate(${x} ${y}) rotate(${a})"/>`).join("");
-const cs=[...$("cs").children],at=(e,x,y,r=0)=>e.setAttribute("transform",`translate(${x} ${y}) rotate(${r})`),show=(e,v)=>e.style.opacity=v?"":0,mix=(a,b,k)=>a+(b-a)*k,cl=x=>Math.min(1,Math.max(0,x)),T=17;
-function draw(t){
- const h=cl((t-1)/5),hx=mix(960,818,h),hy=mix(554,302,h),s=cl((t-.5)/10),sx=mix(960,866,s),sy=mix(554,334,s),px=mix(P[0],P[0]+22,cl(t/11)),py=P[1];
- at($("ship"),sx,sy,-23);at($("ring"),sx,sy);at($("heli"),hx,hy,-29);$("rotor").setAttribute("transform",`rotate(${t*420%360})`);$("sweep").setAttribute("transform",`rotate(${t*80%360})`);
- N.forEach(([x,y],i)=>{const k=(960-x)*-142+(554-y)*-252,u=cl(-k/(142**2+252**2)),d=Math.hypot(960-142*u-x,554-252*u-y);cs[i].style.fill=d<62&&h>=u&&t>1?"#88fe88":"#fefe80"});
- const p=cs[N.length];at(p,px,py,90);p.style.fill=t<6?"#fefe80":t<7.2?"#ff9a3c":"#ff5a3c";show(p,t<13.2);
- show($("route"),t<6);show($("lock"),t>7.2&&t<13.2);at($("lock"),px,py);
- $("shots").innerHTML=t>10.6&&t<13?[0,1,2].map(i=>{const k=(t*1.6+i/3)%1;return `<path d="M${mix(sx,px,k)} ${mix(sy-20,py,k)}L${mix(sx,px,Math.min(1,k+.12))} ${mix(sy-20,py,Math.min(1,k+.12))}"/>`}).join(""):"";
- const b=t>13&&t<14.2;show($("boom"),b);$("boom").setAttribute("transform",`translate(${px} ${py}) scale(${b?.6+(t-13)*1.3:1})`);
- const l=$("lab"),[m,c]=t<1?["巡逻舰出发","#80e0ff"]:t<6?["直升机逐船识别","#eaf6f8"]:t<7.2?["发现海盗船","#ff9a3c"]:t<10.6?["锁定，巡逻舰接近","#ff5a3c"]:t<13.2?["开火","#fefe80"]:["击沉海盗船，评级 Triumph","#88fe88"];
- l.textContent=m;l.style.fill=c;
+const T="media/surface_tutorials_12345.mp4",B="media/belgrano.mp4";
+// at: chapter start in the tutorial video; rec: the recorded run; runs: the five evaluation runs
+const M=[
+ {tag:"教程 1",name:"追击海盗快艇",src:T,at:3.5,img:"t1",rec:"26.3",runs:[28.9,30.8,31.4,29.1,27.3],
+  d:"开雷达向南搜索。海盗船向东北逃跑时改航线截击，进入射程后下令自动攻击。"},
+ {tag:"教程 2",name:"直升机搜索海盗",src:T,at:36.3,img:"t2",rec:"55.3",runs:[60.9,60.9,59.6,59.8,60.6],
+  d:"放出小艇和直升机，在一群不明船只里认出海盗船，再引导巡逻舰过去击沉。中立船的位置每局都不一样。"},
+ {tag:"教程 3",name:"驱逐舰防空",src:T,at:98.2,img:"t3",rec:"20.3",runs:[21.5,19.0,19.0,20.6,19.9],
+  d:"6 架靶机从北面飞来，由舰上人员自动迎击；程序负责推进时间、处理剧情消息，不误击侦察机。"},
+ {tag:"教程 4",name:"反潜",src:T,at:125,img:"t4",rec:"248.7",runs:[228.1,454.2,226.5,577.9],lost:[177.4],
+  d:"三轮演习：鱼雷击沉一艘拆了武器的旧潜艇，反潜火箭打掉一艘会还击的潜艇，再指挥直升机攻击第三个目标。这一关还不稳定，录像是第三次录制，前两局输了。"},
+ {tag:"教程 5",name:"火力支援与护航",src:T,at:380.3,img:"t5",rec:"123.7",runs:[112.8,110.4,110.0,112.0,114.2],
+  d:"护卫舰先行，击沉伏击的潜艇，再把补给舰开到目的地。"},
+ {tag:"1982",name:"贝尔格拉诺号",src:B,at:0,img:"belgrano",rec:"74.5",runs:[80.5,180.7,330.1,87.7,96.4],
+  d:"英国潜艇对阿根廷巡洋舰的一次攻击，英文字幕。录像挑的是一局没被发现的通关；被发现的局并不少见。"}];
+const worst=m=>m.lost?null:Math.max(...m.runs);
+const list=$("list");
+M.forEach((m,i)=>{
+ if(i==5)list.insertAdjacentHTML("beforeend","<h3>历史想定</h3>");
+ const w=worst(m);
+ list.insertAdjacentHTML("beforeend",`<button data-i="${i}" aria-current="${i==0}"><img src="media/${m.img}.jpg" alt=""><span><em>${m.tag}</em><strong>${m.name}</strong></span><span class="t${w?"":" w"}">${w?w.toFixed(1)+" s":"4/5"}</span></button>`);
+});
+$("rows").innerHTML=M.map(m=>{
+ const w=worst(m),lost=m.lost||[],n=m.runs.length+lost.length;
+ const dots=m.runs.map(()=>"<i></i>").join("")+lost.map(()=>'<i class="x"></i>').join("");
+ const runs=m.runs.map(x=>x===w?`<b>${x.toFixed(1)}</b>`:x.toFixed(1)).join("　")+lost.map(x=>`　<s>${x.toFixed(1)} 输</s>`).join("");
+ return `<tr><td><em>${m.tag}</em><strong>${m.name}</strong></td><td><span class="dots" aria-hidden="true">${dots}</span><span>${m.runs.length}/${n} 胜</span></td><td class="score">${w?`${w.toFixed(1)}<small>s</small>`:'<span class="dim">—</span>'}</td><td class="runs">${runs}</td><td><span class="tag ${w?"ok":"no"}">${w?"✓ 打通":"! 不稳定"}</span></td></tr>`}).join("");
+
+const v=$("v"),buttons=[...list.querySelectorAll("button")];
+let cur=0;
+function show(i){
+ cur=i;const m=M[i];
+ buttons.forEach(b=>b.setAttribute("aria-current",+b.dataset.i==i));
+ $("vt").textContent=`${m.tag} · ${m.name}`;
+ $("vr").textContent=`录像单局 ${m.rec} s`;
+ $("vd").textContent=m.d;
 }
-if(matchMedia("(prefers-reduced-motion:reduce)").matches)draw(8);
-else{let t0;const f=n=>{t0??=n;draw(((n-t0)/1000+3)%T);requestAnimationFrame(f)};draw(3);requestAnimationFrame(f)}
+function play(i){
+ show(i);const m=M[i];
+ const go=()=>{v.currentTime=m.at;v.play().catch(()=>{})};
+ if(v.getAttribute("src")!==m.src){
+  v.poster=m.src===B?"media/belgrano.jpg":"media/poster.jpg";
+  v.src=m.src;v.addEventListener("loadedmetadata",go,{once:true});v.load();
+ }else go();
+}
+list.onclick=e=>{const b=e.target.closest("button");if(b)play(+b.dataset.i)};
+$("play6").onclick=()=>{play(5);$("video").scrollIntoView()};
+// while the tutorial video runs on, the list follows the chapter being shown
+v.addEventListener("timeupdate",()=>{
+ if(v.getAttribute("src")!==T||v.paused)return;
+ let i=0;M.forEach((m,k)=>{if(m.src===T&&v.currentTime>=m.at-.3)i=k});
+ if(i!==cur)show(i);
+});
 }
 </script>
 </body>
