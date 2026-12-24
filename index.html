@@ -97,7 +97,7 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 </style>
 </head>
 <body>
-<nav><div class="in"><a href="#top">RSI-CMO</a><a href="#project">项目</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#next">进度</a><a href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
+<nav><div class="in"><a href="#top">RSI-CMO</a><a href="#project">项目</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#next">进度</a><a href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
 <header class="hero band" id="top" style="padding-block:0"><div class="in">
 <div class="txt">
 <h1>让代码自己<br>学会指挥作战</h1>
@@ -156,11 +156,23 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 <div class="row axis"><div><span style="left:0">0 秒</span><span style="left:25%">150</span><span style="left:50%">300</span><span style="left:75%">450</span><span style="left:100%">600 秒</span></div></div>
 <p class="note">四局通关用时为 228.1、454.2、226.5、577.9 秒（前后两条几乎重合）。同一打法紧接着再测一轮，第一局就输了，随即停掉。</p>
 </div></section>
-<section class="band sea" id="next"><div class="in">
+<section class="band sea" id="history"><div class="in">
+<h2>历史复盘：1982 年 5 月 2 日，贝尔格拉诺号</h2>
+<p class="lead">1982 年马岛战争中，英国核潜艇“征服者”号击沉了阿根廷巡洋舰“贝尔格拉诺将军”号，323 名阿根廷官兵丧生。开火时该舰在英方划定的禁区之外，这次攻击至今有争议。这里复盘这场遭遇：程序指挥潜艇，找到巡洋舰并击沉它，同时尽量不被护航舰发现。</p>
+<video controls playsinline preload="metadata" poster="media/belgrano.jpg" src="media/belgrano.mp4"></video>
+<p class="note">实时速度，英文字幕。视频挑的是一局没被发现的录像，用时 74.5 秒。被发现的局并不少见，那样要把三艘舰全部击沉才能拿到最高评级。关卡出自社区想定包（Community Scenario Pack），作者 CASSIOM。</p>
+<div class="why">
+<div><h3>从深处接近</h3><p>下潜到温跃层以下，打开主动声呐找目标，朝舰队前方的相遇点全速冲刺，冲一段就减速听一次。</p></div>
+<div><h3>认出目标</h3><p>在地图上，三艘船起初只是编号接触。进到约 2.6 海里后逐个点开查看，认出巡洋舰，再下令自动攻击。</p></div>
+<div><h3>打完藏好</h3><p>用的是线导鱼雷，发射后保持低速。潜艇只要没被发现，击沉巡洋舰就拿到关卡的最高评级。</p></div>
+</div>
+<p class="note">正式评测 5 局全部通关，各局用时 80.5、180.7、330.1、87.7、96.4 秒，按最慢一局记 330.1 秒；最慢那局第一盘超时没赢，程序自己重开后赢下。此前两版程序 5 局只过了 1 局和 3 局。</p>
+</div></section>
+<section class="band" id="next"><div class="in">
 <h2>第一个目标：五关教程全部 Triumph，总用时越短越好</h2>
 <ol class="stops"><li>追击快艇<span>教程 1，已打通</span></li><li>直升机搜索<span>教程 2，已打通</span></li><li>驱逐舰防空<span>教程 3，已打通</span></li><li class="todo">反潜<span>教程 4，能通关，还不稳定</span></li><li>编队护航<span>教程 5，已打通</span></li></ol>
 <p class="note">教程 4 能从头打通，但 5 局评测最好只过了 4 局，所以不算打通。现在这套打法单局大约七成能过（累计 34 局赢 23 局），输法主要有三种：第二艘潜艇回射鱼雷，船躲不开；首轮齐射打空后追不上，超过 10 分钟上限；或者直到关卡时间用完也没听到它。教程 5 的打法让护卫舰留在补给舰后面，关卡里考核阶段的空袭因此不会触发。</p>
-<p class="lead" style="margin-top:44px">先从水面战教程入手，因为它短、有明确评级。之后会扩展到空战和对地打击，并挑战完整的大型想定，例如 1988 年的“螳螂行动”。</p>
+<p class="lead" style="margin-top:44px">先从水面战教程入手，因为它短、有明确评级。之后会扩展到空战和对地打击，并挑战完整的大型想定，例如 1988 年的“螳螂行动”。第一个历史想定见上面的复盘。</p>
 </div></section>
 </main>
 <footer class="band"><div class="in">非官方项目，与游戏开发商和发行商无关。游戏画面版权归其权利人所有。<a href="https://github.com/rainwangphy/rsi-cmo">GitHub 仓库</a></div></footer>
