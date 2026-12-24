@@ -60,7 +60,7 @@ h1{font-size:clamp(38px,5.4vw,68px);line-height:1.12}
 .why p{color:var(--dim);margin-top:8px;font-size:16px}
 video{width:100%;aspect-ratio:16/9;background:#000;margin-top:40px}
 .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
-.cases .todo{border-top:4px solid var(--unk)}.cases .wait{margin-top:auto;color:var(--unk);font-weight:700}
+.cases .todo{border-top:4px solid var(--unk)}.cases .wait{margin-top:auto;color:var(--unk);font-weight:700}.cases .wait+button{margin-top:10px}
 .cases article{display:flex;flex-direction:column;background:var(--shoal)}
 .cases img{width:100%;aspect-ratio:8/5;object-fit:cover}
 .cases .b{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
@@ -102,7 +102,7 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 <div class="txt">
 <h1>让代码自己<br>学会指挥作战</h1>
 <p>RSI-CMO 用大模型反复改写一段代码，由这段代码自己打现代战争模拟 <span lang="en">Command: Modern Operations</span>。它和人一样，只看屏幕，只用键盘鼠标。</p>
-<div class="go"><a class="btn f" href="#video">看它打四关</a><a class="btn" href="#project">了解项目</a></div>
+<div class="go"><a class="btn f" href="#video">看它打五关</a><a class="btn" href="#project">了解项目</a></div>
 </div>
 <div class="plotbox">
 <svg id="plot" viewBox="640 170 440 470" role="img" aria-label="战术示意图：直升机飞过一群不明船只，认出海盗船，巡逻舰随后将其击沉">
@@ -139,9 +139,9 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 </div>
 </div></section>
 <section class="band sea" id="video"><div class="in">
-<h2>四关连打，画面没有加速</h2>
-<video id="v" controls playsinline preload="metadata" poster="media/poster.jpg" src="media/surface_tutorials_1235.mp4"></video>
-<p class="note">视频里是打通的四关。教程 4 还没录到通关的一局，录到后补上。</p>
+<h2>五关实录，画面没有加速</h2>
+<video id="v" controls playsinline preload="metadata" poster="media/poster.jpg" src="media/surface_tutorials_12345.mp4"></video>
+<p class="note">教程 4 还不稳定：视频里这一局是第三次录制，前两局输了。</p>
 <div class="cases" id="cases"></div>
 </div></section>
 <section class="band" id="result"><div class="in">
@@ -149,9 +149,9 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 <p class="lead" style="margin-bottom:28px">每条竖线是一局的真实用时，黄色是最慢的一局，也就是该关成绩。</p>
 <div id="runs"></div>
 <div class="row axis"><div><span style="left:0">0 秒</span><span style="left:25%">30</span><span style="left:50%">60</span><span style="left:75%">90</span><span style="left:100%">120 秒</span></div></div>
-<p class="note">用时从关卡开局算到评级窗口出现，不含载入。教程 1–3 的程序没有改，比上次公布的时间短，是因为截屏和裁判判定变快了。视频是另外录制的单局，四关分别为 26.3、55.3、20.3、123.7 秒，用的是开发时的运行器，不能和这里的评测成绩直接比较。开发时读过游戏自带的教程文档，程序本身不读。</p>
+<p class="note">用时从关卡开局算到评级窗口出现，不含载入。教程 1–3 的程序没有改，比上次公布的时间短，是因为截屏和裁判判定变快了。视频是另外录制的单局，五关依次为 26.3、55.3、20.3、248.7、123.7 秒，用的是开发时的运行器，不能和这里的评测成绩直接比较。开发时读过游戏自带的教程文档，程序本身不读。</p>
 <h3 style="margin-top:56px">教程 4：还没打通</h3>
-<p class="lead" style="margin:12px 0 16px">最好的一次评测，5 局过了 4 局。蓝线是通关的局，红叉是输掉的局，超过 600 秒也算输。</p>
+<p class="lead" style="margin:12px 0 16px">最好的一次评测，5 局过了 4 局。蓝线是通关的局，红叉是输掉的局。超过 600 秒也算输：这个时限是我们自己定的，不是游戏给的。原来定的是 300 秒，按那个标准这次只能过 2 局。</p>
 <div class="row"><div><h3>教程 4</h3><p>反潜</p></div><div class="track" role="img" aria-label="5 局：4 局通关，用时 228.1、454.2、226.5、577.9 秒；1 局在 177.4 秒时输掉"><i style="left:38%"></i><i style="left:75.7%"></i><i style="left:37.75%"></i><i style="left:96.3%"></i><i class="x" style="left:29.6%">×</i></div><b>4<small> / 5 局</small></b></div>
 <div class="row axis"><div><span style="left:0">0 秒</span><span style="left:25%">150</span><span style="left:50%">300</span><span style="left:75%">450</span><span style="left:100%">600 秒</span></div></div>
 <p class="note">四局通关用时为 228.1、454.2、226.5、577.9 秒（前后两条几乎重合）。同一打法紧接着再测一轮，第一局就输了，随即停掉。</p>
@@ -159,7 +159,7 @@ nav .in{gap:18px}nav a{font-size:15px}nav a:first-child{padding-right:0}nav a:la
 <section class="band sea" id="next"><div class="in">
 <h2>第一个目标：五关教程全部 Triumph，总用时越短越好</h2>
 <ol class="stops"><li>追击快艇<span>教程 1，已打通</span></li><li>直升机搜索<span>教程 2，已打通</span></li><li>驱逐舰防空<span>教程 3，已打通</span></li><li class="todo">反潜<span>教程 4，能通关，还不稳定</span></li><li>编队护航<span>教程 5，已打通</span></li></ol>
-<p class="note">教程 4 能从头打通，但 5 局评测最好只过了 4 局，所以不算打通。现在这套打法单局大约七成能过（累计 32 局赢 22 局），输法主要有三种：第二艘潜艇回射鱼雷，船躲不开；首轮齐射打空后追不上，超过 10 分钟上限；或者直到关卡时间用完也没听到它。教程 5 的打法让护卫舰留在补给舰后面，关卡里考核阶段的空袭因此不会触发。</p>
+<p class="note">教程 4 能从头打通，但 5 局评测最好只过了 4 局，所以不算打通。现在这套打法单局大约七成能过（累计 34 局赢 23 局），输法主要有三种：第二艘潜艇回射鱼雷，船躲不开；首轮齐射打空后追不上，超过 10 分钟上限；或者直到关卡时间用完也没听到它。教程 5 的打法让护卫舰留在补给舰后面，关卡里考核阶段的空袭因此不会触发。</p>
 <p class="lead" style="margin-top:44px">先从水面战教程入手，因为它短、有明确评级。之后会扩展到空战和对地打击，并挑战完整的大型想定，例如 1988 年的“螳螂行动”。</p>
 </div></section>
 </main>
@@ -170,9 +170,9 @@ const $=i=>document.getElementById(i);
 const C=[["教程 1","追击海盗快艇","开雷达向南搜索。海盗船向东北逃跑时改航线截击，进入射程后下令自动攻击。","t1",3.5,[28.9,30.8,31.4,29.1,27.3]],
 ["教程 2","直升机搜索海盗","放出小艇和直升机，在一群不明船只里认出海盗船，再引导巡逻舰过去击沉。中立船的位置每局都不一样。","t2",36.3,[60.9,60.9,59.6,59.8,60.6]],
 ["教程 3","驱逐舰防空","6 架靶机从北面飞来，由舰上人员自动迎击；程序负责推进时间、处理剧情消息，不误击侦察机。","t3",98.2,[21.5,19.0,19.0,20.6,19.9]],
-["教程 4","反潜","先后找出两艘潜艇并击沉，第二艘会回射鱼雷。能通关，还不稳定。","t4"],
-["教程 5","火力支援与护航","护卫舰先行，击沉伏击的潜艇，再把补给舰开到目的地。","t5",125,[112.8,110.4,110.0,112.0,114.2]]];
-$("cases").innerHTML=C.map(([n,t,d,i,s])=>`<article${s===undefined?' class="todo"':""}><img src="media/${i}.jpg" alt="${n}的游戏画面" loading="lazy"><div class="b"><h3>${n}：${t}</h3><p>${d}</p>${s===undefined?'<span class="wait">未打通，通关录像待补</span>':`<button data-t="${s}">从这一关播放</button>`}</div></article>`).join("");
+["教程 4","反潜","三轮演习：鱼雷击沉一艘拆了武器的旧潜艇，反潜火箭打掉一艘会还击的潜艇，再指挥直升机攻击第三个目标。","t4",125],
+["教程 5","火力支援与护航","护卫舰先行，击沉伏击的潜艇，再把补给舰开到目的地。","t5",380.3,[112.8,110.4,110.0,112.0,114.2]]];
+$("cases").innerHTML=C.map(([n,t,d,i,s,r])=>`<article${r?"":' class="todo"'}><img src="media/${i}.jpg" alt="${n}的游戏画面" loading="lazy"><div class="b"><h3>${n}：${t}</h3><p>${d}</p>${r?"":'<span class="wait">能通关，还不算打通</span>'}<button data-t="${s}">从这一关播放</button></div></article>`).join("");
 $("cases").onclick=e=>{const t=e.target.dataset.t;if(t){const v=$("v");v.currentTime=+t;v.play();v.scrollIntoView({block:"center"})}};
 $("runs").innerHTML=C.filter(c=>c[5]).map(([n,t,,,,r])=>{const m=Math.max(...r);return `<div class="row"><div><h3>${n}</h3><p>${t}</p></div><div class="track" role="img" aria-label="5 局用时：${r.join("、")} 秒">${r.map(x=>`<i${x==m?' class="w"':""} style="left:${x/1.2}%"></i>`).join("")}</div><b>${m.toFixed(1)}<small> 秒</small></b></div>`}).join("");
 // hero plot: positions from one run of tutorial 2
