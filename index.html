@@ -57,11 +57,11 @@ video{display:block;width:100%;aspect-ratio:16/9;background:#000}
 .cap{padding:12px 14px 13px;border-top:1px solid var(--line);font-size:14px;color:var(--dim);min-height:74px}
 .list{display:flex;flex-direction:column;border:1px solid var(--line)}
 .list h3{font:500 11px/1 var(--mono);letter-spacing:.14em;color:var(--dim);padding:11px 14px;border-bottom:1px solid var(--line)}
-.list button{flex:1;display:grid;grid-template-columns:72px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:8px 14px 8px 12px;border-bottom:1px solid var(--line);border-left:2px solid transparent}
+.list button{flex:1;display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px;align-items:center;text-align:left;padding:8px 14px 8px 12px;border-bottom:1px solid var(--line);border-left:2px solid transparent}
 .list button:last-child{border-bottom:0}
 .list button:hover{background:var(--panel)}
 .list button[aria-current=true]{background:#141a21;border-left-color:var(--accent)}
-.list img{width:72px;height:45px;object-fit:cover;display:block;border:1px solid var(--line2);filter:saturate(.8)}
+.list img{width:96px;height:60px;object-fit:cover;display:block;border:1px solid var(--line2);filter:saturate(.8)}
 .list button[aria-current=true] img{border-color:var(--accent);filter:none}
 .list em{display:block;font:400 11px/1.4 var(--mono);color:var(--dim)}
 .list strong{display:block;font-size:14px;font-weight:500;line-height:1.45}
@@ -92,18 +92,21 @@ details ul{columns:2;column-gap:48px;margin-top:12px;padding-left:16px}
 details li{break-inside:avoid;margin-bottom:6px}
 
 .split{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:start}
-.story{border-top:1px solid var(--line);margin-top:26px;padding-top:24px}
 .nw{white-space:nowrap}.line{display:block}
-.split h3.big{font-size:24px;margin-bottom:12px}
-.split p{color:var(--dim)}
-.btn{display:inline-block;margin-top:18px;padding:9px 18px;border:1px solid var(--line2);font-size:14px;font-weight:500}
-.btn:hover{border-color:var(--accent);color:var(--accent)}
+.split h3.big,.event h3.big{font-size:24px;margin-bottom:12px}
+.split p,.event h3+p{color:var(--dim)}
+.event{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:32px;align-items:start}
+.event+.event{border-top:1px solid var(--line);margin-top:28px;padding-top:28px}
+.event .cap{min-height:0}
 .spec{border-top:1px solid var(--line)}
 .spec>div{display:grid;grid-template-columns:44px 150px minmax(0,1fr);gap:14px;padding-block:14px;border-bottom:1px solid var(--line)}
 .spec i{font:500 12px/1.9 var(--mono);color:var(--accent)}
 .spec strong{font-weight:600}
 .spec span{color:var(--dim)}
 .spec .loop{padding:12px 0 12px 58px;border-bottom:1px solid var(--line);color:var(--ink);font-size:14px}
+.event .spec{margin-top:16px}
+.event .spec>div{grid-template-columns:20px minmax(0,1fr);gap:0 12px;padding-block:10px;font-size:14px}
+.event .spec span{grid-column:2}
 .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:28px}
 .three div{background:var(--bg);padding:18px 20px 20px}
 .three h3{font-size:15px;margin-bottom:6px}
@@ -116,7 +119,7 @@ footer a:hover{color:var(--ink)}
 @media(max-width:1080px){
 .hero{grid-template-columns:minmax(0,1fr);gap:22px}
 .viewer{grid-template-columns:minmax(0,1fr)}
-.split{grid-template-columns:minmax(0,1fr);gap:24px}
+.split,.event{grid-template-columns:minmax(0,1fr);gap:24px}
 }
 @media(max-width:760px){
 .wrap{padding-inline:16px}
@@ -137,7 +140,7 @@ details ul{columns:1}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="#top">RSI-CMO</a><a href="#video">实战</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#project">原理</a><a class="ext" href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="#top">RSI-CMO</a><a href="#video">教程</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#project">原理</a><a class="ext" href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
 
 <header class="wrap hero" id="top">
 <div>
@@ -155,7 +158,7 @@ details ul{columns:1}
 
 <main>
 <section id="video"><div class="wrap">
-<div class="head"><i>01</i><h2>实战录像</h2><span>程序只通过屏幕和键鼠操作；除洞海外都是实时速度</span></div>
+<div class="head"><i>01</i><h2>教程录像</h2><span>程序只通过屏幕和键鼠操作；录像是实时速度</span></div>
 <div class="viewer">
 <div class="frame">
 <div class="bar"><strong id="vt">教程 1 · 追击海盗快艇</strong><span id="vr">录像单局 26.3 s</span></div>
@@ -192,30 +195,38 @@ details ul{columns:1}
 
 <section id="history"><div class="wrap">
 <div class="head"><i>03</i><h2>历史复盘</h2><span>用游戏里的想定，重打真实发生过的战斗</span></div>
-<div class="split">
+<article class="event">
+<div class="frame">
+<div class="bar"><strong>复盘录像 · 贝尔格拉诺号</strong><span>录像单局 74.5 s</span></div>
+<video controls playsinline preload="none" poster="media/belgrano.jpg" src="media/belgrano.mp4"></video>
+<p class="cap">英国潜艇对阿根廷巡洋舰的一次攻击，英文字幕。录像挑的是一局没被发现的通关；被发现的局并不少见。</p>
+</div>
 <div>
 <h3 class="big">1982 年 5 月 2 日，贝尔格拉诺号</h3>
 <p>马岛战争中，阿根廷巡洋舰<span class="nw">“贝尔格拉诺将军”号</span>被英国核潜艇<span class="nw">“征服者”号</span>击沉，323 名阿根廷官兵丧生。开火时该舰在英方划定的禁区之外，这次攻击至今有争议。程序在这一关指挥潜艇，找到并击沉巡洋舰，同时尽量不被护航舰发现。关卡出自社区想定包（Community Scenario Pack），作者 CASSIOM。</p>
-<button class="btn" id="play6">播放复盘录像</button>
-</div>
 <div class="spec">
 <div><i>A</i><strong>从深处接近</strong><span>下潜到温跃层以下，打开主动声呐找目标，朝舰队前方的相遇点全速冲刺，冲一段就减速听一次。</span></div>
 <div><i>B</i><strong>认出目标</strong><span>三艘船起初只是编号接触。进到约 2.6 海里后逐个点开查看，认出巡洋舰，再下令自动攻击。</span></div>
 <div><i>C</i><strong>打完藏好</strong><span>发射线导鱼雷后保持低速。潜艇没被发现时，击沉巡洋舰就拿到最高评级；被发现了，就要把三艘舰全部击沉。</span></div>
 </div>
 </div>
-<div class="split story">
+</article>
+<article class="event">
+<div class="frame">
+<div class="bar"><strong>复盘录像 · 洞海海战</strong><span>加速播放 · 原局 20 分钟</span></div>
+<video controls playsinline preload="none" poster="media/donghoi.jpg" src="media/donghoi.mp4"></video>
+<p class="cap">三艘美舰炮击岸上货场，英文字幕，只走时钟的部分加速播放。单局拿到最高评级 Triumph（3000 分）；还没做 5 局评测，胜率没有统计。</p>
+</div>
 <div>
 <h3 class="big">1972 年 4 月 19 日，洞海海战</h3>
 <p>越战中，美国海军<span class="nw">“俄克拉何马城”号</span>巡洋舰、<span class="nw">“斯特雷特”号</span>护卫舰和两艘驱逐舰在越南洞海近海炮击岸上目标时，遭北越米格-17 空袭，驱逐舰<span class="nw">“希格比”号</span>中弹。游戏自带的同名想定以此为背景：程序指挥三艘美舰炮击 Bac Trung Bo 货场，同时应对快艇、米格机和反舰导弹，还不能伤到附近的苏联情报船。</p>
-<button class="btn" id="play7">播放复盘录像</button>
-</div>
 <div class="spec">
 <div><i>A</i><strong>先保住船</strong><span>开雷达和电子干扰，把苏联情报船标为友方。两艘小舰先向北偏东北撤开避导弹，再回到货场外约 6 海里处开炮。</span></div>
 <div><i>B</i><strong>只打大目标</strong><span>127 毫米高爆弹一发只造成 3 点伤害，小目标几乎打不中。所以只瞄 600 点的超大型建筑，三舰打同一座。</span></div>
 <div><i>C</i><strong>弹药手工分配</strong><span>对陆武器锁定，炮弹分批手动分配。打开结算窗口看分数，打掉一座就换下一座；3000 分是最高评级。</span></div>
 </div>
 </div>
+</article>
 </div></section>
 
 <section id="project"><div class="wrap">
@@ -245,29 +256,26 @@ details ul{columns:1}
 <script>
 {
 const $=i=>document.getElementById(i);
-const T="media/surface_tutorials_12345.mp4",B="media/belgrano.mp4",D="media/donghoi.mp4";
-// at: chapter start in the tutorial video; rec: the recorded run; runs: the five evaluation runs
+// The first five are the chapters of the tutorial video (at: where each starts; rec: the recorded run).
+// runs: the five evaluation runs. The historical replays have their own players in their section.
 const M=[
- {tag:"教程 1",name:"追击海盗快艇",src:T,at:3.5,img:"t1",rec:"26.3",runs:[28.9,30.8,31.4,29.1,27.3],
+ {tag:"教程 1",name:"追击海盗快艇",at:3.5,img:"t1",rec:"26.3",runs:[28.9,30.8,31.4,29.1,27.3],
   d:"开雷达向南搜索。海盗船向东北逃跑时改航线截击，进入射程后下令自动攻击。"},
- {tag:"教程 2",name:"直升机搜索海盗",src:T,at:36.3,img:"t2",rec:"55.3",runs:[60.9,60.9,59.6,59.8,60.6],
+ {tag:"教程 2",name:"直升机搜索海盗",at:36.3,img:"t2",rec:"55.3",runs:[60.9,60.9,59.6,59.8,60.6],
   d:"放出小艇和直升机，在一群不明船只里认出海盗船，再引导巡逻舰过去击沉。中立船的位置每局都不一样。"},
- {tag:"教程 3",name:"驱逐舰防空",src:T,at:98.2,img:"t3",rec:"20.3",runs:[21.5,19.0,19.0,20.6,19.9],
+ {tag:"教程 3",name:"驱逐舰防空",at:98.2,img:"t3",rec:"20.3",runs:[21.5,19.0,19.0,20.6,19.9],
   d:"6 架靶机从北面飞来，由舰上人员自动迎击；程序负责推进时间、处理剧情消息，不误击侦察机。"},
- {tag:"教程 4",name:"反潜",src:T,at:125,img:"t4",rec:"248.7",runs:[228.1,454.2,226.5,577.9],lost:[177.4],
+ {tag:"教程 4",name:"反潜",at:125,img:"t4",rec:"248.7",runs:[228.1,454.2,226.5,577.9],lost:[177.4],
   d:"三轮演习：鱼雷击沉一艘拆了武器的旧潜艇，反潜火箭打掉一艘会还击的潜艇，再指挥直升机攻击第三个目标。这一关还不稳定，录像是第三次录制，前两局输了。"},
- {tag:"教程 5",name:"火力支援与护航",src:T,at:380.3,img:"t5",rec:"123.7",runs:[112.8,110.4,110.0,112.0,114.2],
+ {tag:"教程 5",name:"火力支援与护航",at:380.3,img:"t5",rec:"123.7",runs:[112.8,110.4,110.0,112.0,114.2],
   d:"护卫舰先行，击沉伏击的潜艇，再把补给舰开到目的地。"},
- {tag:"1982",name:"贝尔格拉诺号",src:B,at:0,img:"belgrano",rec:"74.5",runs:[80.5,180.7,330.1,87.7,96.4],
-  d:"英国潜艇对阿根廷巡洋舰的一次攻击，英文字幕。录像挑的是一局没被发现的通关；被发现的局并不少见。"},
- {tag:"1972",name:"洞海海战",src:D,at:0,img:"donghoi",once:true,len:"加速播放 · 原局 20 分钟",note:"录像单局 1203.0 s，零损失",
-  d:"三艘美舰炮击岸上货场，英文字幕，只走时钟的部分加速播放。单局拿到最高评级 Triumph（3000 分）；还没做 5 局评测，胜率没有统计。"}];
+ {tag:"1982",name:"贝尔格拉诺号",runs:[80.5,180.7,330.1,87.7,96.4]},
+ {tag:"1972",name:"洞海海战",once:true,note:"录像单局 1203.0 s，零损失"}];
 const worst=m=>m.lost||m.once?null:Math.max(...m.runs);
-const list=$("list");
-M.forEach((m,i)=>{
- if(i==5)list.insertAdjacentHTML("beforeend","<h3>历史想定</h3>");
+const list=$("list"),TUT=M.slice(0,5);
+TUT.forEach((m,i)=>{
  const w=worst(m);
- list.insertAdjacentHTML("beforeend",`<button data-i="${i}" aria-current="${i==0}"><img src="media/${m.img}.jpg" alt=""><span><em>${m.tag}</em><strong>${m.name}</strong></span><span class="t${w?"":" w"}">${w?w.toFixed(1)+" s":m.once?"单局":"4/5"}</span></button>`);
+ list.insertAdjacentHTML("beforeend",`<button data-i="${i}" aria-current="${i==0}"><img src="media/${m.img}.jpg" alt=""><span><em>${m.tag}</em><strong>${m.name}</strong></span><span class="t${w?"":" w"}">${w?w.toFixed(1)+" s":"4/5"}</span></button>`);
 });
 $("rows").innerHTML=M.map(m=>{
  if(m.once)return `<tr><td><em>${m.tag}</em><strong>${m.name}</strong></td><td><span class="mono">单局 1 胜</span></td><td class="score"><span class="dim">—</span></td><td class="runs">${m.note}</td><td><span class="tag no">! 未评测</span></td></tr>`;
@@ -282,26 +290,23 @@ function show(i){
  cur=i;const m=M[i];
  buttons.forEach(b=>b.setAttribute("aria-current",+b.dataset.i==i));
  $("vt").textContent=`${m.tag} · ${m.name}`;
- $("vr").textContent=m.once?m.len:`录像单局 ${m.rec} s`;
+ $("vr").textContent=`录像单局 ${m.rec} s`;
  $("vd").textContent=m.d;
 }
 function play(i){
- show(i);const m=M[i];
- const go=()=>{v.currentTime=m.at;v.play().catch(()=>{})};
- if(v.getAttribute("src")!==m.src){
-  v.poster=m.src===T?"media/poster.jpg":`media/${m.img}.jpg`;
-  v.src=m.src;v.addEventListener("loadedmetadata",go,{once:true});v.load();
- }else go();
+ show(i);
+ const go=()=>{v.currentTime=M[i].at;v.play().catch(()=>{})};
+ if(v.readyState)go();else{v.addEventListener("loadedmetadata",go,{once:true});v.load()}
 }
 list.onclick=e=>{const b=e.target.closest("button");if(b)play(+b.dataset.i)};
-$("play6").onclick=()=>{play(5);$("video").scrollIntoView()};
-$("play7").onclick=()=>{play(6);$("video").scrollIntoView()};
 // while the tutorial video runs on, the list follows the chapter being shown
 v.addEventListener("timeupdate",()=>{
- if(v.getAttribute("src")!==T||v.paused)return;
- let i=0;M.forEach((m,k)=>{if(m.src===T&&v.currentTime>=m.at-.3)i=k});
+ if(v.paused)return;
+ let i=0;TUT.forEach((m,k)=>{if(v.currentTime>=m.at-.3)i=k});
  if(i!==cur)show(i);
 });
+// one video at a time
+document.addEventListener("play",e=>document.querySelectorAll("video").forEach(x=>x!==e.target&&x.pause()),true);
 }
 </script>
 </body>
