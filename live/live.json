@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T06:21:32+08:00",
+ "updated": "2026-12-27T06:26:47+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -52,6 +52,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:20",
+   "tag": "战况",
+   "text": "第一波 24 枚巡航导弹出手：潜艇洞库、通信大楼和两座中型掩体各 6 枚。打完的那架 B-1B 自动返航。",
+   "en": "The first wave of 24 cruise missiles is away: six each at the sub pen, the communications building and two medium bunkers. The emptied B-1B heads home on its own."
+  },
+  {
+   "t": "11:20",
+   "tag": "决策",
+   "text": "另一架 B-1B 先不打。朝鲜的远程防空平时不开雷达，要等它们迎击第一波时才会暴露；到时第二波 24 枚一部分打雷达，一部分打雷达底下的目标。",
+   "en": "The other B-1B holds its fire. North Korea's long-range SAMs stay dark until they engage the first wave; then the second 24 go partly at the radars and partly at the targets under them."
+  },
   {
    "t": "11:00",
    "tag": "RSI",
