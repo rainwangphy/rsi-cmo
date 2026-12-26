@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:17:21+08:00",
+ "updated": "2026-12-27T07:22:57+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:34",
+  "now": "12:46",
   "score": 300,
-  "scoreAt": "12:05",
+  "scoreAt": "12:45",
   "rating": "Minor Defeat"
  },
  "thresholds": [
@@ -24,13 +24,17 @@
   [
    "12:05",
    300
+  ],
+  [
+   "12:45",
+   300
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_071721.jpg",
-  "t": "12:34",
-  "cap": "等第二波落地：B-2 正飞向西北山体掩体。当前得分 300。",
-  "cap_en": "Waiting for the second wave to land while the B-2 flies to the northwest mountain bunker. Score 300."
+  "src": "live/shots/auto_072257.jpg",
+  "t": "12:46",
+  "cap": "12:30：一架 B-2 被击落（扣 200）。潜艇洞库已毁，得分 300。正在查原因、重排打法。",
+  "cap_en": "12:30: one B-2 is shot down (-200). The sub pen is destroyed; score 300. Finding out why and replanning."
  },
  "tally": [
   [
