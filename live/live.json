@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T01:59:33+08:00",
+ "updated": "2026-12-27T02:05:04+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:20",
-  "score": 300,
-  "scoreAt": "12:20",
-  "rating": "Minor Defeat"
+  "now": "12:30",
+  "score": 100,
+  "scoreAt": "12:30",
+  "rating": "Major Defeat"
  },
  "thresholds": [
   300,
@@ -36,13 +36,17 @@
   [
    "12:20",
    300
+  ],
+  [
+   "12:30",
+   100
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_015844.jpg",
-  "t": "12:20",
-  "cap": "第二次尝试：28 枚巡航导弹已排好队，B-1B 正飞向发射区，F-22 和 B-2 绕向韩国上空。",
-  "cap_en": "Second try: 28 cruise missiles are queued; the B-1Bs head for their launch boxes while the F-22s and B-2s swing round over South Korea."
+  "src": "live/shots/auto_020504.jpg",
+  "t": "12:30",
+  "cap": "12:25：得分 300。F-22 前出拦截朝鲜战斗机，最后一批巡航导弹在路上，B-2 在韩国上空待命。",
+  "cap_en": "12:25: score 300. The F-22s move forward against the fighters, the last cruise missiles are on their way, and the B-2s stand by over South Korea."
  },
  "tally": [
   [
