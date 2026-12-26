@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T05:12:01+08:00",
+ "updated": "2026-12-27T05:31:03+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "16:20",
-  "score": 500,
-  "scoreAt": "16:10",
-  "rating": "Minor Defeat"
+  "now": "11:00",
+  "score": 0,
+  "scoreAt": "11:00",
+  "rating": ""
  },
  "thresholds": [
   300,
@@ -20,53 +20,13 @@
   [
    "11:00",
    0
-  ],
-  [
-   "11:30",
-   0
-  ],
-  [
-   "11:45",
-   0
-  ],
-  [
-   "12:05",
-   100
-  ],
-  [
-   "12:20",
-   300
-  ],
-  [
-   "12:30",
-   100
-  ],
-  [
-   "12:40",
-   200
-  ],
-  [
-   "12:55",
-   200
-  ],
-  [
-   "13:30",
-   300
-  ],
-  [
-   "15:25",
-   300
-  ],
-  [
-   "16:10",
-   500
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_051148.jpg",
-  "t": "16:20",
-  "cap": "16:10：西北边境的山体掩体被炸开，得分 500。把时间走完这一局。",
-  "cap_en": "16:10: the mountain bunker by the border is destroyed, score 500. Running the clock out."
+  "src": "live/shots/m5_try3.jpg",
+  "t": "11:00",
+  "cap": "第三次尝试开局。分数清零，时间回到 11:00。",
+  "cap_en": "The third try begins: score back to zero, clock back to 11:00."
  },
  "tally": [
   [
@@ -82,9 +42,28 @@
    "11:00",
    "Own forces",
    "6 F-22 · 3 B-2 · 2 B-1B · 4 tankers · 2 U-2"
+  ],
+  [
+   "本关历次得分",
+   "第 1 次 -600 · 第 2 次 500 · 第 3 次进行中",
+   "11:00",
+   "This mission's tries",
+   "1st -600 · 2nd 500 · 3rd under way"
   ]
  ],
  "feed": [
+  {
+   "t": "11:00",
+   "tag": "RSI",
+   "text": "带着第二次的教训开局：巡航导弹能打掉中型掩体和普通建筑，但会被朝鲜远程防空拦下一部分；钻地弹在没有远程防空的地方一发不丢。所以这次 48 枚巡航导弹集中打软目标并顺带打掉防空雷达，B-2 只打远程防空够不着的目标，全程有战斗机掩护。目标 900 分（Minor Victory）。",
+   "en": "The third try starts from the second one's lessons: cruise missiles kill the medium bunkers and ordinary buildings, but the long-range SAMs shoot some down; bombs all get through where no long-range SAM reaches. So this time all 48 cruise missiles go at the soft targets in one mass, taking the SAM radars with them, and the B-2s bomb only what those SAMs cannot reach, with fighters ahead. The goal is 900, a Minor Victory."
+  },
+  {
+   "t": "11:00",
+   "tag": "战况",
+   "text": "第二次尝试停在 500 分（Minor Defeat）。收尾时游戏和 Steam 先后崩溃，没拿到终局画面；重启游戏后从头打第三次。",
+   "en": "The second try stops at 500 (Minor Defeat). In its last minutes Steam and then the game crashed, so there is no end screen; the game was restarted and the mission begins a third time."
+  },
   {
    "t": "16:10",
    "tag": "战况",
