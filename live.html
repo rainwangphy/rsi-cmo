@@ -9,15 +9,15 @@
 <meta property="og:image" content="https://rainwangphy.github.io/rsi-cmo/live/shots/0102.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="site.css?v=2">
+<link rel="stylesheet" href="site.css?v=3">
 <script src="site.js?v=1"></script>
 <style>
-.hero{background:var(--bg);color:var(--ink);padding-block:20px 44px}
-.hero .wrap{display:grid;grid-template-columns:minmax(0,1.72fr) minmax(0,1fr);gap:28px 48px;align-items:stretch}
+.hero{background:var(--bg);color:var(--ink);padding-block:12px 24px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 36px;align-items:stretch}
 /* the map part of a 1280x800 game window: x 8-1004, y 121-766 */
 .map{position:relative;display:block;aspect-ratio:996/645;overflow:hidden;background:#000}
 .map img{position:absolute;width:128.52%;max-width:none;left:-.8%;top:-18.76%}
-figcaption{display:flex;gap:8px 18px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin-top:12px;font-size:15px;color:var(--dim)}
+figcaption{display:flex;gap:8px 18px;justify-content:space-between;align-items:baseline;flex-wrap:wrap;margin-top:8px;font-size:14px;color:var(--dim)}
 figcaption span{flex:1 1 20em}
 figcaption button{color:var(--ink);font-weight:600;text-decoration:underline;text-underline-offset:4px}
 .side{display:flex;flex-direction:column}
@@ -25,13 +25,13 @@ figcaption button{color:var(--ink);font-weight:600;text-decoration:underline;tex
 .state i{width:11px;height:11px;border-radius:50%;background:var(--dim)}
 .live .state i{background:var(--hot);animation:p 1.6s infinite}
 @keyframes p{50%{opacity:.3}}
-h1{font-size:clamp(28px,2.7vw,38px);margin:10px 0 10px}
+h1{font-size:clamp(25px,2.3vw,30px);margin:6px 0}
 .side p{color:var(--dim)}
-.score{margin-top:auto;padding-top:26px}
-.score b{display:block;font-size:clamp(84px,9.4vw,136px);font-weight:600;line-height:.86;letter-spacing:-.05em;margin-left:-.04em}
-.score span{display:block;margin-top:14px;color:var(--dim)}
+.score{margin-top:auto;padding-top:16px}
+.score b{display:block;font-size:clamp(76px,7.6vw,104px);font-weight:600;line-height:.86;letter-spacing:-.05em;margin-left:-.04em}
+.score span{display:block;margin-top:10px;color:var(--dim)}
 .score span strong{color:var(--ink);font-weight:600}
-.gauge{margin-top:22px;font-size:14px;color:var(--dim)}
+.gauge{margin-top:14px;font-size:14px;color:var(--dim)}
 .gauge p{display:flex;justify-content:space-between;gap:12px;color:var(--ink)}
 .gauge p span{color:var(--dim)}
 .rail{position:relative;height:8px;margin:8px 0 22px;background:var(--line)}
@@ -40,67 +40,62 @@ h1{font-size:clamp(28px,2.7vw,38px);margin:10px 0 10px}
 .rail u{position:absolute;top:-3px;width:2px;height:14px;background:var(--dim)}
 .rail em{position:absolute;top:14px;transform:translateX(-50%);font-style:normal;font-size:13px}
 .rail em:last-child{transform:translateX(-100%)}
-.fic{font-size:14px;margin-top:14px}
+.fic{font-size:13.5px;margin-top:6px}
 
-.data{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:40px 64px;align-items:start}
-.chart{position:relative;height:340px}
+.data{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 36px;align-items:start}
+.chart{position:relative;height:236px}
 .chart svg{display:block;touch-action:pan-y}
 .chart text{fill:var(--dim);font:400 13px var(--sans)}
 .chart .val{fill:var(--ink);font-weight:700;font-size:20px}
 .tip{position:absolute;transform:translateX(-50%);padding:3px 10px;background:var(--navy);color:#fff;font-size:14px;white-space:nowrap;pointer-events:none}
-details{font-size:15px;margin-top:8px}
+details{font-size:14px;margin-top:4px}
 summary{cursor:pointer;font-weight:600;width:max-content;text-decoration:underline;text-underline-offset:4px}
 details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32px 2px 0}
-.data h3{font-size:22px;margin-bottom:16px}
-.tally div{padding:16px 0;border-top:1px solid var(--line)}
+.data h3{font-size:19px;margin-bottom:10px}
+.tally div{padding:8px 0;border-top:1px solid var(--line)}
 .tally div:last-child{border-bottom:1px solid var(--line)}
-.tally dt{display:flex;justify-content:space-between;gap:12px;font-size:14px;color:var(--dim)}
-.tally dd{font-size:18px;font-weight:600;line-height:1.5}
+.tally dt{display:flex;justify-content:space-between;gap:12px;font-size:13px;color:var(--dim)}
+.tally dd{font-size:15.5px;font-weight:600;line-height:1.45}
 
-.log{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px 64px;align-items:start}
-.log h2{margin-bottom:6px}
-.log .sub{color:var(--dim);margin-bottom:24px}
-.feed li{display:grid;grid-template-columns:76px minmax(0,1fr) 210px;gap:4px 20px;padding-block:20px;border-top:1px solid #c6cbc6}
-.feed time{font-size:22px;font-weight:600;line-height:1.35;letter-spacing:-.01em}
-.feed .k{font-size:14px;font-weight:600;color:var(--dim)}
+.log{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:24px 36px;align-items:start}
+.log h2{margin-bottom:2px}
+.log .sub{color:var(--dim);margin-bottom:12px;font-size:14px}
+.feed li{display:grid;grid-template-columns:52px minmax(0,1fr) 128px;gap:4px 14px;padding-block:10px;border-top:1px solid #c6cbc6}
+.feed time{font-weight:600}
+.feed .k{font-size:14px;font-weight:600;color:var(--dim);margin-right:8px}
+.feed li:not(:has(.map))>div{grid-column:2/-1}
 .feed .k.d::before{content:"";display:inline-block;width:9px;height:9px;background:var(--hot);margin-right:7px}
 .feed .map{margin-top:4px}
-.changes{position:sticky;top:84px;background:var(--navy);color:#f3f6f8;padding:32px 32px 14px}
+.changes{background:var(--navy);color:#f3f6f8;padding:18px 20px 6px}
 .changes .sub{color:#a6b4c0}
-.changes li{border-color:#263a4d;grid-template-columns:minmax(0,1fr);padding-block:16px}
-.changes time{font-size:16px;color:#a6b4c0}
+.changes li{border-color:#263a4d;grid-template-columns:52px minmax(0,1fr);padding-block:10px}
+.changes time{color:#a6b4c0}
 
 .cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
-.cycle li{position:relative;border-top:3px solid var(--ink);padding:20px 28px 0 0}
-.cycle li::after{content:"";position:absolute;right:20px;top:-9px;width:12px;height:12px;border:solid var(--ink);border-width:3px 3px 0 0;transform:rotate(45deg)}
+.cycle li{position:relative;border-top:3px solid var(--ink);padding:12px 24px 0 0}
+.cycle li::after{content:"";position:absolute;right:16px;top:-8px;width:10px;height:10px;border:solid var(--ink);border-width:3px 3px 0 0;transform:rotate(45deg)}
 .cycle li:nth-child(3),.cycle li:nth-child(3)::after{border-color:var(--hot)}
-.cycle h3{margin-bottom:4px}
-.cycle p{font-size:15px;color:var(--dim)}
-.again{margin-top:24px;font-weight:600}
-.prog{margin-top:56px}
-.prog h3.t{font-size:24px;margin-bottom:14px}
-.prog li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.15fr) 28px minmax(0,1.15fr) minmax(0,2.2fr);gap:6px 20px;padding-block:18px;border-top:1px solid var(--line);align-items:baseline}
-.prog li:last-child{border-bottom:1px solid var(--line)}
-.prog strong{font-weight:600;line-height:1.4}
-.prog small{display:block;font-size:14px;font-weight:400;color:var(--dim)}
-.prog .was{color:var(--dim)}
+.cycle p{font-size:14px;color:var(--dim)}
+.prog{margin-top:22px}
+.prog h3.t{font-size:19px;margin-bottom:8px}
+.prog li{padding-block:8px;border-top:1px solid #c6cbc6;font-size:14px}
+.prog li p{display:flex;flex-wrap:wrap;gap:0 9px;align-items:baseline}
+.prog strong{font-weight:600;font-size:15px;margin-right:auto}
+.prog small{font-weight:400;font-size:13px;color:var(--dim);margin-left:7px}
+.prog .was,.prog .how{color:var(--dim)}
 .prog .now{font-weight:600}
 .prog .now.ok{color:var(--good)}
-.prog .how{font-size:15px;color:var(--dim)}
 
 @media(max-width:980px){
 .hero .wrap,.data,.log{grid-template-columns:minmax(0,1fr)}
-.cycle{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:32px}
-.prog li{grid-template-columns:minmax(0,1fr) 24px minmax(0,1fr)}
-.prog strong,.prog .how{grid-column:1/-1}
+.cycle{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
 }
 @media(max-width:700px){
 .hero{padding-top:0}
 .map.main{margin-inline:-18px}
-.chart{height:260px}
-.feed li{grid-template-columns:minmax(0,1fr)}
-.feed .map{margin-top:10px;max-width:260px}
-.changes{position:static;margin-inline:-18px;padding-inline:18px}
+.chart{height:220px}
+.feed li{grid-template-columns:46px minmax(0,1fr) 92px;gap:4px 10px}
+.changes{margin-inline:-18px;padding-inline:18px}
 .cycle{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){.state i{animation:none!important}}
@@ -147,11 +142,17 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 <h2><t-zh>播报</t-zh><t-en>Feed</t-en></h2>
 <p class="sub"><t-zh>按游戏时间，新的在上。点图片放到上面看。</t-zh><t-en>By game time, newest first. Click a picture to view it above.</t-en></p>
 <ol class="feed num" id="feed"></ol>
+<details id="older" hidden><summary><t-zh>更早的播报</t-zh><t-en>Earlier entries</t-en></summary><ol class="feed num" id="feedOld" style="margin-top:8px"></ol></details>
 </div>
-<aside class="changes">
+<aside><div class="changes">
 <h2><t-zh>这一局里它改了什么</t-zh><t-en>What it changed this game</t-en></h2>
 <p class="sub"><t-zh>出错、找原因、改脚本，当场生效。</t-zh><t-en>Something breaks, it finds the cause and fixes the script on the spot.</t-en></p>
 <ol class="feed num" id="rsiFeed"></ol>
+</div>
+<div class="prog">
+<h3 class="t"><t-zh>跨关卡的进步</t-zh><t-en>Progress across missions</t-en></h3>
+<ol class="num" id="prog"></ol>
+</div>
 </aside>
 </div></section>
 
@@ -162,13 +163,8 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 <li><h3><t-zh>打一段</t-zh><t-en>Play a stretch</t-en></h3><p><t-zh>看截图，点鼠标、按键盘，让游戏时间往前走。</t-zh><t-en>Read screenshots, click and type, move game time on.</t-en></p></li>
 <li><h3><t-zh>读战报</t-zh><t-en>Read the reports</t-en></h3><p><t-zh>计分日志、损失与消耗清单，和玩家看到的一样。</t-zh><t-en>Scoring log, losses and expenditure: the same a player sees.</t-en></p></li>
 <li><h3><t-zh>改脚本和打法</t-zh><t-en>Fix scripts and tactics</t-en></h3><p><t-zh>哪里出错改哪里，不等这一局打完。</t-zh><t-en>Fix what went wrong, without waiting for the game to end.</t-en></p></li>
-<li><h3><t-zh>写进记忆</t-zh><t-en>Write it to memory</t-en></h3><p><t-zh>教训存下来，下一关、下一次会话直接用。</t-zh><t-en>Lessons are kept for the next mission and the next session.</t-en></p></li>
+<li><h3><t-zh>写进记忆</t-zh><t-en>Write it to memory</t-en></h3><p><t-zh>教训存下来，然后接着打下一段。</t-zh><t-en>Lessons are kept, then on to the next stretch.</t-en></p></li>
 </ol>
-<p class="again"><t-zh>然后接着打下一段。</t-zh><t-en>Then on to the next stretch.</t-en></p>
-<div class="prog">
-<h3 class="t"><t-zh>跨关卡的进步</t-zh><t-en>Progress across missions</t-en></h3>
-<ol class="num" id="prog"></ol>
-</div>
 </div></section>
 </main>
 
@@ -194,12 +190,12 @@ $("prog").innerHTML=[
   T("修掉在编制列表里选错船的程序错误。","Fixed a bug that picked the wrong ship in the order of battle.")],
  ["Push",T("Chains of War 第 3 关","Chains of War 3"),T("打了 7 局","7 games"),T("还没赢，先放下","Not won, set aside"),0,
   T("摸到了目标的活动区，但没能在同一局里全部找到并击沉。循环也会卡住。","Found where the targets operate, but never got them all in one game. The loop can get stuck.")],
-].map(([n,s,was,now,ok,how])=>`<li><strong>${n}<small>${s}</small></strong><span class="was">${was}</span><span aria-hidden="true">→</span><span class="now${ok?" ok":""}">${now}</span><span class="how">${how}</span></li>`).join("");
+].map(([n,s,was,now,ok,how])=>`<li><p><strong>${n}<small>${s}</small></strong></p><p><span class="was">${was}</span><span aria-hidden="true">→</span><span class="now${ok?" ok":""}">${now}</span></p><p class="how">${how}</p></li>`).join("");
 
 const KIND={"战况":["","Situation"],"决策":["d","Decision"]};
 const item=e=>{
  const k=KIND[e.tag];
- return `<li><time>${esc(e.t)}</time><div>${k?`<span class="k ${k[0]}">${E(e.tag,k[1])}</span>`:""}<p>${E(e.text,e.en)}</p></div>${e.img?`<a class="map" href="${esc(e.img)}"><img src="${esc(e.img)}" alt="${esc(e.t)}" loading="lazy"></a>`:""}</li>`;
+ return `<li><time>${esc(e.t)}</time><div><p>${k?`<span class="k ${k[0]}">${E(e.tag,k[1])}</span>`:""}${E(e.text,e.en)}</p></div>${e.img?`<a class="map" href="${esc(e.img)}"><img src="${esc(e.img)}" alt="${esc(e.t)}" loading="lazy"></a>`:""}</li>`;
 };
 
 function shot(){
@@ -245,14 +241,16 @@ function render(){
  const top=Math.max(score,...data.thresholds),th=data.thresholds;
  $("railS").innerHTML=`<i style="width:${Math.max(score,0)/top*100}%"></i>`+th.map(v=>`<u style="left:calc(${v/top*100}% - 2px)"></u>`).join("")+th.map(v=>`<em style="left:${v/top*100}%">${+v}</em>`).join("");
  const a=mins(g.start),b=mins(g.end),n=mins(g.now),left=Math.max(b-n,0);
- $("railS").style.marginBottom="46px";
+ $("railS").style.marginBottom="38px";
  $("clock").textContent=g.now;
  $("left").innerHTML=T(`还剩 ${Math.floor(left/60)} 小时 ${left%60} 分`,`${Math.floor(left/60)} h ${left%60} min left`);
  $("railT").innerHTML=`<i style="width:${(n-a)/(b-a)*100}%"></i>`;
  const d=new Date(data.updated),o={month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false};
  $("updated").innerHTML=T("数据更新于 "+d.toLocaleString("zh-CN",o),"Updated "+d.toLocaleString("en-GB",{...o,month:"short"}));
  $("tally").innerHTML=data.tally.map(([k,v,t,ke,ve])=>`<div><dt><span>${E(k,ke)}</span><span>${T("截至 "+esc(t),"as of "+esc(t))}</span></dt><dd>${E(v,ve)}</dd></div>`).join("");
- $("feed").innerHTML=data.feed.filter(e=>e.tag!=="RSI").map(item).join("");
+ const news=data.feed.filter(e=>e.tag!=="RSI");
+ $("feed").innerHTML=news.slice(0,10).map(item).join("");
+ $("feedOld").innerHTML=news.slice(10).map(item).join("");$("older").hidden=news.length<=10;
  $("rsiFeed").innerHTML=data.feed.filter(e=>e.tag==="RSI").map(item).join("");
  $("seriesTable").innerHTML=data.series.map(([t,v])=>`<tr><td>${esc(t)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
  shot();chart();
@@ -269,7 +267,7 @@ async function load(){
  }catch(e){if(!data)$("updated").innerHTML=T("数据读取失败，稍后自动重试","Could not load the data, retrying")}
 }
 
-$("feed").addEventListener("click",e=>{
+for(const id of ["feed","feedOld"])$(id).addEventListener("click",e=>{
  const a=e.target.closest("a.map");
  if(!a)return;
  e.preventDefault();
