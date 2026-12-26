@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T00:20:49+08:00",
+ "updated": "2026-12-27T00:26:28+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:26",
+  "now": "12:31",
   "score": -600,
   "scoreAt": "12:15",
   "rating": "Disaster"
@@ -39,10 +39,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_001752.jpg",
-  "t": "12:26",
-  "cap": "16 枚巡航导弹已经发射，三架 B-2 正飞向朝鲜。",
-  "cap_en": "The 16 cruise missiles are away; three B-2s are flying towards North Korea."
+  "src": "live/shots/auto_002627.jpg",
+  "t": "12:31",
+  "cap": "第一次尝试失败（-600）。总结教训后马上重开这一关。",
+  "cap_en": "The first try failed (-600). Restarting the mission with the lessons learned."
  },
  "tally": [
   [
