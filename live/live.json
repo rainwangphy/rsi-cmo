@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:01:42+08:00",
+ "updated": "2026-12-27T04:07:18+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -55,7 +55,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_040142.jpg",
+  "src": "live/shots/auto_040717.jpg",
   "t": "14:30",
   "cap": "14:20：F-22 加满油回来护航，B-2 约 15:00 过非军事区。剩 6 个目标，得分 300。",
   "cap_en": "14:20: the refuelled F-22s are on their way back; the B-2s cross the DMZ around 15:00. Six targets left, score 300."
