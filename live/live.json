@@ -1,6 +1,6 @@
 {
- "status": "paused",
- "updated": "2026-12-26T18:11:29+08:00",
+ "status": "live",
+ "updated": "2026-12-26T18:29:18+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
@@ -49,8 +49,8 @@
  "shot": {
   "src": "live/shots/0247.jpg",
   "t": "02:47",
-  "cap": "绿线是在途的导弹，推演暂停在这一刻。",
-  "cap_en": "Green lines are missiles in flight. The game is paused at this moment."
+  "cap": "绿线是在途的导弹。",
+  "cap_en": "Green lines are missiles in flight."
  },
  "tally": [
   [
