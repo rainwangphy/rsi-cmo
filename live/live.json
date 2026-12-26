@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:48:36+08:00",
+ "updated": "2026-12-27T04:54:21+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "15:16",
+  "now": "15:34",
   "score": 300,
-  "scoreAt": "13:30",
+  "scoreAt": "15:25",
   "rating": "Minor Defeat"
  },
  "thresholds": [
@@ -52,13 +52,17 @@
   [
    "13:30",
    300
+  ],
+  [
+   "15:25",
+   300
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_044330.jpg",
-  "t": "15:16",
-  "cap": "15:15：两架 B-2 进入目标区上空，F-22 在周围拦截朝鲜战斗机。得分 300。",
-  "cap_en": "15:15: the two B-2s are over the target area; the F-22s around them are intercepting North Korean fighters. Score 300."
+  "src": "live/shots/auto_045420.jpg",
+  "t": "15:34",
+  "cap": "15:25：钻地弹被拦截。第三架 B-2 去西北边境试打一座山体掩体，为下一局摸底。得分 300。",
+  "cap_en": "15:25: the bunker busters were intercepted. The third B-2 heads for a mountain bunker by the northwest border to learn for the next run. Score 300."
  },
  "tally": [
   [
