@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T00:01:07+08:00",
+ "updated": "2026-12-27T00:06:42+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:15",
+  "now": "12:21",
   "score": -600,
   "scoreAt": "12:15",
   "rating": "Disaster"
@@ -39,8 +39,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_000107.jpg",
-  "t": "12:15",
+  "src": "live/shots/auto_000642.jpg",
+  "t": "12:21",
   "cap": "16 枚巡航导弹已经发射，三架 B-2 正飞向朝鲜。",
   "cap_en": "The 16 cruise missiles are away; three B-2s are flying towards North Korea."
  },
