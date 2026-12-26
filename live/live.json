@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-26T22:34:56+08:00",
+ "updated": "2026-12-26T22:40:31+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,7 +23,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_223456.jpg",
+  "src": "live/shots/auto_224031.jpg",
   "t": "11:01",
   "cap": "正在清点兵力、挂载和目标。",
   "cap_en": "Taking stock of the aircraft, their loads and the targets."
