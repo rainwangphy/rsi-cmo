@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:12:53+08:00",
+ "updated": "2026-12-27T04:17:20+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -77,6 +77,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:50",
+   "tag": "战况",
+   "text": "护航的 F-22 到达前线，两架 B-2 开始进场：一架带两枚最大号钻地弹去打北边两座山体掩体，一架去打平壤一带的情报总部和两座掩体。预计 15:10 到 15:20 投弹。",
+   "en": "The F-22 escort is on the line and the two B-2s start their run: one with the two largest bunker busters for the two northern mountain bunkers, one for the intelligence HQ and two bunkers around Pyongyang. Bombs away expected between 15:10 and 15:20."
+  },
   {
    "t": "14:20",
    "tag": "决策",
