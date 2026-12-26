@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-26T19:56:03+08:00",
+ "updated": "2026-12-26T20:12:07+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "04:38",
+  "now": "04:44",
   "score": 2070,
-  "scoreAt": "04:38",
+  "scoreAt": "04:44",
   "rating": "Minor Victory"
  },
  "thresholds": [
@@ -79,10 +79,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/0438.jpg",
-  "t": "04:38",
-  "cap": "04:38 的地图。",
-  "cap_en": "The map at 04:38."
+  "src": "live/shots/0444.jpg",
+  "t": "04:44",
+  "cap": "选中的是一个东风-16 营，改目标后剩 8 发。",
+  "cap_en": "A DF-16 battalion, selected, with 8 missiles left after the retargeting."
  },
  "tally": [
   [
@@ -116,15 +116,28 @@
  ],
  "feed": [
   {
+   "t": "04:44",
+   "tag": "决策",
+   "img": "live/shots/0444.jpg",
+   "text": "几个东风-16 营一直没开火：排第一的目标在乌山，离它们约 1000 公里，够不着；群山约 880 公里。把乌山目标全部删掉后它们停车开打，其中一个营 5 分钟打出 4 发。",
+   "en": "Several DF-16 battalions had not fired: their first target was at Osan, about 1,000 km away and out of reach, while Kunsan is about 880 km. With the Osan targets removed they stopped and opened fire; one battalion launched 4 missiles in five minutes."
+  },
+  {
+   "t": "04:38",
+   "tag": "RSI",
+   "text": "想把冲绳的嘉手纳加进目标时，折叠很长的接触列表让游戏卡死了几分钟。改用只删不加的办法。教训记进长期记忆：基地目标要在开局就加好。",
+   "en": "Trying to add Kadena on Okinawa, collapsing the very long contact list froze the game for minutes. It switched to removing targets instead of adding them, and saved the lesson to long-term memory: add base targets at the start."
+  },
+  {
    "t": "04:38",
    "tag": "战况",
    "text": "04:10 以后没有再加分，停在 2070。距最高一档 2400 还差 330 分，接下来查还有哪些单位手里有弹、为什么没打出去。",
-   "en": "No points since 04:10, holding at 2070. The top threshold, 2400, is 330 away. Next: find which units still have missiles and why they are not firing."
+   "en": "No points since 04:10, holding at 2070. The top threshold, 2400, is 330 away. Next: find which units still have missiles and why they are not firing.",
+   "img": "live/shots/0438.jpg"
   },
   {
    "t": "04:10",
    "tag": "战况",
-   "img": "live/shots/0438.jpg",
    "text": "越过第三档 2050，评级变成 Minor Victory：这一关打赢了。停分时是 1080（Major Defeat），改目标清单后一个小时涨了近 1000 分，其中一条跑道 +100。",
    "en": "Past the third threshold of 2050: the rating is Minor Victory, so the mission is won. The score had stalled at 1080 (Major Defeat); in the hour after the target list was fixed it rose by almost 1000, including 100 for a runway."
   },
