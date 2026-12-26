@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T06:37:59+08:00",
+ "updated": "2026-12-27T06:43:34+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:56",
-  "score": 0,
-  "scoreAt": "11:00",
-  "rating": ""
+  "now": "12:06",
+  "score": 300,
+  "scoreAt": "12:05",
+  "rating": "Minor Defeat"
  },
  "thresholds": [
   300,
@@ -20,13 +20,17 @@
   [
    "11:00",
    0
+  ],
+  [
+   "12:05",
+   300
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_063759.jpg",
-  "t": "11:56",
-  "cap": "第一波巡航导弹快到目标区了。正在查看朝鲜的防空雷达有没有开机暴露。",
-  "cap_en": "The first wave nears its targets. Checking whether North Korea's SAM radars have switched on and shown themselves."
+  "src": "live/shots/auto_064334.jpg",
+  "t": "12:06",
+  "cap": "12:00 过后：第一波导弹命中目标区。正在查看战果和对方雷达。",
+  "cap_en": "Past 12:00: the first wave is arriving. Checking the hits and looking for the enemy radars."
  },
  "tally": [
   [
