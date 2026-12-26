@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-26T20:37:42+08:00",
+ "updated": "2026-12-26T21:06:57+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "05:14",
-  "score": 1900,
-  "scoreAt": "05:14",
+  "now": "05:29",
+  "score": 1980,
+  "scoreAt": "05:29",
   "rating": "Average"
  },
  "thresholds": [
@@ -88,45 +88,66 @@
   [
    "05:14",
    1900
+  ],
+  [
+   "05:25",
+   1980
+  ],
+  [
+   "05:29",
+   1980
   ]
  ],
  "shot": {
-  "src": "live/shots/0444.jpg",
-  "t": "04:44",
-  "cap": "选中的是一个东风-16 营，改目标后剩 8 发。",
-  "cap_en": "A DF-16 battalion, selected, with 8 missiles left after the retargeting."
+  "src": "live/shots/0529.jpg",
+  "t": "05:29",
+  "cap": "全局态势。绿线连着各营和它们的目标。",
+  "cap_en": "The theater. The green lines link each battalion to its target."
  },
  "tally": [
   [
    "美军损失",
-   "机库 26 · 加固掩体 9 · F/A-18D 6 · F-15J 2",
-   "05:14",
+   "机库 27 · 加固掩体 10 · F/A-18D 6 · F-15J 2",
+   "05:29",
    "US losses",
-   "26 hangars · 9 shelters · 6 F/A-18D · 2 F-15J"
+   "27 hangars · 10 shelters · 6 F/A-18D · 2 F-15J"
   ],
   [
    "中方损失",
-   "东风-16 发射车 8 · 东风-21D 发射车 5",
-   "05:14",
+   "东风-16 发射车 8 · 东风-21D 发射车 5 · 东风-15 发射车 2",
+   "05:29",
    "Chinese losses",
-   "8 DF-16 and 5 DF-21D launchers"
+   "8 DF-16, 5 DF-21D and 2 DF-15 launchers"
   ],
   [
    "中方发射",
-   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 105 · 东风-15 87",
-   "05:14",
+   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 123 · 东风-15 127",
+   "05:29",
    "Chinese launches",
-   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 105 · DF-15 87"
+   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 123 · DF-15 127"
   ],
   [
    "对方拦截弹",
-   "空空导弹 646 · 爱国者 313 · 萨德 96",
-   "04:38",
-   "Interceptors used",
-   "646 air-to-air · 313 Patriot · 96 THAAD"
+   "空空导弹 646 · 爱国者 397 · 萨德 96",
+   "05:29",
+   "Interceptors fired",
+   "646 air-to-air · 397 Patriot · 96 THAAD"
   ]
  ],
  "feed": [
+  {
+   "t": "05:29",
+   "tag": "战况",
+   "img": "live/shots/0529.jpg",
+   "text": "05:25 连拿 8 个 10 分，回到 1980，离小胜线 2050 只差 70。浙江的 5 个东风-15、东风-16 营手里还有 51 发。",
+   "en": "Eight 10-point hits at 05:25: back to 1980, 70 short of the 2050 win line. Five DF-15 and DF-16 battalions in Zhejiang still hold 51 missiles."
+  },
+  {
+   "t": "05:14",
+   "tag": "RSI",
+   "text": "这次换了办法把嘉手纳加进目标：地图移到冲绳，框选整个基地一次加入，不再展开接触列表，然后删掉不计分的目标。原本够不着任何目标的东风-15 营和还在行军的东风-16 营随即停车开火。",
+   "en": "A new way to add Kadena: the map was moved to Okinawa and the whole base box-selected in one go, with no contact list this time, then the targets that score nothing were removed. DF-15 battalions that had had nothing in range and DF-16 battalions still driving stopped and opened fire."
+  },
   {
    "t": "05:14",
    "tag": "战况",
