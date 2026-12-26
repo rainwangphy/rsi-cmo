@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:37:55+08:00",
+ "updated": "2026-12-27T04:43:30+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -55,10 +55,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_043755.jpg",
+  "src": "live/shots/auto_044330.jpg",
   "t": "15:16",
-  "cap": "14:50：F-22 就位，两架 B-2 进场，约 15:15 投弹。得分 300。",
-  "cap_en": "14:50: the escort is in place and the B-2s are running in; bombs due around 15:15. Score 300."
+  "cap": "15:15：两架 B-2 进入目标区上空，F-22 在周围拦截朝鲜战斗机。得分 300。",
+  "cap_en": "15:15: the two B-2s are over the target area; the F-22s around them are intercepting North Korean fighters. Score 300."
  },
  "tally": [
   [
