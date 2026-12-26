@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-26T20:12:07+08:00",
+ "updated": "2026-12-26T20:37:42+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "04:44",
-  "score": 2070,
-  "scoreAt": "04:44",
-  "rating": "Minor Victory"
+  "now": "05:14",
+  "score": 1900,
+  "scoreAt": "05:14",
+  "rating": "Average"
  },
  "thresholds": [
   1000,
@@ -76,6 +76,18 @@
   [
    "04:38",
    2070
+  ],
+  [
+   "04:49",
+   2100
+  ],
+  [
+   "04:51",
+   1900
+  ],
+  [
+   "05:14",
+   1900
   ]
  ],
  "shot": {
@@ -87,24 +99,24 @@
  "tally": [
   [
    "美军损失",
-   "机库 26 · 加固掩体 8 · F/A-18D 6 · F-15J 2",
-   "04:38",
+   "机库 26 · 加固掩体 9 · F/A-18D 6 · F-15J 2",
+   "05:14",
    "US losses",
-   "26 hangars · 8 shelters · 6 F/A-18D · 2 F-15J"
+   "26 hangars · 9 shelters · 6 F/A-18D · 2 F-15J"
   ],
   [
    "中方损失",
-   "无",
-   "03:17",
+   "东风-16 发射车 8 · 东风-21D 发射车 5",
+   "05:14",
    "Chinese losses",
-   "None"
+   "8 DF-16 and 5 DF-21D launchers"
   ],
   [
    "中方发射",
-   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 81 · 东风-15 87",
-   "04:38",
+   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 105 · 东风-15 87",
+   "05:14",
    "Chinese launches",
-   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 81 · DF-15 87"
+   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 105 · DF-15 87"
   ],
   [
    "对方拦截弹",
@@ -115,6 +127,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "05:14",
+   "tag": "战况",
+   "text": "1900 分，评级退回 Average。04:49 曾到 2100；两分钟后对方的战斧打掉两个东风-16 营（弹已打光），剧本按每个单位扣 100 分。要回到胜利还差 150 分。",
+   "en": "1900 points: the rating is back to Average. The score reached 2100 at 04:49; two minutes later the opponent's Tomahawks destroyed two DF-16 battalions (already out of missiles), and the scenario takes 100 points for each. A win is 150 points away again."
+  },
   {
    "t": "04:44",
    "tag": "决策",
