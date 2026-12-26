@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:42:29+08:00",
+ "updated": "2026-12-27T07:43:29+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
   "now": "13:15",
   "score": 400,
-  "scoreAt": "13:15",
+  "scoreAt": "12:49",
   "rating": "Minor Defeat"
  },
  "thresholds": [
@@ -68,6 +68,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:49",
+   "tag": "战况",
+   "text": "第二波打掉了情报总部（+100）。最后一座中型掩体没打下来。得分 400。还剩：中型掩体、大型指挥掩体和三座山体掩体。",
+   "en": "The second wave destroys the intelligence headquarters (+100). The last medium bunker survives. Score 400. Left: that bunker, the large command bunker and three mountain bunkers."
+  },
+  {
+   "t": "13:15",
+   "tag": "决策",
+   "text": "三队 F-22 正在空中加油。加完后贴身护送剩下的两架 B-2，从西面海上进去打山体掩体。",
+   "en": "The three F-22 pairs are refuelling. After that they fly right beside the two remaining B-2s, in from the sea to the west, against the mountain bunkers."
+  },
   {
    "t": "12:30",
    "tag": "战况",
