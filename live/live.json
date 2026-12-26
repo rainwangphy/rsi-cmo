@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-26T23:38:39+08:00",
+ "updated": "2026-12-26T23:44:22+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:00",
+  "now": "11:31",
   "score": 0,
-  "scoreAt": "11:00",
+  "scoreAt": "11:15",
   "rating": "Disaster"
  },
  "thresholds": [
@@ -20,13 +20,17 @@
   [
    "11:00",
    0
+  ],
+  [
+   "11:15",
+   0
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_233416.jpg",
-  "t": "11:00",
-  "cap": "游戏暂停中（11:00）：弹药已分配给各目标，正在给轰炸机画航线，画完开始推进时间。",
-  "cap_en": "Paused at 11:00: weapons are assigned to the targets; the bomber routes are being plotted, then the clock runs."
+  "src": "live/shots/auto_234422.jpg",
+  "t": "11:31",
+  "cap": "推进时间中：轰炸机飞向发射位置和各自的目标。",
+  "cap_en": "The clock is running: the bombers head for their launch point and targets."
  },
  "tally": [
   [
