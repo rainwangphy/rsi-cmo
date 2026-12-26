@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:31:18+08:00",
+ "updated": "2026-12-27T07:36:54+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:45",
+  "now": "12:57",
   "score": 300,
   "scoreAt": "12:45",
   "rating": "Minor Defeat"
@@ -35,8 +35,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_073118.jpg",
-  "t": "12:45",
+  "src": "live/shots/auto_073653.jpg",
+  "t": "12:57",
   "cap": "B-2 被击落后重排打法：下一架 B-2 带 F-22 贴身护航。得分 300。",
   "cap_en": "Replanning after the loss: the next B-2 goes with F-22s flying right beside it. Score 300."
  },
