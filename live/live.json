@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-26T18:45:46+08:00",
+ "updated": "2026-12-26T19:26:17+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "03:17",
-  "score": 1080,
-  "scoreAt": "03:17",
+  "now": "03:23",
+  "score": 1140,
+  "scoreAt": "03:23",
   "rating": "Major Defeat"
  },
  "thresholds": [
@@ -52,13 +52,17 @@
   [
    "03:17",
    1080
+  ],
+  [
+   "03:23",
+   1140
   ]
  ],
  "shot": {
-  "src": "live/shots/0317.jpg",
-  "t": "03:17",
-  "cap": "绿线是在途的导弹。",
-  "cap_en": "Green lines are missiles in flight."
+  "src": "live/shots/0323.jpg",
+  "t": "03:23",
+  "cap": "改完目标清单几分钟后的地图。",
+  "cap_en": "The map a few minutes after the target list was fixed."
  },
  "tally": [
   [
@@ -91,6 +95,25 @@
   ]
  ],
  "feed": [
+  {
+   "t": "03:23",
+   "tag": "战况",
+   "img": "live/shots/0323.jpg",
+   "text": "1140 分。二十分钟来第一次加分（+60），是更早发射、刚飞到的导弹打的；改目标后打出去的还在路上。",
+   "en": "1140 points. The first gain in about twenty minutes (+60), from missiles launched earlier and only now arriving. Those fired since the fix are still in flight."
+  },
+  {
+   "t": "03:23",
+   "tag": "决策",
+   "text": "开局分任务时漏掉了 6 个东风-21D 营。它们每营带 4 发能打陆地目标的东风-21C，现在编进近程组，多了 24 发。",
+   "en": "Six DF-21D battalions had been left out when the missions were set up. Each carries 4 land-attack DF-21C, so they join the short-range mission: 24 more missiles."
+  },
+  {
+   "t": "03:18",
+   "tag": "RSI",
+   "text": "停分原因找到了：近程组二十多个导弹营都拿射程外的岩国机库当目标，开着车往前赶，弹打不出去。它写脚本把这组的目标从 812 个删到 113 个，只留乌山、群山的跑道和停机位；改完 5 分钟，已有两个营打出 10 发。教训记进长期记忆：只给一个单位够得着的目标。",
+   "en": "The stall explained: more than twenty launcher battalions had all taken a hangar at Iwakuni, out of range, and were driving towards it instead of firing. The agent wrote a script to cut that mission's targets from 812 to 113, keeping the runways and ramp spaces at Osan and Kunsan. Five minutes later two battalions had fired 10 missiles. Lesson saved to long-term memory: give a unit only targets it can reach."
+  },
   {
    "t": "03:17",
    "tag": "战况",
