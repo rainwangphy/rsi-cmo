@@ -5,6 +5,7 @@
 目前的程序由 Claude Code 编写和调试，自动改进循环还没有在 CMO 上启动。
 
 - 主页：<https://rainwangphy.github.io/rsi-cmo/>
+- 实时推演：<https://rainwangphy.github.io/rsi-cmo/live.html>（进行中的对局，战况和改动实时更新）
 - 视频：[教程 1–5 实录](media/surface_tutorials_12345.mp4)（8 分 36 秒，实时速度，英文字幕）。教程 4 是单局通关录像（第三次录制才过），评测上还不算打通。
 
 | 关卡 | 评级 | 5 局用时（秒） | 成绩（最慢一局） |

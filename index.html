@@ -30,6 +30,11 @@ nav .wrap{display:flex;align-items:center;gap:28px;height:52px}
 nav .brand{margin-right:auto;font:600 15px/1 var(--mono);letter-spacing:.06em;color:var(--ink)}
 nav a{font-size:14px;color:var(--dim);white-space:nowrap}
 nav a:hover{color:var(--ink)}
+.livebar{display:flex;align-items:center;justify-content:center;gap:12px;height:36px;padding-inline:16px;border-bottom:1px solid var(--line);background:var(--panel);font-size:13.5px;white-space:nowrap}
+.livebar[hidden]{display:none}
+.livebar i{width:8px;height:8px;border-radius:50%;background:var(--bad);flex:none}
+.livebar span{color:var(--dim);overflow:hidden;text-overflow:ellipsis}
+.livebar em{font-style:normal;color:var(--accent)}
 
 .hero{display:grid;grid-template-columns:minmax(0,1fr) 460px;gap:48px;align-items:center;padding-block:24px 22px}
 .eyebrow{font:500 12px/1 var(--mono);letter-spacing:.16em;color:var(--accent);margin-bottom:14px}
@@ -140,7 +145,8 @@ details ul{columns:1}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="#top">RSI-CMO</a><a href="#video">教程</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#project">原理</a><a class="ext" href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="#top">RSI-CMO</a><a href="#video">教程</a><a href="#result">成绩</a><a href="#history">复盘</a><a href="#project">原理</a><a href="live.html">直播</a><a class="ext" href="https://github.com/rainwangphy/rsi-cmo">GitHub</a></div></nav>
+<a class="livebar" id="livebar" href="live.html" hidden><i></i><strong>正在直播推演</strong><span id="livetext"></span><em>去看 →</em></a>
 
 <header class="wrap hero" id="top">
 <div>
@@ -305,6 +311,12 @@ v.addEventListener("timeupdate",()=>{
  let i=0;TUT.forEach((m,k)=>{if(v.currentTime>=m.at-.3)i=k});
  if(i!==cur)show(i);
 });
+// the live page's data says whether a game is being broadcast right now
+fetch("live/live.json?ts="+Date.now(),{cache:"no-store"}).then(r=>r.json()).then(d=>{
+ if(d.status!=="live")return;
+ $("livetext").textContent=`Chains of War 第 4 关 · ${d.game.score} 分`;
+ $("livebar").hidden=false;
+}).catch(()=>{});
 // one video at a time
 document.addEventListener("play",e=>document.querySelectorAll("video").forEach(x=>x!==e.target&&x.pause()),true);
 }
