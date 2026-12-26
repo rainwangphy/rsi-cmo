@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-26T19:26:17+08:00",
+ "updated": "2026-12-26T19:41:26+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "03:23",
-  "score": 1140,
-  "scoreAt": "03:23",
-  "rating": "Major Defeat"
+  "now": "03:53",
+  "score": 1410,
+  "scoreAt": "03:53",
+  "rating": "Minor Defeat"
  },
  "thresholds": [
   1000,
@@ -56,21 +56,29 @@
   [
    "03:23",
    1140
+  ],
+  [
+   "03:38",
+   1230
+  ],
+  [
+   "03:53",
+   1410
   ]
  ],
  "shot": {
-  "src": "live/shots/0323.jpg",
-  "t": "03:23",
-  "cap": "改完目标清单几分钟后的地图。",
-  "cap_en": "The map a few minutes after the target list was fixed."
+  "src": "live/shots/0353.jpg",
+  "t": "03:53",
+  "cap": "03:53 的地图。",
+  "cap_en": "The map at 03:53."
  },
  "tally": [
   [
    "美军损失",
-   "机库 14 · 加固掩体 7 · F/A-18D 6 · F-15J 2",
-   "03:17",
+   "机库 15 · 加固掩体 8 · F/A-18D 6 · F-15J 2",
+   "03:53",
    "US losses",
-   "14 hangars · 7 shelters · 6 F/A-18D · 2 F-15J"
+   "15 hangars · 8 shelters · 6 F/A-18D · 2 F-15J"
   ],
   [
    "中方损失",
@@ -81,20 +89,33 @@
   ],
   [
    "中方发射",
-   "长剑-10 576 · 东风-21C 144 · 东风-26 108 · 东风-16 25 · 东风-15 21",
-   "03:17",
+   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 73 · 东风-15 70",
+   "03:53",
    "Chinese launches",
-   "CJ-10 576 · DF-21C 144 · DF-26 108 · DF-16 25 · DF-15 21"
+   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 73 · DF-15 70"
   ],
   [
    "对方拦截弹",
-   "空空导弹 603 · 爱国者 205 · 萨德 80",
-   "03:17",
+   "空空导弹 646 · 爱国者 269 · 萨德 96",
+   "03:53",
    "Interceptors used",
-   "603 air-to-air · 205 Patriot · 80 THAAD"
+   "646 air-to-air · 269 Patriot · 96 THAAD"
   ]
  ],
  "feed": [
+  {
+   "t": "03:53",
+   "tag": "战况",
+   "img": "live/shots/0353.jpg",
+   "text": "1410 分，越过第二档 1350，评级从 Major Defeat 变成 Minor Defeat。改目标后已经又打出约 120 发弹道导弹，半小时加了 270 分。",
+   "en": "1410 points, past the second threshold of 1350: the rating moves from Major Defeat to Minor Defeat. About 120 more ballistic missiles fired since the fix, and 270 points in half an hour."
+  },
+  {
+   "t": "03:53",
+   "tag": "决策",
+   "text": "查东风-15B 为什么一发没打：以 816 旅 1 营为例，弹药库里有 12 发，发射架却只有装东风-15A 的弹位，打光后显示无法再装填，玩家界面里也找不到换装选项。这批弹放弃。",
+   "en": "Why no DF-15B has been fired: battalion 1 of the 816th brigade holds 12 in its magazine, but its launchers only have a slot for DF-15A, marked as not reloadable once empty, and the player interface offers no way to change it. Those missiles are written off."
+  },
   {
    "t": "03:23",
    "tag": "战况",
