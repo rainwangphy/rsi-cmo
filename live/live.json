@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-26T21:06:57+08:00",
+ "updated": "2026-12-26T21:42:25+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "05:29",
-  "score": 1980,
-  "scoreAt": "05:29",
-  "rating": "Average"
+  "now": "05:59",
+  "score": 2240,
+  "scoreAt": "05:59",
+  "rating": "Minor Victory"
  },
  "thresholds": [
   1000,
@@ -96,6 +96,14 @@
   [
    "05:29",
    1980
+  ],
+  [
+   "05:45",
+   2240
+  ],
+  [
+   "05:59",
+   2240
   ]
  ],
  "shot": {
@@ -121,20 +129,26 @@
   ],
   [
    "中方发射",
-   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 123 · 东风-15 127",
-   "05:29",
+   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 144 · 东风-15 162",
+   "05:59",
    "Chinese launches",
-   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 123 · DF-15 127"
+   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 144 · DF-15 162"
   ],
   [
    "对方拦截弹",
-   "空空导弹 646 · 爱国者 397 · 萨德 96",
-   "05:29",
+   "空空导弹 646 · 爱国者 403 · 萨德 96",
+   "05:59",
    "Interceptors fired",
-   "646 air-to-air · 397 Patriot · 96 THAAD"
+   "646 air-to-air · 403 Patriot · 96 THAAD"
   ]
  ],
  "feed": [
+  {
+   "t": "05:59",
+   "tag": "战况",
+   "text": "改打嘉手纳见效：05:29 到 05:45 又涨了 260 分，到 2240，回到小胜（Minor Victory）。这几个营的弹药已经打光，还有 35 枚在飞。",
+   "en": "The switch to Kadena paid off: 260 more points between 05:29 and 05:45, to 2240, a Minor Victory again. Those battalions are now out of missiles, with 35 still in flight."
+  },
   {
    "t": "05:29",
    "tag": "战况",
