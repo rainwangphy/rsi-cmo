@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:54:21+08:00",
+ "updated": "2026-12-27T04:59:56+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "15:34",
+  "now": "15:56",
   "score": 300,
   "scoreAt": "15:25",
   "rating": "Minor Defeat"
@@ -59,8 +59,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_045420.jpg",
-  "t": "15:34",
+  "src": "live/shots/auto_045956.jpg",
+  "t": "15:56",
   "cap": "15:25：钻地弹被拦截。第三架 B-2 去西北边境试打一座山体掩体，为下一局摸底。得分 300。",
   "cap_en": "15:25: the bunker busters were intercepted. The third B-2 heads for a mountain bunker by the northwest border to learn for the next run. Score 300."
  },
