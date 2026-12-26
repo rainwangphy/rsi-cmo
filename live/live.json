@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T02:10:39+08:00",
+ "updated": "2026-12-27T02:16:14+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:46",
+  "now": "12:56",
   "score": 200,
-  "scoreAt": "12:40",
+  "scoreAt": "12:55",
   "rating": "Major Defeat"
  },
  "thresholds": [
@@ -44,11 +44,15 @@
   [
    "12:40",
    200
+  ],
+  [
+   "12:55",
+   200
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_021039.jpg",
-  "t": "12:46",
+  "src": "live/shots/auto_021614.jpg",
+  "t": "12:56",
   "cap": "12:25：得分 300。F-22 前出拦截朝鲜战斗机，最后一批巡航导弹在路上，B-2 在韩国上空待命。",
   "cap_en": "12:25: score 300. The F-22s move forward against the fighters, the last cruise missiles are on their way, and the B-2s stand by over South Korea."
  },
