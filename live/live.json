@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-26T23:28:42+08:00",
+ "updated": "2026-12-26T23:34:17+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_232842.jpg",
+  "src": "live/shots/auto_233416.jpg",
   "t": "11:00",
-  "cap": "正在按目标强度分配弹药。",
-  "cap_en": "Matching weapons to the strength of each target."
+  "cap": "游戏暂停中（11:00）：弹药已分配给各目标，正在给轰炸机画航线，画完开始推进时间。",
+  "cap_en": "Paused at 11:00: weapons are assigned to the targets; the bomber routes are being plotted, then the clock runs."
  },
  "tally": [
   [
