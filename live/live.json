@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:22:57+08:00",
+ "updated": "2026-12-27T07:23:03+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:46",
+  "now": "12:45",
   "score": 300,
-  "scoreAt": "12:45",
+  "scoreAt": "12:30",
   "rating": "Minor Defeat"
  },
  "thresholds": [
@@ -22,11 +22,15 @@
    0
   ],
   [
-   "12:05",
+   "12:45",
    300
   ],
   [
-   "12:45",
+   "12:05",
+   500
+  ],
+  [
+   "12:30",
    300
   ]
  ],
@@ -60,6 +64,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:30",
+   "tag": "战况",
+   "text": "B-2（Philly）在去西北山体掩体途中被米格-21 的红外导弹击落，扣 200。潜艇洞库则在 12:05 已被第一波打掉（+200）。第二波打情报总部和最后一座中型掩体的导弹全被拦下。得分 300。",
+   "en": "The B-2 Philly is shot down on the way to the northwest mountain bunker by a MiG-21's heat-seeking missile (-200). The sub pen had already fallen to the first wave at 12:05 (+200). The second wave at the intelligence headquarters and the last medium bunker was shot down. Score 300."
+  },
+  {
+   "t": "12:30",
+   "tag": "RSI",
+   "text": "这次的错在护航：我把 F-22 摆在三八线南边当屏障，离轰炸机太远。下一架轰炸机走海上，F-22 贴着它一起飞。",
+   "en": "The mistake this time was the escort: the F-22s sat in a barrier south of the border, too far from the bomber. The next bomber goes over the sea with F-22s flying alongside it."
+  },
   {
    "t": "12:05",
    "tag": "战况",
