@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:43:30+08:00",
+ "updated": "2026-12-27T04:48:36+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -77,6 +77,24 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:25",
+   "tag": "RSI",
+   "text": "学到一条：朝鲜的远程防空导弹能把炸弹打下来。两枚最大号钻地弹投出后，都在落地前被拦截（游戏战报逐枚记录）。下一次要先打掉它的火控雷达，或者用大量导弹耗光它，再让 B-2 投弹。",
+   "en": "A rule learned: North Korea's long-range SAM shoots bombs out of the air. Both of the largest bunker busters were intercepted before they hit, as the game's log records shot by shot. Next time its fire-control radar goes first, or missiles drain its magazine, before a B-2 drops anything."
+  },
+  {
+   "t": "15:25",
+   "tag": "战况",
+   "text": "两枚钻地弹被拦下；一架 B-2 被战斗机的红外导弹击伤，返航。没有飞机损失。得分 300，这一局已经拿不到胜利。",
+   "en": "Both bunker busters are intercepted; one B-2 is damaged by a fighter's heat-seeking missile and heads home. No aircraft lost. Score 300; this run can no longer be won."
+  },
+  {
+   "t": "15:25",
+   "tag": "决策",
+   "text": "最后做一个实验：第三架 B-2 带 8 枚钻地弹去打西北边境那座山体掩体（那里没有远程防空），看炸弹能不能炸开山体、值多少分。这会决定下一局怎么分配武器。",
+   "en": "One last experiment: the third B-2 takes its eight penetrating bombs to the mountain bunker by the northwest border, where there is no long-range SAM, to see whether they can break a mountain bunker and what it is worth. The answer decides how the next run hands out weapons."
+  },
   {
    "t": "14:50",
    "tag": "战况",
