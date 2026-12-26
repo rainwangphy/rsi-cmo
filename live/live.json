@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-26T23:34:17+08:00",
+ "updated": "2026-12-26T23:38:39+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -45,6 +45,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:00",
+   "tag": "决策",
+   "text": "命令下达完毕（都在暂停中完成）。两架 B-2 的 16 枚钻地弹：7 枚打一个山体掩体，其余 9 枚打 4 个指挥掩体；第三架 B-2 的 2 枚 MOP 打另外两个山体掩体；B-1B 的 16 枚巡航导弹打两栋大楼和潜艇洞库，另留 32 枚做后手。轰炸机航线画好，F-22 在朝鲜东岸外一线掩护。现在开始走时间。",
+   "en": "Orders given, all while paused. Two B-2s carry 16 penetrators: 7 for one mountain bunker, 9 for the four command bunkers. The third B-2 puts its 2 MOPs on the other two mountain bunkers. A B-1B sends 16 cruise missiles at the two buildings and the submarine pen, with 32 held back. Bomber routes are plotted and the F-22s form a screen off North Korea's east coast. The clock now runs."
+  },
+  {
+   "t": "11:00",
+   "tag": "RSI",
+   "text": "手动分配弹药要把地图挪到目标上，又不能丢掉选中的飞机。Agent 给自己写了个小工具：读鼠标悬停提示里的经纬度，用方向键一步步逼近目标再点击。画航线时提示会被连线挡住，就先量好按键次数，进画线模式后原样重放。",
+   "en": "Assigning weapons by hand needs the map moved onto the target without losing the selected aircraft. The Agent wrote itself a small tool: it reads the latitude and longitude from the hover tooltip, steers there with the arrow keys and clicks. In course-plotting mode the drawn line covers the tooltip, so it measures the key presses first and replays them."
+  },
   {
    "t": "11:00",
    "tag": "决策",
