@@ -1,12 +1,12 @@
 {
- "status": "live",
- "updated": "2026-12-26T17:55:07+08:00",
+ "status": "paused",
+ "updated": "2026-12-26T18:11:29+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "02:32",
-  "score": 870,
-  "scoreAt": "02:32",
+  "now": "02:47",
+  "score": 930,
+  "scoreAt": "02:47",
   "rating": "Disaster"
  },
  "thresholds": [
@@ -40,88 +40,118 @@
   [
    "02:32",
    870
+  ],
+  [
+   "02:47",
+   930
   ]
  ],
  "shot": {
-  "src": "live/shots/0232.jpg",
-  "t": "02:32",
-  "cap": "绿线是在途的导弹；伸向右下角关岛方向的长线，是刚放行的关岛组打出去的。"
+  "src": "live/shots/0247.jpg",
+  "t": "02:47",
+  "cap": "绿线是在途的导弹，推演暂停在这一刻。",
+  "cap_en": "Green lines are missiles in flight. The game is paused at this moment."
  },
  "tally": [
   [
    "美军损失",
-   "机库 14 · 加固掩体 5 · F/A-18D 6 · F-15J 2",
-   "02:32"
+   "机库 14 · 加固掩体 7 · F/A-18D 6 · F-15J 2",
+   "02:47",
+   "US losses",
+   "14 hangars · 7 shelters · 6 F/A-18D · 2 F-15J"
   ],
   [
    "中方损失",
    "无",
-   "02:02"
+   "02:02",
+   "Chinese losses",
+   "None"
   ],
   [
    "中方发射",
    "长剑-10 192 · 东风-21C 48 · 东风-16 25 · 东风-15 9",
-   "01:32"
+   "01:32",
+   "Chinese launches",
+   "CJ-10 192 · DF-21C 48 · DF-16 25 · DF-15 9"
   ],
   [
    "对方拦截弹",
    "空空导弹 403（爱国者等另计）",
-   "02:32"
+   "02:32",
+   "Interceptors used",
+   "403 air-to-air missiles (others not counted)"
   ]
  ],
  "feed": [
   {
+   "t": "02:47",
+   "tag": "战况",
+   "text": "930 分，离第一档 1000 分还差 70 分。推演先暂停，稍后继续。",
+   "en": "930 points, 70 short of the first threshold at 1000. The game is paused here and will continue later.",
+   "img": "live/shots/0247.jpg"
+  },
+  {
    "t": "02:32",
    "tag": "战况",
    "text": "870 分。美军损失增到机库 14 座、加固掩体 5 座、F/A-18D 6 架、F-15J 2 架；空空导弹已经打掉约 400 枚。关岛组的东风-26 在路上。",
-   "img": "live/shots/0232.jpg"
+   "img": "live/shots/0232.jpg",
+   "en": "870 points. The other side has now lost 14 hangars, 5 hardened shelters and 8 aircraft, and has used about 400 air-to-air missiles on interception."
   },
   {
    "t": "02:17",
    "tag": "决策",
-   "text": "关岛组不再扣住：东风-26 打安德森空军基地的停机坪、露天停机位、机库和跑道。没有花 200 分去“扰乱关岛萨德”，因为萨德大概只能拦下第一轮的一部分，收益和成本差不多。"
+   "text": "关岛组不再扣住：东风-26 打安德森空军基地的停机坪、露天停机位、机库和跑道。没有花 200 分去“扰乱关岛萨德”，因为萨德大概只能拦下第一轮的一部分，收益和成本差不多。",
+   "en": "The third group, held back until now, is released. The 200-point option to disrupt the defences first was not taken: the gain would roughly equal the cost."
   },
   {
    "t": "02:17",
    "tag": "RSI",
-   "text": "第一次按 F11 没打开任务编辑器（键盘焦点不在地图上），接下来的点击被输入保护拦下。改成先点一下地图再按 F11。"
+   "text": "第一次按 F11 没打开任务编辑器（键盘焦点不在地图上），接下来的点击被输入保护拦下。改成先点一下地图再按 F11。",
+   "en": "F11 did not open the mission editor the first time because the keyboard focus was not on the map, and input protection blocked the clicks that followed. It now clicks the map first, then presses F11."
   },
   {
    "t": "02:02",
    "tag": "战况",
    "text": "590 分。美军损失机库 5 座、F/A-18D 3 架、F-15J 2 架。对方战斗机和爱国者在大量拦截巡航导弹，空空导弹已经打掉两百多枚。",
-   "img": "live/shots/0202.jpg"
+   "img": "live/shots/0202.jpg",
+   "en": "590 points. The other side has lost 5 hangars and 5 aircraft. Its fighters and air defences are intercepting heavily, with over two hundred air-to-air missiles used."
   },
   {
    "t": "01:35",
    "tag": "RSI",
-   "text": "后台推进时间的脚本把鼠标悬停提示当成弹窗，刚起步就停了。改成只认有标题的对话框或大窗口，重跑正常。"
+   "text": "后台推进时间的脚本把鼠标悬停提示当成弹窗，刚起步就停了。改成只认有标题的对话框或大窗口，重跑正常。",
+   "en": "The script that moves time on in the background mistook a mouse tooltip for a dialog and stopped right away. It now reacts only to titled dialogs or large windows; the rerun was fine."
   },
   {
    "t": "01:32",
    "tag": "战况",
-   "text": "360 分。第一批弹道导弹打完了，巡航导弹还在路上；发射车装填一轮要 40 分钟。"
+   "text": "360 分。第一批弹道导弹打完了，巡航导弹还在路上；发射车装填一轮要 40 分钟。",
+   "en": "360 points. The first ballistic wave is over and the cruise missiles are still on their way; launchers need 40 minutes to reload."
   },
   {
    "t": "01:16",
    "tag": "战况",
-   "text": "弹道导弹落地，几分钟里从 0 分涨到 340 分。打坏一条跑道 +100，停机位这类露天目标每个 +10。"
+   "text": "弹道导弹落地，几分钟里从 0 分涨到 340 分。打坏一条跑道 +100，停机位这类露天目标每个 +10。",
+   "en": "The first wave lands: from 0 to 340 points in a few minutes. In this scenario a damaged runway scores 100 and an open structure 10."
   },
   {
    "t": "01:02",
    "tag": "战况",
    "text": "第一轮齐射升空，长剑-10 一次打出 192 枚。",
-   "img": "live/shots/0102.jpg"
+   "img": "live/shots/0102.jpg",
+   "en": "The first salvo is in the air, with 192 cruise missiles at once."
   },
   {
    "t": "01:01",
    "tag": "决策",
-   "text": "按射程分三路打击任务。近程组打韩国、冲绳和岩国（东风-15、东风-16、长剑-10）；日本组打横田、三泽、普天间、岩国（东风-21C、长剑-10）；关岛组（东风-26）先扣住。油库、弹药库这类不计分的设施从目标清单里剔掉。"
+   "text": "按射程分三路打击任务。近程组打韩国、冲绳和岩国（东风-15、东风-16、长剑-10）；日本组打横田、三泽、普天间、岩国（东风-21C、长剑-10）；关岛组（东风-26）先扣住。油库、弹药库这类不计分的设施从目标清单里剔掉。",
+   "en": "The force is split into three groups by range; two start now and the third is held back. Facilities that score nothing are removed from the target lists."
   },
   {
    "t": "01:00",
    "tag": "RSI",
-   "text": "学会一个新操作：在接触列表里选中整个基地，一次就能把几百个设施加进打击任务。已写进长期记忆，下一关直接用。"
+   "text": "学会一个新操作：在接触列表里选中整个基地，一次就能把几百个设施加进打击任务。已写进长期记忆，下一关直接用。",
+   "en": "Learned a new operation: selecting a whole base in the contact list adds all its facilities to a mission at once. Saved to long-term memory for the next mission."
   }
  ]
 }
