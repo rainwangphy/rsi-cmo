@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T01:36:24+08:00",
+ "updated": "2026-12-27T01:41:59+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:56",
+  "now": "12:00",
   "score": 0,
   "scoreAt": "11:45",
   "rating": "Disaster"
@@ -31,8 +31,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_013624.jpg",
-  "t": "11:56",
+  "src": "live/shots/auto_014159.jpg",
+  "t": "12:00",
   "cap": "第二次尝试：28 枚巡航导弹已排好队，B-1B 正飞向发射区，F-22 和 B-2 绕向韩国上空。",
   "cap_en": "Second try: 28 cruise missiles are queued; the B-1Bs head for their launch boxes while the F-22s and B-2s swing round over South Korea."
  },
