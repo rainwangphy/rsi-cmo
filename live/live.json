@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-26T23:06:22+08:00",
+ "updated": "2026-12-26T23:11:57+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,7 +23,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_230622.jpg",
+  "src": "live/shots/auto_231157.jpg",
   "t": "11:00",
   "cap": "正在按目标强度分配弹药。",
   "cap_en": "Matching weapons to the strength of each target."
