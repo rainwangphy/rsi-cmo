@@ -1,328 +1,68 @@
 {
- "status": "ended",
- "updated": "2026-12-26T22:10:54+08:00",
+ "status": "live",
+ "updated": "2026-12-26T22:18:04+08:00",
  "game": {
-  "start": "01:00",
-  "end": "07:00",
-  "now": "07:00",
-  "score": 2290,
-  "scoreAt": "07:00",
-  "rating": "Major Victory"
+  "start": "11:00",
+  "end": "17:00",
+  "now": "11:00",
+  "score": 0,
+  "scoreAt": "11:00",
+  "rating": ""
  },
  "thresholds": [
-  1000,
-  1350,
-  1700,
-  2050,
-  2400
+  300,
+  600,
+  900,
+  1200,
+  1500
  ],
  "series": [
   [
-   "01:00",
+   "11:00",
    0
-  ],
-  [
-   "01:12",
-   0
-  ],
-  [
-   "01:16",
-   340
-  ],
-  [
-   "01:32",
-   360
-  ],
-  [
-   "02:02",
-   590
-  ],
-  [
-   "02:32",
-   870
-  ],
-  [
-   "02:47",
-   930
-  ],
-  [
-   "03:02",
-   1080
-  ],
-  [
-   "03:17",
-   1080
-  ],
-  [
-   "03:23",
-   1140
-  ],
-  [
-   "03:38",
-   1230
-  ],
-  [
-   "03:53",
-   1410
-  ],
-  [
-   "04:08",
-   1710
-  ],
-  [
-   "04:23",
-   2070
-  ],
-  [
-   "04:38",
-   2070
-  ],
-  [
-   "04:49",
-   2100
-  ],
-  [
-   "04:51",
-   1900
-  ],
-  [
-   "05:14",
-   1900
-  ],
-  [
-   "05:25",
-   1980
-  ],
-  [
-   "05:29",
-   1980
-  ],
-  [
-   "05:45",
-   2240
-  ],
-  [
-   "05:59",
-   2240
-  ],
-  [
-   "06:11",
-   2290
-  ],
-  [
-   "07:00",
-   2290
   ]
  ],
  "shot": {
-  "src": "live/shots/final.jpg",
-  "t": "07:00",
-  "cap": "终局评估：2290 分，大胜（Major Victory）。",
-  "cap_en": "The final evaluation: 2290 points, a Major Victory."
+  "src": "live/shots/m5_start.jpg",
+  "t": "11:00",
+  "cap": "开局：我方编队在日本海上空，目标在平壤一带。",
+  "cap_en": "The start: our aircraft over the Sea of Japan, the targets around Pyongyang."
  },
  "tally": [
   [
-   "美军损失",
-   "机库 27 · 加固掩体 12 · F/A-18D 6 · F-15J 2",
-   "07:00",
-   "US losses",
-   "27 hangars · 12 shelters · 6 F/A-18D · 2 F-15J"
+   "任务目标",
+   "指挥掩体 7 座（3 座在山体里）· 情报总部 · 通信大楼 · 潜艇洞库",
+   "11:00",
+   "Targets",
+   "7 command bunkers (3 inside mountains) · intelligence HQ · communications building · submarine pen"
   ],
   [
-   "中方损失",
-   "东风-16 发射车 8 · 东风-21D 发射车 5 · 东风-15 发射车 2",
-   "07:00",
-   "Chinese losses",
-   "8 DF-16, 5 DF-21D and 2 DF-15 launchers"
-  ],
-  [
-   "中方发射",
-   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 144 · 东风-15 162",
-   "07:00",
-   "Chinese launches",
-   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 144 · DF-15 162"
-  ],
-  [
-   "对方拦截弹",
-   "空空导弹 646 · 爱国者 415 · 萨德 96",
-   "07:00",
-   "Interceptors fired",
-   "646 air-to-air · 415 Patriot · 96 THAAD"
+   "我方兵力",
+   "F-22 6 架 · B-2 3 架 · B-1B 2 架 · 加油机 4 架 · U-2 2 架",
+   "11:00",
+   "Own forces",
+   "6 F-22 · 3 B-2 · 2 B-1B · 4 tankers · 2 U-2"
   ]
  ],
  "feed": [
   {
-   "t": "07:00",
+   "t": "11:00",
    "tag": "战况",
-   "img": "live/shots/final.jpg",
-   "text": "本局结束：2290 分，大胜（Major Victory）。最后一次得分在 06:11。对方 27 个机库、12 个加固掩体被毁；我方损失 15 辆发射车，共发射 1158 枚对地导弹。",
-   "en": "The game is over: 2290 points, a Major Victory. The last points came at 06:11. The opponent lost 27 hangars and 12 shelters; we lost 15 launchers and fired 1,158 land-attack missiles."
+   "img": "live/shots/m5_start.jpg",
+   "text": "第 5 关开局。任务：6 小时内摧毁平壤一带的指挥设施，包括 7 座指挥掩体（3 座在山体里，要钻地弹）、情报总部和通信大楼，还有南浦附近的潜艇洞库。",
+   "en": "Mission 5 begins. The task: within 6 hours destroy the command sites around Pyongyang (7 bunkers, 3 of them inside mountains and needing penetrating bombs, the intelligence HQ and the communications building) and the submarine pen near Nampo."
   },
   {
-   "t": "07:00",
+   "t": "11:00",
    "tag": "RSI",
-   "text": "这一局里改进的打法：只给营分配够得着的目标；要打的基地开局就框选进打击清单；逐营读面板核对弹药和目标；弹窗后发现时间压缩掉回了 1 倍，要重新调。已写进长期记忆，下一关从这些规则开始。",
-   "en": "Rules learned during this game: give a battalion only targets within reach; box-select each base into the strike list at the start; read each battalion's panel to check ammunition and target; check the time compression after a pop-up, it had fallen back to 1x. Saved to long-term memory, and the next mission starts from them."
-  },
-  {
-   "t": "05:59",
-   "tag": "战况",
-   "text": "改打嘉手纳见效：05:29 到 05:45 又涨了 260 分，到 2240，回到小胜（Minor Victory）。这几个营的弹药已经打光，还有 35 枚在飞。",
-   "en": "The switch to Kadena paid off: 260 more points between 05:29 and 05:45, to 2240, a Minor Victory again. Those battalions are now out of missiles, with 35 still in flight."
-  },
-  {
-   "t": "05:29",
-   "tag": "战况",
-   "img": "live/shots/0529.jpg",
-   "text": "05:25 连拿 8 个 10 分，回到 1980，离小胜线 2050 只差 70。浙江的 5 个东风-15、东风-16 营手里还有 51 发。",
-   "en": "Eight 10-point hits at 05:25: back to 1980, 70 short of the 2050 win line. Five DF-15 and DF-16 battalions in Zhejiang still hold 51 missiles."
-  },
-  {
-   "t": "05:14",
-   "tag": "RSI",
-   "text": "这次换了办法把嘉手纳加进目标：地图移到冲绳，框选整个基地一次加入，不再展开接触列表，然后删掉不计分的目标。原本够不着任何目标的东风-15 营和还在行军的东风-16 营随即停车开火。",
-   "en": "A new way to add Kadena: the map was moved to Okinawa and the whole base box-selected in one go, with no contact list this time, then the targets that score nothing were removed. DF-15 battalions that had had nothing in range and DF-16 battalions still driving stopped and opened fire."
-  },
-  {
-   "t": "05:14",
-   "tag": "战况",
-   "text": "1900 分，评级退回 Average。04:49 曾到 2100；两分钟后对方的战斧打掉两个东风-16 营（弹已打光），剧本按每个单位扣 100 分。要回到胜利还差 150 分。",
-   "en": "1900 points: the rating is back to Average. The score reached 2100 at 04:49; two minutes later the opponent's Tomahawks destroyed two DF-16 battalions (already out of missiles), and the scenario takes 100 points for each. A win is 150 points away again."
-  },
-  {
-   "t": "04:44",
-   "tag": "决策",
-   "img": "live/shots/0444.jpg",
-   "text": "几个东风-16 营一直没开火：排第一的目标在乌山，离它们约 1000 公里，够不着；群山约 880 公里。把乌山目标全部删掉后它们停车开打，其中一个营 5 分钟打出 4 发。",
-   "en": "Several DF-16 battalions had not fired: their first target was at Osan, about 1,000 km away and out of reach, while Kunsan is about 880 km. With the Osan targets removed they stopped and opened fire; one battalion launched 4 missiles in five minutes."
-  },
-  {
-   "t": "04:38",
-   "tag": "RSI",
-   "text": "想把冲绳的嘉手纳加进目标时，折叠很长的接触列表让游戏卡死了几分钟。改用只删不加的办法。教训记进长期记忆：基地目标要在开局就加好。",
-   "en": "Trying to add Kadena on Okinawa, collapsing the very long contact list froze the game for minutes. It switched to removing targets instead of adding them, and saved the lesson to long-term memory: add base targets at the start."
-  },
-  {
-   "t": "04:38",
-   "tag": "战况",
-   "text": "04:10 以后没有再加分，停在 2070。距最高一档 2400 还差 330 分，接下来查还有哪些单位手里有弹、为什么没打出去。",
-   "en": "No points since 04:10, holding at 2070. The top threshold, 2400, is 330 away. Next: find which units still have missiles and why they are not firing.",
-   "img": "live/shots/0438.jpg"
-  },
-  {
-   "t": "04:10",
-   "tag": "战况",
-   "text": "越过第三档 2050，评级变成 Minor Victory：这一关打赢了。停分时是 1080（Major Defeat），改目标清单后一个小时涨了近 1000 分，其中一条跑道 +100。",
-   "en": "Past the third threshold of 2050: the rating is Minor Victory, so the mission is won. The score had stalled at 1080 (Major Defeat); in the hour after the target list was fixed it rose by almost 1000, including 100 for a runway."
-  },
-  {
-   "t": "03:53",
-   "tag": "战况",
-   "img": "live/shots/0353.jpg",
-   "text": "1410 分，越过第二档 1350，评级从 Major Defeat 变成 Minor Defeat。改目标后已经又打出约 120 发弹道导弹，半小时加了 270 分。",
-   "en": "1410 points, past the second threshold of 1350: the rating moves from Major Defeat to Minor Defeat. About 120 more ballistic missiles fired since the fix, and 270 points in half an hour."
-  },
-  {
-   "t": "03:53",
-   "tag": "决策",
-   "text": "查东风-15B 为什么一发没打：以 816 旅 1 营为例，弹药库里有 12 发，发射架却只有装东风-15A 的弹位，打光后显示无法再装填，玩家界面里也找不到换装选项。这批弹放弃。",
-   "en": "Why no DF-15B has been fired: battalion 1 of the 816th brigade holds 12 in its magazine, but its launchers only have a slot for DF-15A, marked as not reloadable once empty, and the player interface offers no way to change it. Those missiles are written off."
-  },
-  {
-   "t": "03:23",
-   "tag": "战况",
-   "img": "live/shots/0323.jpg",
-   "text": "1140 分。二十分钟来第一次加分（+60），是更早发射、刚飞到的导弹打的；改目标后打出去的还在路上。",
-   "en": "1140 points. The first gain in about twenty minutes (+60), from missiles launched earlier and only now arriving. Those fired since the fix are still in flight."
-  },
-  {
-   "t": "03:23",
-   "tag": "决策",
-   "text": "开局分任务时漏掉了 6 个东风-21D 营。它们每营带 4 发能打陆地目标的东风-21C，现在编进近程组，多了 24 发。",
-   "en": "Six DF-21D battalions had been left out when the missions were set up. Each carries 4 land-attack DF-21C, so they join the short-range mission: 24 more missiles."
-  },
-  {
-   "t": "03:18",
-   "tag": "RSI",
-   "text": "停分原因找到了：近程组二十多个导弹营都拿射程外的岩国机库当目标，开着车往前赶，弹打不出去。它写脚本把这组的目标从 812 个删到 113 个，只留乌山、群山的跑道和停机位；改完 5 分钟，已有两个营打出 10 发。教训记进长期记忆：只给一个单位够得着的目标。",
-   "en": "The stall explained: more than twenty launcher battalions had all taken a hangar at Iwakuni, out of range, and were driving towards it instead of firing. The agent wrote a script to cut that mission's targets from 812 to 113, keeping the runways and ramp spaces at Osan and Kunsan. Five minutes later two battalions had fired 10 missiles. Lesson saved to long-term memory: give a unit only targets it can reach."
-  },
-  {
-   "t": "03:17",
-   "tag": "战况",
-   "img": "live/shots/0317.jpg",
-   "text": "1080 分。03:02 前越过第一档 1000 分，游戏评级从 Disaster 变成 Major Defeat。之后一刻钟没再加分，关岛组的东风-26 已经全部打完。下一步查停分的原因。",
-   "en": "1080 points. The first threshold of 1000 was passed before 03:02, and the game's rating moved from Disaster to Major Defeat. No gain in the quarter hour since; all the DF-26 of the third group have been fired. Next: find out why the score stalled."
-  },
-  {
-   "t": "02:47",
-   "tag": "战况",
-   "text": "930 分，离第一档 1000 分还差 70 分。推演先暂停，稍后继续。",
-   "en": "930 points, 70 short of the first threshold at 1000. The game is paused here and will continue later.",
-   "img": "live/shots/0247.jpg"
-  },
-  {
-   "t": "02:32",
-   "tag": "战况",
-   "text": "870 分。美军损失增到机库 14 座、加固掩体 5 座、F/A-18D 6 架、F-15J 2 架；空空导弹已经打掉约 400 枚。关岛组的东风-26 在路上。",
-   "img": "live/shots/0232.jpg",
-   "en": "870 points. The other side has now lost 14 hangars, 5 hardened shelters and 8 aircraft, and has used about 400 air-to-air missiles on interception."
-  },
-  {
-   "t": "02:17",
-   "tag": "决策",
-   "text": "关岛组不再扣住：东风-26 打安德森空军基地的停机坪、露天停机位、机库和跑道。没有花 200 分去“扰乱关岛萨德”，因为萨德大概只能拦下第一轮的一部分，收益和成本差不多。",
-   "en": "The third group, held back until now, is released. The 200-point option to disrupt the defences first was not taken: the gain would roughly equal the cost."
-  },
-  {
-   "t": "02:17",
-   "tag": "RSI",
-   "text": "第一次按 F11 没打开任务编辑器（键盘焦点不在地图上），接下来的点击被输入保护拦下。改成先点一下地图再按 F11。",
-   "en": "F11 did not open the mission editor the first time because the keyboard focus was not on the map, and input protection blocked the clicks that followed. It now clicks the map first, then presses F11."
-  },
-  {
-   "t": "02:02",
-   "tag": "战况",
-   "text": "590 分。美军损失机库 5 座、F/A-18D 3 架、F-15J 2 架。对方战斗机和爱国者在大量拦截巡航导弹，空空导弹已经打掉两百多枚。",
-   "img": "live/shots/0202.jpg",
-   "en": "590 points. The other side has lost 5 hangars and 5 aircraft. Its fighters and air defences are intercepting heavily, with over two hundred air-to-air missiles used."
-  },
-  {
-   "t": "01:35",
-   "tag": "RSI",
-   "text": "后台推进时间的脚本把鼠标悬停提示当成弹窗，刚起步就停了。改成只认有标题的对话框或大窗口，重跑正常。",
-   "en": "The script that moves time on in the background mistook a mouse tooltip for a dialog and stopped right away. It now reacts only to titled dialogs or large windows; the rerun was fine."
-  },
-  {
-   "t": "01:32",
-   "tag": "战况",
-   "text": "360 分。第一批弹道导弹打完了，巡航导弹还在路上；发射车装填一轮要 40 分钟。",
-   "en": "360 points. The first ballistic wave is over and the cruise missiles are still on their way; launchers need 40 minutes to reload."
-  },
-  {
-   "t": "01:16",
-   "tag": "战况",
-   "text": "弹道导弹落地，几分钟里从 0 分涨到 340 分。打坏一条跑道 +100，停机位这类露天目标每个 +10。",
-   "en": "The first wave lands: from 0 to 340 points in a few minutes. In this scenario a damaged runway scores 100 and an open structure 10."
-  },
-  {
-   "t": "01:02",
-   "tag": "战况",
-   "text": "第一轮齐射升空，长剑-10 一次打出 192 枚。",
-   "img": "live/shots/0102.jpg",
-   "en": "The first salvo is in the air, with 192 cruise missiles at once."
-  },
-  {
-   "t": "01:01",
-   "tag": "决策",
-   "text": "按射程分三路打击任务。近程组打韩国、冲绳和岩国（东风-15、东风-16、长剑-10）；日本组打横田、三泽、普天间、岩国（东风-21C、长剑-10）；关岛组（东风-26）先扣住。油库、弹药库这类不计分的设施从目标清单里剔掉。",
-   "en": "The force is split into three groups by range; two start now and the third is held back. Facilities that score nothing are removed from the target lists."
-  },
-  {
-   "t": "01:00",
-   "tag": "RSI",
-   "text": "学会一个新操作：在接触列表里选中整个基地，一次就能把几百个设施加进打击任务。已写进长期记忆，下一关直接用。",
-   "en": "Learned a new operation: selecting a whole base in the contact list adds all its facilities to a mission at once. Saved to long-term memory for the next mission."
+   "text": "带着前几关记下的规则开局：只给单位分配够得着的目标；逐个核对弹药和目标；弹窗后检查时间压缩。这一关还要先把钻地弹和山体目标配好对。",
+   "en": "Starting with the rules from earlier missions: give units only reachable targets; check each one's ammunition and target; check the time compression after pop-ups. This mission also needs penetrating bombs matched to the buried targets first."
   }
- ]
+ ],
+ "head": {
+  "h1": "Nightmares：空袭推演",
+  "h1_en": "Nightmares: an air-strike wargame",
+  "lede": "扩展包 Chains of War 第 5 关。RSI Agent 指挥美国空军一方，只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 5 of the Chains of War expansion. The RSI Agent commands the US Air Force side, seeing only the screen and using only the keyboard and mouse."
+ }
 }

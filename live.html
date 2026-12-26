@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>实时推演 · RSI-CMO</title>
-<meta name="description" content="RSI Agent 现场指挥《Command: Modern Operations》Chains of War 第 4 关：战况、得分和它的自我改进，实时更新。A live wargame commanded by the RSI Agent: score, events and its self-improvement.">
-<meta property="og:title" content="RSI-CMO 实时推演：Salvo · Live wargame">
+<meta name="description" content="RSI Agent 现场指挥《Command: Modern Operations》Chains of War 战役：战况、得分和它的自我改进，实时更新。A live wargame commanded by the RSI Agent: score, events and its self-improvement.">
+<meta property="og:title" content="RSI-CMO 实时推演 · Live wargame">
 <meta property="og:image" content="https://rainwangphy.github.io/rsi-cmo/live/shots/0102.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
@@ -111,8 +111,8 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 </figure>
 <div class="side">
 <div class="state"><i></i><span id="state"></span></div>
-<h1><t-zh>Salvo：导弹齐射推演</t-zh><t-en>Salvo: a missile wargame</t-en></h1>
-<p><t-zh>扩展包 Chains of War 第 4 关。RSI Agent 指挥其中一方，只看屏幕，只用键盘鼠标。</t-zh><t-en>Mission 4 of the Chains of War expansion. The RSI Agent commands one side, seeing only the screen and using only the keyboard and mouse.</t-en></p>
+<h1 id="h1">Command: Modern Operations</h1>
+<p id="lede"></p>
 <p class="fic"><t-zh>游戏里的虚构想定，不代表现实判断。</t-zh><t-en>A fictional game scenario; it says nothing about the real world.</t-en></p>
 <div class="score num"><b id="score">—</b><span id="scoreNote"></span></div>
 <div class="gauge num">
@@ -190,6 +190,8 @@ $("prog").innerHTML=[
   T("修掉在编制列表里选错船的程序错误。","Fixed a bug that picked the wrong ship in the order of battle.")],
  ["Push",T("Chains of War 第 3 关","Chains of War 3"),T("打了 7 局","7 games"),T("还没赢，先放下","Not won, set aside"),0,
   T("摸到了目标的活动区，但没能在同一局里全部找到并击沉。循环也会卡住。","Found where the targets operate, but never got them all in one game. The loop can get stuck.")],
+ ["Salvo",T("Chains of War 第 4 关","Chains of War 4"),T("中途停在 1080，Major Defeat","Stuck at 1080, Major Defeat"),T("2290，Major Victory","2290, Major Victory"),1,
+  T("每个营只分配够得着的目标；后期在地图上框选，把新基地加进打击清单。","Give each battalion only targets within reach; later, box-select a new base on the map into the strike list.")],
 ].map(([n,s,was,now,ok,how])=>`<li><p><strong>${n}<small>${s}</small></strong></p><p><span class="was">${was}</span><span aria-hidden="true">→</span><span class="now${ok?" ok":""}">${now}</span></p><p class="how">${how}</p></li>`).join("");
 
 const KIND={"战况":["","Situation"],"决策":["d","Decision"]};
@@ -237,7 +239,8 @@ function render(){
  $("navlive").classList.toggle("on",st==="live");
  $("state").innerHTML=st==="live"?T("正在直播","Live now"):st==="paused"?T("推演暂停中，稍后继续","Paused, to be continued"):T("推演已结束","Finished");
  $("score").textContent=score;
- $("scoreNote").innerHTML=T(`分，游戏评级 <strong>${esc(g.rating)}</strong>`,`points, rated <strong>${esc(g.rating)}</strong> by the game`);
+ $("scoreNote").innerHTML=g.rating?T(`分，游戏评级 <strong>${esc(g.rating)}</strong>`,`points, rated <strong>${esc(g.rating)}</strong> by the game`):T("分，刚开局","points, just started");
+ if(data.head){$("h1").innerHTML=E(data.head.h1,data.head.h1_en);$("lede").innerHTML=E(data.head.lede,data.head.lede_en)}
  const top=Math.max(score,...data.thresholds),th=data.thresholds;
  $("railS").innerHTML=`<i style="width:${Math.max(score,0)/top*100}%"></i>`+th.map(v=>`<u style="left:calc(${v/top*100}% - 2px)"></u>`).join("")+th.map(v=>`<em style="left:${v/top*100}%">${+v}</em>`).join("");
  const a=mins(g.start),b=mins(g.end),n=mins(g.now),left=Math.max(b-n,0);
