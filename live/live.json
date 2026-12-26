@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T00:32:03+08:00",
+ "updated": "2026-12-27T00:37:12+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:31",
-  "score": -600,
-  "scoreAt": "12:15",
-  "rating": "Disaster"
+  "now": "11:00",
+  "score": 0,
+  "scoreAt": "11:00",
+  "rating": ""
  },
  "thresholds": [
   300,
@@ -20,29 +20,13 @@
   [
    "11:00",
    0
-  ],
-  [
-   "11:15",
-   0
-  ],
-  [
-   "11:45",
-   0
-  ],
-  [
-   "12:00",
-   0
-  ],
-  [
-   "12:15",
-   -600
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_003202.jpg",
-  "t": "12:31",
-  "cap": "第一次尝试失败（-600）。总结教训后马上重开这一关。",
-  "cap_en": "The first try failed (-600). Restarting the mission with the lessons learned."
+  "src": "live/shots/m5_try2.jpg",
+  "t": "11:00",
+  "cap": "第二次尝试开局。分数清零，时间回到 11:00。",
+  "cap_en": "The second try begins: score back to zero, clock back to 11:00."
  },
  "tally": [
   [
@@ -61,6 +45,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:00",
+   "tag": "战况",
+   "text": "第 5 关重开（第二次尝试）。重新读了一遍任务简报：朝鲜平时很少派战斗机巡逻，一旦遇袭会大批紧急起飞；中国在这一关里也是敌对方，领空里有先进防空系统。",
+   "en": "Mission 5 restarted (second try). A second, full read of the briefing: North Korea flies few patrols but scrambles a surge of interceptors once attacked, and China is hostile in this mission, with modern air defences in its airspace."
+  },
   {
    "t": "12:30",
    "tag": "RSI",
