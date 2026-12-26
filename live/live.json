@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T01:58:44+08:00",
+ "updated": "2026-12-27T01:59:33+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -61,6 +61,25 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:20",
+   "tag": "决策",
+   "img": "live/shots/m5_try2_battle.jpg",
+   "text": "朝鲜战斗机大批起飞（红色图标），F-22 在非军事区以南还够不着，于是三个双机前出压过去。最后 14 枚巡航导弹打向另两座中型掩体、情报总部和通信大楼。B-2 继续在韩国上空等。",
+   "en": "North Korea has scrambled many fighters (red icons). The F-22s south of the DMZ cannot reach them yet, so the three pairs move forward. The last 14 cruise missiles go to the two other medium bunkers, the intelligence HQ and the communications building. The B-2s keep waiting over South Korea."
+  },
+  {
+   "t": "12:05",
+   "tag": "RSI",
+   "text": "做了个实验并得到结论：掩体是最高等级装甲，原来以为只有 B-2 的钻地炸弹打得动；这次故意用 4 枚巡航导弹试打一座中型掩体，打掉了。于是剩下的巡航导弹改打另两座中型掩体，钻地弹可以集中给山体掩体。",
+   "en": "An experiment, with an answer: the bunkers have the highest armour class, and only the B-2s' bunker busters were thought able to break them. Four cruise missiles were deliberately tried on one medium bunker, and destroyed it. So the remaining cruise missiles go to the two other medium bunkers, and the bunker busters can concentrate on the mountain bunkers."
+  },
+  {
+   "t": "12:05",
+   "tag": "战况",
+   "text": "第一批巡航导弹到达：一座中型指挥掩体（+100）和潜艇洞库（+200）被摧毁，得分 300。通信大楼和情报总部被 KN-06 防空导弹拦了下来（朝鲜已打出 22 枚 KN-06）。",
+   "en": "The first cruise missiles arrive: one medium command bunker (+100) and the submarine pen (+200) are destroyed, score 300. KN-06 missiles saved the communications building and the intelligence HQ (North Korea has fired 22 of them)."
+  },
   {
    "t": "11:00",
    "tag": "决策",
