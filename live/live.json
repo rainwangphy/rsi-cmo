@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:54:40+08:00",
+ "updated": "2026-12-27T07:55:08+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -68,6 +68,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:16",
+   "tag": "决策",
+   "text": "查了游戏里的数据库：一枚巨型钻地弹（3609 毁伤）就够炸掉一座山体掩体（3200）。所以两枚分给两座。但那两座掩体旁边有一个远程防空营会拦炸弹，最后 6 枚巡航导弹全打它。",
+   "en": "The game's own database says one massive penetrator bomb (3609 damage) is enough for a mountain bunker (3200), so the two bombs go to two bunkers. An air-defence battalion beside them shoots bombs down, so the last six cruise missiles all go at it."
+  },
   {
    "t": "12:49",
    "tag": "战况",
