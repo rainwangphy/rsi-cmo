@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T01:05:14+08:00",
+ "updated": "2026-12-27T01:10:49+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,7 +23,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_010514.jpg",
+  "src": "live/shots/auto_011049.jpg",
   "t": "11:01",
   "cap": "第二次尝试：暂停中，正在按简报重新制定进攻路线。",
   "cap_en": "Second try: the game is paused while the route in is replanned from the briefing."
