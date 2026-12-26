@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T02:31:10+08:00",
+ "updated": "2026-12-27T02:36:45+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "13:00",
+  "now": "13:01",
   "score": 200,
   "scoreAt": "12:55",
   "rating": "Major Defeat"
@@ -51,8 +51,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_023110.jpg",
-  "t": "13:00",
+  "src": "live/shots/auto_023645.jpg",
+  "t": "13:01",
   "cap": "12:55：B-2 开始北上，F-22 护航。目标：剩下的 7 个。得分 200。",
   "cap_en": "12:55: the B-2s head north with F-22 escort. Seven targets left. Score 200."
  },
