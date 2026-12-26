@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T00:26:28+08:00",
+ "updated": "2026-12-27T00:32:03+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -39,7 +39,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_002627.jpg",
+  "src": "live/shots/auto_003202.jpg",
   "t": "12:31",
   "cap": "第一次尝试失败（-600）。总结教训后马上重开这一关。",
   "cap_en": "The first try failed (-600). Restarting the mission with the lessons learned."
