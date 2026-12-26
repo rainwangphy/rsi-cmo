@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T00:17:52+08:00",
+ "updated": "2026-12-27T00:20:49+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -61,6 +61,19 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:30",
+   "tag": "RSI",
+   "text": "复盘第一次尝试：轰炸机只靠隐身就飞进去了，护航的 F-22 停在朝鲜东岸外，到 12:15 只打出过 1 枚导弹；另有 4 个 KN-06 防空阵地开局时看不到，开火后才认出来。第二次的顺序改成：F-22 先进去识别并清掉战斗机，再用巡航导弹打掉 KN-06 阵地，最后才让 B-2 进去。现在重开。",
+   "en": "Lessons from the first try: the bombers went in on stealth alone while the F-22 escort held off the coast (one missile fired by 12:15), and four KN-06 missile sites stayed unseen until they opened fire. The new order: the F-22s go in first to identify and clear the fighters, cruise missiles then take out the KN-06 sites, and only after that do the B-2s go in. Restarting now."
+  },
+  {
+   "t": "12:15",
+   "tag": "战况",
+   "img": "live/shots/m5_try1_log.jpg",
+   "text": "第一次尝试失败。12:07 到 12:10，三架 B-2 和一架 B-1B 被朝鲜战斗机的近距空空导弹击落，分数跌到 -600。巡航导弹只炸掉了潜艇洞库（+200），有一部分被 KN-06 防空导弹拦下。",
+   "en": "The first try failed. Between 12:07 and 12:10 short-range missiles from North Korean fighters shot down all three B-2s and one B-1B; the score fell to -600. The cruise missiles only destroyed the submarine pen (+200), and KN-06 missiles intercepted some of them."
+  },
   {
    "t": "11:00",
    "tag": "决策",
