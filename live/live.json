@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:59:56+08:00",
+ "updated": "2026-12-27T05:04:47+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -81,6 +81,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "16:10",
+   "tag": "战况",
+   "text": "实验成功：第三架 B-2 的钻地弹炸开了西北边境的山体掩体（+200）。得分 500。",
+   "en": "The experiment works: the third B-2's penetrating bombs break the mountain bunker by the northwest border (+200). Score 500."
+  },
+  {
+   "t": "16:10",
+   "tag": "RSI",
+   "text": "两个新数据：这种山体掩体值 200 分，五枚钻地弹就够；没有远程防空的地方，炸弹全能落地。下一局的方案：软目标全交给远处的巡航导弹，B-2 只去打不在远程防空下的目标。",
+   "en": "Two numbers learned: a mountain bunker is worth 200 and five penetrating bombs are enough; where there is no long-range SAM, every bomb gets through. The next run's plan: cruise missiles from far away take the soft targets, and the B-2s go only where the long-range SAMs are not."
+  },
   {
    "t": "15:25",
    "tag": "RSI",
