@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T04:17:20+08:00",
+ "updated": "2026-12-27T04:22:58+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:30",
+  "now": "16:01",
   "score": 300,
   "scoreAt": "13:30",
   "rating": "Minor Defeat"
@@ -55,10 +55,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_041253.jpg",
-  "t": "14:30",
-  "cap": "14:20：F-22 加满油回来护航，B-2 约 15:00 过非军事区。剩 6 个目标，得分 300。",
-  "cap_en": "14:20: the refuelled F-22s are on their way back; the B-2s cross the DMZ around 15:00. Six targets left, score 300."
+  "src": "live/shots/auto_042258.jpg",
+  "t": "16:01",
+  "cap": "14:50：F-22 就位，两架 B-2 进场，约 15:15 投弹。得分 300。",
+  "cap_en": "14:50: the escort is in place and the B-2s are running in; bombs due around 15:15. Score 300."
  },
  "tally": [
   [
