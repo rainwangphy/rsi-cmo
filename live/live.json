@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T05:31:03+08:00",
+ "updated": "2026-12-27T05:36:47+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m5_try3.jpg",
+  "src": "live/shots/auto_053646.jpg",
   "t": "11:00",
-  "cap": "第三次尝试开局。分数清零，时间回到 11:00。",
-  "cap_en": "The third try begins: score back to zero, clock back to 11:00."
+  "cap": "第三次尝试开局：先让轰炸机就位。",
+  "cap_en": "The third try: the bombers move into position first."
  },
  "tally": [
   [
