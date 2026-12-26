@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-26T19:41:26+08:00",
+ "updated": "2026-12-26T19:56:03+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "03:53",
-  "score": 1410,
-  "scoreAt": "03:53",
-  "rating": "Minor Defeat"
+  "now": "04:38",
+  "score": 2070,
+  "scoreAt": "04:38",
+  "rating": "Minor Victory"
  },
  "thresholds": [
   1000,
@@ -64,21 +64,33 @@
   [
    "03:53",
    1410
+  ],
+  [
+   "04:08",
+   1710
+  ],
+  [
+   "04:23",
+   2070
+  ],
+  [
+   "04:38",
+   2070
   ]
  ],
  "shot": {
-  "src": "live/shots/0353.jpg",
-  "t": "03:53",
-  "cap": "03:53 的地图。",
-  "cap_en": "The map at 03:53."
+  "src": "live/shots/0438.jpg",
+  "t": "04:38",
+  "cap": "04:38 的地图。",
+  "cap_en": "The map at 04:38."
  },
  "tally": [
   [
    "美军损失",
-   "机库 15 · 加固掩体 8 · F/A-18D 6 · F-15J 2",
-   "03:53",
+   "机库 26 · 加固掩体 8 · F/A-18D 6 · F-15J 2",
+   "04:38",
    "US losses",
-   "15 hangars · 8 shelters · 6 F/A-18D · 2 F-15J"
+   "26 hangars · 8 shelters · 6 F/A-18D · 2 F-15J"
   ],
   [
    "中方损失",
@@ -89,20 +101,33 @@
   ],
   [
    "中方发射",
-   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 73 · 东风-15 70",
-   "03:53",
+   "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 81 · 东风-15 87",
+   "04:38",
    "Chinese launches",
-   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 73 · DF-15 70"
+   "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 81 · DF-15 87"
   ],
   [
    "对方拦截弹",
-   "空空导弹 646 · 爱国者 269 · 萨德 96",
-   "03:53",
+   "空空导弹 646 · 爱国者 313 · 萨德 96",
+   "04:38",
    "Interceptors used",
-   "646 air-to-air · 269 Patriot · 96 THAAD"
+   "646 air-to-air · 313 Patriot · 96 THAAD"
   ]
  ],
  "feed": [
+  {
+   "t": "04:38",
+   "tag": "战况",
+   "text": "04:10 以后没有再加分，停在 2070。距最高一档 2400 还差 330 分，接下来查还有哪些单位手里有弹、为什么没打出去。",
+   "en": "No points since 04:10, holding at 2070. The top threshold, 2400, is 330 away. Next: find which units still have missiles and why they are not firing."
+  },
+  {
+   "t": "04:10",
+   "tag": "战况",
+   "img": "live/shots/0438.jpg",
+   "text": "越过第三档 2050，评级变成 Minor Victory：这一关打赢了。停分时是 1080（Major Defeat），改目标清单后一个小时涨了近 1000 分，其中一条跑道 +100。",
+   "en": "Past the third threshold of 2050: the rating is Minor Victory, so the mission is won. The score had stalled at 1080 (Major Defeat); in the hour after the target list was fixed it rose by almost 1000, including 100 for a runway."
+  },
   {
    "t": "03:53",
    "tag": "战况",
