@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T01:10:49+08:00",
+ "updated": "2026-12-27T01:13:58+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -45,6 +45,19 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:00",
+   "tag": "决策",
+   "img": "live/shots/m5_try2_alloc.jpg",
+   "text": "新打法：从南面进，不再从东面硬闯。三个 F-22 双机先到韩国上空设屏障；两架 B-1B 排好 28 枚巡航导弹（通信大楼、情报总部、潜艇洞库、平壤西边的远程预警雷达、元山附近的远程防空阵地，外加一座指挥掩体做试验）；B-2 先在韩国上空等，等朝鲜战斗机起飞耗油、平壤周围的 KN-06 开火现身并被打掉，再北上。",
+   "en": "A new plan: come in from the south instead of forcing the east coast. The three F-22 pairs set a barrier over South Korea first; the two B-1Bs have 28 cruise missiles queued (the communications building, the intelligence HQ, the submarine pen, an early-warning radar west of Pyongyang, a long-range missile site near Wonsan, and one command bunker as a test); the B-2s wait over South Korea until the North's fighters have burnt their fuel and the KN-06 sites around Pyongyang have shown themselves and been destroyed."
+  },
+  {
+   "t": "11:00",
+   "tag": "RSI",
+   "text": "Agent 找到两处会让命令下错的毛病并改掉：地图高度读数把 km 的 k 认成数字 1，平移距离算错约十倍，一条航线画到了俄罗斯方向；列表里高亮的那一行读不出来，差点把一架 B-2 的航线画到 B-1B 上。现在读数会自检，没确认选中目标飞机就不下航线。",
+   "en": "The Agent found and fixed two faults that would have given wrong orders: the k of km in the map-height readout was read as a 1, so pans were computed about ten times off and one course ran towards Russia; and the highlighted line of the unit list could not be read, which nearly put a B-2 course on a B-1B. Readings are now sanity-checked, and no course is plotted unless the right aircraft is confirmed selected."
+  },
   {
    "t": "11:00",
    "tag": "战况",
