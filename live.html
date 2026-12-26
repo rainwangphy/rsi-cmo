@@ -218,7 +218,7 @@ function chart(){
  for(const v of [0,...data.thresholds])s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"${v?' stroke-dasharray="2 5"':""}/><text x="${W-R+10}" y="${y(v)+5}">${v}</text>`;
  for(let h=t0;h<=t1;h+=W<480?120:60)s+=`<text x="${x(h-t0)}" y="${H-6}" text-anchor="${h===t0?"start":h===t1?"end":"middle"}">${hm(h)}</text>`;
  s+=`<polygon points="${x(0)},${y(0)} ${line} ${x(last.m)},${y(0)}" fill="var(--hot)" opacity=".13"/><polyline points="${line}" fill="none" stroke="var(--hot)" stroke-width="3" stroke-linejoin="round"/>`;
- s+=`<circle cx="${x(last.m)}" cy="${y(last.v)}" r="6" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text class="val" x="${x(last.m)+12}" y="${y(last.v)+22}">${last.v}</text>`;
+ s+=`<circle cx="${x(last.m)}" cy="${y(last.v)}" r="6" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text class="val" x="${x(last.m)+12}" y="${y(last.v)+22>H-B?y(last.v)-10:y(last.v)+22}">${last.v}</text>`;
  s+=`<line class="xh" y1="${T0}" y2="${H-B}" stroke="var(--dim)" visibility="hidden"/></svg><div class="tip" hidden></div>`;
  el.innerHTML=s;
  const svg=el.querySelector("svg"),xh=el.querySelector(".xh"),tip=el.querySelector(".tip");

@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-26T22:18:04+08:00",
+ "updated": "2026-12-26T22:23:45+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
   "now": "11:00",
   "score": 0,
   "scoreAt": "11:00",
-  "rating": ""
+  "rating": "Disaster"
  },
  "thresholds": [
   300,
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m5_start.jpg",
+  "src": "live/shots/auto_222345.jpg",
   "t": "11:00",
-  "cap": "开局：我方编队在日本海上空，目标在平壤一带。",
-  "cap_en": "The start: our aircraft over the Sea of Japan, the targets around Pyongyang."
+  "cap": "正在清点兵力、挂载和目标。",
+  "cap_en": "Taking stock of the aircraft, their loads and the targets."
  },
  "tally": [
   [
