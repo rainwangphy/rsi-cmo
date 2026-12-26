@@ -106,7 +106,7 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 
 <header class="hero dark" id="hero"><div class="wrap">
 <figure>
-<a class="map main" id="shotLink" target="_blank" rel="noopener"><img id="shot" alt="Command: Modern Operations"></a>
+<div class="map main"><img id="shot" alt="Command: Modern Operations"></div>
 <figcaption><span id="shotCap"></span><button id="latest" type="button" hidden><t-zh>回到最新画面</t-zh><t-en>Back to the latest</t-en></button></figcaption>
 </figure>
 <div class="side">
@@ -200,7 +200,7 @@ const item=e=>{
 
 function shot(){
  const s=pinned||data.shot;
- $("shot").src=s.src;$("shotLink").href=s.src;
+ $("shot").src=s.src;
  $("shotCap").innerHTML=T(esc(s.t)+"，"+esc(s.cap),esc(s.t)+". "+esc(s.cap_en||s.cap));
  $("latest").hidden=!pinned;
 }
