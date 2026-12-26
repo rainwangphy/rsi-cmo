@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T06:43:34+08:00",
+ "updated": "2026-12-27T06:43:48+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:06",
+  "now": "12:05",
   "score": 300,
   "scoreAt": "12:05",
   "rating": "Minor Defeat"
@@ -56,6 +56,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:05",
+   "tag": "战况",
+   "text": "第一波命中：通信大楼和两座中型掩体被毁，得分 300。朝鲜的防空导弹打了 12 发，没能全拦住。",
+   "en": "The first wave lands: the communications building and two medium bunkers are destroyed, score 300. North Korea's SAMs fired 12 missiles and could not stop them all."
+  },
+  {
+   "t": "12:05",
+   "tag": "决策",
+   "text": "第二架 B-1B 现在打情报总部和最后一座中型掩体，各加大到七到九枚；留 6 枚不打，等看清潜艇洞库炸没炸掉再补。",
+   "en": "The second B-1B now takes the intelligence headquarters and the last medium bunker, seven to nine missiles each, and keeps six back until it is clear whether the sub pen fell."
+  },
   {
    "t": "11:20",
    "tag": "战况",
