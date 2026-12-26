@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:49:04+08:00",
+ "updated": "2026-12-27T07:54:40+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "13:15",
+  "now": "13:18",
   "score": 400,
   "scoreAt": "13:15",
   "rating": "Minor Defeat"
@@ -39,8 +39,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_074904.jpg",
-  "t": "13:15",
+  "src": "live/shots/auto_075439.jpg",
+  "t": "13:18",
   "cap": "得分 400（政府建筑 2、中型掩体 2、潜艇洞库）。F-22 加油中，之后护送 B-2 打山体掩体。",
   "cap_en": "Score 400 (two government buildings, two medium bunkers, the sub pen). The F-22s refuel, then escort the B-2s to the mountain bunkers."
  },
