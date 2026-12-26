@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T02:16:14+08:00",
+ "updated": "2026-12-27T02:19:53+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -73,6 +73,24 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:55",
+   "tag": "决策",
+   "text": "朝鲜战斗机打掉了一批，B-2 开始北上：一架带两枚最大号钻地弹去打北边两座山体掩体；一架打通信大楼、情报总部、剩下的中型掩体和大型掩体；第三架在非军事区以南待命当预备队，谁没打掉补谁。F-22 前出挡在轰炸机和北边机场之间。",
+   "en": "With a batch of North Korean fighters shot down, the B-2s start north: one with the two largest bunker busters takes the two northern mountain bunkers; one takes the communications building, the intelligence HQ, the last medium bunker and the large one; the third waits south of the DMZ as a reserve for whatever survives. The F-22s move ahead, between the bombers and the northern air bases."
+  },
+  {
+   "t": "12:40",
+   "tag": "RSI",
+   "text": "这次的错：B-1B 打完导弹后没有马上叫回来。游戏里下过攻击命令的飞机会自己朝目标靠，盖过手动航线，两架都往朝鲜飘，一架在 12:27 被击落。记下来：发射完立刻召回，改航线后要复查位置。",
+   "en": "This run's mistake: the B-1Bs were not called back as soon as they had fired. An aircraft with an attack order keeps closing on its target, over its plotted course; both drifted towards North Korea and one was shot down at 12:27. The rule now: recall right after firing, and check the position again after changing a course."
+  },
+  {
+   "t": "12:40",
+   "tag": "战况",
+   "text": "第二座中型掩体被毁（+100）；一架 B-1B 被击落（-200）；朝鲜损失 6 架战斗机。得分 200。",
+   "en": "A second medium bunker is destroyed (+100); one B-1B is shot down (-200); North Korea has lost six fighters. Score 200."
+  },
   {
    "t": "12:20",
    "tag": "决策",
