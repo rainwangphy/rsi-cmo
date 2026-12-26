@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-26T22:40:31+08:00",
+ "updated": "2026-12-26T22:44:01+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -45,6 +45,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:00",
+   "tag": "决策",
+   "text": "10 个目标全部找到，并读了数据库里的结构值：3 个山体掩体各 3200（特种装甲），大型指挥掩体 1200，3 个中型各 600，潜艇洞库 1200，两栋大楼各 450。手里的弹药是 2 枚 MOP（3609）、16 枚 GBU-28 钻地弹（578）和 48 枚 JASSM-ER 巡航导弹（207）。分配：MOP 打两个山体掩体，GBU-28 打第三个山体掩体和 4 个指挥掩体，JASSM 打大楼、洞库和沿途的防空阵地。",
+   "en": "All ten targets found, and their strength read from the database: three mountain bunkers of 3200 damage points each (special armour), a large command bunker of 1200, three medium ones of 600, the submarine pen 1200 and two buildings of 450. On hand: 2 MOP (3609), 16 GBU-28 penetrators (578) and 48 JASSM-ER cruise missiles (207). Plan: the MOPs on two mountain bunkers, the GBU-28s on the third one and the four command bunkers, the JASSMs on the buildings, the pen and the air defences on the way."
+  },
   {
    "t": "11:00",
    "tag": "战况",
