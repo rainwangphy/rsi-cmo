@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T03:17:36+08:00",
+ "updated": "2026-12-27T03:18:27+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -77,6 +77,18 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:35",
+   "tag": "决策",
+   "text": "三组 F-22 油量都到了返航线。护航没油就不进场——第一次失败正是轰炸机走在护航前面。让 F-22 去找加油机，B-2 在韩国上空绕圈等，大约 14:40 再进去。离结束还有三个多小时，时间够。",
+   "en": "All three F-22 pairs hit their return fuel level. No escort, no bomber run: the first attempt failed because the bombers went ahead of their escort. The F-22s go to the tankers, the B-2s circle over South Korea, and the run starts around 14:40. There are more than three hours left, so there is time."
+  },
+  {
+   "t": "13:30",
+   "tag": "战况",
+   "text": "巡航导弹的战果又确认了一座政府大楼（+100）。得分 300。",
+   "en": "A government building is confirmed destroyed by the earlier cruise missiles (+100). Score 300."
+  },
   {
    "t": "13:20",
    "tag": "决策",
