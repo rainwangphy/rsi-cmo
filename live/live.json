@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T06:15:57+08:00",
+ "updated": "2026-12-27T06:21:32+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:00",
+  "now": "11:10",
   "score": 0,
   "scoreAt": "11:00",
   "rating": ""
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_061556.jpg",
-  "t": "11:00",
-  "cap": "第三次尝试开局：先让轰炸机就位。",
-  "cap_en": "The third try: the bombers move into position first."
+  "src": "live/shots/auto_062132.jpg",
+  "t": "11:10",
+  "cap": "第三次尝试：第一架 B-1B 向洞库、通信大楼和两座掩体装订第一波巡航导弹。",
+  "cap_en": "The third try: the first B-1B takes aim with its first wave of cruise missiles at the sub pen, the communications building and two bunkers."
  },
  "tally": [
   [
