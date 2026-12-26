@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T06:32:23+08:00",
+ "updated": "2026-12-27T06:37:59+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:36",
+  "now": "11:56",
   "score": 0,
   "scoreAt": "11:00",
   "rating": ""
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_063223.jpg",
-  "t": "11:36",
-  "cap": "第一波 24 枚巡航导弹已经打出，正飞向朝鲜。第二架 B-1B 盘旋待命，等对方的防空雷达暴露出来。",
-  "cap_en": "The first 24 cruise missiles are away, flying at North Korea. The second B-1B circles, waiting for the enemy SAM radars to show themselves."
+  "src": "live/shots/auto_063759.jpg",
+  "t": "11:56",
+  "cap": "第一波巡航导弹快到目标区了。正在查看朝鲜的防空雷达有没有开机暴露。",
+  "cap_en": "The first wave nears its targets. Checking whether North Korea's SAM radars have switched on and shown themselves."
  },
  "tally": [
   [
