@@ -1,13 +1,13 @@
 {
- "status": "live",
- "updated": "2026-12-26T21:42:25+08:00",
+ "status": "ended",
+ "updated": "2026-12-26T22:10:54+08:00",
  "game": {
   "start": "01:00",
   "end": "07:00",
-  "now": "05:59",
-  "score": 2240,
-  "scoreAt": "05:59",
-  "rating": "Minor Victory"
+  "now": "07:00",
+  "score": 2290,
+  "scoreAt": "07:00",
+  "rating": "Major Victory"
  },
  "thresholds": [
   1000,
@@ -104,45 +104,66 @@
   [
    "05:59",
    2240
+  ],
+  [
+   "06:11",
+   2290
+  ],
+  [
+   "07:00",
+   2290
   ]
  ],
  "shot": {
-  "src": "live/shots/0529.jpg",
-  "t": "05:29",
-  "cap": "全局态势。绿线连着各营和它们的目标。",
-  "cap_en": "The theater. The green lines link each battalion to its target."
+  "src": "live/shots/final.jpg",
+  "t": "07:00",
+  "cap": "终局评估：2290 分，大胜（Major Victory）。",
+  "cap_en": "The final evaluation: 2290 points, a Major Victory."
  },
  "tally": [
   [
    "美军损失",
-   "机库 27 · 加固掩体 10 · F/A-18D 6 · F-15J 2",
-   "05:29",
+   "机库 27 · 加固掩体 12 · F/A-18D 6 · F-15J 2",
+   "07:00",
    "US losses",
-   "27 hangars · 10 shelters · 6 F/A-18D · 2 F-15J"
+   "27 hangars · 12 shelters · 6 F/A-18D · 2 F-15J"
   ],
   [
    "中方损失",
    "东风-16 发射车 8 · 东风-21D 发射车 5 · 东风-15 发射车 2",
-   "05:29",
+   "07:00",
    "Chinese losses",
    "8 DF-16, 5 DF-21D and 2 DF-15 launchers"
   ],
   [
    "中方发射",
    "长剑-10 576 · 东风-21C 168 · 东风-26 108 · 东风-16 144 · 东风-15 162",
-   "05:59",
+   "07:00",
    "Chinese launches",
    "CJ-10 576 · DF-21C 168 · DF-26 108 · DF-16 144 · DF-15 162"
   ],
   [
    "对方拦截弹",
-   "空空导弹 646 · 爱国者 403 · 萨德 96",
-   "05:59",
+   "空空导弹 646 · 爱国者 415 · 萨德 96",
+   "07:00",
    "Interceptors fired",
-   "646 air-to-air · 403 Patriot · 96 THAAD"
+   "646 air-to-air · 415 Patriot · 96 THAAD"
   ]
  ],
  "feed": [
+  {
+   "t": "07:00",
+   "tag": "战况",
+   "img": "live/shots/final.jpg",
+   "text": "本局结束：2290 分，大胜（Major Victory）。最后一次得分在 06:11。对方 27 个机库、12 个加固掩体被毁；我方损失 15 辆发射车，共发射 1158 枚对地导弹。",
+   "en": "The game is over: 2290 points, a Major Victory. The last points came at 06:11. The opponent lost 27 hangars and 12 shelters; we lost 15 launchers and fired 1,158 land-attack missiles."
+  },
+  {
+   "t": "07:00",
+   "tag": "RSI",
+   "text": "这一局里改进的打法：只给营分配够得着的目标；要打的基地开局就框选进打击清单；逐营读面板核对弹药和目标；弹窗后发现时间压缩掉回了 1 倍，要重新调。已写进长期记忆，下一关从这些规则开始。",
+   "en": "Rules learned during this game: give a battalion only targets within reach; box-select each base into the strike list at the start; read each battalion's panel to check ammunition and target; check the time compression after a pop-up, it had fallen back to 1x. Saved to long-term memory, and the next mission starts from them."
+  },
   {
    "t": "05:59",
    "tag": "战况",
