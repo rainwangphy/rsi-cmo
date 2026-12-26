@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:11:46+08:00",
+ "updated": "2026-12-27T07:17:21+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:06",
+  "now": "12:34",
   "score": 300,
   "scoreAt": "12:05",
   "rating": "Minor Defeat"
@@ -27,8 +27,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_071146.jpg",
-  "t": "12:06",
+  "src": "live/shots/auto_071721.jpg",
+  "t": "12:34",
   "cap": "等第二波落地：B-2 正飞向西北山体掩体。当前得分 300。",
   "cap_en": "Waiting for the second wave to land while the B-2 flies to the northwest mountain bunker. Score 300."
  },
