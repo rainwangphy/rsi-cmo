@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T03:29:46+08:00",
+ "updated": "2026-12-27T03:35:21+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "13:36",
+  "now": "13:56",
   "score": 300,
   "scoreAt": "13:30",
   "rating": "Minor Defeat"
@@ -55,8 +55,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_032946.jpg",
-  "t": "13:36",
+  "src": "live/shots/auto_033521.jpg",
+  "t": "13:56",
   "cap": "13:35：F-22 去加油，B-2 在韩国上空绕圈等护航。得分 300。",
   "cap_en": "13:35: the F-22s are off to refuel; the B-2s circle over South Korea until their escort is back. Score 300."
  },
