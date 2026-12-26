@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T05:53:33+08:00",
+ "updated": "2026-12-27T05:59:09+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,7 +23,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_055333.jpg",
+  "src": "live/shots/auto_055909.jpg",
   "t": "11:00",
   "cap": "第三次尝试开局：先让轰炸机就位。",
   "cap_en": "The third try: the bombers move into position first."
