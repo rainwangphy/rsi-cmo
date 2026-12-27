@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:56:57+08:00",
+ "updated": "2026-12-27T10:59:38+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -60,6 +60,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:57",
+   "tag": "决策",
+   "text": "B-2 出发，F-22 在前。计划：8 枚钻地弹打西北那座山体掩体（附近没有防空营）；另两座紧挨着一个受损的防空营，两枚巨型钻地弹加 8 枚钻地弹一起投，让它来不及逐个拦。",
+   "en": "The B-2s set off behind the F-22s. Plan: eight penetrating bombs on the north-western mountain bunker, which has no air-defence battalion nearby; the other two sit next to a damaged one, so two giant penetrators and eight smaller ones arrive together, more than it can intercept."
+  },
   {
    "t": "13:00",
    "tag": "RSI",
