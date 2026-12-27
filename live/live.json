@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T04:51:16+08:00",
+ "updated": "2026-12-28T04:52:17+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "23:49",
+  "now": "23:52",
   "score": 25,
-  "scoreAt": "21:59",
+  "scoreAt": "23:52",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T04:51:16+08:00"
+  "at": "2026-12-28T04:52:17+08:00"
  },
  "thresholds": [
   1000,
@@ -112,6 +112,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "23:40",
+   "tag": "决策",
+   "text": "舰队到位。8 艘气垫艇全部手动放下，开往冲绳西南海岸（约 90 海里，两个半小时左右）；放完立刻让舰队掉头，全速西返，不再停在敌方潜艇出没的海域。",
+   "en": "The fleet is in place. All 8 hovercraft are launched by hand for the south-west coast of Okinawa (about 90 nm, some two and a half hours); the fleet turns for home at full speed at once instead of waiting where enemy submarines hunt.",
+   "at": "2026-12-28T04:52:17+08:00"
+  },
   {
    "t": "21:59",
    "tag": "决策",
@@ -693,8 +700,8 @@
    "Air-defence suppression",
    "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
    "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
-   "开局起出动；苏-30 15:00、另 4 架歼轰-7A 19:00 就绪",
-   "from the start; the Su-30 are ready at 15:00, four more JH-7A at 19:00"
+   "已打出 28 枚以上 Kh-31P，雷达还在，一波波继续",
+   "over 28 Kh-31P fired; the radars still stand, more waves to come"
   ],
   [
    "反舰与反潜",
@@ -733,16 +740,16 @@
    "Surface fleet",
    "26 艘，含 2 艘船坞运输舰；另 4 艘登陆舰留在家里",
    "26 ships including the 2 dock ships; the other 4 landing ships stay home",
-   "开到冲绳西面约 85 海里处停下",
-   "stops about 85 nm west of Okinawa"
+   "23:50 放完气垫艇后掉头全速西返",
+   "23:50: hovercraft away, turned for home at full speed"
   ],
   [
    "抢滩",
    "Beach landing",
    "气垫登陆艇 8 艘（靠近后手动放下），直升机转场回岸上",
    "8 hovercraft, launched by hand once close; the helicopters fly back ashore",
-   "",
-   ""
+   "23:40 放下全部 8 艘，约 2 点半上岸",
+   "all 8 launched at 23:40, ashore around 02:30"
   ],
   [
    "空降",
