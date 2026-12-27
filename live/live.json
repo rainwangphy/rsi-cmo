@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T15:22:51+08:00",
+ "updated": "2026-12-27T15:28:22+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "11:44",
+  "now": "11:45",
   "score": 50,
   "scoreAt": "11:17",
   "rating": "Average"
@@ -33,10 +33,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_152002.jpg",
+  "src": "live/shots/auto_152822.jpg",
   "t": "11:45",
-  "cap": "港口外有水雷和敌潜艇：已击沉一艘基洛级，两艘潜艇还停在港内等时机。",
-  "cap_en": "Mines and submarines off the harbour: one Kilo sunk, and our two submarines still wait inside for a clear moment."
+  "cap": "诱饵艇在港口外触发沉底水雷，潜艇改走偏南的航道出港。",
+  "cap_en": "A decoy boat sets off bottom mines outside the harbour; the submarines move to a lane further south."
  },
  "tally": [
   [
