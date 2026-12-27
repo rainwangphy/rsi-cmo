@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T04:08:58+08:00",
+ "updated": "2026-12-28T04:12:40+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T04:08:58+08:00"
+  "at": "2026-12-28T04:12:40+08:00"
  },
  "thresholds": [
   1000,
@@ -75,27 +75,27 @@
   ],
   [
    "损失",
-   "有人机 3 架（轰-6G 2 · 歼轰-7B 1）· 无人机 2 · 雷达 2 部 · 码头 3 座（都不扣分）",
-   "11:59",
+   "有人机 10 架（轰-6G 4 · 苏-30 2 · 运-8 3 · 歼轰-7B 1）· 无人机 6 · 雷达 2 部 · 码头 6 座（都不扣分）",
+   "16:08",
    "Losses",
-   "3 crewed aircraft (2 H-6G, 1 JH-7B), 2 drones, 2 radars, 3 piers; none cost points",
-   "2026-12-28T03:46:40+08:00"
+   "10 crewed aircraft (4 H-6G, 2 Su-30, 3 Y-8, 1 JH-7B), 6 drones, 2 radars, 6 piers; none cost points",
+   "2026-12-28T04:12:40+08:00"
   ],
   [
    "消耗",
-   "我方 Kh-31P 12 · 霹雳-12 8 · S-300 6；敌方 爱国者 38 · 战斧 32 · AAM-4B 15",
-   "11:59",
+   "我方 霹雳-15 19 · R-77 17 · 霹雳-12 16 · Kh-31P 12；敌方 爱国者 45 · 战斧 32 · AAM-4B 26",
+   "16:08",
    "Expended",
-   "Ours: 12 Kh-31P, 8 PL-12, 6 S-300. Theirs: 38 Patriot, 32 Tomahawk, 15 AAM-4B",
-   "2026-12-28T03:46:40+08:00"
+   "Ours: 19 PL-15, 17 R-77, 16 PL-12, 12 Kh-31P. Theirs: 45 Patriot, 32 Tomahawk, 26 AAM-4B",
+   "2026-12-28T04:12:40+08:00"
   ],
   [
    "战果",
-   "F-15J 2 架、EP-3 1 架、雷达 1 部",
-   "11:59",
+   "F-15J 6 架、EP-3 1 架、雷达 1 部",
+   "16:08",
    "Results",
-   "2 F-15J, 1 EP-3, 1 radar",
-   "2026-12-28T03:46:40+08:00"
+   "6 F-15J, 1 EP-3, 1 radar",
+   "2026-12-28T04:12:40+08:00"
   ],
   [
    "得分",
@@ -107,6 +107,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "16:08",
+   "tag": "战况",
+   "text": "舰队走了一半多，18 节向东南开进；8 架运输直升机已经离舰回岸上。空中打掉 F-15J 6 架；我方损失的主要是反舰轰炸机和无人机，都不扣分。爱国者累计用掉 45 枚拦截弹，雷达还在；第二批反辐射机刚起飞。",
+   "en": "The fleet is past halfway, making 18 knots south-east; the 8 transport helicopters have left the ships for shore. 6 F-15J are down in the air; our losses are mostly anti-ship bombers and drones, none of which cost points. Patriot has spent 45 interceptors and its radars still stand; the second wave of anti-radar jets is just up.",
+   "at": "2026-12-28T04:12:40+08:00"
+  },
   {
    "t": "11:59",
    "tag": "战况",
