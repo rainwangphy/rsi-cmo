@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T00:25:34+08:00",
+ "updated": "2026-12-28T00:25:38+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T00:25:34+08:00"
+  "at": "2026-12-28T00:25:38+08:00"
  },
  "thresholds": [
   1000,
@@ -49,6 +49,11 @@
    "25:18",
    1025,
    "2026-12-28T00:25:34+08:00"
+  ],
+  [
+   "25:08",
+   1025,
+   "2026-12-28T00:25:38+08:00"
   ]
  ],
  "shot": {
@@ -85,11 +90,11 @@
   ],
   [
    "损失",
-   "有人机 33 架（苏-30 15 · 轰-6G 9 · 运-8 4 · 歼轰-7B 4 · 歼-10 1）· 无人机 11 · 码头 4 座",
-   "22:34",
+   "有人机 34 架（苏-30 15 · 轰-6G 9 · 运-8 4 · 歼轰-7B 4 · 气垫艇 1 · 歼-10 1）· 无人机 12 · 码头 4 座",
+   "25:18",
    "Losses",
-   "33 crewed aircraft (15 Su-30, 9 H-6G, 4 Y-8, 4 JH-7B, 1 J-10), 11 drones, 4 piers",
-   "2026-12-28T00:14:18+08:00"
+   "33 crewed aircraft, 1 hovercraft, 12 drones, 4 piers",
+   "2026-12-28T00:25:38+08:00"
   ],
   [
    "消耗",
@@ -101,22 +106,29 @@
   ],
   [
    "战果",
-   "F-15J 8 架、韩方 F-15K 2 架、EP-3 1 架、J/FPS-4 雷达 1 部",
-   "19:33",
+   "F-15J 10 架、F-2A 2 架、韩方 F-15K 2 架、EP-3 1 架、J/FPS-4 雷达 1 部",
+   "25:18",
    "Results",
-   "8 F-15J, 2 South Korean F-15K, 1 EP-3, 1 J/FPS-4 radar",
-   "2026-12-27T23:59:53+08:00"
+   "10 F-15J, 2 F-2A, 2 South Korean F-15K, 1 EP-3, 1 J/FPS-4 radar",
+   "2026-12-28T00:25:38+08:00"
   ],
   [
    "得分",
-   "+25（打掉一处关键设施）",
-   "12:01",
+   "1025（气垫艇上岸 +1000、关键设施 +25）",
+   "25:08",
    "Score",
-   "+25 (a critical facility destroyed)",
-   "2026-12-27T23:16:49+08:00"
+   "1025 (+1000 amphibious landing, +25 critical facility)",
+   "2026-12-28T00:25:38+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "25:08",
+   "tag": "战况",
+   "text": "气垫登陆艇上岸成功，+1000，总分 1025。上岸部队正遭到日军榴弹炮射击。下一步是压住防空，然后放空降。",
+   "en": "The landing hovercraft are ashore: +1000, 1025 in all. The troops ashore are under howitzer fire. Next: suppress the air defences, then the airdrop.",
+   "at": "2026-12-28T00:25:38+08:00"
+  },
   {
    "t": "22:34",
    "tag": "决策",
@@ -662,16 +674,16 @@
    "Beach landing",
    "气垫登陆艇 8 艘（靠近后手动放下），直升机不进场；登陆区在冲绳西南海岸",
    "8 hovercraft, launched by hand once close; the helicopters stay aboard; landing zone on the south-west coast",
-   "8 艘气垫艇 22:34 已全部放下，正在冲滩",
-   "all 8 hovercraft launched at 22:34, heading in"
+   "01:08 上岸成功，+1000",
+   "ashore at 01:08, +1000"
   ],
   [
    "空降",
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "暂挂，防空和敌机压住后出动",
-   "held until air defences and fighters are down"
+   "下一步：等冲绳上空的防空被压住",
+   "next: waiting for the air defences over Okinawa to be suppressed"
   ],
   [
    "潜艇",
