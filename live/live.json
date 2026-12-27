@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T01:07:36+08:00",
+ "updated": "2026-12-28T01:13:11+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "27:49",
+  "now": "28:30",
   "score": 1025,
   "scoreAt": "25:31",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T01:07:36+08:00"
+  "at": "2026-12-28T01:13:11+08:00"
  },
  "thresholds": [
   1000,
@@ -62,11 +62,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_010735.jpg",
-  "t": "27:49",
+  "src": "live/shots/auto_011311.jpg",
+  "t": "28:30",
   "cap": "第 2 次尝试：压制冲绳防空，为空降做准备。",
   "cap_en": "Attempt 2: suppressing Okinawa's air defences ahead of the airdrop.",
-  "at": "2026-12-28T01:07:36+08:00"
+  "at": "2026-12-28T01:13:11+08:00"
  },
  "tally": [
   [
