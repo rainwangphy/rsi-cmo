@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-27T22:06:22+08:00",
+ "updated": "2026-12-27T22:11:27+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "25:31",
-  "score": -400,
-  "scoreAt": "22:51",
+  "now": "26:14",
+  "score": -525,
+  "scoreAt": "26:13",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-27T17:09:05+08:00",
-  "at": "2026-12-27T22:06:22+08:00"
+  "at": "2026-12-27T22:11:27+08:00"
  },
  "thresholds": [
   1000,
@@ -64,6 +64,21 @@
    "22:55",
    -1600,
    "2026-12-27T21:54:15+08:00"
+  ],
+  [
+   "25:04",
+   -1575,
+   "2026-12-27T22:11:27+08:00"
+  ],
+  [
+   "26:09",
+   -575,
+   "2026-12-27T22:11:27+08:00"
+  ],
+  [
+   "26:13",
+   -525,
+   "2026-12-27T22:11:27+08:00"
   ]
  ],
  "shot": {
@@ -116,14 +131,43 @@
   ],
   [
    "战果",
-   "击落 F-15J 10 架、EP-3 1 架、KC-130J 1 架；运输直升机损失每架扣 200 分，得分 -1600",
-   "22:55",
+   "F-15J 10 架、EP-3、KC-130J；爱国者发射车 5 辆、爱国者雷达 1 部、警戒雷达 1 部、无人机 4 架",
+   "26:14",
    "Results",
-   "10 F-15J, 1 EP-3, 1 KC-130J shot down; each lost transport helicopter costs 200, score -1600",
-   "2026-12-27T21:54:15+08:00"
+   "10 F-15J, 1 EP-3, 1 KC-130J; 5 Patriot launchers, 1 Patriot radar, 1 search radar, 4 drones",
+   "2026-12-27T22:11:27+08:00"
+  ],
+  [
+   "得分",
+   "两栖登陆 +1000 · 关键设施 +25 · 机动目标 +50 · 运输直升机 8 架 −1600，合计 −525",
+   "26:14",
+   "Score",
+   "Amphibious landing +1000, key building +25, mobile unit +50, 8 transport helicopters −1600: −525 in all",
+   "2026-12-27T22:11:27+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "26:14",
+   "tag": "决策",
+   "text": "这一局继续当试验场：空降不等原定时间，现在就起飞，看它值多少分、运输机过不过得去。摸清以后重开第七关。",
+   "en": "The attempt goes on as a test bed: the airdrop flies now instead of waiting, to learn what it is worth and whether the transports get through. Then mission 7 restarts.",
+   "at": "2026-12-27T22:11:27+08:00"
+  },
+  {
+   "t": "26:13",
+   "tag": "RSI",
+   "text": "得分规则摸清了：两栖登陆一次 +1000，气垫艇送上去就算，不需要直升机冒险；每丢一架运输直升机 −200。重开后直升机不进场、空降做成，就有机会过关。",
+   "en": "The scoring is now known: the amphibious landing is worth +1000 once and the landing craft are enough for it, so no helicopter need be risked; each transport helicopter lost costs 200. Restarted with the helicopters held back and the airdrop made, a win is within reach.",
+   "at": "2026-12-27T22:11:27+08:00"
+  },
+  {
+   "t": "26:09",
+   "tag": "战况",
+   "text": "气垫登陆艇靠岸，两栖登陆得 1000 分。这些艇原先一直停在船坞里，要手动放下才出发。敌军地面炮火在打登陆部队，1 艘气垫艇正在下沉。",
+   "en": "The landing craft reached the beach: +1000 for the amphibious landing. They had sat in the docks until launched by hand. Enemy artillery is shelling the landed troops and one craft is sinking.",
+   "at": "2026-12-27T22:11:27+08:00"
+  },
   {
    "t": "22:55",
    "tag": "战况",
@@ -537,8 +581,8 @@
    "Air-defence suppression",
    "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
    "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
-   "还没有发射过一枚",
-   "not one missile fired yet"
+   "打掉爱国者发射车 5 辆、雷达 2 部",
+   "5 Patriot launchers and 2 radars destroyed"
   ],
   [
    "反舰与反潜",
@@ -569,8 +613,8 @@
    "Camp strikes",
    "歼轰-7A 10 架（AKD-88）+ 苏-30MKK2 8 架（Kh-59M）+ 轰-6G 6 架（FAB-500），目标是福斯特、金瑟两个营区",
    "10 JH-7A (KD-88), 8 Su-30MKK2 (Kh-59M) and 6 H-6G (FAB-500) against Camps Foster and Kinser",
-   "换弹中",
-   "rearming"
+   "关键设施已得 25 分",
+   "25 points for a key building"
   ],
   [
    "水面舰队",
@@ -583,18 +627,18 @@
   [
    "抢滩",
    "Beach landing",
-   "气垫登陆艇 8 艘、直-8J 8 架；登陆区在冲绳西南海岸",
-   "8 air-cushion landing craft and 8 Z-8J helicopters; beaches on the south-west coast",
-   "直升机全部被击落，气垫艇在路上",
-   "all helicopters lost; landing craft under way"
+   "气垫登陆艇 8 艘（手动放下）、直-8J 8 架；登陆区在冲绳西南海岸",
+   "8 air-cushion landing craft (launched by hand) and 8 Z-8J helicopters; beaches on the south-west coast",
+   "气垫艇已上岸 +1000；直升机全损",
+   "craft ashore +1000; helicopters lost"
   ],
   [
    "空降",
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "本局不再起飞",
-   "will not fly in this attempt"
+   "第 2 天 02:14 提前起飞（试验）",
+   "sent early at D2 02:14, as a test"
   ],
   [
    "潜艇",
