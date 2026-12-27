@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T12:27:52+08:00",
+ "updated": "2026-12-27T12:33:27+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:57",
+  "now": "15:00",
   "score": 900,
   "scoreAt": "14:50",
   "rating": "Average"
@@ -43,8 +43,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_122751.jpg",
-  "t": "14:57",
+  "src": "live/shots/auto_123327.jpg",
+  "t": "15:00",
   "cap": "两座山体掩体被摧毁，但 B-2『Yankee』被米格-23 的红外导弹击落。当前 900 分，还差一点才算胜利；另一架 B-2 还有 5 枚钻地弹。",
   "cap_en": "Two mountain bunkers are down, but the B-2 'Yankee' was shot down by a MiG-23's heat-seeking missiles. Score 900, not yet a win; one B-2 still carries five penetrating bombs."
  },
