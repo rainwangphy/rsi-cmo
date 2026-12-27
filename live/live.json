@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T09:30:58+08:00",
+ "updated": "2026-12-27T09:36:34+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_093058.jpg",
+  "src": "live/shots/auto_093633.jpg",
   "t": "11:20",
-  "cap": "第 4 次开局：F-22 开雷达护航；B-2 设为投完弹不抄近路返航，先停在韩国上空；B-1B 前出发射区。",
-  "cap_en": "Fourth attempt: F-22s fly with radar on; the B-2s wait over South Korea and will not cut across the North after bombing; the B-1Bs head for their launch areas."
+  "cap": "两架 B-1B 到达日本海发射区，这次把有目标的 42 枚巡航导弹一次齐射，留 6 枚对付山体掩体旁的防空营。",
+  "cap_en": "Both B-1Bs are at their launch areas over the Sea of Japan. This time 42 cruise missiles go in one salvo; six are kept for the air-defence battalion beside the mountain bunkers."
  },
  "tally": [
   [
