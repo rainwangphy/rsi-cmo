@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T06:06:54+08:00",
+ "updated": "2026-12-28T06:14:19+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T06:06:54+08:00"
+  "at": "2026-12-28T06:14:19+08:00"
  },
  "thresholds": [
   1000,
@@ -77,11 +77,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_060653.jpg",
+  "src": "live/shots/auto_061418.jpg",
   "t": "26:43",
   "cap": "第 3 次尝试：船坞运输舰被潜艇击沉，读档从登陆处重来。",
   "cap_en": "Attempt 3: a dock ship sunk by a submarine; reloading from the landing.",
-  "at": "2026-12-28T06:06:54+08:00"
+  "at": "2026-12-28T06:14:19+08:00"
  },
  "tally": [
   [
