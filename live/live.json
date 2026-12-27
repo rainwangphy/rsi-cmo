@@ -1,13 +1,14 @@
 {
  "status": "live",
- "updated": "2026-12-27T19:06:51+08:00",
+ "updated": "2026-12-27T19:15:00+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
   "now": "09:00",
   "score": 0,
   "scoreAt": "09:00",
-  "rating": ""
+  "rating": "",
+  "zulu_offset": 8
  },
  "thresholds": [
   1000,
@@ -23,10 +24,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_185724.jpg",
+  "src": "live/shots/auto_191500.jpg",
   "t": "09:00",
-  "cap": "第 7 关开局，正在部署各类任务。",
-  "cap_en": "Mission 7 has begun; the missions are being set up."
+  "cap": "第 7 关开局，任务已基本部署完，即将推进游戏时间。",
+  "cap_en": "Mission 7: the missions are nearly all set up; the clock is about to run."
  },
  "tally": [
   [
