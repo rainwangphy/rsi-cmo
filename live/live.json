@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:31:57+08:00",
+ "updated": "2026-12-27T16:38:33+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "14:45",
+  "now": "15:28",
   "score": 50,
   "scoreAt": "12:34",
   "rating": "Average"
@@ -37,10 +37,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_162703.jpg",
-  "t": "14:23",
-  "cap": "扫雷猎手艇在原定航线上被打沉，两艘潜艇整体西移，继续向任务区前进。",
-  "cap_en": "The mine-hunter boat is sunk on the planned route; both submarines shift further west and carry on to the objective area."
+  "src": "live/shots/auto_163833.jpg",
+  "t": "15:28",
+  "cap": "两艘潜艇向西北方任务区前进，距离约 28 海里，预计 17 时过后到达。",
+  "cap_en": "Both submarines head north-west for the objective area, about 28 nautical miles out, due shortly after 17:00."
  },
  "tally": [
   [
