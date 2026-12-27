@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T14:37:20+08:00",
+ "updated": "2026-12-27T14:42:55+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "11:17",
+  "now": "11:29",
   "score": 0,
   "scoreAt": "11:07",
   "rating": "Average"
@@ -25,8 +25,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_143720.jpg",
-  "t": "11:17",
+  "src": "live/shots/auto_144255.jpg",
+  "t": "11:29",
   "cap": "开局：两艘潜艇跟在猎雷艇和猎手艇后面出港。",
   "cap_en": "Opening: the two submarines leave harbour behind the mine-hunting and sub-hunting boats."
  },
