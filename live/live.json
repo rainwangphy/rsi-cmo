@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T21:39:32+08:00",
+ "updated": "2026-12-27T21:39:57+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -117,8 +117,8 @@
   {
    "t": "20:39",
    "tag": "战况",
-   "text": "反辐射导弹机第一波 4 架已经起飞。这几个小时又损失苏-30MKK 6 架，其中 3 架是油尽坠毁；轰-6G 在防空圈上空投弹也掉了 2 架。敌方累计被击落 12 架。",
-   "en": "The first four anti-radar jets are airborne. Six more Su-30MKK were lost in these hours, three of them out of fuel, and two H-6G went down dropping bombs over the air defences. The enemy has lost 12 aircraft so far.",
+   "text": "反辐射导弹机第一波 4 架已经起飞。这几个小时又损失苏-30MKK 6 架，其中 3 架是油尽坠毁；打跑道的轰-6G 又掉了 2 架。敌方累计被击落 12 架。",
+   "en": "The first four anti-radar jets are airborne. Six more Su-30MKK were lost in these hours, three of them out of fuel, and two more H-6G were lost on the runway strikes. The enemy has lost 12 aircraft so far.",
    "at": "2026-12-27T21:39:32+08:00"
   },
   {
@@ -131,8 +131,8 @@
   {
    "t": "20:39",
    "tag": "RSI",
-   "text": "损失要按原因分开看：油尽坠毁和飞进防空圈都是任务设置造成的，改设置就能避免。下一局从开头就设好，并且不让无护航的轰炸机飞进爱国者射程。",
-   "en": "Losses need sorting by cause: running dry and flying into the air defences both came from mission settings, and can be set right. In a next game they will be set from the start, with no bombers sent into Patriot range unsuppressed.",
+   "text": "损失要按原因分开看：油尽坠毁是任务设置造成的，轰炸机没有护航就出击也是。这两样改设置就能避免，下一局从开头就设好。",
+   "en": "Losses need sorting by cause: running dry came from mission settings, and so did bombers flying without an escort. Both can be set right, and in a next game they will be set from the start.",
    "at": "2026-12-27T21:39:32+08:00"
   },
   {
