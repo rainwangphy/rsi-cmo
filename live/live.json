@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T03:57:46+08:00",
+ "updated": "2026-12-28T04:03:22+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T03:57:46+08:00"
+  "at": "2026-12-28T04:03:22+08:00"
  },
  "thresholds": [
   1000,
@@ -37,11 +37,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_035746.jpg",
+  "src": "live/shots/auto_040321.jpg",
   "t": "14:32",
   "cap": "第 3 次尝试：舰队在路上，反辐射机在冲绳上空。",
   "cap_en": "Attempt 3: the fleet on its way, the anti-radar jets over Okinawa.",
-  "at": "2026-12-28T03:57:46+08:00"
+  "at": "2026-12-28T04:03:22+08:00"
  },
  "tally": [
   [
