@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T15:28:22+08:00",
+ "updated": "2026-12-27T15:33:58+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
@@ -33,7 +33,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_152822.jpg",
+  "src": "live/shots/auto_153357.jpg",
   "t": "11:45",
   "cap": "诱饵艇在港口外触发沉底水雷，潜艇改走偏南的航道出港。",
   "cap_en": "A decoy boat sets off bottom mines outside the harbour; the submarines move to a lane further south."
