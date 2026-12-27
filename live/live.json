@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T14:26:06+08:00",
+ "updated": "2026-12-27T14:31:45+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "11:05",
+  "now": "11:08",
   "score": 0,
-  "scoreAt": "11:00",
-  "rating": ""
+  "scoreAt": "11:07",
+  "rating": "Average"
  },
  "thresholds": [
   100,
@@ -18,13 +18,17 @@
   [
    "11:00",
    0
+  ],
+  [
+   "11:07",
+   0
   ]
  ],
  "shot": {
-  "src": "live/shots/m6_open.jpg",
-  "t": "11:05",
-  "cap": "开局：港口在右下角，标着 V 的点围出的大片海区是目的地；黄色图标是一个身份不明的水下目标。",
-  "cap_en": "The opening: the harbour is bottom right, the destination is the large area marked by the V points, and the yellow icon is an unidentified underwater contact."
+  "src": "live/shots/auto_143144.jpg",
+  "t": "11:08",
+  "cap": "开局：两艘潜艇跟在猎雷艇和猎手艇后面出港。",
+  "cap_en": "Opening: the two submarines leave harbour behind the mine-hunting and sub-hunting boats."
  },
  "tally": [
   [
