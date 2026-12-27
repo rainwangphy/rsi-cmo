@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T12:51:08+08:00",
+ "updated": "2026-12-27T12:56:43+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "15:34",
+  "now": "16:16",
   "score": 900,
   "scoreAt": "14:50",
   "rating": "Average"
@@ -43,8 +43,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_125108.jpg",
-  "t": "15:34",
+  "src": "live/shots/auto_125643.jpg",
+  "t": "16:16",
   "cap": "最后 5 枚钻地弹被防空导弹全部拦截。弹药打完了，得分停在 900（评级『一般』）。现在护送飞机返航，走到 17:00 结算。",
   "cap_en": "Air-defence missiles stopped all five of the last penetrating bombs. Nothing is left to drop; the score stays at 900 (rated 'Average'). The aircraft now fly home and the clock runs to 17:00."
  },
