@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-27T22:40:14+08:00",
+ "updated": "2026-12-27T22:41:46+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "29:28",
-  "score": -1725,
-  "scoreAt": "29:28",
+  "now": "09:00",
+  "score": 0,
+  "scoreAt": "09:00",
   "rating": "Disaster",
   "zulu_offset": 8,
-  "began": "2026-12-27T17:09:05+08:00",
-  "at": "2026-12-27T22:40:14+08:00"
+  "began": "2026-12-27T22:41:46+08:00",
+  "at": "2026-12-27T22:41:46+08:00"
  },
  "thresholds": [
   1000,
@@ -23,75 +23,15 @@
   [
    "09:00",
    0,
-   "2026-12-27T17:09:05+08:00"
-  ],
-  [
-   "09:15",
-   0,
-   "2026-12-27T19:25:51+08:00"
-  ],
-  [
-   "09:44",
-   0,
-   "2026-12-27T19:31:26+08:00"
-  ],
-  [
-   "11:17",
-   0,
-   "2026-12-27T19:42:10+08:00"
-  ],
-  [
-   "15:06",
-   0,
-   "2026-12-27T20:35:29+08:00"
-  ],
-  [
-   "17:53",
-   0,
-   "2026-12-27T20:47:38+08:00"
-  ],
-  [
-   "20:39",
-   0,
-   "2026-12-27T21:39:26+08:00"
-  ],
-  [
-   "22:51",
-   -400,
-   "2026-12-27T21:52:02+08:00"
-  ],
-  [
-   "22:55",
-   -1600,
-   "2026-12-27T21:54:15+08:00"
-  ],
-  [
-   "25:04",
-   -1575,
-   "2026-12-27T22:11:27+08:00"
-  ],
-  [
-   "26:09",
-   -575,
-   "2026-12-27T22:11:27+08:00"
-  ],
-  [
-   "26:13",
-   -525,
-   "2026-12-27T22:11:27+08:00"
-  ],
-  [
-   "29:28",
-   -1725,
-   "2026-12-27T22:34:39+08:00"
+   "2026-12-27T22:41:46+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_224014.jpg",
+  "src": "live/shots/m7_try2_start.jpg",
   "t": "09:00",
-  "cap": "任务部署完毕，正在推进游戏时间。",
-  "cap_en": "Everything is set up; the clock is running.",
-  "at": "2026-12-27T22:40:14+08:00"
+  "cap": "第 2 次尝试：开局下命令中，时钟还没走。",
+  "cap_en": "Attempt 2: giving orders at the start, with the clock stopped.",
+  "at": "2026-12-27T22:41:46+08:00"
  },
  "tally": [
   [
@@ -120,38 +60,52 @@
   ],
   [
    "损失",
-   "苏-30MKK 12 · 直-8J 8 · 歼轰-7B 7 · 歼轰-7A 4 · 轰-6G 4 · 歼-11B 1 · 无人机 11 · 反潜/电侦机 4 · 码头 5 座",
-   "22:55",
+   "第 2 次尝试刚开始，暂无",
+   "09:00",
    "Losses",
-   "12 Su-30MKK, 8 Z-8J, 7 JH-7B, 4 JH-7A, 4 H-6G, 1 J-11B, 11 drones, 4 Y-8, 5 piers",
-   "2026-12-27T21:54:15+08:00"
+   "Attempt 2 has just started: none yet",
+   "2026-12-27T22:41:46+08:00"
   ],
   [
    "消耗",
-   "我方 R-77 46 · 霹雳-12 31 · 霹雳-15 16 · FAB-500 72 · LS-6 8 · 鹰击-12 2；敌方 AAM-4B 35 · AMRAAM 15 · 爱国者 46 · 战斧 32 · 标准-6 10",
-   "22:55",
+   "第 2 次尝试刚开始，暂无",
+   "09:00",
    "Expended",
-   "Ours: 46 R-77, 31 PL-12, 16 PL-15, 72 FAB-500, 8 LS-6, 2 YJ-12. Theirs: 35 AAM-4B, 15 AMRAAM, 46 Patriot, 32 Tomahawk, 10 SM-6",
-   "2026-12-27T21:54:15+08:00"
+   "Attempt 2 has just started: nothing yet",
+   "2026-12-27T22:41:46+08:00"
   ],
   [
    "战果",
-   "F-15J 10 架、EP-3、KC-130J；爱国者发射车 5 辆、爱国者雷达 1 部、警戒雷达 1 部、无人机 4 架",
-   "26:14",
+   "第 2 次尝试刚开始，暂无",
+   "09:00",
    "Results",
-   "10 F-15J, 1 EP-3, 1 KC-130J; 5 Patriot launchers, 1 Patriot radar, 1 search radar, 4 drones",
-   "2026-12-27T22:11:27+08:00"
+   "Attempt 2 has just started: none yet",
+   "2026-12-27T22:41:46+08:00"
   ],
   [
    "得分",
-   "两栖登陆 +1000 · 关键设施 +25 · 机动目标 +50 · 运输直升机 8 架 −1600，合计 −525",
-   "26:14",
+   "从 0 开始；第 1 次尝试止于 −1725（两栖登陆 +1000、直升机 8 架和伊尔-76 6 架各扣 200）",
+   "09:00",
    "Score",
-   "Amphibious landing +1000, key building +25, mobile unit +50, 8 transport helicopters −1600: −525 in all",
-   "2026-12-27T22:11:27+08:00"
+   "Starting from 0; attempt 1 ended at −1725 (landing +1000; 8 helicopters and 6 Il-76 at −200 each)",
+   "2026-12-27T22:41:46+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "09:00",
+   "tag": "RSI",
+   "text": "第 2 次尝试：读回开局存档，按上一局的教训改打法。直升机不进场；空降另设任务，投放区放在南端，防空和敌机压住后才放行；气垫艇靠近后手动放下。",
+   "en": "Attempt 2: the start save is reloaded and the orders are changed by what attempt 1 taught. The helicopters stay aboard; the airdrop gets its own mission over the southern drop zones and waits until air defences and fighters are down; the hovercraft are launched by hand once close.",
+   "at": "2026-12-27T22:41:46+08:00"
+  },
+  {
+   "t": "29:28",
+   "tag": "战况",
+   "text": "空降试验：伊尔-76 提前起飞，航线和投放区都没有压制，10 架里被击落 6 架，每架扣 200 分，得分到 −1725。第 1 次尝试到此结束。",
+   "en": "Airdrop test: the Il-76 flew early with neither route nor drop zones suppressed; 6 of 10 were shot down at −200 each and the score fell to −1725. Attempt 1 ends here.",
+   "at": "2026-12-27T22:41:46+08:00"
+  },
   {
    "t": "26:14",
    "tag": "决策",
@@ -322,8 +276,8 @@
   }
  ],
  "head": {
-  "h1": "Okinawa Bound：两栖登陆（虚构想定）",
-  "h1_en": "Okinawa Bound: an amphibious landing (fiction)",
+  "h1": "Okinawa Bound：两栖登陆（虚构想定）· 第 2 次尝试",
+  "h1_en": "Okinawa Bound: an amphibious landing (fiction), attempt 2",
   "lede": "扩展包 Chains of War 第 7 关。这一关 RSI Agent 指挥中方，3 天内对冲绳做两栖登陆和空降。只看屏幕，只用键盘鼠标。",
   "lede_en": "Mission 7 of the Chains of War expansion. In this one the RSI Agent commands China's side: land by sea and by air on Okinawa within 3 days. It sees only the screen and uses only the keyboard and mouse."
  },
