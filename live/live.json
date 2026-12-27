@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:10:00+08:00",
+ "updated": "2026-12-27T10:11:44+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -60,6 +60,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:24",
+   "tag": "决策",
+   "text": "最后 6 枚巡航导弹打向挡在两座山体掩体前的防空营。三队 F-22 去加油，回来前 B-2 一直停在韩国上空。",
+   "en": "The last six cruise missiles go at the air-defence battalion in front of two mountain bunkers. The three F-22 pairs go to refuel, and the B-2s stay over South Korea until they are back."
+  },
   {
    "t": "12:08",
    "tag": "战况",
