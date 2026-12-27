@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:30:43+08:00",
+ "updated": "2026-12-28T05:35:45+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "26:55",
+  "now": "27:00",
   "score": 1075,
-  "scoreAt": "26:43",
+  "scoreAt": "27:00",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:30:43+08:00"
+  "at": "2026-12-28T05:35:45+08:00"
  },
  "thresholds": [
   1000,
@@ -132,6 +132,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "26:50",
+   "tag": "决策",
+   "text": "空降要先过防空这一关。把原来打营区的任务改为打防空：目标换成冲绳上的 23 个雷达、防空导弹和火炮阵地，28 架飞机带着滑翔炸弹、电视制导导弹和 500 公斤炸弹出动。打掉一个机动单位还能加 50 分。",
+   "en": "The airdrop must get past the air defences first. The camp strike is turned into a strike on them: 23 radar, SAM and artillery positions on Okinawa, with 28 aircraft carrying glide bombs, TV-guided missiles and 500-kg bombs. Each mobile unit destroyed also scores 50.",
+   "at": "2026-12-28T05:35:45+08:00"
+  },
   {
    "t": "26:00",
    "tag": "战况",
@@ -758,16 +765,16 @@
    "Runway strikes",
    "歼轰-7A 10 架、彩虹-4B 无人机 2 架",
    "10 JH-7A and 2 CH-4B drones",
-   "先不出动，等防空雷达打掉",
-   "held until the air-defence radars are gone"
+   "歼轰-7A 改去打防空",
+   "the JH-7A moved to the air-defence strike"
   ],
   [
-   "打营区",
-   "Camp strikes",
-   "轰-6G 8 架（500 公斤炸弹）+ 歼轰-7A 4 架（LS-6）+ 苏-30MKK2 8 架（Kh-59M）",
-   "8 H-6G (500-kg bombs), 4 JH-7A (LS-6) and 8 Su-30MKK2 (Kh-59M)",
-   "先不出动，等防空雷达打掉",
-   "held until the air-defence radars are gone"
+   "打防空阵地",
+   "Strikes on air defences",
+   "轰-6G 8 架（500 公斤炸弹）+ 歼轰-7A 8 架（LS-6）+ 苏-30MKK2 8 架（Kh-59M），打冲绳的雷达、防空导弹和火炮阵地",
+   "8 H-6G (500-kg bombs), 8 JH-7A (LS-6) and 8 Su-30MKK2 (Kh-59M) against Okinawa's radar, SAM and artillery positions",
+   "02:50 出动，23 个目标",
+   "launched at 02:50 against 23 targets"
   ],
   [
    "水面舰队",
