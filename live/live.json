@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T08:56:01+08:00",
+ "updated": "2026-12-27T08:58:25+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
   "now": "14:28",
-  "score": 400,
-  "scoreAt": "13:58",
-  "rating": "Minor Defeat"
+  "score": 0,
+  "scoreAt": "14:28",
+  "rating": "Disaster"
  },
  "thresholds": [
   300,
@@ -40,6 +40,10 @@
   [
    "13:58",
    400
+  ],
+  [
+   "14:03",
+   0
   ]
  ],
  "shot": {
@@ -65,13 +69,25 @@
   ],
   [
    "本关历次得分",
-   "第 1 次 -600 · 第 2 次 500 · 第 3 次进行中",
+   "第 1 次 -600 · 第 2 次 500 · 第 3 次 0 · 第 4 次准备中",
    "11:00",
    "This mission's tries",
-   "1st -600 · 2nd 500 · 3rd under way"
+   "1st -600 · 2nd 500 · 3rd 0 · 4th being set up"
   ]
  ],
  "feed": [
+  {
+   "t": "14:03",
+   "tag": "战况",
+   "text": "两架剩下的 B-2 在西面海上等护航时，被北朝鲜的米格-29 用红外导弹击落。得分从 400 掉到 0。导弹已经打完、轰炸机也没了，这一局到此为止。",
+   "en": "While waiting over the western sea for their escort, the two remaining B-2s are shot down by North Korean MiG-29s with heat-seeking missiles. The score falls from 400 to 0. With the cruise missiles spent and no bombers left, this attempt is over."
+  },
+  {
+   "t": "14:03",
+   "tag": "RSI",
+   "text": "教训写进打法：B-2 没有护航时不停在黄海上空，改停在韩国陆地上空，等 F-22 到位再一起走。重开第 4 次。",
+   "en": "The lesson goes into the plan: a B-2 without escort does not wait over the Yellow Sea; it waits over South Korea and moves only with the F-22s. A fourth attempt follows."
+  },
   {
    "t": "13:58",
    "tag": "战况",
