@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T22:56:34+08:00",
+ "updated": "2026-12-27T23:01:55+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-27T22:56:34+08:00"
+  "at": "2026-12-27T23:01:55+08:00"
  },
  "thresholds": [
   1000,
@@ -92,6 +92,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "09:00",
+   "tag": "决策",
+   "text": "开局下令完毕：打营区的歼轰-7A 换射程更远的 AKD-88（重挂载半径 340 海里，够不到 447 海里外的目标）；轰-6G 改去打营区；空降任务先挂起。时钟开始走。",
+   "en": "Orders are in: the camp-strike JH-7A take the longer-reaching AKD-88 (the heavy load reaches 340 nm, the targets are 447 nm away); the H-6G move to the camps; the airdrop is held. The clock starts.",
+   "at": "2026-12-27T23:01:55+08:00"
+  },
   {
    "t": "09:00",
    "tag": "RSI",
@@ -532,16 +539,16 @@
    "Air superiority",
    "北路（对日本方向）歼-11B、苏-30MKK；西路歼-10 50 架；舰队上空歼-8F 16 架、苏-30MKK2 8 架",
    "North, towards Japan: J-11B and Su-30MKK; west: 50 J-10; over the fleet: 16 J-8F, 8 Su-30MKK2",
-   "北路已收紧",
-   "northern patrol tightened"
+   "北路不自动加油、不出巡逻区追击",
+   "north: no auto-refuelling, no chases"
   ],
   [
    "防空压制",
    "Air-defence suppression",
    "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
    "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
-   "打掉爱国者发射车 5 辆、雷达 2 部",
-   "5 Patriot launchers and 2 radars destroyed"
+   "歼轰-7A 开局出动，苏-30 换挂 6 小时",
+   "JH-7A go at once; Su-30s rearm for 6 h"
   ],
   [
    "反舰与反潜",
@@ -556,24 +563,24 @@
    "Reconnaissance",
    "损失无人机和运-8X 后撤回",
    "Called back after losing drones and the Y-8X",
-   "第 1 天 15:06 撤回",
-   "called back D1 15:06"
+   "",
+   ""
   ],
   [
    "打跑道",
    "Runway strikes",
-   "歼轰-7A 4 架（LS-6 滑翔炸弹）打 10 条外岛跑道；轰-6G 改去打营区",
-   "4 JH-7A with LS-6 glide bombs against 10 island runways; the H-6G moved to the camps",
-   "还没有得分",
-   "no points yet"
+   "歼轰-7A 8 架（LS-6 滑翔炸弹、LT-2 激光炸弹）打外岛跑道",
+   "8 JH-7A (LS-6 glide bombs, LT-2 laser bombs) against island runways",
+   "",
+   ""
   ],
   [
    "打营区",
    "Camp strikes",
-   "歼轰-7A 10 架（AKD-88）+ 苏-30MKK2 8 架（Kh-59M）+ 轰-6G 6 架（FAB-500），目标是福斯特、金瑟两个营区",
-   "10 JH-7A (KD-88), 8 Su-30MKK2 (Kh-59M) and 6 H-6G (FAB-500) against Camps Foster and Kinser",
-   "关键设施已得 25 分",
-   "25 points for a key building"
+   "歼轰-7A 10 架（AKD-88）+ 苏-30MKK2 8 架（Kh-59M）+ 轰-6G 8 架（FAB-500），双机编组打福斯特、金瑟两个营区",
+   "10 JH-7A (KD-88), 8 Su-30MKK2 (Kh-59M) and 8 H-6G (FAB-500) in pairs against Camps Foster and Kinser",
+   "换挂中：苏-30 6 小时、歼轰-7A 10 小时",
+   "rearming: Su-30 6 h, JH-7A 10 h"
   ],
   [
    "水面舰队",
@@ -586,18 +593,18 @@
   [
    "抢滩",
    "Beach landing",
-   "气垫登陆艇 8 艘（手动放下）、直-8J 8 架；登陆区在冲绳西南海岸",
-   "8 air-cushion landing craft (launched by hand) and 8 Z-8J helicopters; beaches on the south-west coast",
-   "气垫艇已上岸 +1000；直升机全损",
-   "craft ashore +1000; helicopters lost"
+   "气垫登陆艇 8 艘（靠近后手动放下），直升机不进场；登陆区在冲绳西南海岸",
+   "8 hovercraft, launched by hand once close; the helicopters stay aboard; landing zone on the south-west coast",
+   "",
+   ""
   ],
   [
    "空降",
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "第 2 天 02:14 提前起飞（试验）",
-   "sent early at D2 02:14, as a test"
+   "暂挂，防空和敌机压住后出动",
+   "held until air defences and fighters are down"
   ],
   [
    "潜艇",
