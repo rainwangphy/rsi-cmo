@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T03:36:15+08:00",
+ "updated": "2026-12-28T03:41:50+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "09:47",
+  "now": "11:03",
   "score": 0,
   "scoreAt": "09:28",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T03:36:15+08:00"
+  "at": "2026-12-28T03:41:50+08:00"
  },
  "thresholds": [
   1000,
@@ -27,11 +27,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_033615.jpg",
-  "t": "09:47",
+  "src": "live/shots/auto_034150.jpg",
+  "t": "11:03",
   "cap": "第 3 次尝试：开局布置完成。",
   "cap_en": "Attempt 3: the opening orders are in.",
-  "at": "2026-12-28T03:36:15+08:00"
+  "at": "2026-12-28T03:41:50+08:00"
  },
  "tally": [
   [
