@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T04:35:04+08:00",
+ "updated": "2026-12-28T04:40:04+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "21:11",
+  "now": "21:59",
   "score": 25,
-  "scoreAt": "16:08",
+  "scoreAt": "21:59",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T04:35:04+08:00"
+  "at": "2026-12-28T04:40:04+08:00"
  },
  "thresholds": [
   1000,
@@ -39,6 +39,11 @@
    "16:08",
    25,
    "2026-12-28T04:08:58+08:00"
+  ],
+  [
+   "21:59",
+   25,
+   "2026-12-28T04:40:04+08:00"
   ]
  ],
  "shot": {
@@ -75,27 +80,27 @@
   ],
   [
    "损失",
-   "有人机 10 架（轰-6G 4 · 苏-30 2 · 运-8 3 · 歼轰-7B 1）· 无人机 6 · 雷达 2 部 · 码头 6 座（都不扣分）",
-   "16:08",
+   "有人机 13 架（轰-6G 4 · 歼-11B 2 · 歼轰-7B 2 · 苏-30 2 · 运-8 3）· 无人机 10 · 雷达 2 部 · 码头 6 座（都不扣分）",
+   "21:59",
    "Losses",
-   "10 crewed aircraft (4 H-6G, 2 Su-30, 3 Y-8, 1 JH-7B), 6 drones, 2 radars, 6 piers; none cost points",
-   "2026-12-28T04:12:40+08:00"
+   "13 crewed aircraft (4 H-6G, 2 J-11B, 2 JH-7B, 2 Su-30, 3 Y-8), 10 drones, 2 radars, 6 piers; none cost points",
+   "2026-12-28T04:40:04+08:00"
   ],
   [
    "消耗",
-   "我方 霹雳-15 19 · R-77 17 · 霹雳-12 16 · Kh-31P 12；敌方 爱国者 45 · 战斧 32 · AAM-4B 26",
-   "16:08",
+   "我方 霹雳-15 43 · Kh-31P 28 · R-77 17；敌方 爱国者 85 · 舰空导弹 76 · 战斧 32 · AAM-4B 30",
+   "21:59",
    "Expended",
-   "Ours: 19 PL-15, 17 R-77, 16 PL-12, 12 Kh-31P. Theirs: 45 Patriot, 32 Tomahawk, 26 AAM-4B",
-   "2026-12-28T04:12:40+08:00"
+   "Ours: 43 PL-15, 28 Kh-31P, 17 R-77. Theirs: 85 Patriot, 76 naval SAMs, 32 Tomahawk, 30 AAM-4B",
+   "2026-12-28T04:40:04+08:00"
   ],
   [
    "战果",
-   "F-15J 6 架、EP-3 1 架、雷达 1 部",
-   "16:08",
+   "F-15J 7 架、EP-3 1 架、P-3C 1 架、雷达 1 部",
+   "21:59",
    "Results",
-   "6 F-15J, 1 EP-3, 1 radar",
-   "2026-12-28T04:12:40+08:00"
+   "7 F-15J, 1 EP-3, 1 P-3C, 1 radar",
+   "2026-12-28T04:40:04+08:00"
   ],
   [
    "得分",
@@ -107,6 +112,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "21:59",
+   "tag": "决策",
+   "text": "舰队离放艇位置还有约 30 海里，预计半夜前到。空降继续按住：爱国者已经用掉 85 枚拦截弹但雷达还在，运输机进去一架扣 200 分；时间还有两天多，先让反辐射机一波一波耗它。",
+   "en": "The fleet is about 30 nm short of its launch point and should be there before midnight. The airdrop stays on hold: Patriot has spent 85 interceptors but its radars still stand, and each transport lost costs 200 points. There are more than two days left, so wave after wave of anti-radar jets will wear it down first.",
+   "at": "2026-12-28T04:40:04+08:00"
+  },
   {
    "t": "16:08",
    "tag": "战况",
