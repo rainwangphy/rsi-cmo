@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T08:39:51+08:00",
+ "updated": "2026-12-27T08:44:52+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -72,6 +72,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:58",
+   "tag": "战况",
+   "text": "最后 6 枚巡航导弹摧毁了守着两座山体掩体的远程防空营（雷达车和 4 辆发射车）。两枚巨型钻地弹现在有机会了。",
+   "en": "The last six cruise missiles destroy the long-range air-defence battalion that guarded two mountain bunkers (its radar vehicle and four launchers). The two massive penetrator bombs now have a chance."
+  },
   {
    "t": "13:16",
    "tag": "决策",
