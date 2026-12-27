@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T12:00:31+08:00",
+ "updated": "2026-12-27T12:07:11+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:49",
+  "now": "14:50",
   "score": 900,
   "scoreAt": "14:48",
   "rating": "Minor Victory"
@@ -35,10 +35,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_115710.jpg",
-  "t": "14:48",
-  "cap": "14:35，三架 B-2 进入投弹航线：西北那座山体掩体交给 8 枚钻地弹，另两座用两枚巨型钻地弹加 8 枚钻地弹一起投。",
-  "cap_en": "14:35: the three B-2s start their bomb runs: eight penetrating bombs for the north-western mountain bunker; two giant penetrators and eight more for the other two, dropped together."
+  "src": "live/shots/auto_120710.jpg",
+  "t": "14:50",
+  "cap": "14:48，第一座山体掩体被摧毁，得分 900，已经达到小胜线。其余炸弹还在下落，轰炸机边规避边撤离。",
+  "cap_en": "14:48: the first mountain bunker is destroyed. Score 900, past the line for a minor victory. More bombs are still falling; the bombers are dodging fire on the way out."
  },
  "tally": [
   [
