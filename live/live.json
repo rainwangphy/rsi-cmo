@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T20:32:47+08:00",
+ "updated": "2026-12-27T20:35:29+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -39,6 +39,11 @@
    "11:17",
    0,
    "2026-12-27T19:42:10+08:00"
+  ],
+  [
+   "15:06",
+   0,
+   "2026-12-27T20:35:29+08:00"
   ]
  ],
  "shot": {
@@ -75,30 +80,58 @@
   ],
   [
    "损失",
-   "无",
-   "09:00",
+   "苏-30MKK 5 · 歼轰-7B 5（多为油尽坠毁）· 无人机 6 · 运-8X 1 · 码头 5 座",
+   "15:06",
    "Losses",
-   "none",
-   "2026-12-27T17:09:05+08:00"
+   "5 Su-30MKK, 5 JH-7B (mostly out of fuel), 6 drones, 1 Y-8X, 5 piers",
+   "2026-12-27T20:35:29+08:00"
   ],
   [
    "消耗",
-   "无",
-   "09:00",
+   "我方 R-77 38 · 霹雳-12 13 · 霹雳-15 4 · 霹雳-8A 2 · SA-20a 6；敌方 AAM-4B 28 · AAM-5 4 · 爱国者 17",
+   "15:06",
    "Expended",
-   "none",
-   "2026-12-27T17:09:05+08:00"
+   "Ours: 38 R-77, 13 PL-12, 4 PL-15, 2 PL-8A, 6 SA-20a. Theirs: 28 AAM-4B, 4 AAM-5, 17 Patriot",
+   "2026-12-27T20:35:29+08:00"
   ],
   [
    "战果",
-   "暂无",
-   "09:00",
+   "击落 F-15J 6 架、EP-3 1 架、KC-130J 1 架；得分还是 0",
+   "15:06",
    "Results",
-   "none yet",
-   "2026-12-27T19:06:51+08:00"
+   "6 F-15J, 1 EP-3 and 1 KC-130J shot down; score still 0",
+   "2026-12-27T20:35:29+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "15:06",
+   "tag": "决策",
+   "text": "跑道打击已经升空。运输机装上 480 名空降兵，直升机也装好了人。抢滩定在 22:06 出发，那时舰队大约离登陆场 80 海里，直升机和气垫艇应该能往返。",
+   "en": "The runway strike is airborne. The transports have 480 paratroops aboard and the helicopters have their troops. The landing is set for 22:06, when the fleet should be about 80 nm out, close enough for helicopters and landing craft to make the round trip.",
+   "at": "2026-12-27T20:35:29+08:00"
+  },
+  {
+   "t": "15:06",
+   "tag": "战况",
+   "text": "开局六小时：击落敌机 8 架，我方损失战机 10 架，其中几架歼轰-7B 是油尽坠毁；无人机和运-8X 损失大，侦察任务撤回。得分仍是 0。",
+   "en": "Six hours in: 8 enemy aircraft down against 10 of our combat jets, several JH-7B lost for lack of fuel; the drones and a Y-8X were lost too, so reconnaissance is called back. The score is still 0.",
+   "at": "2026-12-27T20:35:29+08:00"
+  },
+  {
+   "t": "13:58",
+   "tag": "RSI",
+   "text": "游戏在脚本切换到最快时间压缩时自己退出过一次，原因没查明。脚本改成先确认菜单真的打开再点；从自动存档接上，丢了约 2 分钟游戏时间。",
+   "en": "The game once closed by itself as the script switched to top speed; the cause is not known. The script now checks the menu is really open before clicking. Play resumed from the autosave, losing about 2 game minutes.",
+   "at": "2026-12-27T20:35:29+08:00"
+  },
+  {
+   "t": "13:58",
+   "tag": "RSI",
+   "text": "新写了连续推进时钟的脚本：遇到日常消息窗口自己关掉，遇到重要事件才停下，并核对时间压缩是否真的换上了。读时间的部分在亮底色上认错数字，也一并修好。",
+   "en": "New script to run the clock in one go: it closes routine message windows itself, stops only for important events and checks that the time compression really changed. The clock reader, which misread digits on bright backgrounds, is fixed too.",
+   "at": "2026-12-27T20:35:29+08:00"
+  },
   {
    "t": "09:00",
    "tag": "决策",
@@ -435,18 +468,18 @@
   [
    "侦察",
    "Reconnaissance",
-   "无人机 12 架、运-8X 2 架，绕冲绳西侧",
-   "12 drones and 2 Y-8X, west of Okinawa",
-   "",
-   ""
+   "损失无人机 6 架和运-8X 1 架后撤回",
+   "Called back after losing 6 drones and a Y-8X",
+   "第 1 天 15:06 撤回",
+   "called back D1 15:06"
   ],
   [
    "打跑道",
    "Runway strikes",
-   "轰-6G 8 架、歼轰-7A 14 架、无人机 2 架，目标 10 条外岛跑道",
-   "8 H-6G, 14 JH-7A and 2 drones against 10 island runways",
-   "定于第 1 天 15:00",
-   "set for D1 15:00"
+   "轰-6G、歼轰-7A、无人机打 10 条外岛跑道",
+   "H-6G, JH-7A and drones against 10 island runways",
+   "第 1 天 15:00 已出动",
+   "airborne since D1 15:00"
   ],
   [
    "打营区",
@@ -459,24 +492,24 @@
   [
    "水面舰队",
    "Surface fleet",
-   "30 艘，正驶向冲绳西面",
-   "30 ships heading for the waters west of Okinawa",
+   "30 艘，正驶向冲绳西面，15:06 距登陆海域约 200 海里",
+   "30 ships heading for the waters west of Okinawa, about 200 nm out at 15:06",
    "",
    ""
   ],
   [
    "抢滩",
    "Beach landing",
-   "气垫登陆艇 8 艘（已装满）、直-8J 8 架",
-   "8 air-cushion landing craft (loaded) and 8 Z-8J",
-   "舰队靠近后出发",
-   "leaves once the fleet is close"
+   "气垫登陆艇 8 艘、直-8J 8 架，都已装人",
+   "8 air-cushion landing craft and 8 Z-8J helicopters, all loaded",
+   "定于第 1 天 22:06",
+   "set for D1 22:06"
   ],
   [
    "空降",
    "Airdrop",
-   "伊尔-76 运输机 10 架",
-   "10 Il-76 transports",
+   "伊尔-76 运输机 10 架，已装空降兵 480 人",
+   "10 Il-76 transports with 480 paratroops aboard",
    "定于第 2 天 08:00",
    "set for D2 08:00"
   ],
