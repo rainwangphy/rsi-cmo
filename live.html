@@ -220,6 +220,10 @@ const E=(zh,en)=>T(esc(zh),esc(en||zh));
 const mins=t=>{const [h,m]=t.split(":").map(Number);return h*60+m};
 const hm=m=>String(Math.floor(m/60)).padStart(2,"0")+":"+String(m%60).padStart(2,"0");
 let data=null,pinned=null,timer=null,sig="";
+// games longer than a day give times as hours counted on from day 1 ("33:00" is day 2, 09:00)
+const multi=()=>mins(data.game.end)>1440;
+const lab=t=>{if(!multi())return[t,t];const m=mins(t),d=Math.floor(m/1440)+1,c=hm(m%1440);return["第"+d+"天 "+c,"D"+d+" "+c]};
+const TL=t=>{const[z,e]=lab(t);return T(esc(z),esc(e))},Lt=t=>lab(t)[isEn()?1:0];
 
 $("prog").innerHTML=[
  ["Blue Dawn",T("Chains of War 第 1 关","Chains of War 1"),T("−100，再是 1100","−100, then 1100"),T("1900，Major Victory，零损失","1900, Major Victory, no losses"),1,
@@ -236,18 +240,20 @@ $("prog").innerHTML=[
   T("每个营只分配够得着的目标；后期在地图上框选，把新基地加进打击清单。","Give each battalion only targets within reach; later, box-select a new base on the map into the strike list.")],
  ["Nightmares",T("Chains of War 第 5 关","Chains of War 5"),T("第 1 次 −600","1st try −600"),T("900，Average，还没赢","900, Average, not won"),0,
   T("软目标靠一次巡航导弹齐射全部打掉，护航走在轰炸机前面；还差大型指挥掩体和一座山体掩体。","One cruise-missile salvo took every soft target and the escorts flew ahead of the bombers; the large bunker and one mountain bunker remain.")],
+ ["The One Two Punch",T("Chains of War 第 6 关","Chains of War 6"),T("第 1 局","1st game"),T("200，Minor Victory","200, Minor Victory"),1,
+  T("接触先等声呐归类再转向；过了雷区下潜、12 节安静通过；两艘潜艇击沉两艘敌潜艇。","Let sonar classify contacts before turning for them; past the mines go deep and quiet at 12 knots; the two submarines sank two enemy ones.")],
 ].map(([n,s,was,now,ok,how])=>`<li><p><strong>${n}<small>${s}</small></strong></p><p><span class="was">${was}</span><span aria-hidden="true">→</span><span class="now${ok?" ok":""}">${now}</span></p><p class="how">${how}</p></li>`).join("");
 
 const KIND={"战况":["","Situation"],"决策":["d","Decision"]};
 const item=e=>{
  const k=KIND[e.tag];
- return `<li><time>${esc(e.t)}</time><div><p>${k?`<span class="k ${k[0]}">${E(e.tag,k[1])}</span>`:""}${E(e.text,e.en)}</p></div>${e.img?`<a class="map" href="${esc(e.img)}"><img src="${esc(e.img)}" alt="${esc(e.t)}" loading="lazy"></a>`:""}</li>`;
+ return `<li><time>${TL(e.t)}</time><div><p>${k?`<span class="k ${k[0]}">${E(e.tag,k[1])}</span>`:""}${E(e.text,e.en)}</p></div>${e.img?`<a class="map" href="${esc(e.img)}"><img src="${esc(e.img)}" alt="${esc(e.t)}" loading="lazy"></a>`:""}</li>`;
 };
 
 function shot(){
  const s=pinned||data.shot;
  $("shot").src=s.src;
- $("shotCap").innerHTML=T(esc(s.t)+"，"+esc(s.cap),esc(s.t)+". "+esc(s.cap_en||s.cap));
+ const[z,en]=lab(s.t);$("shotCap").innerHTML=T(esc(z)+"，"+esc(s.cap),esc(en)+". "+esc(s.cap_en||s.cap));
  $("latest").hidden=!pinned;
 }
 
@@ -260,7 +266,8 @@ function chart(){
  const line=pts.map(p=>x(p.m)+","+y(p.v)).join(" ");
  let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="score over game time">`;
  for(const v of [0,...data.thresholds])s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"${v?' stroke-dasharray="2 5"':""}/><text x="${W-R+10}" y="${y(v)+5}">${v}</text>`;
- for(let h=t0;h<=t1;h+=W<480?120:60)s+=`<text x="${x(h-t0)}" y="${H-6}" text-anchor="${h===t0?"start":h===t1?"end":"middle"}">${hm(h)}</text>`;
+ const step=multi()?(W<480?1440:720):(W<480?120:60),tick=h=>!multi()?hm(h):(h-t0)%1440?hm(h%1440):Lt(hm(h)).split(" ")[0];
+ for(let h=t0;h<=t1;h+=step)s+=`<text x="${x(h-t0)}" y="${H-6}" text-anchor="${h===t0?"start":h===t1?"end":"middle"}">${tick(h)}</text>`;
  s+=`<polygon points="${x(0)},${y(0)} ${line} ${x(last.m)},${y(0)}" fill="var(--hot)" opacity=".13"/><polyline points="${line}" fill="none" stroke="var(--hot)" stroke-width="3" stroke-linejoin="round"/>`;
  s+=`<circle cx="${x(last.m)}" cy="${y(last.v)}" r="6" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text class="val" x="${x(last.m)+12}" y="${y(last.v)+22>H-B?y(last.v)-10:y(last.v)+22}">${last.v}</text>`;
  s+=`<line class="xh" y1="${T0}" y2="${H-B}" stroke="var(--dim)" visibility="hidden"/></svg><div class="tip" hidden></div>`;
@@ -270,7 +277,7 @@ function chart(){
   const px=e.clientX-svg.getBoundingClientRect().left;
   const p=pts.reduce((a,b)=>Math.abs(x(b.m)-px)<Math.abs(x(a.m)-px)?b:a);
   xh.setAttribute("x1",x(p.m));xh.setAttribute("x2",x(p.m));xh.setAttribute("visibility","visible");
-  tip.hidden=false;tip.textContent=isEn()?`${p.t}, ${p.v} points`:`${p.t}，${p.v} 分`;
+  tip.hidden=false;tip.textContent=isEn()?`${Lt(p.t)}, ${p.v} points`:`${Lt(p.t)}，${p.v} 分`;
   tip.style.left=Math.min(Math.max(x(p.m),64),W-64)+"px";tip.style.top=Math.max(y(p.v)-42,0)+"px";
  };
  svg.addEventListener("pointermove",move);svg.addEventListener("pointerdown",move);
@@ -306,17 +313,17 @@ function render(){
  $("railS").innerHTML=`<i style="width:${Math.max(score,0)/top*100}%"></i>`+th.map(v=>`<u style="left:calc(${v/top*100}% - 2px)"></u>`).join("")+th.map(v=>`<em style="left:${v/top*100}%">${+v}</em>`).join("");
  const a=mins(g.start),b=mins(g.end),n=mins(g.now),left=Math.max(b-n,0);
  $("railS").style.marginBottom="38px";
- $("clock").textContent=g.now;
+ $("clock").innerHTML=TL(g.now);
  $("left").innerHTML=T(`还剩 ${Math.floor(left/60)} 小时 ${left%60} 分`,`${Math.floor(left/60)} h ${left%60} min left`);
  $("railT").innerHTML=`<i style="width:${(n-a)/(b-a)*100}%"></i>`;
  const d=new Date(data.updated),o={month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false};
  $("updated").innerHTML=T("数据更新于 "+d.toLocaleString("zh-CN",o),"Updated "+d.toLocaleString("en-GB",{...o,month:"short"}));
- $("tally").innerHTML=data.tally.map(([k,v,t,ke,ve])=>`<div><dt><span>${E(k,ke)}</span><span>${T("截至 "+esc(t),"as of "+esc(t))}</span></dt><dd>${E(v,ve)}</dd></div>`).join("");
+ $("tally").innerHTML=data.tally.map(([k,v,t,ke,ve])=>`<div><dt><span>${E(k,ke)}</span><span>${T("截至 "+esc(lab(t)[0]),"as of "+esc(lab(t)[1]))}</span></dt><dd>${E(v,ve)}</dd></div>`).join("");
  const news=data.feed.filter(e=>e.tag!=="RSI");
  $("feed").innerHTML=news.slice(0,10).map(item).join("");
  $("feedOld").innerHTML=news.slice(10).map(item).join("");$("older").hidden=news.length<=10;
  $("rsiFeed").innerHTML=data.feed.filter(e=>e.tag==="RSI").map(item).join("");
- $("seriesTable").innerHTML=data.series.map(([t,v])=>`<tr><td>${esc(t)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
+ $("seriesTable").innerHTML=data.series.map(([t,v])=>`<tr><td>${TL(t)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
  review();shot();chart();
 }
 

@@ -1,294 +1,95 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:57:12+08:00",
+ "updated": "2026-12-27T17:09:04+08:00",
  "game": {
-  "start": "11:00",
-  "end": "19:00",
-  "now": "17:18",
-  "score": 200,
-  "scoreAt": "17:18",
-  "rating": "Minor Victory"
+  "start": "09:00",
+  "end": "81:00",
+  "now": "09:00",
+  "score": 0,
+  "scoreAt": "09:00",
+  "rating": ""
  },
  "thresholds": [
-  100,
-  200,
-  300
+  1000,
+  1375,
+  1750,
+  2125,
+  2500
  ],
  "series": [
   [
-   "11:00",
+   "09:00",
    0
-  ],
-  [
-   "11:07",
-   0
-  ],
-  [
-   "11:16",
-   0
-  ],
-  [
-   "11:17",
-   50
-  ],
-  [
-   "12:34",
-   50
-  ],
-  [
-   "15:38",
-   50
-  ],
-  [
-   "15:39",
-   100
-  ],
-  [
-   "17:17",
-   100
-  ],
-  [
-   "17:18",
-   200
   ]
  ],
  "shot": {
-  "src": "live/shots/m6_result.jpg",
-  "t": "17:18",
-  "cap": "第 6 关结束：小胜（Minor Victory），200 分。",
-  "cap_en": "Mission 6 is over: a Minor Victory, 200 points."
+  "src": "live/shots/m7_open.jpg",
+  "t": "09:00",
+  "cap": "开局：左侧是中方机场和部队，东面海上是舰艇潜艇，右下的标记是冲绳的登陆区。",
+  "cap_en": "The opening: China's air bases and units on the left, ships and submarines at sea, and the landing zones on Okinawa marked at the lower right."
  },
  "tally": [
   [
    "任务目标",
-   "达成：North Carolina 17:18 进入指定海区，比限时早 1 小时 41 分",
-   "17:18",
+   "登陆部队在嘉手纳以南上岸，空降兵在更南面着陆，打掉标记目标和琉球各机场跑道 · 限时 3 天",
+   "09:00",
    "Objective",
-   "Met: North Carolina entered the marked area at 17:18, 1 hour 41 minutes before the limit"
+   "Land marines just south of Kadena and paratroops further south, destroy the marked targets and the island chain's runways, within 3 days"
   ],
   [
    "我方兵力",
-   "攻击核潜艇 2 艘 · 无人艇 6 艘（反潜 3、扫雷 3）· 扫雷直升机 2 架",
-   "11:00",
+   "约 290 架军机 · 登陆舰 6 艘 · 驱护舰和导弹艇 24 艘 · 潜艇 8 艘",
+   "09:00",
    "Own forces",
-   "2 attack submarines · 6 unmanned boats (3 anti-submarine, 3 mine warfare) · 2 mine-hunting helicopters"
+   "About 290 aircraft, 6 amphibious ships, 24 escorts and missile boats, 8 submarines"
   ],
   [
    "敌情",
-   "击沉 2 艘潜艇（基洛级、093 型商级）· 目前没有其他敌方接触",
-   "16:55",
+   "日美海空力量正在恢复，至少 5 艘潜艇在外海；台湾未参战，尽量不去招惹",
+   "09:00",
    "Threat",
-   "Two submarines sunk (a Kilo and a Type 093 Shang) · no other hostile contact at present"
+   "Japanese and US sea and air forces are recovering, with at least 5 submarines at sea; Taiwan has not joined and is best left alone"
   ],
   [
    "损失",
-   "无人艇 3 艘沉没（反潜猎手艇、扫雷艇、扫雷猎手艇）、另 1 艘扫雷艇重创，均不扣分 · 潜艇无伤",
-   "13:05",
+   "无",
+   "09:00",
    "Losses",
-   "Three unmanned boats sunk (sub hunter, mine killer, mine hunter) and another mine killer badly damaged; they cost no points · submarines unhurt"
+   "none"
   ],
   [
    "消耗",
-   "Mk48 鱼雷 4 条",
-   "15:37",
+   "无",
+   "09:00",
    "Expended",
-   "4 Mk48 torpedoes"
+   "none"
   ]
  ],
  "feed": [
   {
-   "t": "17:18",
-   "tag": "战况",
-   "img": "live/shots/m6_result.jpg",
-   "text": "North Carolina 进入指定海区，加 100 分，剧本结束：小胜，200 分。两艘潜艇无伤；损失 3 艘无人艇，用去 4 条鱼雷。",
-   "en": "North Carolina enters the marked area for 100 points and the scenario ends: Minor Victory, 200 points. Both submarines are unhurt; 3 unmanned boats were lost and 4 torpedoes used."
-  },
-  {
-   "t": "17:18",
-   "tag": "RSI",
-   "text": "本关记下三条做法：先等声呐归类再转向（两次“潜艇”都是鱼群）；改航线后深度会被改回自动，要重设；查分能发现潜艇自己打掉的目标。",
-   "en": "Three practices kept from this mission: let sonar classify a contact before turning for it (two “submarines” were fish); re-set the depth after every re-route; and read the score to catch targets the submarines engage on their own."
-  },
-  {
-   "t": "16:55",
-   "tag": "RSI",
-   "text": "这次开火不是我下的命令：潜艇按交战规则自己打的。这个目标是旧接触重新出现，不弹窗，推进脚本没停，查分时才发现。",
-   "en": "This shot was not ordered by the agent: the submarine fired on its own under the rules of engagement. The target was an old contact coming back, which raises no pop-up, so the run did not stop; it was noticed when the score was read."
-  },
-  {
-   "t": "15:39",
-   "tag": "战况",
-   "text": "两条鱼雷先被敌艇的诱饵骗开，重新攻击后命中。093 型“商”级核潜艇沉没，得分 100。",
-   "en": "Both torpedoes are first drawn off by decoys, come round again and hit. The Type 093 Shang-class nuclear submarine sinks: 100 points."
-  },
-  {
-   "t": "15:33",
-   "tag": "战况",
-   "text": "North Carolina 的拖曳声呐在约 5 海里处认出一艘 093 型“商”级核潜艇。",
-   "en": "North Carolina's towed sonar array identifies a Type 093 Shang-class nuclear submarine about 5 nautical miles away."
-  },
-  {
-   "t": "14:45",
+   "t": "09:00",
    "tag": "决策",
-   "text": "东面 17 海里听到一个像潜艇的目标。没有马上转向去打，先等声呐归类：结果是鱼群。继续赶路，预计 17 时过后进任务区。",
-   "en": "A submarine-like contact is heard 17 nautical miles to the east. Rather than turn for it at once, the clock is run until sonar classifies it: a school of fish. The submarines carry on, due in the area shortly after 17:00."
+   "text": "先弄清计分和现有任务：记分表刻度从 1000 到 2500，开局 0 分被评为 Disaster；游戏只预设了一个雷达任务，制空、打击、预警加油、登陆和空降都要自己建。",
+   "en": "First the score and the existing orders: the dial runs from 1000 to 2500 and the opening 0 points reads Disaster. The game has set up only one radar mission; air superiority, strikes, early warning, tankers, the landing and the airdrop all have to be built."
   },
   {
-   "t": "13:05",
-   "tag": "决策",
-   "text": "两艘潜艇整体西移约 10 海里绕开沉船点。到任务区约 49 海里，12 节约 4 小时，时间还剩近 6 小时。",
-   "en": "Both submarines move about 10 nautical miles further west to stay clear of the wreck. About 49 nautical miles remain, some 4 hours at 12 knots, with nearly 6 hours left."
-  },
-  {
-   "t": "13:05",
+   "t": "09:00",
    "tag": "RSI",
-   "text": "改航线后深度被游戏改回了“自动”，看单位面板发现，重新设回跃变层下面。",
-   "en": "Re-plotting the route set the depth back to automatic without a word; the unit panel showed it, and the depth below the layer was set again."
+   "text": "这一关跨三天，直播页和自动发布器原来只会读当天时间：改成能显示“第 2 天 09:00”，倒计时也认得天数了。",
+   "en": "This mission runs three days, and the live page and publisher only understood a single day: they now show “D2 09:00” and read days in the countdown."
   },
   {
-   "t": "13:05",
+   "t": "09:00",
    "tag": "战况",
-   "text": "走在前面的扫雷猎手艇被打沉，地点正好在原定航线上。没有侦测到鱼雷，是什么武器还不清楚。",
-   "en": "The mine-hunter boat running ahead is sunk, right on the planned route. No torpedo was detected, and the weapon is not known."
-  },
-  {
-   "t": "12:34",
-   "tag": "决策",
-   "text": "过了雷区就下潜到跃变层下面（约 225 米），关掉避雷用的主动声呐，改 12 节安静前进，这个速度下拖曳声呐还能用。",
-   "en": "Past the minefield, both submarines dive below the thermal layer (about 225 m), switch off the active mine sonar and slow to a quieter 12 knots, at which their towed sonar arrays still work."
-  },
-  {
-   "t": "12:34",
-   "tag": "RSI",
-   "text": "想设 12 节，读回来是 32 节：“全选”没生效，数字接在了旧值后面。改成先退格清空再输入，两艘都看过截图核对。",
-   "en": "Asked for 12 knots, the window read back 32: select-all did nothing and the digits were added to the old value. The input now deletes the old value first, and both windows were checked on screen."
-  },
-  {
-   "t": "12:13",
-   "tag": "战况",
-   "text": "西北偏西那个水下目标认清了：是海洋生物。",
-   "en": "The contact to the west-north-west turns out to be marine life."
-  },
-  {
-   "t": "12:03",
-   "tag": "战况",
-   "text": "触雷受伤的那艘扫雷艇沉没了，没有扣分。",
-   "en": "The mine-killer boat damaged by a mine sinks; no points are lost."
-  },
-  {
-   "t": "12:01",
-   "tag": "决策",
-   "text": "潜艇改走偏南路线：离西北偏西那个目标 6 海里以上，过了雷区再提速。",
-   "en": "The submarines switch to a southern route that stays more than 6 nautical miles from that contact, and will speed up once past the mines."
-  },
-  {
-   "t": "11:59",
-   "tag": "战况",
-   "text": "敌方又射来一条鱼-6 鱼雷，追着扫雷艇去，没打中，燃料耗尽。",
-   "en": "Another Yu-6 torpedo comes in and chases the mine-hunting boat; it misses and runs out of fuel."
-  },
-  {
-   "t": "11:45",
-   "tag": "RSI",
-   "text": "上一关把“发现新武器”的弹窗关掉了，这关改回来，第一次就派上用场：鱼雷一出现时间就停住。水雷弹窗也一起打开。",
-   "en": "The pop-up for new weapon contacts, switched off last mission, is back on and paid off at once: the clock stopped the moment a torpedo appeared. Mine warnings are on too."
-  },
-  {
-   "t": "11:44",
-   "tag": "RSI",
-   "text": "上次的修法不够：缩放步子估大了，又缩到读不出高度、照默认值点。现在读不出高度就先拉远，拉远后仍读不出就什么也不点。",
-   "en": "The last fix was not enough: an overshooting zoom step left the height unreadable again and clicks were placed by a default. Now it backs out until the height can be read, and places nothing if it still cannot."
-  },
-  {
-   "t": "11:44",
-   "tag": "决策",
-   "text": "两艘潜艇重画航线，改走扫雷艇走过、没有触雷的南侧航道，出雷区后向西偏南再转向目的地。",
-   "en": "Both submarines get new courses down the southern lane the mine-hunting boat crossed without setting anything off, then west-south-west before turning for the destination."
-  },
-  {
-   "t": "11:44",
-   "tag": "战况",
-   "text": "North Carolina 号在西北偏西约 17 海里发现一个新的水下目标。",
-   "en": "North Carolina picks up a new underwater contact about 17 nautical miles west-north-west."
-  },
-  {
-   "t": "11:43",
-   "tag": "战况",
-   "text": "派出去引敌人开火的两艘扫雷艇，在港口西北约 1 海里处触发沉底感应水雷（水深 1000 多英尺），严重受损。潜艇原定航线正好要经过这里。",
-   "en": "The two mine boats sent out to draw fire set off bottom influence mines about a mile north-west of the harbour, in more than 1,000 feet of water, and are badly damaged. The submarines' planned course ran right there."
-  },
-  {
-   "t": "11:35",
-   "tag": "决策",
-   "text": "鱼雷过去后开始出港：潜艇慢速走，绕开已发现的那枚水雷；两艘扫雷艇先往敌潜艇方向走，当诱饵。",
-   "en": "With the torpedoes gone the submarines start out slowly, passing clear of the mine already found, while two mine boats head towards the enemy submarine as decoys."
-  },
-  {
-   "t": "11:34",
-   "tag": "RSI",
-   "text": "地图拉得很近时脚本读不出视角高度，按默认值换算，航点全点偏了。发现后清掉重画：画航线前先把地图拉远到能读出高度的位置。",
-   "en": "Zoomed in too close, the script could not read the camera height, assumed the default and put every waypoint in the wrong place. The course was cleared and redrawn, zooming out to a readable height before plotting."
-  },
-  {
-   "t": "11:32",
-   "tag": "战况",
-   "text": "对方向这边打来的两条鱼-6 鱼雷耗尽燃料自毁，没有打中。潜艇一直停在港内没动。",
-   "en": "The two Yu-6 torpedoes sent this way run out of fuel and self-destruct without a hit. The submarines have not moved from inside the harbour."
-  },
-  {
-   "t": "11:17",
-   "tag": "战况",
-   "text": "两条 Mk48 鱼雷都命中目标，击沉一艘基洛级潜艇，得 50 分。",
-   "en": "Both Mk48 torpedoes hit: a Kilo-class submarine is sunk, worth 50 points."
-  },
-  {
-   "t": "11:08",
-   "tag": "战况",
-   "text": "扫雷艇在港口出口外发现一枚水雷，潜艇出港时要从它北面绕开。",
-   "en": "The mine-hunting boat finds a mine just outside the harbour mouth; the submarines will have to pass north of it."
-  },
-  {
-   "t": "11:07",
-   "tag": "决策",
-   "text": "潜艇原地停车、不出港；North Carolina 号向已发现的水下目标发射两条 Mk48。",
-   "en": "The submarines stop where they are, inside the harbour; North Carolina fires two Mk48s at the contact."
-  },
-  {
-   "t": "11:06",
-   "tag": "战况",
-   "text": "敌潜艇齐射反舰导弹（YJ-82），猎手无人艇中弹沉没。",
-   "en": "An enemy submarine fires anti-ship missiles (YJ-82); the sub-hunting unmanned boat is hit and sinks."
-  },
-  {
-   "t": "11:05",
-   "tag": "RSI",
-   "text": "推进时间的脚本原来见弹窗就点掉继续走，鱼雷或损失告警也会被跳过。改成只有“发现新目标”才自动关掉，其他一律停下来看。",
-   "en": "The script that runs the clock used to dismiss every pop-up and carry on, which would skip torpedo or loss warnings. Now only new-contact notices are dismissed; anything else stops the clock to be read."
-  },
-  {
-   "t": "11:05",
-   "tag": "战况",
-   "text": "猎手艇的拖曳声呐发现一个身份不明的水下目标，在港口西北约 9 海里，正朝港口方向慢速开来。",
-   "en": "The hunter boat's towed sonar picks up an unidentified underwater contact about 9 nautical miles north-west of the harbour, creeping towards it."
-  },
-  {
-   "t": "11:00",
-   "tag": "决策",
-   "text": "开局：猎雷艇开着侧扫声呐先走出港航线，猎手艇开着拖曳声呐跟上，两艘潜艇开着探雷声呐在后面慢速走。",
-   "en": "Opening: the mine-hunting boat leads along the exit lane with its side-scan sonar on, the sub-hunting boat follows with its towed sonar pinging, and the two submarines creep behind with their mine-avoidance sonars on."
-  },
-  {
-   "t": "11:00",
-   "tag": "RSI",
-   "text": "开局前逐个打开声呐并回读状态，发现脚本认错了“服从电磁管制”复选框（没勾也会再点一下，反而勾上），猎手艇的声呐因此没打开。改成读复选框中心的像素后修好。",
-   "en": "Reading back every sonar after switching it on showed the script misjudged the 'obeys EMCON' box: it clicked an unticked box and ticked it, leaving the hunter boat's sonar off. It now reads the pixel in the middle of the box."
+   "text": "第 7 关开局：中方要在 3 天内先夺制空权、打掉跑道，再把部队送上冲绳。",
+   "en": "Mission 7 opens: China has 3 days to take the air, cut the runways and then put its forces ashore on Okinawa."
   }
  ],
  "head": {
-  "h1": "The One Two Punch：潜艇出港",
-  "h1_en": "The One Two Punch: getting the submarines out",
-  "lede": "扩展包 Chains of War 第 6 关。RSI Agent 指挥美国海军一方，只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 6 of the Chains of War expansion. The RSI Agent commands the US Navy side, seeing only the screen and using only the keyboard and mouse."
+  "h1": "Okinawa Bound：两栖登陆（虚构想定）",
+  "h1_en": "Okinawa Bound: an amphibious landing (fiction)",
+  "lede": "扩展包 Chains of War 第 7 关。这一关 RSI Agent 指挥中方，3 天内对冲绳做两栖登陆和空降。只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 7 of the Chains of War expansion. In this one the RSI Agent commands China's side: land by sea and by air on Okinawa within 3 days. It sees only the screen and uses only the keyboard and mouse."
  },
  "review": {
   "title": [
