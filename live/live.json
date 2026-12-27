@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T00:11:07+08:00",
+ "updated": "2026-12-28T00:14:18+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -75,11 +75,11 @@
   ],
   [
    "损失",
-   "有人机 29 架（轰-6G 9 · 苏-30 13 · 运-8 4 · 歼轰-7B 2 · 歼-10 1）· 无人机 9 · 码头 4 座",
-   "19:33",
+   "有人机 33 架（苏-30 15 · 轰-6G 9 · 运-8 4 · 歼轰-7B 4 · 歼-10 1）· 无人机 11 · 码头 4 座",
+   "22:34",
    "Losses",
-   "29 crewed aircraft (9 H-6G, 13 Su-30, 4 Y-8, 2 JH-7B, 1 J-10), 9 drones, 4 piers",
-   "2026-12-27T23:59:53+08:00"
+   "33 crewed aircraft (15 Su-30, 9 H-6G, 4 Y-8, 4 JH-7B, 1 J-10), 11 drones, 4 piers",
+   "2026-12-28T00:14:18+08:00"
   ],
   [
    "消耗",
@@ -107,6 +107,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "22:34",
+   "tag": "决策",
+   "text": "登陆舰离滩头约 90 海里，8 艘气垫登陆艇全部放下，预计 01:00 前后上岸。这是本关最大的一笔分（1000 分）。",
+   "en": "With the dock ships about 90 nm off the beach, all 8 landing hovercraft are launched; they should be ashore around 01:00. This is the biggest score of the mission (1000 points).",
+   "at": "2026-12-28T00:14:18+08:00"
+  },
   {
    "t": "19:33",
    "tag": "战况",
@@ -645,8 +652,8 @@
    "Beach landing",
    "气垫登陆艇 8 艘（靠近后手动放下），直升机不进场；登陆区在冲绳西南海岸",
    "8 hovercraft, launched by hand once close; the helicopters stay aboard; landing zone on the south-west coast",
-   "登陆舰离滩头约 150 海里",
-   "dock ships about 150 nm from the beach"
+   "8 艘气垫艇 22:34 已全部放下，正在冲滩",
+   "all 8 hovercraft launched at 22:34, heading in"
   ],
   [
    "空降",
