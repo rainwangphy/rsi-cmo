@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T11:32:55+08:00",
+ "updated": "2026-12-27T11:39:25+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:30",
+  "now": "14:35",
   "score": 700,
   "scoreAt": "12:18",
   "rating": "Average"
@@ -31,10 +31,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_113255.jpg",
-  "t": "14:30",
-  "cap": "F-22 挡在东侧接战朝鲜战机，三架 B-2 沿西面海上北上。目标：3 座山体掩体，每座 200 分。当前 700 分。",
-  "cap_en": "The F-22s hold the eastern side against North Korean fighters while the three B-2s go north over the western sea. Targets: three mountain bunkers, 200 points each. Score 700."
+  "src": "live/shots/auto_113924.jpg",
+  "t": "14:35",
+  "cap": "14:35，三架 B-2 进入投弹航线：西北那座山体掩体交给 8 枚钻地弹，另两座用两枚巨型钻地弹加 8 枚钻地弹一起投。",
+  "cap_en": "14:35: the three B-2s start their bomb runs: eight penetrating bombs for the north-western mountain bunker; two giant penetrators and eight more for the other two, dropped together."
  },
  "tally": [
   [
