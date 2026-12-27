@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T06:29:09+08:00",
+ "updated": "2026-12-28T06:32:24+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "29:18",
-  "score": 575,
-  "scoreAt": "29:18",
-  "rating": "Disaster",
+  "now": "26:58",
+  "score": 1125,
+  "scoreAt": "26:58",
+  "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T06:29:09+08:00"
+  "at": "2026-12-28T06:32:24+08:00"
  },
  "thresholds": [
   1000,
@@ -61,11 +61,6 @@
    "2026-12-28T05:10:07+08:00"
   ],
   [
-   "26:43",
-   1075,
-   "2026-12-28T05:09:02+08:00"
-  ],
-  [
    "28:51",
    575,
    "2026-12-28T05:55:42+08:00"
@@ -74,6 +69,16 @@
    "29:18",
    575,
    "2026-12-28T05:55:42+08:00"
+  ],
+  [
+   "26:43",
+   1075,
+   "2026-12-28T05:09:02+08:00"
+  ],
+  [
+   "26:58",
+   1125,
+   "2026-12-28T06:32:24+08:00"
   ]
  ],
  "shot": {
@@ -142,6 +147,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "26:58",
+   "tag": "战况",
+   "text": "登陆部队贴到一部爱国者雷达旁，23 个机枪点射把它打掉，+50，现在 1125 分。一上来向两边分头推进的两个分队被炮火和反坦克导弹摧毁。",
+   "en": "A landed detachment pulled up beside a Patriot radar and destroyed it with 23 machine-gun bursts: +50, now 1125. Two other detachments sent off in opposite directions were destroyed by artillery and anti-tank missiles.",
+   "at": "2026-12-28T06:32:24+08:00"
+  },
+  {
+   "t": "26:58",
+   "tag": "RSI",
+   "text": "读档后换思路：之前登陆部队一直在滩头闲着。它们能打敌方机动单位，每个 +50，打掉雷达还能给空降开路。机枪不会自动开火打这类硬目标，要手动分配。",
+   "en": "A change of plan after the reload: until now the landed troops had sat idle on the beach. They can attack enemy mobile units for +50 each, and every radar gone helps the airdrop. Their machine guns do not open fire on these targets by themselves; each shot has to be ordered by hand.",
+   "at": "2026-12-28T06:32:24+08:00"
+  },
   {
    "t": "29:18",
    "tag": "复盘",
@@ -793,20 +812,20 @@
    "the JH-7A moved to the air-defence strike"
   ],
   [
-   "打防空阵地",
-   "Strikes on air defences",
-   "轰-6G 8 架（500 公斤炸弹）+ 歼轰-7A 8 架（LS-6）+ 苏-30MKK2 8 架（Kh-59M），打冲绳的雷达、防空导弹和火炮阵地",
-   "8 H-6G (500-kg bombs), 8 JH-7A (LS-6) and 8 Su-30MKK2 (Kh-59M) against Okinawa's radar, SAM and artillery positions",
-   "这一波没打掉任何防空单位，轰炸机被打下，战机油尽",
-   "no air-defence unit destroyed; bombers shot down, jets ran dry"
+   "登陆部队清剿",
+   "Landed troops hunt",
+   "滩头的登陆分队开到敌方雷达和发射车旁，用机枪逐个摧毁，每个机动单位 +50",
+   "Landed detachments drive up to enemy radars and launchers and destroy them one by one with machine guns, +50 each",
+   "03:58 首次得手：一部爱国者雷达",
+   "first kill at 03:58: a Patriot radar"
   ],
   [
    "水面舰队",
    "Surface fleet",
    "26 艘，含 2 艘船坞运输舰；另 4 艘登陆舰留在家里",
    "26 ships including the 2 dock ships; the other 4 landing ships stay home",
-   "04:51 一艘船坞运输舰被潜艇击沉（-500）",
-   "04:51: a submarine sank a dock ship (-500)"
+   "读档后两艘船坞运输舰改向西南全速撤离",
+   "after the reload the two dock ships leave west-southwest at full speed"
   ],
   [
    "抢滩",
