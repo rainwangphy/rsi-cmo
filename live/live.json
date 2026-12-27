@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:09:02+08:00",
+ "updated": "2026-12-28T05:10:07+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:09:02+08:00"
+  "at": "2026-12-28T05:10:07+08:00"
  },
  "thresholds": [
   1000,
@@ -49,6 +49,21 @@
    "26:43",
    1075,
    "2026-12-28T05:09:02+08:00"
+  ],
+  [
+   "23:52",
+   25,
+   "2026-12-28T05:10:07+08:00"
+  ],
+  [
+   "26:00",
+   1025,
+   "2026-12-28T05:10:07+08:00"
+  ],
+  [
+   "26:23",
+   1075,
+   "2026-12-28T05:10:07+08:00"
   ]
  ],
  "shot": {
@@ -85,38 +100,52 @@
   ],
   [
    "损失",
-   "有人机 13 架（轰-6G 4 · 歼-11B 2 · 歼轰-7B 2 · 苏-30 2 · 运-8 3）· 无人机 10 · 雷达 2 部 · 码头 6 座（都不扣分）",
-   "21:59",
+   "有人机 16 架（轰-6G 4 · 歼-11B 3 · 苏-30 4 · 歼轰-7B 2 · 运-8 3）· 无人机 10 · 气垫艇 2 · 雷达 2 部 · 码头 6 座（都不扣分）",
+   "26:43",
    "Losses",
-   "13 crewed aircraft (4 H-6G, 2 J-11B, 2 JH-7B, 2 Su-30, 3 Y-8), 10 drones, 2 radars, 6 piers; none cost points",
-   "2026-12-28T04:40:04+08:00"
+   "16 crewed aircraft (4 H-6G, 3 J-11B, 4 Su-30, 2 JH-7B, 3 Y-8), 10 drones, 2 hovercraft, 2 radars, 6 piers; none cost points",
+   "2026-12-28T05:10:07+08:00"
   ],
   [
    "消耗",
-   "我方 霹雳-15 43 · Kh-31P 28 · R-77 17；敌方 爱国者 85 · 舰空导弹 76 · 战斧 32 · AAM-4B 30",
-   "21:59",
+   "敌方 爱国者 93 · 舰空导弹 76 · 战斧 32 · AAM-4B 34",
+   "26:43",
    "Expended",
-   "Ours: 43 PL-15, 28 Kh-31P, 17 R-77. Theirs: 85 Patriot, 76 naval SAMs, 32 Tomahawk, 30 AAM-4B",
-   "2026-12-28T04:40:04+08:00"
+   "Theirs: 93 Patriot, 76 naval SAMs, 32 Tomahawk, 34 AAM-4B",
+   "2026-12-28T05:10:07+08:00"
   ],
   [
    "战果",
-   "F-15J 7 架、EP-3 1 架、P-3C 1 架、雷达 1 部",
-   "21:59",
+   "F-15J 11 架、EP-3 1 架、P-3C 1 架、雷达 3 部",
+   "26:43",
    "Results",
-   "7 F-15J, 1 EP-3, 1 P-3C, 1 radar",
-   "2026-12-28T04:40:04+08:00"
+   "11 F-15J, 1 EP-3, 1 P-3C, 3 radars",
+   "2026-12-28T05:10:07+08:00"
   ],
   [
    "得分",
-   "25（关键设施 +25）",
-   "11:59",
+   "1075（两栖登陆 +1000 · 关键设施 +75）",
+   "26:43",
    "Score",
-   "25 (+25 critical facility)",
-   "2026-12-28T03:46:40+08:00"
+   "1075 (+1000 landing, +75 critical facilities)",
+   "2026-12-28T05:10:07+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "26:00",
+   "tag": "战况",
+   "text": "02:00 气垫艇上岸，两栖登陆 +1000。随后两部雷达被打掉 +50，分数 1075。两支上岸分队在榴弹炮下很快损失，不扣分。到现在运输直升机、运输机和舰船一样没丢。",
+   "en": "02:00: the hovercraft are ashore, +1000 for the amphibious landing. Two more radars fell for +50: 1075. Both landed detachments were soon lost to howitzers, at no cost. So far not one transport helicopter, transport aircraft or ship has been lost.",
+   "at": "2026-12-28T05:10:07+08:00"
+  },
+  {
+   "t": "26:00",
+   "tag": "RSI",
+   "text": "前两次尝试的教训在这里见效：只让两艘船坞运输舰前出、放艇后立刻掉头、直升机回岸上，同样拿到登陆 1000 分，却一艘舰船都没丢。下一步是空降：先清掉冲绳南端的防空，运输机每损失一架扣 200 分。",
+   "en": "The lessons of the first two attempts pay off here: only the two dock ships went forward, turned back as soon as the hovercraft were away, and the helicopters went ashore. The same 1000 points for the landing, and not a ship lost. Next is the airdrop: clear the air defences over the south end first, since each transport lost costs 200.",
+   "at": "2026-12-28T05:10:07+08:00"
+  },
   {
    "t": "23:40",
    "tag": "决策",
@@ -745,24 +774,24 @@
    "Surface fleet",
    "26 艘，含 2 艘船坞运输舰；另 4 艘登陆舰留在家里",
    "26 ships including the 2 dock ships; the other 4 landing ships stay home",
-   "23:50 放完气垫艇后掉头全速西返",
-   "23:50: hovercraft away, turned for home at full speed"
+   "西返途中，至今没有舰船损失",
+   "heading home; no ship lost so far"
   ],
   [
    "抢滩",
    "Beach landing",
    "气垫登陆艇 8 艘（靠近后手动放下），直升机转场回岸上",
    "8 hovercraft, launched by hand once close; the helicopters fly back ashore",
-   "23:40 放下全部 8 艘，约 2 点半上岸",
-   "all 8 launched at 23:40, ashore around 02:30"
+   "02:00 上岸，+1000",
+   "ashore at 02:00: +1000"
   ],
   [
    "空降",
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "等防空打掉再放行",
-   "held until the air defences are suppressed"
+   "下一步：先把冲绳南端的防空打掉",
+   "next: first take out the air defences over the south end"
   ],
   [
    "潜艇",
