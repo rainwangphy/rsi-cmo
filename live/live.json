@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:09:58+08:00",
+ "updated": "2026-12-27T16:15:51+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "13:06",
+  "now": "13:05",
   "score": 50,
   "scoreAt": "12:34",
   "rating": "Average"
@@ -59,17 +59,17 @@
   ],
   [
    "敌情",
-   "击沉 1 艘基洛级 · 另有潜艇在射击（导弹、鱼雷），位置不明 · 港口外的雷区已通过",
-   "12:34",
+   "击沉 1 艘基洛级 · 另有潜艇在射击，位置不明 · 原定航线以北 13.6°N 一带有威胁（猎手艇在那里被打沉）",
+   "13:05",
    "Threat",
-   "One Kilo sunk · another submarine keeps firing (missiles and torpedoes), position unknown · the minefield outside the harbour is behind us"
+   "One Kilo sunk · another submarine keeps firing, position unknown · a threat on the old route near 13.6°N, where the mine hunter was sunk"
   ],
   [
    "损失",
-   "无人艇 2 艘沉没（猎手艇、扫雷艇）、另 1 艘扫雷艇重创，均未扣分 · 潜艇无伤",
-   "12:34",
+   "无人艇 3 艘沉没（反潜猎手艇、扫雷艇、扫雷猎手艇）、另 1 艘扫雷艇重创，均不扣分 · 潜艇无伤",
+   "13:05",
    "Losses",
-   "Two unmanned boats sunk (sub hunter, mine killer) and another mine killer badly damaged; no points lost · submarines unhurt"
+   "Three unmanned boats sunk (sub hunter, mine killer, mine hunter) and another mine killer badly damaged; they cost no points · submarines unhurt"
   ],
   [
    "消耗",
@@ -80,6 +80,24 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:05",
+   "tag": "决策",
+   "text": "两艘潜艇整体西移约 10 海里绕开沉船点。到任务区约 49 海里，12 节约 4 小时，时间还剩近 6 小时。",
+   "en": "Both submarines move about 10 nautical miles further west to stay clear of the wreck. About 49 nautical miles remain, some 4 hours at 12 knots, with nearly 6 hours left."
+  },
+  {
+   "t": "13:05",
+   "tag": "RSI",
+   "text": "改航线后深度被游戏改回了“自动”，看单位面板发现，重新设回跃变层下面。",
+   "en": "Re-plotting the route set the depth back to automatic without a word; the unit panel showed it, and the depth below the layer was set again."
+  },
+  {
+   "t": "13:05",
+   "tag": "战况",
+   "text": "走在前面的扫雷猎手艇被打沉，地点正好在原定航线上。没有侦测到鱼雷，是什么武器还不清楚。",
+   "en": "The mine-hunter boat running ahead is sunk, right on the planned route. No torpedo was detected, and the weapon is not known."
+  },
   {
    "t": "12:34",
    "tag": "决策",
