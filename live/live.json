@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T08:50:26+08:00",
+ "updated": "2026-12-27T08:56:01+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:18",
+  "now": "14:28",
   "score": 400,
   "scoreAt": "13:58",
   "rating": "Minor Defeat"
@@ -43,8 +43,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_085026.jpg",
-  "t": "14:18",
+  "src": "live/shots/auto_085601.jpg",
+  "t": "14:28",
   "cap": "守着两座山体掩体的防空营已被最后 6 枚巡航导弹摧毁。F-22 打开雷达赶往西面海上，准备掩护 B-2 投弹。得分 400。",
   "cap_en": "The air-defence battalion guarding two mountain bunkers was destroyed by the last six cruise missiles. F-22s with radars on close in to cover the B-2s. Score 400."
  },
