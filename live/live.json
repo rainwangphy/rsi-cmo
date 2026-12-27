@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:04:09+08:00",
+ "updated": "2026-12-27T10:04:26+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:19",
+  "now": "12:18",
   "score": 700,
-  "scoreAt": "12:18",
+  "scoreAt": "12:08",
   "rating": "Average"
  },
  "thresholds": [
@@ -23,6 +23,10 @@
   ],
   [
    "12:18",
+   700
+  ],
+  [
+   "12:08",
    700
   ]
  ],
@@ -56,6 +60,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:08",
+   "tag": "战况",
+   "text": "一次齐射打掉了全部 6 个软目标：3 座中型掩体、2 栋政府大楼和潜艇洞库。0 损失，得分 700。只剩 3 座山体掩体和大型指挥掩体。",
+   "en": "The single salvo destroys all six soft targets: three medium bunkers, two government buildings and the sub pen. No losses; score 700. Only the three mountain bunkers and the large command bunker are left."
+  },
   {
    "t": "11:25",
    "tag": "决策",
