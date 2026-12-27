@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T11:22:05+08:00",
+ "updated": "2026-12-27T11:27:10+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -60,6 +60,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:25",
+   "tag": "战况",
+   "text": "朝鲜战机在平壤和顺川附近升空。三队 F-22 插在它们和 B-2 之间，一边前出一边接战；B-2 沿西面海上继续北上。",
+   "en": "North Korean fighters are up around Pyongyang and Sunchon. The three F-22 pairs put themselves between them and the B-2s and engage while the bombers carry on north over the western sea."
+  },
   {
    "t": "13:57",
    "tag": "决策",
