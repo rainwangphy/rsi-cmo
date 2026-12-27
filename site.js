@@ -14,7 +14,7 @@ function setLang(en,save){
 }
 function siteNav(page){
  const home=page==="home"?"":"./";
- const links=[["#project","原理","Method"],["#video","教程","Tutorials"],["#result","成绩","Results"],["#history","复盘","Replays"]];
+ const links=[["#project","原理","Method"],["#result","成绩","Results"],["#video","教程","Tutorials"],["#history","复盘","Replays"]];
  document.write(`<nav class="dark"><div class="wrap"><a class="brand" href="${home||"#top"}">RSI-CMO</a><div class="links">`+
   links.map(([h,zh,en])=>`<a href="${home+h}">${T(zh,en)}</a>`).join("")+
   `<a href="live.html" id="navlive"${page==="live"?' aria-current="page"':""}>${T("直播","Live")}</a>`+
