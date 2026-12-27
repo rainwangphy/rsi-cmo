@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T09:36:34+08:00",
+ "updated": "2026-12-27T09:41:44+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -52,6 +52,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:25",
+   "tag": "决策",
+   "text": "42 枚巡航导弹一次齐射：潜艇洞库、两座中型掩体、通信大楼、情报总部各 6 枚，最难啃的那座中型掩体 12 枚。一起到达，防空拦不过来。",
+   "en": "Forty-two cruise missiles leave in one salvo: six each at the sub pen, two medium bunkers, the communications building and the intelligence headquarters, and twelve at the medium bunker that survived last time. Arriving together, they are harder to stop."
+  },
   {
    "t": "11:00",
    "tag": "决策",
