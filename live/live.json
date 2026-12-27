@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T07:55:08+08:00",
+ "updated": "2026-12-27T08:00:45+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -39,10 +39,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_075439.jpg",
+  "src": "live/shots/auto_080044.jpg",
   "t": "13:18",
-  "cap": "得分 400（政府建筑 2、中型掩体 2、潜艇洞库）。F-22 加油中，之后护送 B-2 打山体掩体。",
-  "cap_en": "Score 400 (two government buildings, two medium bunkers, the sub pen). The F-22s refuel, then escort the B-2s to the mountain bunkers."
+  "cap": "最后 6 枚巡航导弹打向守着两座山体掩体的防空营。B-2 和 F-22 往西面海上集结。得分 400。",
+  "cap_en": "The last six cruise missiles head for the air-defence battalion guarding two mountain bunkers. The B-2s and F-22s gather over the sea to the west. Score 400."
  },
  "tally": [
   [
