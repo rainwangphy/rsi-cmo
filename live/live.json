@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T21:26:24+08:00",
+ "updated": "2026-12-27T21:26:29+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -85,30 +85,51 @@
   ],
   [
    "损失",
-   "苏-30MKK 5 · 歼轰-7B 5（多为油尽坠毁）· 无人机 6 · 运-8X 1 · 码头 5 座",
-   "15:06",
+   "苏-30MKK 6 · 歼轰-7A 4 · 歼轰-7B 5 · 轰-6G 2 · 歼-11B 1 · 无人机 6 · 反潜/电侦机 4 · 码头 5 座",
+   "17:53",
    "Losses",
-   "5 Su-30MKK, 5 JH-7B (mostly out of fuel), 6 drones, 1 Y-8X, 5 piers",
-   "2026-12-27T20:35:29+08:00"
+   "6 Su-30MKK, 4 JH-7A, 5 JH-7B, 2 H-6G, 1 J-11B, 6 drones, 4 Y-8, 5 piers",
+   "2026-12-27T21:26:29+08:00"
   ],
   [
    "消耗",
-   "我方 R-77 38 · 霹雳-12 13 · 霹雳-15 4 · 霹雳-8A 2 · SA-20a 6；敌方 AAM-4B 28 · AAM-5 4 · 爱国者 17",
-   "15:06",
+   "我方 R-77 41 · 霹雳-12 29 · 霹雳-15 4 · FAB-500 72 · LS-6 8 · SA-20a 6；敌方 AAM-4B 32 · 爱国者 24 · 战斧 32 · 标准-6 10",
+   "17:53",
    "Expended",
-   "Ours: 38 R-77, 13 PL-12, 4 PL-15, 2 PL-8A, 6 SA-20a. Theirs: 28 AAM-4B, 4 AAM-5, 17 Patriot",
-   "2026-12-27T20:35:29+08:00"
+   "Ours: 41 R-77, 29 PL-12, 4 PL-15, 72 FAB-500, 8 LS-6, 6 SA-20a. Theirs: 32 AAM-4B, 24 Patriot, 32 Tomahawk, 10 SM-6",
+   "2026-12-27T21:26:29+08:00"
   ],
   [
    "战果",
-   "击落 F-15J 6 架、EP-3 1 架、KC-130J 1 架；得分还是 0",
-   "15:06",
+   "击落 F-15J 6 架、EP-3 1 架、KC-130J 1 架；跑道还没有一条被摧毁，得分仍是 0",
+   "17:53",
    "Results",
-   "6 F-15J, 1 EP-3 and 1 KC-130J shot down; score still 0",
-   "2026-12-27T20:35:29+08:00"
+   "6 F-15J, 1 EP-3, 1 KC-130J shot down; no runway destroyed yet, score still 0",
+   "2026-12-27T21:26:29+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "17:53",
+   "tag": "决策",
+   "text": "打营区的飞机一直没起飞：火箭弹挂载的油不够飞 466 海里。10 架歼轰-7A 改挂 AKD-88 防区外导弹（10 小时换好），8 架停在机场的苏-30MKK2 挂 Kh-59M 打营区、另外 8 架挂反辐射导弹压制防空雷达（6 小时换好）。",
+   "en": "The camp strike never took off: with rockets the jets lacked the fuel for 466 nm. Ten JH-7A are changing to stand-off KD-88 missiles (10 hours); of the idle Su-30MKK2, 8 take Kh-59M for the camps and 8 take anti-radar missiles against the air-defence radars (6 hours).",
+   "at": "2026-12-27T21:26:29+08:00"
+  },
+  {
+   "t": "17:53",
+   "tag": "决策",
+   "text": "复查发现空降任务的投放区设成了登陆海滩。重建了一个空降任务，投放区改到简报指定的冲绳南端。那一带有爱国者和霍克雷达，空降前要先压下去。",
+   "en": "On review, the airdrop had been aimed at the landing beaches. A new drop mission now uses the zone the briefing gives, at the south end of the island. Patriot and Hawk radars sit there, so they must be suppressed before the drop.",
+   "at": "2026-12-27T21:26:29+08:00"
+  },
+  {
+   "t": "17:53",
+   "tag": "RSI",
+   "text": "学到两点。一是任务编辑器换了任务后，面板可能还显示上一个任务的内容，改动要换个任务再切回来核对。二是任务不起飞时，让游戏生成一次飞行计划，它会直接说明原因。",
+   "en": "Two lessons. After switching missions the editor panel can still show the previous one, so changes are checked by switching away and back. And when a mission will not launch, asking the game to build its flight plan makes it say why.",
+   "at": "2026-12-27T21:26:29+08:00"
+  },
   {
    "t": "15:06",
    "tag": "决策",
@@ -457,24 +478,24 @@
   [
    "防空压制",
    "Air-defence suppression",
-   "歼-11B 4 架、歼轰-7A 12 架（反辐射导弹），冲绳上空",
-   "4 J-11B and 12 JH-7A with anti-radiation missiles, over Okinawa",
-   "",
-   ""
+   "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
+   "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
+   "第 1 天 20:30 起陆续就绪",
+   "ready from D1 20:30"
   ],
   [
    "反舰与反潜",
    "Anti-ship, anti-submarine",
-   "轰-6G 8 架、歼轰-7 14 架；运-8 反潜机 6 架、直-9C 10 架",
-   "8 H-6G and 14 JH-7; 6 Y-8 patrol aircraft and 10 Z-9C",
+   "轰-6G 8 架、歼轰-7 14 架；运-8 反潜机、直-9C",
+   "8 H-6G and 14 JH-7; Y-8 patrol aircraft and Z-9C",
    "",
    ""
   ],
   [
    "侦察",
    "Reconnaissance",
-   "损失无人机 6 架和运-8X 1 架后撤回",
-   "Called back after losing 6 drones and a Y-8X",
+   "损失无人机 6 架和运-8X 后撤回",
+   "Called back after losing 6 drones and the Y-8X",
    "第 1 天 15:06 撤回",
    "called back D1 15:06"
   ],
@@ -483,38 +504,38 @@
    "Runway strikes",
    "轰-6G、歼轰-7A、无人机打 10 条外岛跑道",
    "H-6G, JH-7A and drones against 10 island runways",
-   "第 1 天 15:00 已出动",
-   "airborne since D1 15:00"
+   "第 1 天 15:00 起",
+   "since D1 15:00"
   ],
   [
    "打营区",
    "Camp strikes",
-   "歼轰-7A 4 架（火箭弹），目标是登陆场旁的福斯特、金瑟两个营区",
-   "4 JH-7A with rockets against Camps Foster and Kinser, beside the beaches",
-   "定于第 1 天 16:00",
-   "set for D1 16:00"
+   "歼轰-7A 10 架（AKD-88）+ 苏-30MKK2 8 架（Kh-59M），在防空圈外打福斯特、金瑟两个营区",
+   "10 JH-7A (KD-88) and 8 Su-30MKK2 (Kh-59M) firing at Camps Foster and Kinser from outside the air defences",
+   "换弹中，第 2 天凌晨起",
+   "rearming; from early D2"
   ],
   [
    "水面舰队",
    "Surface fleet",
-   "30 艘，正驶向冲绳西面，15:06 距登陆海域约 200 海里",
-   "30 ships heading for the waters west of Okinawa, about 200 nm out at 15:06",
+   "30 艘，正驶向冲绳西面",
+   "30 ships heading for the waters west of Okinawa",
    "",
    ""
   ],
   [
    "抢滩",
    "Beach landing",
-   "气垫登陆艇 8 艘、直-8J 8 架，都已装人",
-   "8 air-cushion landing craft and 8 Z-8J helicopters, all loaded",
+   "气垫登陆艇 8 艘、直-8J 8 架，都已装人；登陆区在冲绳西南海岸",
+   "8 air-cushion landing craft and 8 Z-8J helicopters, loaded; beaches on the south-west coast",
    "定于第 1 天 22:06",
    "set for D1 22:06"
   ],
   [
    "空降",
    "Airdrop",
-   "伊尔-76 运输机 10 架，已装空降兵 480 人",
-   "10 Il-76 transports with 480 paratroops aboard",
+   "伊尔-76 运输机 10 架、空降兵 480 人，投放区改到冲绳南端",
+   "10 Il-76 with 480 paratroops, drop zone now at the south end of Okinawa",
    "定于第 2 天 08:00",
    "set for D2 08:00"
   ],
