@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T02:41:57+08:00",
+ "updated": "2026-12-28T02:50:17+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "34:03",
+  "now": "09:00",
   "score": 300,
   "scoreAt": "34:03",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T02:41:57+08:00"
+  "at": "2026-12-28T02:50:17+08:00"
  },
  "thresholds": [
   1000,
@@ -107,11 +107,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_024156.jpg",
-  "t": "34:03",
+  "src": "live/shots/auto_025017.jpg",
+  "t": "09:00",
   "cap": "第 2 次尝试：准备第二波防空压制。",
   "cap_en": "Attempt 2: preparing the second wave against the air defences.",
-  "at": "2026-12-28T02:41:57+08:00"
+  "at": "2026-12-28T02:50:17+08:00"
  },
  "tally": [
   [
