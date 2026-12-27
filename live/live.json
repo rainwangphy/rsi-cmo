@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T07:37:42+08:00",
+ "updated": "2026-12-28T07:45:08+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "31:08",
+  "now": "31:18",
   "score": 1125,
   "scoreAt": "29:42",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T07:37:42+08:00"
+  "at": "2026-12-28T07:45:08+08:00"
  },
  "thresholds": [
   1000,
@@ -97,11 +97,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_073742.jpg",
-  "t": "31:08",
+  "src": "live/shots/auto_074508.jpg",
+  "t": "31:18",
   "cap": "第 3 次尝试：先打外岛跑道和防空雷达，清掉之后再空投。",
   "cap_en": "Attempt 3: hit the island runways and air-defence radars first, then drop the paratroopers.",
-  "at": "2026-12-28T07:37:42+08:00"
+  "at": "2026-12-28T07:45:08+08:00"
  },
  "tally": [
   [
