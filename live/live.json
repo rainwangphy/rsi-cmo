@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T15:20:02+08:00",
+ "updated": "2026-12-27T15:22:51+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "11:45",
+  "now": "11:44",
   "score": 50,
   "scoreAt": "11:17",
   "rating": "Average"
@@ -21,6 +21,10 @@
   ],
   [
    "11:07",
+   0
+  ],
+  [
+   "11:16",
    0
   ],
   [
@@ -51,17 +55,17 @@
   ],
   [
    "敌情",
-   "击沉 1 艘基洛级 · 另 1 艘潜艇（打过导弹和鱼雷）下落不明 · 港口出口外有水雷",
-   "11:34",
+   "击沉 1 艘基洛级 · 另 1 艘潜艇下落不明 · 西北偏西有新的水下目标 · 港口外有锚雷和沉底雷",
+   "11:44",
    "Threat",
-   "One Kilo sunk · a second submarine (it has fired missiles and torpedoes) still unlocated · a mine outside the harbour mouth"
+   "One Kilo sunk · a second submarine still unlocated · a new underwater contact to the west-north-west · moored and bottom mines outside the harbour"
   ],
   [
    "损失",
-   "无人艇 1 艘（猎手艇），不扣分",
-   "11:06",
+   "无人艇 1 艘沉没（猎手艇）、2 艘扫雷艇被水雷重创，均未扣分",
+   "11:44",
    "Losses",
-   "One unmanned boat (the sub hunter); no points lost"
+   "One unmanned boat sunk (the sub hunter), two mine-warfare boats badly damaged by mines; no points lost"
   ],
   [
    "消耗",
@@ -72,6 +76,36 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:44",
+   "tag": "决策",
+   "text": "两艘潜艇重画航线，改走扫雷艇走过、没有触雷的南侧航道，出雷区后向西偏南再转向目的地。",
+   "en": "Both submarines get new courses down the southern lane the mine-hunting boat crossed without setting anything off, then west-south-west before turning for the destination."
+  },
+  {
+   "t": "11:44",
+   "tag": "战况",
+   "text": "North Carolina 号在西北偏西约 17 海里发现一个新的水下目标。",
+   "en": "North Carolina picks up a new underwater contact about 17 nautical miles west-north-west."
+  },
+  {
+   "t": "11:43",
+   "tag": "战况",
+   "text": "派出去引敌人开火的两艘扫雷艇，在港口西北约 1 海里处触发沉底感应水雷（水深 1000 多英尺），严重受损。潜艇原定航线正好要经过这里。",
+   "en": "The two mine boats sent out to draw fire set off bottom influence mines about a mile north-west of the harbour, in more than 1,000 feet of water, and are badly damaged. The submarines' planned course ran right there."
+  },
+  {
+   "t": "11:35",
+   "tag": "决策",
+   "text": "鱼雷过去后开始出港：潜艇慢速走，绕开已发现的那枚水雷；两艘扫雷艇先往敌潜艇方向走，当诱饵。",
+   "en": "With the torpedoes gone the submarines start out slowly, passing clear of the mine already found, while two mine boats head towards the enemy submarine as decoys."
+  },
+  {
+   "t": "11:34",
+   "tag": "RSI",
+   "text": "地图拉得很近时脚本读不出视角高度，按默认值换算，航点全点偏了。发现后清掉重画：画航线前先把地图拉远到能读出高度的位置。",
+   "en": "Zoomed in too close, the script could not read the camera height, assumed the default and put every waypoint in the wrong place. The course was cleared and redrawn, zooming out to a readable height before plotting."
+  },
   {
    "t": "11:32",
    "tag": "战况",
