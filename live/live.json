@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:45:47+08:00",
+ "updated": "2026-12-27T10:51:22+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -31,10 +31,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_104547.jpg",
+  "src": "live/shots/auto_105122.jpg",
   "t": "13:50",
-  "cap": "得分 700。三队 F-22 正在空中加油；B-2 停在韩国上空等护航，回来后一起从西面海上北上打山体掩体。",
-  "cap_en": "Score 700. The three F-22 pairs are refuelling; the B-2s wait over South Korea for their escort, then all go north together along the western sea to the mountain bunkers."
+  "cap": "F-22 加满油回来了。三架 B-2 从韩国上空出发，沿西面海上北上，F-22 在前面开路，目标是 3 座山体掩体。得分 700。",
+  "cap_en": "The F-22s are back with full tanks. The three B-2s leave South Korea and go north along the western sea behind them, heading for the three mountain bunkers. Score 700."
  },
  "tally": [
   [
