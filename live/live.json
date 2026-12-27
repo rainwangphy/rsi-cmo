@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:04:26+08:00",
+ "updated": "2026-12-27T10:10:00+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:18",
+  "now": "12:24",
   "score": 700,
-  "scoreAt": "12:08",
+  "scoreAt": "12:18",
   "rating": "Average"
  },
  "thresholds": [
@@ -22,19 +22,19 @@
    0
   ],
   [
-   "12:18",
+   "12:08",
    700
   ],
   [
-   "12:08",
+   "12:18",
    700
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_100409.jpg",
-  "t": "12:19",
-  "cap": "两架 B-1B 到达日本海发射区，这次把有目标的 42 枚巡航导弹一次齐射，留 6 枚对付山体掩体旁的防空营。",
-  "cap_en": "Both B-1Bs are at their launch areas over the Sea of Japan. This time 42 cruise missiles go in one salvo; six are kept for the air-defence battalion beside the mountain bunkers."
+  "src": "live/shots/auto_101000.jpg",
+  "t": "12:24",
+  "cap": "12:18 得分 700，软目标全部摧毁。下一步：F-22 空中加油，然后护送 B-2 去打 3 座山体掩体。",
+  "cap_en": "12:18: score 700, every soft target destroyed. Next the F-22s refuel, then escort the B-2s to the three mountain bunkers."
  },
  "tally": [
   [
