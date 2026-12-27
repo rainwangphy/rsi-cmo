@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T11:57:10+08:00",
+ "updated": "2026-12-27T12:00:31+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:48",
-  "score": 700,
-  "scoreAt": "12:18",
-  "rating": "Average"
+  "now": "14:49",
+  "score": 900,
+  "scoreAt": "14:48",
+  "rating": "Minor Victory"
  },
  "thresholds": [
   300,
@@ -28,6 +28,10 @@
   [
    "12:18",
    700
+  ],
+  [
+   "14:48",
+   900
   ]
  ],
  "shot": {
@@ -60,6 +64,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:48",
+   "tag": "战况",
+   "text": "第一座山体掩体被摧毁，+200。得分 900，越过小胜线。两架 B-2 正在规避敌方火力，我方仍无损失。",
+   "en": "The first mountain bunker is destroyed, +200. Score 900, past the line for a minor victory. Two B-2s are evading enemy fire; still no losses."
+  },
   {
    "t": "14:43",
    "tag": "战况",
