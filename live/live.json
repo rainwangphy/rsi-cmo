@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:02:43+08:00",
+ "updated": "2026-12-27T16:03:24+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
@@ -55,17 +55,17 @@
   ],
   [
    "敌情",
-   "击沉 1 艘基洛级 · 另有潜艇在射击（导弹、鱼雷）· 西北偏西有一个未识别的水下目标 · 港口外有锚雷和沉底雷",
-   "12:01",
+   "击沉 1 艘基洛级 · 另有潜艇在射击（导弹、鱼雷），位置不明 · 港口外的雷区已通过",
+   "12:34",
    "Threat",
-   "One Kilo sunk · another submarine keeps firing (missiles and torpedoes) · an unidentified contact to the west-north-west · moored and bottom mines outside the harbour"
+   "One Kilo sunk · another submarine keeps firing (missiles and torpedoes), position unknown · the minefield outside the harbour is behind us"
   ],
   [
    "损失",
-   "无人艇 1 艘沉没（猎手艇）、2 艘扫雷艇被水雷重创，均未扣分",
-   "11:44",
+   "无人艇 2 艘沉没（猎手艇、扫雷艇）、另 1 艘扫雷艇重创，均未扣分 · 潜艇无伤",
+   "12:34",
    "Losses",
-   "One unmanned boat sunk (the sub hunter), two mine-warfare boats badly damaged by mines; no points lost"
+   "Two unmanned boats sunk (sub hunter, mine killer) and another mine killer badly damaged; no points lost · submarines unhurt"
   ],
   [
    "消耗",
@@ -76,6 +76,30 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:34",
+   "tag": "决策",
+   "text": "过了雷区就下潜到跃变层下面（约 225 米），关掉避雷用的主动声呐，改 12 节安静前进，这个速度下拖曳声呐还能用。",
+   "en": "Past the minefield, both submarines dive below the thermal layer (about 225 m), switch off the active mine sonar and slow to a quieter 12 knots, at which their towed sonar arrays still work."
+  },
+  {
+   "t": "12:34",
+   "tag": "RSI",
+   "text": "想设 12 节，读回来是 32 节：“全选”没生效，数字接在了旧值后面。改成先退格清空再输入，两艘都看过截图核对。",
+   "en": "Asked for 12 knots, the window read back 32: select-all did nothing and the digits were added to the old value. The input now deletes the old value first, and both windows were checked on screen."
+  },
+  {
+   "t": "12:13",
+   "tag": "战况",
+   "text": "西北偏西那个水下目标认清了：是海洋生物。",
+   "en": "The contact to the west-north-west turns out to be marine life."
+  },
+  {
+   "t": "12:03",
+   "tag": "战况",
+   "text": "触雷受伤的那艘扫雷艇沉没了，没有扣分。",
+   "en": "The mine-killer boat damaged by a mine sinks; no points are lost."
+  },
   {
    "t": "12:01",
    "tag": "决策",
