@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T11:45:00+08:00",
+ "updated": "2026-12-27T11:46:02+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -60,6 +60,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:43",
+   "tag": "战况",
+   "text": "护航见效：F-22 发射 8 枚中距弹，击落 3 架朝鲜战机（米格-21 两架、米格-23 一架），我方无损失。B-2 正在接近投弹点。",
+   "en": "The escort pays off: the F-22s fire eight medium-range missiles and shoot down three North Korean fighters (two MiG-21s and a MiG-23) with no losses. The B-2s are closing on their release points."
+  },
   {
    "t": "14:25",
    "tag": "战况",
