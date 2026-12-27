@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T23:58:41+08:00",
+ "updated": "2026-12-27T23:59:53+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -75,27 +75,27 @@
   ],
   [
    "损失",
-   "苏-30MKK 5 · 轰-6G 1 · 歼轰-7B 1 · 无人机 6 · 反潜/电侦机 4 · 码头 4 座",
-   "16:32",
+   "有人机 29 架（轰-6G 9 · 苏-30 13 · 运-8 4 · 歼轰-7B 2 · 歼-10 1）· 无人机 9 · 码头 4 座",
+   "19:33",
    "Losses",
-   "5 Su-30MKK, 1 H-6G, 1 JH-7B, 6 drones, 4 Y-8, 4 piers",
-   "2026-12-27T23:40:09+08:00"
+   "29 crewed aircraft (9 H-6G, 13 Su-30, 4 Y-8, 2 JH-7B, 1 J-10), 9 drones, 4 piers",
+   "2026-12-27T23:59:53+08:00"
   ],
   [
    "消耗",
-   "我方 霹雳-15 27 · R-77 17 · 霹雳-12 9 · LS-6 8 · LT-2 8 · S-300 6 · Kh-31P 4；敌方 爱国者 48 · 战斧 32 · AAM-4B 23",
-   "16:32",
+   "我方 霹雳-15 33 · R-77 21 · Kh-31P 20 · Kh-59M 16 · 霹雳-12 13；敌方 爱国者 110 · AAM-4B 32 · 战斧 32 · 标准-6 10",
+   "19:33",
    "Expended",
-   "Ours: 27 PL-15, 17 R-77, 9 PL-12, 8 LS-6, 8 LT-2, 6 S-300, 4 Kh-31P. Theirs: 48 Patriot, 32 Tomahawk, 23 AAM-4B",
-   "2026-12-27T23:40:09+08:00"
+   "Ours: 33 PL-15, 21 R-77, 20 Kh-31P, 16 Kh-59M, 13 PL-12. Theirs: 110 Patriot, 32 AAM-4B, 32 Tomahawk, 10 SM-6",
+   "2026-12-27T23:59:53+08:00"
   ],
   [
    "战果",
-   "F-15J 7 架、韩方 F-15K 2 架、EP-3 1 架、J/FPS-4 雷达 1 部",
-   "16:32",
+   "F-15J 8 架、韩方 F-15K 2 架、EP-3 1 架、J/FPS-4 雷达 1 部",
+   "19:33",
    "Results",
-   "7 F-15J, 2 South Korean F-15K, 1 EP-3, 1 J/FPS-4 radar",
-   "2026-12-27T23:40:09+08:00"
+   "8 F-15J, 2 South Korean F-15K, 1 EP-3, 1 J/FPS-4 radar",
+   "2026-12-27T23:59:53+08:00"
   ],
   [
    "得分",
@@ -107,6 +107,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "19:33",
+   "tag": "战况",
+   "text": "19:30 得分仍是 25。两次大损失：8 架轰-6G 带普通炸弹飞进爱国者射程，全部被击落；8 架苏-30 打完导弹后燃油耗尽坠毁。战机损失不扣分。",
+   "en": "Still 25 points at 19:30. Two heavy losses: 8 H-6G with gravity bombs flew into Patriot range and were all shot down; 8 Su-30 fired their missiles, then ran out of fuel. Lost fighters and bombers cost no points.",
+   "at": "2026-12-27T23:59:53+08:00"
+  },
+  {
+   "t": "19:33",
+   "tag": "决策",
+   "text": "气垫登陆艇预计 22:30 放下（登陆舰离滩头约 90 海里时）。空降继续按兵不动，等爱国者被打掉。",
+   "en": "The landing hovercraft go in at about 22:30, when the dock ships are about 90 nm off the beach. The airdrop stays on hold until the Patriots are destroyed.",
+   "at": "2026-12-27T23:59:53+08:00"
+  },
   {
    "t": "16:32",
    "tag": "决策",
@@ -583,8 +597,8 @@
    "Air-defence suppression",
    "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
    "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
-   "爱国者还没打掉，4 架停场的苏-30 已手动放飞",
-   "no Patriot destroyed yet; 4 idle Su-30 launched by hand"
+   "反辐射导弹已打 20 枚，爱国者还没打掉；战机正在挂弹",
+   "20 anti-radar missiles fired, no Patriot destroyed yet; aircraft rearming"
   ],
   [
    "反舰与反潜",
@@ -615,8 +629,8 @@
    "Camp strikes",
    "歼轰-7A 10 架（AKD-88）+ 苏-30MKK2 8 架（Kh-59M）+ 轰-6G 8 架（FAB-500），双机编组打福斯特、金瑟两个营区",
    "10 JH-7A (KD-88), 8 Su-30MKK2 (Kh-59M) and 8 H-6G (FAB-500) in pairs against Camps Foster and Kinser",
-   "苏-30 和轰-6G 16:00 起出动",
-   "Su-30 and H-6G under way since 16:00"
+   "轰-6G 8 架和苏-30 8 架全部损失；歼轰-7A 天亮后出动",
+   "all 8 H-6G and 8 Su-30 lost; the JH-7A go at daylight"
   ],
   [
    "水面舰队",
@@ -631,8 +645,8 @@
    "Beach landing",
    "气垫登陆艇 8 艘（靠近后手动放下），直升机不进场；登陆区在冲绳西南海岸",
    "8 hovercraft, launched by hand once close; the helicopters stay aboard; landing zone on the south-west coast",
-   "",
-   ""
+   "登陆舰离滩头约 150 海里",
+   "dock ships about 150 nm from the beach"
   ],
   [
    "空降",
