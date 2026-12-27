@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T00:43:29+08:00",
+ "updated": "2026-12-28T00:50:51+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T00:43:29+08:00"
+  "at": "2026-12-28T00:50:51+08:00"
  },
  "thresholds": [
   1000,
@@ -95,11 +95,11 @@
   ],
   [
    "损失",
-   "有人机 33 架（苏-30 15 · 轰-6G 9 · 运-8 4 · 歼轰-7B 4 · 歼-10 1）· 气垫艇 1 · 无人机 12 · 码头 4 座",
-   "25:18",
+   "有人机 33 架（苏-30 15 · 轰-6G 9 · 运-8 4 · 歼轰-7B 4 · 歼-10 1）· 气垫艇 2 · 无人机 12 · 码头 4 座 · 登陆分队 3 个",
+   "25:31",
    "Losses",
-   "33 crewed aircraft, 1 hovercraft, 12 drones, 4 piers",
-   "2026-12-28T00:25:48+08:00"
+   "33 crewed aircraft, 2 hovercraft, 12 drones, 4 piers, 3 landed detachments",
+   "2026-12-28T00:50:51+08:00"
   ],
   [
    "消耗",
@@ -111,11 +111,11 @@
   ],
   [
    "战果",
-   "F-15J 10 架、F-2A 2 架、韩方 F-15K 2 架、EP-3 1 架、J/FPS-4 雷达 1 部",
-   "25:18",
+   "F-15J 10 架、F-2A 2 架、韩方 F-15K 2 架、EP-3 1 架、雷达 1 部、爱国者发射架 3 部、复仇者防空车 1 辆",
+   "25:31",
    "Results",
-   "10 F-15J, 2 F-2A, 2 South Korean F-15K, 1 EP-3, 1 J/FPS-4 radar",
-   "2026-12-28T00:25:38+08:00"
+   "10 F-15J, 2 F-2A, 2 South Korean F-15K, 1 EP-3, 1 radar, 3 Patriot launchers, 1 Avenger",
+   "2026-12-28T00:50:51+08:00"
   ],
   [
    "得分",
@@ -127,6 +127,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "25:31",
+   "tag": "战况",
+   "text": "上岸部队在敌军榴弹炮下坚持了约 15 分钟后全部损失，不扣分。爱国者被打掉 3 部发射架。",
+   "en": "The troops ashore lasted about 15 minutes under howitzer fire; losing them costs no points. Three Patriot launchers are gone.",
+   "at": "2026-12-28T00:50:51+08:00"
+  },
+  {
+   "t": "25:31",
+   "tag": "决策",
+   "text": "赢下本关还差约 1100 分，主要靠空降。先把冲绳的防空雷达打掉：跑道打击停掉，10 架歼轰-7A 改挂反辐射导弹。",
+   "en": "About 1100 more points are needed to win, mainly from the airdrop. First the air-defence radars must go: the runway strikes stop and 10 JH-7A switch to anti-radar missiles.",
+   "at": "2026-12-28T00:50:51+08:00"
+  },
   {
    "t": "25:08",
    "tag": "战况",
@@ -631,8 +645,8 @@
    "Air-defence suppression",
    "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
    "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
-   "反辐射导弹已打 20 枚，爱国者还没打掉；战机正在挂弹",
-   "20 anti-radar missiles fired, no Patriot destroyed yet; aircraft rearming"
+   "原跑道打击的歼轰-7A 10 架改挂反辐射导弹加入，11:30 后出动",
+   "10 JH-7A from the runway strikes re-armed with anti-radar missiles, flying from 11:30"
   ],
   [
    "反舰与反潜",
@@ -655,8 +669,8 @@
    "Runway strikes",
    "歼轰-7A 8 架（LS-6 滑翔炸弹、LT-2 激光炸弹）打外岛跑道",
    "8 JH-7A (LS-6 glide bombs, LT-2 laser bombs) against island runways",
-   "滑翔炸弹和激光炸弹已投 16 枚",
-   "16 glide and laser bombs released"
+   "停止；飞机改去压制防空",
+   "stopped; aircraft moved to air-defence suppression"
   ],
   [
    "打营区",
@@ -679,8 +693,8 @@
    "Beach landing",
    "气垫登陆艇 8 艘（靠近后手动放下），直升机不进场；登陆区在冲绳西南海岸",
    "8 hovercraft, launched by hand once close; the helicopters stay aboard; landing zone on the south-west coast",
-   "01:08 上岸成功，+1000",
-   "ashore at 01:08, +1000"
+   "01:08 上岸 +1000；岸上部队 01:25 前全部损失（不扣分）",
+   "ashore at 01:08, +1000; all troops ashore lost by 01:25 (no points lost)"
   ],
   [
    "空降",
