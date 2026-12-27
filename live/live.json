@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T18:57:24+08:00",
+ "updated": "2026-12-27T19:06:51+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "10:00",
+  "now": "09:00",
   "score": 0,
   "scoreAt": "09:00",
   "rating": ""
@@ -24,7 +24,7 @@
  ],
  "shot": {
   "src": "live/shots/auto_185724.jpg",
-  "t": "10:00",
+  "t": "09:00",
   "cap": "第 7 关开局，正在部署各类任务。",
   "cap_en": "Mission 7 has begun; the missions are being set up."
  },
@@ -63,9 +63,40 @@
    "09:00",
    "Expended",
    "none"
+  ],
+  [
+   "战果",
+   "暂无",
+   "09:00",
+   "Results",
+   "none yet"
   ]
  ],
  "feed": [
+  {
+   "t": "09:00",
+   "tag": "决策",
+   "text": "打击分成两个任务：炸弹和防区外导弹只打 10 条外岛机场跑道（机库、停机坪从清单里删掉，免得分散火力），火箭弹飞机另开一个任务打营区。",
+   "en": "The strikes are split in two: bombs and stand-off weapons go only at the 10 island runways (hangars and ramps are cut from the list so the fire is not spread), and the rocket-armed jets get a separate mission against the camps."
+  },
+  {
+   "t": "09:00",
+   "tag": "决策",
+   "text": "任务铺开：预警机和加油机、三道制空巡逻、反舰、反潜、侦察、防空压制；气垫艇逐艘装满，运输机定在第 2 天早上空投。",
+   "en": "The missions are laid out: early warning and tankers, three air patrols, anti-ship, anti-submarine, reconnaissance and air-defence suppression; the landing craft are loaded one by one and the airdrop is set for the second morning."
+  },
+  {
+   "t": "09:00",
+   "tag": "RSI",
+   "text": "新写两段脚本：一键把框选的机场加进打击清单，再自动删掉跑道以外的条目。",
+   "en": "Two new scripts: one adds a box-selected airfield to the strike list, the other then removes everything but the runway."
+  },
+  {
+   "t": "09:00",
+   "tag": "RSI",
+   "text": "地图缩放一格其实约 1.17 倍，脚本按 1.1 估，镜头一度拉到十几万公里，之后又读错坐标把视角甩到撒哈拉。改了步长、给平移加上限，并改用双击目标清单来定位。",
+   "en": "One wheel notch changes the height about 1.17 times, not the 1.1 the script assumed: the camera flew out past 100,000 km, and a misread position later threw the view to the Sahara. The step is fixed, panning is capped, and the map is now centred by double-clicking a target in the list."
+  },
   {
    "t": "09:00",
    "tag": "决策",
@@ -327,5 +358,99 @@
     "Aim to destroy everything without losses, rather than for 900 points."
    ]
   ]
- }
+ },
+ "plan": [
+  [
+   "预警与加油",
+   "Early warning, tankers",
+   "3 架空警-500、3 架空警-2000、6 架空警-200；6 架轰油-6U、3 架伊尔-78M",
+   "3 KJ-500, 3 KJ-2000, 6 KJ-200; 6 HY-6U, 3 Il-78M",
+   "",
+   ""
+  ],
+  [
+   "制空巡逻",
+   "Air superiority",
+   "北路（对日本方向）歼-11B 28 架、苏-30MKK 24 架；西路歼-10 50 架；舰队上空歼-8F 16 架、苏-30MKK2 8 架",
+   "North, towards Japan: 28 J-11B, 24 Su-30MKK; west: 50 J-10; over the fleet: 16 J-8F, 8 Su-30MKK2",
+   "",
+   ""
+  ],
+  [
+   "防空压制",
+   "Air-defence suppression",
+   "歼-11B 4 架、歼轰-7A 12 架（反辐射导弹），冲绳上空",
+   "4 J-11B and 12 JH-7A with anti-radiation missiles, over Okinawa",
+   "",
+   ""
+  ],
+  [
+   "反舰与反潜",
+   "Anti-ship, anti-submarine",
+   "轰-6G 8 架、歼轰-7 14 架；运-8 反潜机 6 架、直-9C 10 架",
+   "8 H-6G and 14 JH-7; 6 Y-8 patrol aircraft and 10 Z-9C",
+   "",
+   ""
+  ],
+  [
+   "侦察",
+   "Reconnaissance",
+   "无人机 12 架、运-8X 2 架，绕冲绳西侧",
+   "12 drones and 2 Y-8X, west of Okinawa",
+   "",
+   ""
+  ],
+  [
+   "打跑道",
+   "Runway strikes",
+   "轰-6G 8 架、歼轰-7A 14 架、无人机 2 架，目标 10 条外岛跑道",
+   "8 H-6G, 14 JH-7A and 2 drones against 10 island runways",
+   "定于第 1 天 15:00",
+   "set for D1 15:00"
+  ],
+  [
+   "打营区",
+   "Camp strikes",
+   "歼轰-7A 4 架（火箭弹）",
+   "4 JH-7A with rockets",
+   "正在设置",
+   "being set up"
+  ],
+  [
+   "水面舰队",
+   "Surface fleet",
+   "30 艘，正驶向冲绳西面",
+   "30 ships heading for the waters west of Okinawa",
+   "",
+   ""
+  ],
+  [
+   "抢滩",
+   "Beach landing",
+   "气垫登陆艇 8 艘（已装满）、直-8J 8 架",
+   "8 air-cushion landing craft (loaded) and 8 Z-8J",
+   "舰队靠近后出发",
+   "leaves once the fleet is close"
+  ],
+  [
+   "空降",
+   "Airdrop",
+   "伊尔-76 运输机 10 架",
+   "10 Il-76 transports",
+   "定于第 2 天 08:00",
+   "set for D2 08:00"
+  ],
+  [
+   "潜艇",
+   "Submarines",
+   "8 艘已在前方海域",
+   "8 already forward",
+   "",
+   ""
+  ]
+ ],
+ "plan_note": [
+  "任务都已下达，等游戏时间推进；另有时间安排的单独注明。",
+  "All ordered and waiting for the clock; separate timings are noted."
+ ]
 }
