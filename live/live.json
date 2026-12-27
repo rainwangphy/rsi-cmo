@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:55:42+08:00",
+ "updated": "2026-12-28T06:01:19+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:55:42+08:00"
+  "at": "2026-12-28T06:01:19+08:00"
  },
  "thresholds": [
   1000,
@@ -77,11 +77,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_055228.jpg",
-  "t": "29:03",
-  "cap": "第 3 次尝试：一波打击正飞向冲绳的防空阵地。",
-  "cap_en": "Attempt 3: a strike wave on its way to Okinawa's air defences.",
-  "at": "2026-12-28T05:52:28+08:00"
+  "src": "live/shots/auto_060118.jpg",
+  "t": "26:43",
+  "cap": "第 3 次尝试：船坞运输舰被潜艇击沉，读档从登陆处重来。",
+  "cap_en": "Attempt 3: a dock ship sunk by a submarine; reloading from the landing.",
+  "at": "2026-12-28T06:01:19+08:00"
  },
  "tally": [
   [
