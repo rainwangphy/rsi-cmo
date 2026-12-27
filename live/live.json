@@ -1,6 +1,6 @@
 {
  "status": "ended",
- "updated": "2026-12-27T13:02:50+08:00",
+ "updated": "2026-12-27T13:14:45+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -410,5 +410,242 @@
   "h1_en": "Nightmares: an air-strike wargame",
   "lede": "扩展包 Chains of War 第 5 关。RSI Agent 指挥美国空军一方，只看屏幕，只用键盘鼠标。",
   "lede_en": "Mission 5 of the Chains of War expansion. The RSI Agent commands the US Air Force side, seeing only the screen and using only the keyboard and mouse."
+ },
+ "review": {
+  "title": [
+   "本关复盘：四次尝试学到了什么",
+   "What four tries at this mission taught"
+  ],
+  "note": [
+   "每次改几处打法，下一局看管不管用。每种打法只跑了一局，运气的成分分不开。",
+   "Each try changed a few things and the next one showed whether they helped. Every approach ran only once, so luck cannot be separated out."
+  ],
+  "cols": [
+   [
+    "尝试",
+    "Try"
+   ],
+   [
+    "主要打法",
+    "Approach"
+   ],
+   [
+    "软目标",
+    "Soft targets"
+   ],
+   [
+    "山体掩体",
+    "Mountain bunkers"
+   ],
+   [
+    "轰炸机损失",
+    "Bombers lost"
+   ],
+   [
+    "护航发射中距弹",
+    "Escort AMRAAMs"
+   ],
+   [
+    "得分",
+    "Score"
+   ]
+  ],
+  "tries": [
+   {
+    "n": [
+     "第 1 次",
+     "1st"
+    ],
+    "how": [
+     "轰炸机靠隐身直接进场，护航停在朝鲜东岸外。",
+     "Bombers went straight in on stealth alone; the escorts waited off the east coast."
+    ],
+    "v": [
+     "1/6",
+     "0/3",
+     4,
+     1
+    ],
+    "score": "−600",
+    "end": [
+     "放弃重开",
+     "abandoned"
+    ]
+   },
+   {
+    "n": [
+     "第 2 次",
+     "2nd"
+    ],
+    "how": [
+     "从南面进，护航先清战斗机，边打边试。",
+     "Came in from the south, escorts took on the fighters first, tactics worked out on the way."
+    ],
+    "v": [
+     "4/6",
+     "1/3",
+     1,
+     21
+    ],
+    "score": "500",
+    "end": [
+     "游戏崩溃",
+     "game crashed"
+    ]
+   },
+   {
+    "n": [
+     "第 3 次",
+     "3rd"
+    ],
+    "how": [
+     "软目标交给巡航导弹分两批打，护航在三八线南边设屏障。",
+     "Cruise missiles took the soft targets in two waves; the escorts formed a barrier south of the 38th parallel."
+    ],
+    "v": [
+     "5/6",
+     "0/3",
+     3,
+     1
+    ],
+    "score": "0",
+    "end": [
+     "弹药和轰炸机耗尽",
+     "out of bombers and bombs"
+    ]
+   },
+   {
+    "n": [
+     "第 4 次",
+     "4th"
+    ],
+    "how": [
+     "巡航导弹一次齐射；护航开雷达，走在轰炸机前面。",
+     "One cruise-missile salvo; the escorts, radar on, flew ahead of the bombers."
+    ],
+    "v": [
+     "6/6",
+     "2/3",
+     1,
+     17
+    ],
+    "score": "900",
+    "end": [
+     "评级“一般”",
+     "rated Average"
+    ]
+   }
+  ],
+  "foot": [
+   "软目标指 3 座中型指挥掩体、情报总部、通信大楼和潜艇洞库；另一座大型指挥掩体四次都没打掉。轰炸机含 B-2 和 B-1B，中距弹是 F-22 发射的 AMRAAM。损失和导弹数取自各局最后一次查看的清单；第 2 次记于 16:10，之后游戏崩溃。",
+   "Soft targets: three medium command bunkers, the intelligence HQ, the communications building and the submarine pen. The large command bunker survived all four tries. Bombers means B-2 and B-1B; AMRAAMs are those fired by the F-22s. Losses and missiles are from the last list read in each try; for the 2nd that was 16:10, before the game crashed."
+  ],
+  "lessons": [
+   {
+    "h": [
+     "护航决定轰炸机能不能活",
+     "Escorts decide whether bombers live"
+    ],
+    "p": [
+     "护航离得远的第 1、3 次各丢了 3 架 B-2；护航接上战的第 2、4 次，B-2 一共只丢 1 架，是在投弹后撤离时。",
+     "With the escorts far away, the 1st and 3rd tries each lost three B-2s. With the escorts in the fight, the 2nd and 4th lost one B-2 between them, on its way out after bombing."
+    ],
+    "tag": [
+     "撤离阶段还没解决",
+     "The way out is still unsolved"
+    ]
+   },
+   {
+    "h": [
+     "巡航导弹一次齐射",
+     "Fire cruise missiles as one salvo"
+    ],
+    "p": [
+     "第 3 次分两批打，6 个软目标漏了 1 个。第 4 次 42 枚一起到达，防空更难逐个拦，6 个全毁。",
+     "Two waves in the 3rd try missed one of the six soft targets. In the 4th, 42 missiles arrived together, harder to intercept one by one, and all six were destroyed."
+    ],
+    "tag": [
+     "第 4 次用上，只验证过一局",
+     "Used in the 4th try; one game of evidence"
+    ],
+    "ok": true
+   },
+   {
+    "h": [
+     "凭印象的判断要先验证",
+     "Test what you assume"
+    ],
+    "p": [
+     "原以为掩体只有钻地弹打得动，试了 4 枚巡航导弹就打掉一座中型的。原以为 900 分算小胜，结算才知道只是“一般”。",
+     "Bunkers were assumed to need penetrator bombs until a four-missile test destroyed a medium one. 900 points was assumed to be a minor victory; only the final screen showed it is rated Average."
+    ],
+    "tag": [
+     "一个查得早，一个查得晚",
+     "One checked early, one too late"
+    ]
+   },
+   {
+    "h": [
+     "远程防空能把炸弹打下来",
+     "Air defences can shoot bombs down"
+    ],
+    "p": [
+     "第 2 次两枚巨型钻地弹、第 4 次 5 枚钻地弹都在防空圈里被拦下。第 4 次先用巡航导弹打掉守着两座山体掩体的防空营的 3 辆发射车，随后一枚巨型钻地弹炸毁了其中一座。",
+     "Both giant penetrators in the 2nd try and five smaller ones in the 4th were intercepted inside the air-defence ring. In the 4th, cruise missiles first destroyed three launchers of the SAM battalion guarding two mountain bunkers, and one giant bomb then destroyed one of the bunkers."
+    ],
+    "tag": [
+     "大型指挥掩体还在防空圈里",
+     "The large bunker is still inside a ring"
+    ]
+   },
+   {
+    "h": [
+     "游戏的自动动作会盖过命令",
+     "Game automation overrides orders"
+    ],
+    "p": [
+     "发射完的 B-1B 自己朝目标飘过去，被击落；F-22 油一少就自动去找加油机，护航就散了。现在开局先改条令，发射完立刻召回。",
+     "A B-1B that had fired drifted on toward its target and was shot down, and F-22s low on fuel left for the tanker on their own. Now the doctrine is set at the start and bombers are recalled right after firing."
+    ],
+    "tag": [
+     "之后没再因此丢飞机",
+     "No aircraft lost to it since"
+    ],
+    "ok": true
+   },
+   {
+    "h": [
+     "下命令前先核对",
+     "Verify before ordering"
+    ],
+    "p": [
+     "读地图高度时把 km 的 k 认成 1，一条航线画向了俄罗斯；列表高亮行读不出来，差点把航线画给错的飞机。现在读数自检，没确认选中就不下命令。",
+     "The map height once read the k of km as a 1 and a course headed for Russia; an unreadable highlighted row nearly sent a course to the wrong aircraft. Readings are now self-checked and no order goes out until the selection is confirmed."
+    ],
+    "tag": [
+     "脚本已改",
+     "Fixed in the scripts"
+    ],
+    "ok": true
+   }
+  ],
+  "next": [
+   [
+    "大型指挥掩体开局就用巡航导弹打（按数据库 6 枚命中即可），轰炸机不进平壤防空圈。",
+    "Hit the large command bunker with cruise missiles from the start (six hits by the database) and keep the bombers out of the Pyongyang air-defence ring."
+   ],
+   [
+    "护航贴着轰炸机直到撤出来，不是投完弹就散。",
+    "Keep the escorts beside the bombers until they are out, not just until the bombs are gone."
+   ],
+   [
+    "导弹要重新分配：原来打防空营的 6 枚挪去打大型掩体后，山体掩体旁的防空得另想办法。",
+    "The missile budget changes: once the six used on the SAM battalion go to the large bunker, the air defence by the mountain bunkers needs another answer."
+   ],
+   [
+    "目标定为全部打掉、一架不丢，不再拿 900 分当线。",
+    "Aim to destroy everything without losses, rather than for 900 points."
+   ]
+  ]
  }
 }

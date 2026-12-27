@@ -86,9 +86,32 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 .prog .now{font-weight:600}
 .prog .now.ok{color:var(--good)}
 
+.tries{width:100%;border-collapse:collapse}
+.tries th{font-size:13px;font-weight:600;line-height:1.35;color:var(--dim);text-align:left;vertical-align:bottom;padding:0 14px 6px 0}
+.tries td{border-top:1px solid #c6cbc6;padding:8px 14px 8px 0;vertical-align:top}
+.tries .t{white-space:nowrap;font-weight:600}
+.tries .n{text-align:right;width:8em}
+.tries th.n{white-space:nowrap}
+.tries .s{width:9em;padding-right:0;text-align:right}
+.tries .s b{display:block;font-size:22px;line-height:1.15}
+.tries .s small{display:block;font-size:12.5px;color:var(--dim)}
+.tries .lab{display:none}
+.foot{font-size:13px;color:var(--dim);padding-top:8px;border-top:1px solid #c6cbc6}
+.lessons{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 28px;margin-top:22px}
+.lessons li{display:flex;flex-direction:column;border-top:3px solid var(--ink);padding-top:10px}
+.lessons h3{margin-bottom:4px}
+.lessons p{font-size:14px}
+.lessons small{margin-top:auto;padding-top:8px;font-size:13px;font-weight:600;color:var(--dim)}
+.lessons small::before{content:"";display:inline-block;width:9px;height:9px;background:var(--hot);margin-right:7px}
+.lessons small.ok::before{background:var(--good)}
+.next{background:var(--bg);color:var(--ink);padding:14px 20px 16px;margin-top:22px}
+.next ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px 36px;margin-top:8px;font-size:14px}
+.next li{padding-top:6px;border-top:1px solid var(--line)}
+
 @media(max-width:980px){
 .hero .wrap,.data,.log{grid-template-columns:minmax(0,1fr)}
 .cycle{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
+.lessons{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:700px){
 .hero{padding-top:0}
@@ -97,6 +120,17 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 .feed li{grid-template-columns:46px minmax(0,1fr) 92px;gap:4px 10px}
 .changes{margin-inline:-18px;padding-inline:18px}
 .cycle{grid-template-columns:minmax(0,1fr)}
+.tries,.tries tbody{display:block}
+.tries thead{display:none}
+.tries tr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px 10px;border-top:1px solid #c6cbc6;padding-block:10px}
+.tries td{border:0;padding:0;width:auto}
+.tries .t{grid-area:1/1/2/3}
+.tries .s{grid-area:1/3/2/5;width:auto}
+.tries .h{grid-column:1/-1}
+.tries .n{text-align:left;width:auto;font-weight:600}
+.tries th.n{white-space:normal}
+.tries .lab{display:block;font-size:12px;font-weight:400;line-height:1.3;color:var(--dim)}
+.lessons,.next ul{grid-template-columns:minmax(0,1fr)}
 }
 @media(prefers-reduced-motion:reduce){.state i{animation:none!important}}
 </style>
@@ -124,6 +158,14 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 </div></header>
 
 <main>
+<section class="band grey" id="review" hidden><div class="wrap">
+<div class="top"><h2 id="rvTitle"></h2><p id="rvNote"></p></div>
+<table class="tries num" id="rvTries"></table>
+<p class="foot" id="rvFoot"></p>
+<ol class="lessons" id="rvLessons"></ol>
+<div class="next dark"><h3><t-zh>下一次要改什么（还没试过）</t-zh><t-en>What to change next time (not tried yet)</t-en></h3><ul id="rvNext"></ul></div>
+</div></section>
+
 <section class="band"><div class="wrap data">
 <div>
 <h3><t-zh>得分随游戏时间的变化</t-zh><t-en>Score over game time</t-en></h3>
@@ -192,6 +234,8 @@ $("prog").innerHTML=[
   T("摸到了目标的活动区，但没能在同一局里全部找到并击沉。循环也会卡住。","Found where the targets operate, but never got them all in one game. The loop can get stuck.")],
  ["Salvo",T("Chains of War 第 4 关","Chains of War 4"),T("中途停在 1080，Major Defeat","Stuck at 1080, Major Defeat"),T("2290，Major Victory","2290, Major Victory"),1,
   T("每个营只分配够得着的目标；后期在地图上框选，把新基地加进打击清单。","Give each battalion only targets within reach; later, box-select a new base on the map into the strike list.")],
+ ["Nightmares",T("Chains of War 第 5 关","Chains of War 5"),T("第 1 次 −600","1st try −600"),T("900，Average，还没赢","900, Average, not won"),0,
+  T("软目标靠一次巡航导弹齐射全部打掉，护航走在轰炸机前面；还差大型指挥掩体和一座山体掩体。","One cruise-missile salvo took every soft target and the escorts flew ahead of the bombers; the large bunker and one mountain bunker remain.")],
 ].map(([n,s,was,now,ok,how])=>`<li><p><strong>${n}<small>${s}</small></strong></p><p><span class="was">${was}</span><span aria-hidden="true">→</span><span class="now${ok?" ok":""}">${now}</span></p><p class="how">${how}</p></li>`).join("");
 
 const KIND={"战况":["","Situation"],"决策":["d","Decision"]};
@@ -233,6 +277,23 @@ function chart(){
  svg.addEventListener("pointerleave",()=>{xh.setAttribute("visibility","hidden");tip.hidden=true});
 }
 
+// the after-action review: shown only while the data carries one
+function review(){
+ const r=data.review;
+ $("review").hidden=!r;
+ if(!r)return;
+ $("rvTitle").innerHTML=E(...r.title);
+ $("rvNote").innerHTML=E(...r.note);
+ const col=i=>E(...r.cols[i]);
+ $("rvTries").innerHTML=`<thead><tr>${r.cols.map((c,i)=>`<th class="${["t","h","n","n","n","n","s"][i]}">${col(i)}</th>`).join("")}</tr></thead><tbody>`+
+  r.tries.map(t=>`<tr><td class="t">${E(...t.n)}</td><td class="h">${E(...t.how)}</td>`+
+   t.v.map((v,i)=>`<td class="n"><span class="lab">${col(i+2)}</span>${esc(v)}</td>`).join("")+
+   `<td class="s"><b>${esc(t.score)}</b><small>${E(...t.end)}</small></td></tr>`).join("")+`</tbody>`;
+ $("rvFoot").innerHTML=E(...r.foot);
+ $("rvLessons").innerHTML=r.lessons.map(l=>`<li><h3>${E(...l.h)}</h3><p>${E(...l.p)}</p><small${l.ok?' class="ok"':""}>${E(...l.tag)}</small></li>`).join("");
+ $("rvNext").innerHTML=r.next.map(n=>`<li>${E(...n)}</li>`).join("");
+}
+
 function render(){
  const g=data.game,st=data.status,score=+g.score;
  $("hero").classList.toggle("live",st==="live");
@@ -256,7 +317,7 @@ function render(){
  $("feedOld").innerHTML=news.slice(10).map(item).join("");$("older").hidden=news.length<=10;
  $("rsiFeed").innerHTML=data.feed.filter(e=>e.tag==="RSI").map(item).join("");
  $("seriesTable").innerHTML=data.series.map(([t,v])=>`<tr><td>${esc(t)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
- shot();chart();
+ review();shot();chart();
 }
 
 async function load(){
