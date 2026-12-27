@@ -53,13 +53,17 @@ summary{cursor:pointer;font-weight:600;width:max-content;max-width:100%;text-dec
 details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32px 2px 0}
 h3.h{font-size:18px;margin:22px 0 8px}
 .report h3.h{margin-top:0}
-.sit>div{display:grid;grid-template-columns:84px minmax(0,1fr) 72px;gap:4px 14px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line)}
+.sit>div{display:grid;grid-template-columns:84px minmax(0,1fr) 80px;gap:4px 14px;align-items:baseline;padding:7px 0;border-top:1px solid var(--line)}
 .sit>div:last-child{border-bottom:1px solid var(--line)}
 .sit dt{font-size:13.5px;color:var(--dim)}
 .sit dd{font-size:15px;font-weight:600;line-height:1.5}
 .sit dd.at{font-size:12.5px;font-weight:400;color:var(--dim);text-align:right;white-space:nowrap}
 
 .note{color:var(--dim);font-size:14px;margin:-4px 0 8px}
+.clocks b{color:var(--ink);font-weight:600}
+.clocks span{display:inline-block;margin-right:18px}
+time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--dim)}
+.changes time small{color:#a6b4c0}
 .plan{columns:2;column-gap:36px}
 .plan li{break-inside:avoid;display:grid;grid-template-columns:104px minmax(0,1fr);gap:0 14px;padding:6px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.55}
 .plan b{font-weight:600}
@@ -67,7 +71,7 @@ h3.h{font-size:18px;margin:22px 0 8px}
 
 .log{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 36px;align-items:start}
 .log .sub{color:var(--dim);margin-bottom:10px;font-size:14px}
-.feed li{display:grid;grid-template-columns:52px minmax(0,1fr) 128px;gap:4px 14px;padding-block:10px;border-top:1px solid #c6cbc6}
+.feed li{display:grid;grid-template-columns:82px minmax(0,1fr) 128px;gap:4px 14px;padding-block:10px;border-top:1px solid #c6cbc6}
 .feed time{font-weight:600}
 .feed .k{font-size:14px;font-weight:600;color:var(--dim);margin-right:8px}
 .feed li:not(:has(.map))>div{grid-column:2/-1}
@@ -75,7 +79,7 @@ h3.h{font-size:18px;margin:22px 0 8px}
 .feed .map{margin-top:4px}
 .changes{background:var(--navy);color:#f3f6f8;padding:14px 18px 4px;margin-top:22px}
 .changes .sub{color:#a6b4c0}
-.changes li{border-color:#263a4d;grid-template-columns:52px minmax(0,1fr);padding-block:9px}
+.changes li{border-color:#263a4d;grid-template-columns:82px minmax(0,1fr);padding-block:9px}
 .changes time{color:#a6b4c0}
 
 .record{width:100%;border-collapse:collapse;font-size:14.5px;line-height:1.5}
@@ -132,7 +136,8 @@ h3.h{font-size:18px;margin:22px 0 8px}
 .sit dd.at{grid-column:2;grid-row:1}
 .plan{columns:1}
 .plan li{grid-template-columns:92px minmax(0,1fr)}
-.feed li{grid-template-columns:46px minmax(0,1fr) 92px;gap:4px 10px}
+.feed li{grid-template-columns:76px minmax(0,1fr) 82px;gap:4px 10px}
+.changes li{grid-template-columns:76px minmax(0,1fr)}
 .changes{margin-inline:-18px;padding-inline:18px}
 .cycle,.know{grid-template-columns:minmax(0,1fr)}
 .record,.record tbody,.record tr,.record td{display:block}
@@ -173,14 +178,15 @@ h3.h{font-size:18px;margin:22px 0 8px}
 <div class="gauge num">
 <div class="rail s" id="railS"></div>
 <p><b><t-zh>游戏时间</t-zh><t-en>Game time</t-en> <strong id="clock"></strong></b><span id="left"></span></p>
-<div class="rail" id="railT" style="margin-bottom:0"></div>
+<div class="rail" id="railT" style="margin-bottom:10px"></div>
+<p><b><t-zh>现实时间</t-zh><t-en>Real time</t-en> <strong id="realClock"></strong></b><span id="realSince"></span></p>
 </div>
 </div>
 </div></header>
 
 <main>
 <section class="band" id="report"><div class="wrap">
-<div class="top"><h2><t-zh>本局战报</t-zh><t-en>This game: battle report</t-en></h2><p class="num" id="updated"></p></div>
+<div class="top"><h2><t-zh>本局战报</t-zh><t-en>This game: battle report</t-en></h2><p class="num clocks" id="updated"></p></div>
 <div class="report">
 <div>
 <h3 class="h"><t-zh>态势</t-zh><t-en>Situation</t-en></h3>
@@ -252,6 +258,18 @@ let data=null,pinned=null,timer=null,sig="";
 const multi=()=>mins(data.game.end)>1440;
 const lab=t=>{if(!multi())return[t,t];const m=mins(t),d=Math.floor(m/1440)+1,c=hm(m%1440);return["第"+d+"天 "+c,"D"+d+" "+c]};
 const TL=t=>{const[z,e]=lab(t);return T(esc(z),esc(e))},Lt=t=>lab(t)[isEn()?1:0];
+// the real clock, in the reader's own time zone: every report carries it next to the game's
+const real=iso=>{if(!iso)return["",""];const d=new Date(iso),p=n=>String(n).padStart(2,"0"),c=p(d.getHours())+":"+p(d.getMinutes());
+ return[`${d.getMonth()+1}/${d.getDate()} ${c}`,`${d.getDate()} ${d.toLocaleString("en-GB",{month:"short"})} ${c}`]};
+const RL=iso=>T(...real(iso));
+const dur=ms=>{const m=Math.max(0,Math.round(ms/60000)),h=Math.floor(m/60);return h?[`${h} 小时 ${m%60} 分`,`${h} h ${m%60} min`]:[`${m} 分钟`,`${m} min`]};
+function clocks(){
+ const g=data.game,at=g.at||data.updated,[az,ae]=dur(Date.now()-new Date(at)),run=g.began&&dur((data.status==="live"?Date.now():new Date(data.updated))-new Date(g.began));
+ $("realClock").innerHTML=RL(at);
+ $("realSince").innerHTML=T(az+"前读取","read "+ae+" ago");
+ $("updated").innerHTML=`<span>${T("游戏时间","Game time")} <b>${TL(g.now)}</b></span><span>${T("现实时间","Real time")} <b>${RL(at)}</b>${T("（"+az+"前）"," ("+ae+" ago)")}</span>`+
+  (run?`<span>${T("本局开打于","Broadcast began")} <b>${RL(g.began)}</b>${T("，已进行 "+run[0],", "+run[1]+" so far")}</span>`:"");
+}
 
 // earlier games: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
 const RECORD=[
@@ -311,20 +329,20 @@ function know(){
 const KIND={"战况":["","Situation"],"决策":["d","Decision"]};
 const item=e=>{
  const k=KIND[e.tag];
- return `<li><time>${TL(e.t)}</time><div><p>${k?`<span class="k ${k[0]}">${E(e.tag,k[1])}</span>`:""}${E(e.text,e.en)}</p></div>${e.img?`<a class="map" href="${esc(e.img)}"><img src="${esc(e.img)}" alt="${esc(e.t)}" loading="lazy"></a>`:""}</li>`;
+ return `<li><time>${TL(e.t)}<small>${RL(e.at)}</small></time><div><p>${k?`<span class="k ${k[0]}">${E(e.tag,k[1])}</span>`:""}${E(e.text,e.en)}</p></div>${e.img?`<a class="map" href="${esc(e.img)}"><img src="${esc(e.img)}" alt="${esc(e.t)}" loading="lazy"></a>`:""}</li>`;
 };
 
 function shot(){
  const s=pinned||data.shot;
  $("shot").src=s.src;
- const[z,en]=lab(s.t);$("shotCap").innerHTML=T(esc(z)+"，"+esc(s.cap),esc(en)+". "+esc(s.cap_en||s.cap));
+ const[z,en]=lab(s.t),[rz,re]=real(s.at);$("shotCap").innerHTML=T(esc(z)+(rz?"（现实 "+rz+"）":"")+"，"+esc(s.cap),esc(en)+(re?" (real "+re+")":"")+". "+esc(s.cap_en||s.cap));
  $("latest").hidden=!pinned;
 }
 
 function chart(){
  const el=$("chart"),W=el.clientWidth,H=el.clientHeight,L=8,R=52,T0=14,B=28;
  const t0=mins(data.game.start),t1=mins(data.game.end);
- const pts=data.series.map(([t,v])=>({t,v:+v,m:mins(t)-t0}));
+ const pts=data.series.map(([t,v,at])=>({t,v:+v,at,m:mins(t)-t0}));
  const top=Math.max(...data.thresholds,...pts.map(p=>p.v))*1.05,low=Math.min(0,...pts.map(p=>p.v))*1.1;
  const x=m=>L+(W-L-R)*m/(t1-t0),y=v=>T0+(H-T0-B)*(top-v)/(top-low),last=pts[pts.length-1];
  const line=pts.map(p=>x(p.m)+","+y(p.v)).join(" ");
@@ -341,7 +359,7 @@ function chart(){
   const px=e.clientX-svg.getBoundingClientRect().left;
   const p=pts.reduce((a,b)=>Math.abs(x(b.m)-px)<Math.abs(x(a.m)-px)?b:a);
   xh.setAttribute("x1",x(p.m));xh.setAttribute("x2",x(p.m));xh.setAttribute("visibility","visible");
-  tip.hidden=false;tip.textContent=isEn()?`${Lt(p.t)}, ${p.v} points`:`${Lt(p.t)}，${p.v} 分`;
+  tip.hidden=false;const r=real(p.at)[isEn()?1:0];tip.textContent=isEn()?`${Lt(p.t)}${r?" (real "+r+")":""}, ${p.v} points`:`${Lt(p.t)}${r?"（现实 "+r+"）":""}，${p.v} 分`;
   tip.style.left=Math.min(Math.max(x(p.m),64),W-64)+"px";tip.style.top=Math.max(y(p.v)-42,0)+"px";
  };
  svg.addEventListener("pointermove",move);svg.addEventListener("pointerdown",move);
@@ -379,16 +397,15 @@ function render(){
  $("clock").innerHTML=TL(g.now);
  $("left").innerHTML=T(`还剩 ${Math.floor(left/60)} 小时 ${left%60} 分`,`${Math.floor(left/60)} h ${left%60} min left`);
  $("railT").innerHTML=`<i style="width:${(n-a)/(b-a)*100}%"></i>`;
- const d=new Date(data.updated),o={month:"numeric",day:"numeric",hour:"2-digit",minute:"2-digit",hour12:false};
- $("updated").innerHTML=T("数据更新于 "+d.toLocaleString("zh-CN",o),"Updated "+d.toLocaleString("en-GB",{...o,month:"short"}));
- $("tally").innerHTML=data.tally.map(([k,v,t,ke,ve])=>`<div><dt>${E(k,ke)}</dt><dd>${E(v,ve)}</dd><dd class="at">${TL(t)}</dd></div>`).join("");
+ clocks();
+ $("tally").innerHTML=data.tally.map(([k,v,t,ke,ve,at])=>`<div><dt>${E(k,ke)}</dt><dd>${E(v,ve)}</dd><dd class="at">${TL(t)}<small>${RL(at)}</small></dd></div>`).join("");
  const plan=data.plan||[];$("planBox").hidden=!plan.length;$("planNote").innerHTML=data.plan_note?E(...data.plan_note):"";
  $("plan").innerHTML=plan.map(([n,ne,v,ve,w,we])=>`<li><b>${E(n,ne)}</b><span>${E(v,ve)}</span>${w?`<small>${E(w,we)}</small>`:""}</li>`).join("");
  const news=data.feed.filter(e=>e.tag!=="RSI");
  $("feed").innerHTML=news.slice(0,10).map(item).join("");
  $("feedOld").innerHTML=news.slice(10).map(item).join("");$("older").hidden=news.length<=10;
  $("rsiFeed").innerHTML=data.feed.filter(e=>e.tag==="RSI").map(item).join("");
- $("seriesTable").innerHTML=data.series.map(([t,v])=>`<tr><td>${TL(t)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
+ $("seriesTable").innerHTML=`<tr><td>${T("游戏时间","Game time")}</td><td>${T("现实时间","Real time")}</td><td>${T("得分","Score")}</td></tr>`+data.series.map(([t,v,at])=>`<tr><td>${TL(t)}</td><td>${RL(at)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
  record();know();review();shot();chart();
 }
 
@@ -408,14 +425,14 @@ for(const id of ["feed","feedOld"])$(id).addEventListener("click",e=>{
  if(!a)return;
  e.preventDefault();
  const f=data.feed.find(f=>f.img===a.getAttribute("href"));
- pinned={src:f.img,t:f.t,cap:f.text,cap_en:f.en};shot();
+ pinned={src:f.img,t:f.t,at:f.at,cap:f.text,cap_en:f.en};shot();
  $("hero").scrollIntoView({behavior:"smooth",block:"end"});
 });
 $("latest").onclick=()=>{pinned=null;shot()};
 const retitle=()=>{document.title=isEn()?"Live wargame · RSI-CMO":"实时推演 · RSI-CMO"};
 addEventListener("lang",retitle);
 let w=0;addEventListener("resize",()=>{if(data&&$("chart").clientWidth!==w){w=$("chart").clientWidth;chart()}});
-retitle();load();timer=setInterval(load,30000);
+retitle();load();timer=setInterval(load,30000);setInterval(()=>data&&clocks(),30000);
 }
 </script>
 </body>

@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T19:15:00+08:00",
+ "updated": "2026-12-27T19:20:20+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -8,7 +8,9 @@
   "score": 0,
   "scoreAt": "09:00",
   "rating": "",
-  "zulu_offset": 8
+  "zulu_offset": 8,
+  "began": "2026-12-27T17:09:05+08:00",
+  "at": "2026-12-27T19:20:20+08:00"
  },
  "thresholds": [
   1000,
@@ -20,14 +22,16 @@
  "series": [
   [
    "09:00",
-   0
+   0,
+   "2026-12-27T17:09:05+08:00"
   ]
  ],
  "shot": {
   "src": "live/shots/auto_191500.jpg",
   "t": "09:00",
   "cap": "第 7 关开局，任务已基本部署完，即将推进游戏时间。",
-  "cap_en": "Mission 7: the missions are nearly all set up; the clock is about to run."
+  "cap_en": "Mission 7: the missions are nearly all set up; the clock is about to run.",
+  "at": "2026-12-27T19:15:00+08:00"
  },
  "tally": [
   [
@@ -35,86 +39,106 @@
    "登陆部队在嘉手纳以南上岸，空降兵在更南面着陆，打掉标记目标和琉球各机场跑道 · 限时 3 天",
    "09:00",
    "Objective",
-   "Land marines just south of Kadena and paratroops further south, destroy the marked targets and the island chain's runways, within 3 days"
+   "Land marines just south of Kadena and paratroops further south, destroy the marked targets and the island chain's runways, within 3 days",
+   "2026-12-27T17:09:05+08:00"
   ],
   [
    "我方兵力",
    "约 290 架军机 · 登陆舰 6 艘 · 驱护舰和导弹艇 24 艘 · 潜艇 8 艘",
    "09:00",
    "Own forces",
-   "About 290 aircraft, 6 amphibious ships, 24 escorts and missile boats, 8 submarines"
+   "About 290 aircraft, 6 amphibious ships, 24 escorts and missile boats, 8 submarines",
+   "2026-12-27T17:09:05+08:00"
   ],
   [
    "敌情",
    "日美海空力量正在恢复，至少 5 艘潜艇在外海；台湾未参战，尽量不去招惹",
    "09:00",
    "Threat",
-   "Japanese and US sea and air forces are recovering, with at least 5 submarines at sea; Taiwan has not joined and is best left alone"
+   "Japanese and US sea and air forces are recovering, with at least 5 submarines at sea; Taiwan has not joined and is best left alone",
+   "2026-12-27T17:09:05+08:00"
   ],
   [
    "损失",
    "无",
    "09:00",
    "Losses",
-   "none"
+   "none",
+   "2026-12-27T17:09:05+08:00"
   ],
   [
    "消耗",
    "无",
    "09:00",
    "Expended",
-   "none"
+   "none",
+   "2026-12-27T17:09:05+08:00"
   ],
   [
    "战果",
    "暂无",
    "09:00",
    "Results",
-   "none yet"
+   "none yet",
+   "2026-12-27T19:06:51+08:00"
   ]
  ],
  "feed": [
   {
    "t": "09:00",
    "tag": "决策",
+   "text": "打营区的任务设好：火箭弹飞机打登陆场旁的福斯特和金瑟营区，第 1 天 16:00 出动。任务部署完毕，存档后开始推进游戏时间。",
+   "en": "The camp strike is set: the rocket-armed jets go for Camps Foster and Kinser beside the beaches at D1 16:00. Everything is laid out; the game is saved and the clock starts.",
+   "at": "2026-12-27T19:20:20+08:00"
+  },
+  {
+   "t": "09:00",
+   "tag": "决策",
    "text": "打击分成两个任务：炸弹和防区外导弹只打 10 条外岛机场跑道（机库、停机坪从清单里删掉，免得分散火力），火箭弹飞机另开一个任务打营区。",
-   "en": "The strikes are split in two: bombs and stand-off weapons go only at the 10 island runways (hangars and ramps are cut from the list so the fire is not spread), and the rocket-armed jets get a separate mission against the camps."
+   "en": "The strikes are split in two: bombs and stand-off weapons go only at the 10 island runways (hangars and ramps are cut from the list so the fire is not spread), and the rocket-armed jets get a separate mission against the camps.",
+   "at": "2026-12-27T19:06:51+08:00"
   },
   {
    "t": "09:00",
    "tag": "决策",
    "text": "任务铺开：预警机和加油机、三道制空巡逻、反舰、反潜、侦察、防空压制；气垫艇逐艘装满，运输机定在第 2 天早上空投。",
-   "en": "The missions are laid out: early warning and tankers, three air patrols, anti-ship, anti-submarine, reconnaissance and air-defence suppression; the landing craft are loaded one by one and the airdrop is set for the second morning."
+   "en": "The missions are laid out: early warning and tankers, three air patrols, anti-ship, anti-submarine, reconnaissance and air-defence suppression; the landing craft are loaded one by one and the airdrop is set for the second morning.",
+   "at": "2026-12-27T19:06:51+08:00"
   },
   {
    "t": "09:00",
    "tag": "RSI",
    "text": "新写两段脚本：一键把框选的机场加进打击清单，再自动删掉跑道以外的条目。",
-   "en": "Two new scripts: one adds a box-selected airfield to the strike list, the other then removes everything but the runway."
+   "en": "Two new scripts: one adds a box-selected airfield to the strike list, the other then removes everything but the runway.",
+   "at": "2026-12-27T19:06:51+08:00"
   },
   {
    "t": "09:00",
    "tag": "RSI",
    "text": "地图缩放一格其实约 1.17 倍，脚本按 1.1 估，镜头一度拉到十几万公里，之后又读错坐标把视角甩到撒哈拉。改了步长、给平移加上限，并改用双击目标清单来定位。",
-   "en": "One wheel notch changes the height about 1.17 times, not the 1.1 the script assumed: the camera flew out past 100,000 km, and a misread position later threw the view to the Sahara. The step is fixed, panning is capped, and the map is now centred by double-clicking a target in the list."
+   "en": "One wheel notch changes the height about 1.17 times, not the 1.1 the script assumed: the camera flew out past 100,000 km, and a misread position later threw the view to the Sahara. The step is fixed, panning is capped, and the map is now centred by double-clicking a target in the list.",
+   "at": "2026-12-27T19:06:51+08:00"
   },
   {
    "t": "09:00",
    "tag": "决策",
    "text": "先弄清计分和现有任务：记分表刻度从 1000 到 2500，开局 0 分被评为 Disaster；游戏只预设了一个雷达任务，制空、打击、预警加油、登陆和空降都要自己建。",
-   "en": "First the score and the existing orders: the dial runs from 1000 to 2500 and the opening 0 points reads Disaster. The game has set up only one radar mission; air superiority, strikes, early warning, tankers, the landing and the airdrop all have to be built."
+   "en": "First the score and the existing orders: the dial runs from 1000 to 2500 and the opening 0 points reads Disaster. The game has set up only one radar mission; air superiority, strikes, early warning, tankers, the landing and the airdrop all have to be built.",
+   "at": "2026-12-27T17:09:05+08:00"
   },
   {
    "t": "09:00",
    "tag": "RSI",
    "text": "这一关跨三天，直播页和自动发布器原来只会读当天时间：改成能显示“第 2 天 09:00”，倒计时也认得天数了。",
-   "en": "This mission runs three days, and the live page and publisher only understood a single day: they now show “D2 09:00” and read days in the countdown."
+   "en": "This mission runs three days, and the live page and publisher only understood a single day: they now show “D2 09:00” and read days in the countdown.",
+   "at": "2026-12-27T17:09:05+08:00"
   },
   {
    "t": "09:00",
    "tag": "战况",
    "text": "第 7 关开局：中方要在 3 天内先夺制空权、打掉跑道，再把部队送上冲绳。",
-   "en": "Mission 7 opens: China has 3 days to take the air, cut the runways and then put its forces ashore on Okinawa."
+   "en": "Mission 7 opens: China has 3 days to take the air, cut the runways and then put its forces ashore on Okinawa.",
+   "at": "2026-12-27T17:09:05+08:00"
   }
  ],
  "head": {
@@ -412,10 +436,10 @@
   [
    "打营区",
    "Camp strikes",
-   "歼轰-7A 4 架（火箭弹）",
-   "4 JH-7A with rockets",
-   "正在设置",
-   "being set up"
+   "歼轰-7A 4 架（火箭弹），目标是登陆场旁的福斯特、金瑟两个营区",
+   "4 JH-7A with rockets against Camps Foster and Kinser, beside the beaches",
+   "定于第 1 天 16:00",
+   "set for D1 16:00"
   ],
   [
    "水面舰队",
