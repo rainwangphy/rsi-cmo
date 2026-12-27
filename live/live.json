@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T07:05:46+08:00",
+ "updated": "2026-12-28T07:11:21+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "27:10",
+  "now": "28:12",
   "score": 1125,
   "scoreAt": "27:03",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T07:05:46+08:00"
+  "at": "2026-12-28T07:11:21+08:00"
  },
  "thresholds": [
   1000,
@@ -87,11 +87,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_070546.jpg",
-  "t": "27:10",
+  "src": "live/shots/auto_071120.jpg",
+  "t": "28:12",
   "cap": "第 3 次尝试：登陆部队开始摧毁敌方雷达。",
   "cap_en": "Attempt 3: the landed troops start destroying enemy radars.",
-  "at": "2026-12-28T07:05:46+08:00"
+  "at": "2026-12-28T07:11:21+08:00"
  },
  "tally": [
   [
