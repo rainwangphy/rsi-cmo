@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:11:44+08:00",
+ "updated": "2026-12-27T10:17:21+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:24",
+  "now": "12:45",
   "score": 700,
   "scoreAt": "12:18",
   "rating": "Average"
@@ -31,10 +31,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_101000.jpg",
-  "t": "12:24",
-  "cap": "12:18 得分 700，软目标全部摧毁。下一步：F-22 空中加油，然后护送 B-2 去打 3 座山体掩体。",
-  "cap_en": "12:18: score 700, every soft target destroyed. Next the F-22s refuel, then escort the B-2s to the three mountain bunkers."
+  "src": "live/shots/auto_101721.jpg",
+  "t": "12:45",
+  "cap": "最后 6 枚导弹打向山体掩体旁的防空营。三队 F-22 正飞去空中加油，回来后护送 B-2 打山体掩体。得分 700。",
+  "cap_en": "The last six missiles head for the air-defence battalion beside the mountain bunkers. The three F-22 pairs are off to refuel and will then escort the B-2s. Score 700."
  },
  "tally": [
   [
