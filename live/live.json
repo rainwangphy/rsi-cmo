@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T09:08:29+08:00",
+ "updated": "2026-12-27T09:14:12+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:01",
+  "now": "11:00",
   "score": 0,
   "scoreAt": "11:00",
   "rating": "Disaster"
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_090406.jpg",
-  "t": "11:01",
-  "cap": "第 4 次尝试：重新开局中。",
-  "cap_en": "Fourth attempt: the scenario is being restarted."
+  "src": "live/shots/auto_091412.jpg",
+  "t": "11:00",
+  "cap": "第 4 次开局：F-22 开雷达护航；B-2 设为投完弹不抄近路返航，先停在韩国上空；B-1B 前出发射区。",
+  "cap_en": "Fourth attempt: F-22s fly with radar on; the B-2s wait over South Korea and will not cut across the North after bombing; the B-1Bs head for their launch areas."
  },
  "tally": [
   [
