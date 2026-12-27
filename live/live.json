@@ -1,16 +1,15 @@
 {
  "status": "live",
- "updated": "2026-12-28T03:30:09+08:00",
+ "updated": "2026-12-28T03:30:33+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
   "now": "09:00",
-  "score": 300,
-  "scoreAt": "34:03",
+  "score": 0,
+  "scoreAt": "09:00",
   "rating": "Disaster",
   "zulu_offset": 8,
-  "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T03:30:09+08:00"
+  "began": "2026-12-28T03:30:33+08:00"
  },
  "thresholds": [
   1000,
@@ -19,99 +18,13 @@
   2125,
   2500
  ],
- "series": [
-  [
-   "09:00",
-   0,
-   "2026-12-27T22:41:46+08:00"
-  ],
-  [
-   "12:01",
-   25,
-   "2026-12-27T23:16:49+08:00"
-  ],
-  [
-   "16:32",
-   25,
-   "2026-12-27T23:40:04+08:00"
-  ],
-  [
-   "19:33",
-   25,
-   "2026-12-27T23:58:41+08:00"
-  ],
-  [
-   "22:34",
-   25,
-   "2026-12-28T00:19:57+08:00"
-  ],
-  [
-   "25:08",
-   1025,
-   "2026-12-28T00:25:38+08:00"
-  ],
-  [
-   "25:18",
-   1025,
-   "2026-12-28T00:25:34+08:00"
-  ],
-  [
-   "25:31",
-   1025,
-   "2026-12-28T00:43:29+08:00"
-  ],
-  [
-   "28:38",
-   625,
-   "2026-12-28T01:17:09+08:00"
-  ],
-  [
-   "28:39",
-   625,
-   "2026-12-28T01:23:02+08:00"
-  ],
-  [
-   "30:23",
-   675,
-   "2026-12-28T01:40:24+08:00"
-  ],
-  [
-   "30:31",
-   700,
-   "2026-12-28T01:40:24+08:00"
-  ],
-  [
-   "30:37",
-   750,
-   "2026-12-28T01:40:24+08:00"
-  ],
-  [
-   "30:53",
-   800,
-   "2026-12-28T01:40:24+08:00"
-  ],
-  [
-   "31:28",
-   800,
-   "2026-12-28T01:39:49+08:00"
-  ],
-  [
-   "33:16",
-   800,
-   "2026-12-28T02:22:21+08:00"
-  ],
-  [
-   "34:03",
-   300,
-   "2026-12-28T02:41:57+08:00"
-  ]
- ],
+ "series": [],
  "shot": {
-  "src": "live/shots/auto_033009.jpg",
+  "src": "live/shots/m7_try3_start.jpg",
   "t": "09:00",
-  "cap": "第 2 次尝试：准备第二波防空压制。",
-  "cap_en": "Attempt 2: preparing the second wave against the air defences.",
-  "at": "2026-12-28T03:30:09+08:00"
+  "cap": "第 3 次尝试：开局布置完成，时间还没开始走。",
+  "cap_en": "Attempt 3: the opening orders are in; the clock has not started.",
+  "at": "2026-12-28T03:30:33+08:00"
  },
  "tally": [
   [
@@ -124,11 +37,11 @@
   ],
   [
    "我方兵力",
-   "约 290 架军机 · 登陆舰 6 艘 · 驱护舰和导弹艇 24 艘 · 潜艇 8 艘",
+   "约 290 架军机 · 登陆舰 6 艘（4 艘留后）· 驱护舰和导弹艇 24 艘 · 潜艇 8 艘",
    "09:00",
    "Own forces",
-   "About 290 aircraft, 6 amphibious ships, 24 escorts and missile boats, 8 submarines",
-   "2026-12-27T17:09:05+08:00"
+   "About 290 aircraft, 6 amphibious ships (4 held back), 24 escorts and missile boats, 8 submarines",
+   "2026-12-28T03:30:33+08:00"
   ],
   [
    "敌情",
@@ -140,38 +53,59 @@
   ],
   [
    "损失",
-   "有人机 33 架（苏-30 15 · 轰-6G 9 · 运-8 4 · 歼轰-7B 4 · 歼-10 1）· 气垫艇 2 · 无人机 12 · 码头 4 座 · 登陆分队 3 个",
-   "25:31",
+   "还没有",
+   "09:00",
    "Losses",
-   "33 crewed aircraft, 2 hovercraft, 12 drones, 4 piers, 3 landed detachments",
-   "2026-12-28T00:50:51+08:00"
+   "None yet",
+   "2026-12-28T03:30:33+08:00"
   ],
   [
    "消耗",
-   "我方 霹雳-15 33 · R-77 21 · Kh-31P 20 · Kh-59M 16 · 霹雳-12 13；敌方 爱国者 110 · AAM-4B 32 · 战斧 32 · 标准-6 10",
-   "19:33",
+   "还没有",
+   "09:00",
    "Expended",
-   "Ours: 33 PL-15, 21 R-77, 20 Kh-31P, 16 Kh-59M, 13 PL-12. Theirs: 110 Patriot, 32 AAM-4B, 32 Tomahawk, 10 SM-6",
-   "2026-12-27T23:59:53+08:00"
+   "Nothing yet",
+   "2026-12-28T03:30:33+08:00"
   ],
   [
    "战果",
-   "F-15J 10 架、F-2A 2 架、韩方 F-15K 2 架、爱国者雷达 1 部、发射架 8 部、雷达 2 部、防空车 1 辆、装甲车 8 辆",
-   "31:28",
+   "还没有",
+   "09:00",
    "Results",
-   "10 F-15J, 2 F-2A, 2 South Korean F-15K, 1 Patriot radar, 8 Patriot launchers, 2 radars, 1 Avenger, 8 APCs",
-   "2026-12-28T01:40:24+08:00"
+   "None yet",
+   "2026-12-28T03:30:33+08:00"
   ],
   [
    "得分",
-   "800（上岸 +1000、机动目标 +150、关键设施 +50、运输直升机 −400）",
-   "31:28",
+   "0",
+   "09:00",
    "Score",
-   "800 (+1000 landing, +150 mobile units, +50 facilities, −400 helicopters)",
-   "2026-12-28T01:40:24+08:00"
+   "0",
+   "2026-12-28T03:30:33+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "09:00",
+   "tag": "RSI",
+   "text": "第 3 次尝试的新规则，都来自第 2 次的失败：没有任务的舰船不靠近敌区（沉一艘坦克登陆舰扣 500 分）；放下气垫艇后舰队马上返航；潜艇全部用来给舰队清路。开局设置好后另存一份，以后重开不必再从头布置。",
+   "en": "New rules for attempt 3, all taken from the losses in attempt 2: no ship without a job goes near the enemy (a sunk tank landing ship costs 500 points); the fleet turns home as soon as the hovercraft are away; every submarine clears the fleet's way. The finished setup is saved separately, so a restart no longer means setting up again.",
+   "at": "2026-12-28T03:30:33+08:00"
+  },
+  {
+   "t": "09:00",
+   "tag": "决策",
+   "text": "第 3 次尝试开局：只让两艘船坞运输舰（载气垫艇）前出，另 4 艘登陆舰留在家里；8 架运输直升机转场回岸上；8 艘潜艇全部反潜；舰队停在冲绳西面约 85 海里放艇；打营区、打跑道等防空雷达打掉再开始。",
+   "en": "Attempt 3 begins: only the two dock ships (with the hovercraft) go forward and the other four landing ships stay home; the 8 transport helicopters fly back ashore; all 8 submarines hunt submarines; the fleet stops about 85 nm west of Okinawa to launch; strikes wait until the air-defence radars are gone.",
+   "at": "2026-12-28T03:30:33+08:00"
+  },
+  {
+   "t": "34:03",
+   "tag": "复盘",
+   "text": "第 2 次尝试结束：舰队西撤途中被美军潜艇伏击，一艘坦克登陆舰沉没扣 500 分，另有多艘护卫舰艇沉没，分数从 800 掉到 300。带着不需要进场的舰船过去是我的错。",
+   "en": "Attempt 2 ends: on its way back west the fleet ran into US submarines. A sunk tank landing ship cost 500 points, several escorts went down too, and the score fell from 800 to 300. Taking ships that did not need to be there was my mistake.",
+   "at": "2026-12-28T03:30:33+08:00"
+  },
   {
    "t": "33:16",
    "tag": "决策",
@@ -447,8 +381,8 @@
   }
  ],
  "head": {
-  "h1": "Okinawa Bound：两栖登陆（虚构想定）· 第 2 次尝试",
-  "h1_en": "Okinawa Bound: an amphibious landing (fiction), attempt 2",
+  "h1": "Okinawa Bound：两栖登陆（虚构想定）· 第 3 次尝试",
+  "h1_en": "Okinawa Bound: an amphibious landing (fiction), attempt 3",
   "lede": "扩展包 Chains of War 第 7 关。这一关 RSI Agent 指挥中方，3 天内对冲绳做两栖登陆和空降。只看屏幕，只用键盘鼠标。",
   "lede_en": "Mission 7 of the Chains of War expansion. In this one the RSI Agent commands China's side: land by sea and by air on Okinawa within 3 days. It sees only the screen and uses only the keyboard and mouse."
  },
@@ -703,80 +637,80 @@
    "Air superiority",
    "北路（对日本方向）歼-11B、苏-30MKK；西路歼-10 50 架；舰队上空歼-8F 16 架、苏-30MKK2 8 架",
    "North, towards Japan: J-11B and Su-30MKK; west: 50 J-10; over the fleet: 16 J-8F, 8 Su-30MKK2",
-   "北路不自动加油、不出巡逻区追击",
-   "north: no auto-refuelling, no chases"
+   "北路和舰队巡逻：不自动加油、不出区追击",
+   "north and fleet patrols: no auto-refuelling, no chases"
   ],
   [
    "防空压制",
    "Air-defence suppression",
-   "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
-   "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
-   "11:30 第二波：约 20 架反辐射机出动；已取消三分之一轮换和双机限制",
-   "second wave from 11:30, about 20 anti-radar jets; the one-third rotation and pair rule are off"
+   "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
+   "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
+   "开局起出动；苏-30 15:00、另 4 架歼轰-7A 19:00 就绪",
+   "from the start; the Su-30 are ready at 15:00, four more JH-7A at 19:00"
   ],
   [
    "反舰与反潜",
    "Anti-ship, anti-submarine",
-   "歼轰-7B；运-8 反潜机、直-9C（轰-6G 转去打营区）",
-   "JH-7B; Y-8 patrol aircraft and Z-9C (the H-6G move to the camps)",
-   "",
-   ""
+   "反舰：歼轰-7B、轰-6G 8 架；反潜：运-8 反潜机、直-9C、8 艘潜艇",
+   "Anti-ship: JH-7B and 8 H-6G; anti-submarine: Y-8 patrol aircraft, Z-9C and 8 submarines",
+   "潜艇本次全部派去反潜",
+   "all submarines are on anti-submarine patrol this time"
   ],
   [
    "侦察",
    "Reconnaissance",
-   "损失无人机和运-8X 后撤回",
-   "Called back after losing drones and the Y-8X",
+   "无人机和运-8X",
+   "Drones and the Y-8X",
    "",
    ""
   ],
   [
    "打跑道",
    "Runway strikes",
-   "歼轰-7A 8 架（LS-6 滑翔炸弹、LT-2 激光炸弹）打外岛跑道",
-   "8 JH-7A (LS-6 glide bombs, LT-2 laser bombs) against island runways",
-   "停止；飞机改去压制防空",
-   "stopped; aircraft moved to air-defence suppression"
+   "歼轰-7A 10 架、彩虹-4B 无人机 2 架",
+   "10 JH-7A and 2 CH-4B drones",
+   "先不出动，等防空雷达打掉",
+   "held until the air-defence radars are gone"
   ],
   [
    "打营区",
    "Camp strikes",
-   "歼轰-7A（KD-88、LS-6 滑翔炸弹）+ 轰-6G 7 架（84 枚 500 公斤炸弹）打福斯特、金瑟两个营区",
-   "JH-7A (KD-88, LS-6 glide bombs) and 7 H-6G (84 500-kg bombs) against Camps Foster and Kinser",
-   "KD-88 两批都没开火就返航；歼轰-7A 改挂 LS-6（19:20 就绪），轰-6G 明天 05:00 就绪",
-   "both KD-88 sorties came back without firing; JH-7A switching to LS-6 (ready 19:20), H-6G ready 05:00 tomorrow"
+   "轰-6G 8 架（500 公斤炸弹）+ 歼轰-7A 4 架（LS-6）+ 苏-30MKK2 8 架（Kh-59M）",
+   "8 H-6G (500-kg bombs), 4 JH-7A (LS-6) and 8 Su-30MKK2 (Kh-59M)",
+   "先不出动，等防空雷达打掉",
+   "held until the air-defence radars are gone"
   ],
   [
    "水面舰队",
    "Surface fleet",
-   "30 艘，在冲绳西面",
-   "30 ships in the waters west of Okinawa",
-   "已西撤，没有再损失运输直升机",
-   "pulled back west; no more transport helicopters lost"
+   "26 艘，含 2 艘船坞运输舰；另 4 艘登陆舰留在家里",
+   "26 ships including the 2 dock ships; the other 4 landing ships stay home",
+   "开到冲绳西面约 85 海里处停下",
+   "stops about 85 nm west of Okinawa"
   ],
   [
    "抢滩",
    "Beach landing",
-   "气垫登陆艇 8 艘（靠近后手动放下），直升机不进场；登陆区在冲绳西南海岸",
-   "8 hovercraft, launched by hand once close; the helicopters stay aboard; landing zone on the south-west coast",
-   "01:08 上岸 +1000；岸上部队 01:25 前全部损失（不扣分）",
-   "ashore at 01:08, +1000; all troops ashore lost by 01:25 (no points lost)"
+   "气垫登陆艇 8 艘（靠近后手动放下），直升机转场回岸上",
+   "8 hovercraft, launched by hand once close; the helicopters fly back ashore",
+   "",
+   ""
   ],
   [
    "空降",
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "下一步：等冲绳上空的防空被压住",
-   "next: waiting for the air defences over Okinawa to be suppressed"
+   "等防空打掉再放行",
+   "held until the air defences are suppressed"
   ],
   [
    "潜艇",
    "Submarines",
-   "8 艘已在前方海域",
-   "8 already forward",
-   "",
-   ""
+   "8 艘",
+   "8 boats",
+   "加入反潜巡逻",
+   "on anti-submarine patrol"
   ]
  ],
  "plan_note": [
