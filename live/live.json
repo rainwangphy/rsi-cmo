@@ -1,12 +1,12 @@
 {
- "status": "live",
- "updated": "2026-12-27T13:02:18+08:00",
+ "status": "ended",
+ "updated": "2026-12-27T13:02:50+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "16:16",
+  "now": "17:00",
   "score": 900,
-  "scoreAt": "14:50",
+  "scoreAt": "17:00",
   "rating": "Average"
  },
  "thresholds": [
@@ -40,13 +40,17 @@
   [
    "14:50",
    900
+  ],
+  [
+   "17:00",
+   900
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_130218.jpg",
-  "t": "16:16",
-  "cap": "最后 5 枚钻地弹被防空导弹全部拦截。弹药打完了，得分停在 900（评级『一般』）。现在护送飞机返航，走到 17:00 结算。",
-  "cap_en": "Air-defence missiles stopped all five of the last penetrating bombs. Nothing is left to drop; the score stays at 900 (rated 'Average'). The aircraft now fly home and the clock runs to 17:00."
+  "src": "live/shots/final_m5.jpg",
+  "t": "17:00",
+  "cap": "推演结束：最终 900 分，游戏评级“一般”，本关没有赢。",
+  "cap_en": "The wargame is over: final score 900, rated 'Average'. The mission is not won."
  },
  "tally": [
   [
@@ -65,13 +69,25 @@
   ],
   [
    "本关历次得分",
-   "第 1 次 -600 · 第 2 次 500 · 第 3 次 0 · 第 4 次进行中",
-   "11:00",
+   "第 1 次 -600 · 第 2 次 500 · 第 3 次 0 · 第 4 次 900（一般）",
+   "17:00",
    "This mission's tries",
-   "1st -600 · 2nd 500 · 3rd 0 · 4th under way"
+   "1st -600 · 2nd 500 · 3rd 0 · 4th 900 (Average)"
   ]
  ],
  "feed": [
+  {
+   "t": "17:00",
+   "tag": "战况",
+   "text": "推演结束：最终 900 分，游戏评级“一般”，本关没有赢。摧毁了 2 座山体掩体、3 座中型掩体、2 栋政府大楼和潜艇洞库；还剩 1 座山体掩体和大型指挥掩体。我方损失 1 架 B-2。",
+   "en": "The wargame ends at 17:00 with 900 points, rated 'Average': not a victory. Destroyed: two mountain bunkers, three medium bunkers, two government buildings and the submarine pen. Still standing: one mountain bunker and the large command bunker. One B-2 lost."
+  },
+  {
+   "t": "17:00",
+   "tag": "RSI",
+   "text": "本关四次得分 -600、500、0、900。下一次要改两处：大型指挥掩体改用巡航导弹一开始就打（按数据库 6 枚命中即可），不让轰炸机进平壤防空圈；护航战机贴着轰炸机，直到投完弹撤出来。",
+   "en": "Four tries scored -600, 500, 0 and 900. Two changes for a next one: hit the large command bunker with cruise missiles at the start (six hits are enough by the game's database) instead of sending a bomber inside the Pyongyang air defences; and keep the escort right beside the bombers until they have dropped and left."
+  },
   {
    "t": "14:58",
    "tag": "战况",
@@ -87,8 +103,8 @@
   {
    "t": "14:48",
    "tag": "战况",
-   "text": "第一座山体掩体被摧毁，+200。得分 900，越过小胜线。两架 B-2 正在规避敌方火力，我方仍无损失。",
-   "en": "The first mountain bunker is destroyed, +200. Score 900, past the line for a minor victory. Two B-2s are evading enemy fire; still no losses."
+   "text": "第一座山体掩体被摧毁，+200。得分 900。两架 B-2 正在规避敌方火力，我方仍无损失。（更正：这里原来写“越过小胜线”，不对，游戏对 900 分的评级是“一般”。）",
+   "en": "The first mountain bunker is destroyed, +200. Score 900. Two B-2s are evading enemy fire; still no losses. (Correction: this entry first said the score had passed the line for a minor victory. It had not: the game rates 900 as 'Average'.)"
   },
   {
    "t": "14:43",
