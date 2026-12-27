@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T23:40:04+08:00",
+ "updated": "2026-12-27T23:40:09+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -70,27 +70,27 @@
   ],
   [
    "损失",
-   "轰-6G 1 · 苏-30MKK 3 · 无人机 2 · 码头 3 座",
-   "12:01",
+   "苏-30MKK 5 · 轰-6G 1 · 歼轰-7B 1 · 无人机 6 · 反潜/电侦机 4 · 码头 4 座",
+   "16:32",
    "Losses",
-   "1 H-6G, 3 Su-30MKK, 2 drones, 3 piers",
-   "2026-12-27T23:16:49+08:00"
+   "5 Su-30MKK, 1 H-6G, 1 JH-7B, 6 drones, 4 Y-8, 4 piers",
+   "2026-12-27T23:40:09+08:00"
   ],
   [
    "消耗",
-   "我方 R-77 14 · 霹雳-15 9 · 霹雳-12 7 · Kh-31P 4 · S-300 6；敌方 爱国者 38 · 战斧 32 · AAM-4B 16",
-   "12:01",
+   "我方 霹雳-15 27 · R-77 17 · 霹雳-12 9 · LS-6 8 · LT-2 8 · S-300 6 · Kh-31P 4；敌方 爱国者 48 · 战斧 32 · AAM-4B 23",
+   "16:32",
    "Expended",
-   "Ours: 14 R-77, 9 PL-15, 7 PL-12, 4 Kh-31P, 6 S-300. Theirs: 38 Patriot, 32 Tomahawk, 16 AAM-4B",
-   "2026-12-27T23:16:49+08:00"
+   "Ours: 27 PL-15, 17 R-77, 9 PL-12, 8 LS-6, 8 LT-2, 6 S-300, 4 Kh-31P. Theirs: 48 Patriot, 32 Tomahawk, 23 AAM-4B",
+   "2026-12-27T23:40:09+08:00"
   ],
   [
    "战果",
-   "F-15J 3 架、EP-3 1 架、J/FPS-4 雷达 1 部",
-   "12:01",
+   "F-15J 7 架、韩方 F-15K 2 架、EP-3 1 架、J/FPS-4 雷达 1 部",
+   "16:32",
    "Results",
-   "3 F-15J, 1 EP-3, 1 J/FPS-4 radar",
-   "2026-12-27T23:16:49+08:00"
+   "7 F-15J, 2 South Korean F-15K, 1 EP-3, 1 J/FPS-4 radar",
+   "2026-12-27T23:40:09+08:00"
   ],
   [
    "得分",
@@ -102,6 +102,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "16:32",
+   "tag": "决策",
+   "text": "打营区的飞机已经出动。压制防空的苏-30 有 4 架停在机场没起飞，手动放飞；歼轰-7A 出过一次击，正在重新挂弹。",
+   "en": "The camp strikes are under way. Four anti-radar Su-30 had stayed on the ground, so they were launched by hand; the JH-7A flew once and are rearming.",
+   "at": "2026-12-27T23:40:09+08:00"
+  },
+  {
+   "t": "16:32",
+   "tag": "战况",
+   "text": "到 16:30 得分仍是 25。击落 F-15J 7 架、韩方 F-15K 2 架、EP-3 1 架；我方损失苏-30MKK 5 架、无人机 6 架、运-8 4 架、码头 4 座。爱国者打了 48 发，发射车还没打掉。",
+   "en": "At 16:30 the score is still 25. Shot down 7 F-15J, 2 South Korean F-15K and 1 EP-3; lost 5 Su-30MKK, 6 drones, 4 Y-8 and 4 piers. 48 Patriots fired; no launcher destroyed yet.",
+   "at": "2026-12-27T23:40:09+08:00"
+  },
   {
    "t": "12:01",
    "tag": "战况",
@@ -564,8 +578,8 @@
    "Air-defence suppression",
    "歼轰-7A 12 架 + 苏-30MKK2 8 架（反辐射导弹），歼-11B 4 架护航，冲绳上空",
    "12 JH-7A and 8 Su-30MKK2 with anti-radar missiles, 4 J-11B escorting, over Okinawa",
-   "歼轰-7A 开局出动，苏-30 换挂 6 小时",
-   "JH-7A go at once; Su-30s rearm for 6 h"
+   "爱国者还没打掉，4 架停场的苏-30 已手动放飞",
+   "no Patriot destroyed yet; 4 idle Su-30 launched by hand"
   ],
   [
    "反舰与反潜",
@@ -588,16 +602,16 @@
    "Runway strikes",
    "歼轰-7A 8 架（LS-6 滑翔炸弹、LT-2 激光炸弹）打外岛跑道",
    "8 JH-7A (LS-6 glide bombs, LT-2 laser bombs) against island runways",
-   "",
-   ""
+   "滑翔炸弹和激光炸弹已投 16 枚",
+   "16 glide and laser bombs released"
   ],
   [
    "打营区",
    "Camp strikes",
    "歼轰-7A 10 架（AKD-88）+ 苏-30MKK2 8 架（Kh-59M）+ 轰-6G 8 架（FAB-500），双机编组打福斯特、金瑟两个营区",
    "10 JH-7A (KD-88), 8 Su-30MKK2 (Kh-59M) and 8 H-6G (FAB-500) in pairs against Camps Foster and Kinser",
-   "换挂中：苏-30 6 小时、歼轰-7A 10 小时",
-   "rearming: Su-30 6 h, JH-7A 10 h"
+   "苏-30 和轰-6G 16:00 起出动",
+   "Su-30 and H-6G under way since 16:00"
   ],
   [
    "水面舰队",
