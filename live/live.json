@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:27:03+08:00",
+ "updated": "2026-12-27T16:31:57+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "14:23",
+  "now": "14:45",
   "score": 50,
   "scoreAt": "12:34",
   "rating": "Average"
@@ -80,6 +80,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:45",
+   "tag": "决策",
+   "text": "东面 17 海里听到一个像潜艇的目标。没有马上转向去打，先等声呐归类：结果是鱼群。继续赶路，预计 17 时过后进任务区。",
+   "en": "A submarine-like contact is heard 17 nautical miles to the east. Rather than turn for it at once, the clock is run until sonar classifies it: a school of fish. The submarines carry on, due in the area shortly after 17:00."
+  },
   {
    "t": "13:05",
    "tag": "决策",
