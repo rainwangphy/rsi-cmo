@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T00:31:24+08:00",
+ "updated": "2026-12-28T00:37:54+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T00:31:24+08:00"
+  "at": "2026-12-28T00:37:54+08:00"
  },
  "thresholds": [
   1000,
@@ -57,11 +57,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_003124.jpg",
+  "src": "live/shots/auto_003754.jpg",
   "t": "25:18",
   "cap": "第 2 次尝试：登陆部队已上岸。",
   "cap_en": "Attempt 2: the landing force is ashore.",
-  "at": "2026-12-28T00:31:24+08:00"
+  "at": "2026-12-28T00:37:54+08:00"
  },
  "tally": [
   [
