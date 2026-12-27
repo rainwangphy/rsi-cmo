@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T17:09:04+08:00",
+ "updated": "2026-12-27T17:25:44+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "09:00",
+  "now": "10:00",
   "score": 0,
   "scoreAt": "09:00",
   "rating": ""
@@ -23,10 +23,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m7_open.jpg",
-  "t": "09:00",
-  "cap": "开局：左侧是中方机场和部队，东面海上是舰艇潜艇，右下的标记是冲绳的登陆区。",
-  "cap_en": "The opening: China's air bases and units on the left, ships and submarines at sea, and the landing zones on Okinawa marked at the lower right."
+  "src": "live/shots/auto_172544.jpg",
+  "t": "10:00",
+  "cap": "第 7 关开局，正在部署各类任务。",
+  "cap_en": "Mission 7 has begun; the missions are being set up."
  },
  "tally": [
   [
