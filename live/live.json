@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:38:33+08:00",
+ "updated": "2026-12-27T16:44:08+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "15:28",
+  "now": "16:09",
   "score": 50,
   "scoreAt": "12:34",
   "rating": "Average"
@@ -37,8 +37,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_163833.jpg",
-  "t": "15:28",
+  "src": "live/shots/auto_164408.jpg",
+  "t": "16:09",
   "cap": "两艘潜艇向西北方任务区前进，距离约 28 海里，预计 17 时过后到达。",
   "cap_en": "Both submarines head north-west for the objective area, about 28 nautical miles out, due shortly after 17:00."
  },
