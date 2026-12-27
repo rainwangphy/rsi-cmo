@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T12:13:41+08:00",
+ "updated": "2026-12-27T12:16:33+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:53",
+  "now": "14:52",
   "score": 900,
-  "scoreAt": "14:48",
-  "rating": "Minor Victory"
+  "scoreAt": "14:50",
+  "rating": "Average"
  },
  "thresholds": [
   300,
@@ -31,6 +31,14 @@
   ],
   [
    "14:48",
+   900
+  ],
+  [
+   "14:49",
+   700
+  ],
+  [
+   "14:50",
    900
   ]
  ],
@@ -64,6 +72,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:50",
+   "tag": "战况",
+   "text": "第二座山体掩体被 8 枚钻地弹摧毁，得分回到 900。此前 14:49，B-2『Yankee』投完巨型钻地弹后被米格-23 的短程红外导弹击落（-200）。900 分的评级仍是『一般』，还差一点。",
+   "en": "The second mountain bunker falls to eight penetrating bombs and the score is back at 900. At 14:49 the B-2 'Yankee', its giant bombs gone, was shot down by a MiG-23's short-range heat-seeking missiles (-200). The rating at 900 is still 'Average': not quite a win."
+  },
   {
    "t": "14:48",
    "tag": "战况",
