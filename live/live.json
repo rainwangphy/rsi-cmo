@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-27T21:39:57+08:00",
+ "updated": "2026-12-27T21:45:32+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "20:41",
+  "now": "22:33",
   "score": 0,
   "scoreAt": "20:39",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-27T17:09:05+08:00",
-  "at": "2026-12-27T21:39:26+08:00"
+  "at": "2026-12-27T21:45:32+08:00"
  },
  "thresholds": [
   1000,
@@ -57,11 +57,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_213925.jpg",
-  "t": "20:41",
+  "src": "live/shots/auto_214532.jpg",
+  "t": "22:33",
   "cap": "任务部署完毕，正在推进游戏时间。",
   "cap_en": "Everything is set up; the clock is running.",
-  "at": "2026-12-27T21:39:26+08:00"
+  "at": "2026-12-27T21:45:32+08:00"
  },
  "tally": [
   [
