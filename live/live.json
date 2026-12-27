@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:52:28+08:00",
+ "updated": "2026-12-28T05:55:42+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "29:03",
-  "score": 1075,
-  "scoreAt": "27:00",
-  "rating": "Major Defeat",
+  "now": "29:18",
+  "score": 575,
+  "scoreAt": "29:18",
+  "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:52:28+08:00"
+  "at": "2026-12-28T05:55:42+08:00"
  },
  "thresholds": [
   1000,
@@ -64,6 +64,16 @@
    "26:43",
    1075,
    "2026-12-28T05:09:02+08:00"
+  ],
+  [
+   "28:51",
+   575,
+   "2026-12-28T05:55:42+08:00"
+  ],
+  [
+   "29:18",
+   575,
+   "2026-12-28T05:55:42+08:00"
   ]
  ],
  "shot": {
@@ -108,11 +118,11 @@
   ],
   [
    "消耗",
-   "敌方 爱国者 93 · 舰空导弹 76 · 战斧 32 · AAM-4B 34",
-   "26:43",
+   "敌方 爱国者 137 · 舰空导弹 76 · 中程地空 30 · 鱼雷 14",
+   "29:18",
    "Expended",
-   "Theirs: 93 Patriot, 76 naval SAMs, 32 Tomahawk, 34 AAM-4B",
-   "2026-12-28T05:10:07+08:00"
+   "Theirs: 137 Patriot, 76 naval SAMs, 30 other SAMs, 14 torpedoes",
+   "2026-12-28T05:55:42+08:00"
   ],
   [
    "战果",
@@ -124,14 +134,28 @@
   ],
   [
    "得分",
-   "1075（两栖登陆 +1000 · 关键设施 +75）",
-   "26:43",
+   "575（登陆 +1000 · 关键设施 +75 · 船坞运输舰 -500）",
+   "29:18",
    "Score",
-   "1075 (+1000 landing, +75 critical facilities)",
-   "2026-12-28T05:10:07+08:00"
+   "575 (+1000 landing, +75 facilities, -500 dock ship)",
+   "2026-12-28T05:55:42+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "29:18",
+   "tag": "复盘",
+   "text": "两个错误。一，舰队沿原路向西北返航，又撞上潜艇：船坞运输舰 Yimeng Shan 号沉没扣 500 分，另有多艘护卫舰艇沉没，分数从 1075 掉到 575。二，打防空那一波没打掉任何防空单位：轰-6G 在投弹前就被打下，苏-30 和歼轰-7A 返航途中油尽。用掉爱国者约 40 枚。",
+   "en": "Two mistakes. The fleet went home the same way, north-west, straight into submarines again: the dock ship Yimeng Shan went down for -500, with several escorts, and the score fell from 1075 to 575. And the strike on the air defences destroyed none of them: the H-6G were shot down before release and the Su-30 and JH-7A ran out of fuel going home. It did use up about 40 Patriot interceptors.",
+   "at": "2026-12-28T05:55:42+08:00"
+  },
+  {
+   "t": "29:18",
+   "tag": "RSI",
+   "text": "这局已经够不到胜利线，读回登陆成功时的存档（02:43，1075 分）重来。改法：两艘船坞运输舰单独全速向正西撤，护卫舰艇照旧走西北；爱国者的拦截弹是有限的，用不扣分的战斗机在投放区上空盘旋把它耗干，再放运输机。",
+   "en": "This line can no longer reach a win, so the save from the moment of the landing is reloaded (02:43, 1075 points). The changes: the two dock ships leave on their own, due west at full speed, while the escorts keep the north-west route; and since Patriot's interceptors are limited, fighters, whose loss costs nothing, will circle over the drop zone to run it dry before the transports go.",
+   "at": "2026-12-28T05:55:42+08:00"
+  },
   {
    "t": "26:50",
    "tag": "决策",
@@ -773,16 +797,16 @@
    "Strikes on air defences",
    "轰-6G 8 架（500 公斤炸弹）+ 歼轰-7A 8 架（LS-6）+ 苏-30MKK2 8 架（Kh-59M），打冲绳的雷达、防空导弹和火炮阵地",
    "8 H-6G (500-kg bombs), 8 JH-7A (LS-6) and 8 Su-30MKK2 (Kh-59M) against Okinawa's radar, SAM and artillery positions",
-   "02:50 出动，23 个目标",
-   "launched at 02:50 against 23 targets"
+   "这一波没打掉任何防空单位，轰炸机被打下，战机油尽",
+   "no air-defence unit destroyed; bombers shot down, jets ran dry"
   ],
   [
    "水面舰队",
    "Surface fleet",
    "26 艘，含 2 艘船坞运输舰；另 4 艘登陆舰留在家里",
    "26 ships including the 2 dock ships; the other 4 landing ships stay home",
-   "西返途中，至今没有舰船损失",
-   "heading home; no ship lost so far"
+   "04:51 一艘船坞运输舰被潜艇击沉（-500）",
+   "04:51: a submarine sank a dock ship (-500)"
   ],
   [
    "抢滩",
