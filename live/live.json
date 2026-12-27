@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:49:43+08:00",
+ "updated": "2026-12-27T16:52:11+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "16:51",
-  "score": 50,
-  "scoreAt": "12:34",
+  "now": "16:55",
+  "score": 100,
+  "scoreAt": "15:39",
   "rating": "Average"
  },
  "thresholds": [
@@ -34,6 +34,14 @@
   [
    "12:34",
    50
+  ],
+  [
+   "15:38",
+   50
+  ],
+  [
+   "15:39",
+   100
   ]
  ],
  "shot": {
@@ -59,10 +67,10 @@
   ],
   [
    "敌情",
-   "击沉 1 艘基洛级 · 另有潜艇在射击，位置不明 · 原定航线以北 13.6°N 一带有威胁（猎手艇在那里被打沉）",
-   "13:05",
+   "击沉 2 艘潜艇（基洛级、093 型商级）· 目前没有其他敌方接触",
+   "16:55",
    "Threat",
-   "One Kilo sunk · another submarine keeps firing, position unknown · a threat on the old route near 13.6°N, where the mine hunter was sunk"
+   "Two submarines sunk (a Kilo and a Type 093 Shang) · no other hostile contact at present"
   ],
   [
    "损失",
@@ -73,13 +81,31 @@
   ],
   [
    "消耗",
-   "Mk48 鱼雷 2 条",
-   "11:17",
+   "Mk48 鱼雷 4 条",
+   "15:37",
    "Expended",
-   "2 Mk48 torpedoes"
+   "4 Mk48 torpedoes"
   ]
  ],
  "feed": [
+  {
+   "t": "16:55",
+   "tag": "RSI",
+   "text": "这次开火不是我下的命令：潜艇按交战规则自己打的。这个目标是旧接触重新出现，不弹窗，推进脚本没停，查分时才发现。",
+   "en": "This shot was not ordered by the agent: the submarine fired on its own under the rules of engagement. The target was an old contact coming back, which raises no pop-up, so the run did not stop; it was noticed when the score was read."
+  },
+  {
+   "t": "15:39",
+   "tag": "战况",
+   "text": "两条鱼雷先被敌艇的诱饵骗开，重新攻击后命中。093 型“商”级核潜艇沉没，得分 100。",
+   "en": "Both torpedoes are first drawn off by decoys, come round again and hit. The Type 093 Shang-class nuclear submarine sinks: 100 points."
+  },
+  {
+   "t": "15:33",
+   "tag": "战况",
+   "text": "North Carolina 的拖曳声呐在约 5 海里处认出一艘 093 型“商”级核潜艇。",
+   "en": "North Carolina's towed sonar array identifies a Type 093 Shang-class nuclear submarine about 5 nautical miles away."
+  },
   {
    "t": "14:45",
    "tag": "决策",
