@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T07:22:32+08:00",
+ "updated": "2026-12-28T07:26:25+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "29:32",
+  "now": "29:42",
   "score": 1125,
-  "scoreAt": "28:12",
+  "scoreAt": "29:42",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T07:22:32+08:00"
+  "at": "2026-12-28T07:26:25+08:00"
  },
  "thresholds": [
   1000,
@@ -89,6 +89,11 @@
    "28:12",
    1125,
    "2026-12-28T07:16:56+08:00"
+  ],
+  [
+   "29:42",
+   1125,
+   "2026-12-28T07:26:25+08:00"
   ]
  ],
  "shot": {
@@ -157,6 +162,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "29:42",
+   "tag": "战况",
+   "text": "空降先缓一缓：冲绳的爱国者雷达还开着，运输机进去只会被打下来（每架 -200）。外岛跑道打过一轮，分数没动，损失两架歼轰-7A。",
+   "en": "The airdrop waits: the Patriot radars on Okinawa are still up and a transport would only be shot down (-200 each). One pass on the island runways left the score unchanged and cost two JH-7A.",
+   "at": "2026-12-28T07:26:25+08:00"
+  },
+  {
+   "t": "29:42",
+   "tag": "RSI",
+   "text": "这局学到的：零散地打，导弹和炸弹会被防空一枚枚拦掉。先把反辐射机攒起来，约 17 架备好后一起出动，一次压过雷达。",
+   "en": "A lesson from this game: weapons sent in dribbles are picked off one by one by the air defences. So hold the anti-radar aircraft until some 17 are ready and send them in together.",
+   "at": "2026-12-28T07:26:25+08:00"
+  },
   {
    "t": "26:58",
    "tag": "战况",
@@ -794,8 +813,8 @@
    "Air-defence suppression",
    "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
    "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
-   "已打出 28 枚以上 Kh-31P，雷达还在，一波波继续",
-   "over 28 Kh-31P fired; the radars still stand, more waves to come"
+   "等反辐射机陆续备好，一次齐出，先打雷达",
+   "waiting until all anti-radar aircraft are ready, then one mass strike on the radars"
   ],
   [
    "反舰与反潜",
@@ -818,8 +837,8 @@
    "Runway strikes",
    "歼轰-7A 10 架、彩虹-4B 无人机 2 架",
    "10 JH-7A and 2 CH-4B drones",
-   "歼轰-7A 改去打防空",
-   "the JH-7A moved to the air-defence strike"
+   "外岛跑道打过一轮，没有加分",
+   "one pass on the island runways added no points"
   ],
   [
    "登陆部队清剿",
@@ -850,8 +869,8 @@
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "下一步：先把冲绳南端的防空打掉",
-   "next: first take out the air defences over the south end"
+   "暂缓：雷达清掉之前，运输机进去就是丢分",
+   "held: with the radars up, a transport would only lose points"
   ],
   [
    "潜艇",
