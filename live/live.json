@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-27T23:22:21+08:00",
+ "updated": "2026-12-27T23:27:57+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "12:01",
+  "now": "14:37",
   "score": 25,
   "scoreAt": "12:01",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-27T23:22:21+08:00"
+  "at": "2026-12-27T23:27:57+08:00"
  },
  "thresholds": [
   1000,
@@ -32,11 +32,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_232221.jpg",
-  "t": "12:01",
+  "src": "live/shots/auto_232757.jpg",
+  "t": "14:37",
   "cap": "第 2 次尝试：开局下命令中。",
   "cap_en": "Attempt 2: giving orders at the start.",
-  "at": "2026-12-27T23:22:21+08:00"
+  "at": "2026-12-27T23:27:57+08:00"
  },
  "tally": [
   [
