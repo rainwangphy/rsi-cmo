@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T09:47:23+08:00",
+ "updated": "2026-12-27T09:52:59+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "11:43",
+  "now": "12:03",
   "score": 0,
   "scoreAt": "11:00",
   "rating": "Disaster"
@@ -23,8 +23,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_094723.jpg",
-  "t": "11:43",
+  "src": "live/shots/auto_095258.jpg",
+  "t": "12:03",
   "cap": "两架 B-1B 到达日本海发射区，这次把有目标的 42 枚巡航导弹一次齐射，留 6 枚对付山体掩体旁的防空营。",
   "cap_en": "Both B-1Bs are at their launch areas over the Sea of Japan. This time 42 cruise missiles go in one salvo; six are kept for the air-defence battalion beside the mountain bunkers."
  },
