@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:22:56+08:00",
+ "updated": "2026-12-27T10:23:19+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
@@ -60,6 +60,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:00",
+   "tag": "RSI",
+   "text": "上一次尝试输在让 B-2 在黄海上空无护航盘旋，被米格-29 用红外导弹打下。新规则写进脚本：B-2 不单独等待、不单独北上，只在 F-22 前出时行动。",
+   "en": "The last attempt was lost because two B-2s circled unescorted over the Yellow Sea and MiG-29s shot them down with heat-seeking missiles. The new rule in the script: a B-2 never waits or flies north alone, only behind the F-22s."
+  },
   {
    "t": "12:24",
    "tag": "决策",
