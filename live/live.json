@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T11:46:02+08:00",
+ "updated": "2026-12-27T11:51:35+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "14:43",
+  "now": "14:47",
   "score": 700,
   "scoreAt": "12:18",
   "rating": "Average"
@@ -31,8 +31,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_114459.jpg",
-  "t": "14:43",
+  "src": "live/shots/auto_115134.jpg",
+  "t": "14:47",
   "cap": "14:35，三架 B-2 进入投弹航线：西北那座山体掩体交给 8 枚钻地弹，另两座用两枚巨型钻地弹加 8 枚钻地弹一起投。",
   "cap_en": "14:35: the three B-2s start their bomb runs: eight penetrating bombs for the north-western mountain bunker; two giant penetrators and eight more for the other two, dropped together."
  },
