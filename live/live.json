@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:41:18+08:00",
+ "updated": "2026-12-28T05:46:53+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "27:38",
+  "now": "28:20",
   "score": 1075,
   "scoreAt": "27:00",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:41:18+08:00"
+  "at": "2026-12-28T05:46:53+08:00"
  },
  "thresholds": [
   1000,
@@ -67,11 +67,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_054117.jpg",
-  "t": "27:38",
+  "src": "live/shots/auto_054653.jpg",
+  "t": "28:20",
   "cap": "第 3 次尝试：一波打击正飞向冲绳的防空阵地。",
   "cap_en": "Attempt 3: a strike wave on its way to Okinawa's air defences.",
-  "at": "2026-12-28T05:41:18+08:00"
+  "at": "2026-12-28T05:46:53+08:00"
  },
  "tally": [
   [
