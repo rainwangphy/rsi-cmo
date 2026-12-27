@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T15:14:27+08:00",
+ "updated": "2026-12-27T15:20:02+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
@@ -29,7 +29,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_151426.jpg",
+  "src": "live/shots/auto_152002.jpg",
   "t": "11:45",
   "cap": "港口外有水雷和敌潜艇：已击沉一艘基洛级，两艘潜艇还停在港内等时机。",
   "cap_en": "Mines and submarines off the harbour: one Kilo sunk, and our two submarines still wait inside for a clear moment."
