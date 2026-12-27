@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:52:11+08:00",
+ "updated": "2026-12-27T16:57:12+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "16:55",
-  "score": 100,
-  "scoreAt": "15:39",
-  "rating": "Average"
+  "now": "17:18",
+  "score": 200,
+  "scoreAt": "17:18",
+  "rating": "Minor Victory"
  },
  "thresholds": [
   100,
@@ -42,21 +42,29 @@
   [
    "15:39",
    100
+  ],
+  [
+   "17:17",
+   100
+  ],
+  [
+   "17:18",
+   200
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_164943.jpg",
-  "t": "16:51",
-  "cap": "两艘潜艇向西北方任务区前进，距离约 28 海里，预计 17 时过后到达。",
-  "cap_en": "Both submarines head north-west for the objective area, about 28 nautical miles out, due shortly after 17:00."
+  "src": "live/shots/m6_result.jpg",
+  "t": "17:18",
+  "cap": "第 6 关结束：小胜（Minor Victory），200 分。",
+  "cap_en": "Mission 6 is over: a Minor Victory, 200 points."
  },
  "tally": [
   [
    "任务目标",
-   "两艘攻击核潜艇开进西北方指定海区 · 限时 8 小时",
-   "11:00",
+   "达成：North Carolina 17:18 进入指定海区，比限时早 1 小时 41 分",
+   "17:18",
    "Objective",
-   "Bring both attack submarines into the marked area to the north-west within 8 hours"
+   "Met: North Carolina entered the marked area at 17:18, 1 hour 41 minutes before the limit"
   ],
   [
    "我方兵力",
@@ -88,6 +96,19 @@
   ]
  ],
  "feed": [
+  {
+   "t": "17:18",
+   "tag": "战况",
+   "img": "live/shots/m6_result.jpg",
+   "text": "North Carolina 进入指定海区，加 100 分，剧本结束：小胜，200 分。两艘潜艇无伤；损失 3 艘无人艇，用去 4 条鱼雷。",
+   "en": "North Carolina enters the marked area for 100 points and the scenario ends: Minor Victory, 200 points. Both submarines are unhurt; 3 unmanned boats were lost and 4 torpedoes used."
+  },
+  {
+   "t": "17:18",
+   "tag": "RSI",
+   "text": "本关记下三条做法：先等声呐归类再转向（两次“潜艇”都是鱼群）；改航线后深度会被改回自动，要重设；查分能发现潜艇自己打掉的目标。",
+   "en": "Three practices kept from this mission: let sonar classify a contact before turning for it (two “submarines” were fish); re-set the depth after every re-route; and read the score to catch targets the submarines engage on their own."
+  },
   {
    "t": "16:55",
    "tag": "RSI",
