@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T01:17:09+08:00",
+ "updated": "2026-12-28T01:17:27+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -135,7 +135,7 @@
   {
    "t": "28:39",
    "tag": "复盘",
-   "text": "出错：舰队沿原航线开到冲绳岸边停下，我放下气垫艇后没有让它掉头。榴弹炮和反舰导弹打沉多艘舰艇，舰上 2 架运输直升机被毁，扣 400 分。现已命令舰队西撤。",
+   "text": "出错：舰队沿原航线开到冲绳岸边停下，我放下气垫艇后没有让它掉头。榴弹炮打沉多艘舰艇，舰上 2 架运输直升机被毁，扣 400 分。现已命令舰队西撤。",
    "en": "A mistake: the fleet followed its old course to the Okinawa shore and stopped there, because I did not turn it back after launching the hovercraft. Howitzers sank several ships and destroyed 2 transport helicopters aboard: −400. The fleet is now ordered west.",
    "at": "2026-12-28T01:17:09+08:00"
   },
