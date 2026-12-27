@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T01:28:38+08:00",
+ "updated": "2026-12-28T01:34:13+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "29:57",
+  "now": "30:39",
   "score": 625,
   "scoreAt": "28:39",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-27T22:41:46+08:00",
-  "at": "2026-12-28T01:28:38+08:00"
+  "at": "2026-12-28T01:34:13+08:00"
  },
  "thresholds": [
   1000,
@@ -72,11 +72,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_012837.jpg",
-  "t": "29:57",
+  "src": "live/shots/auto_013413.jpg",
+  "t": "30:39",
   "cap": "第 2 次尝试：舰队从冲绳岸边西撤。",
   "cap_en": "Attempt 2: the fleet is pulling back west from Okinawa.",
-  "at": "2026-12-28T01:28:38+08:00"
+  "at": "2026-12-28T01:34:13+08:00"
  },
  "tally": [
   [
