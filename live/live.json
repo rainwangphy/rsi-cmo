@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:03:27+08:00",
+ "updated": "2026-12-28T05:09:02+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "25:51",
-  "score": 25,
-  "scoreAt": "23:52",
-  "rating": "Disaster",
+  "now": "26:43",
+  "score": 1075,
+  "scoreAt": "26:43",
+  "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:03:27+08:00"
+  "at": "2026-12-28T05:09:02+08:00"
  },
  "thresholds": [
   1000,
@@ -44,14 +44,19 @@
    "21:59",
    25,
    "2026-12-28T04:40:04+08:00"
+  ],
+  [
+   "26:43",
+   1075,
+   "2026-12-28T05:09:02+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_050326.jpg",
-  "t": "25:51",
+  "src": "live/shots/auto_050901.jpg",
+  "t": "26:43",
   "cap": "第 3 次尝试：气垫艇出发，舰队掉头西返。",
   "cap_en": "Attempt 3: the hovercraft are away and the fleet has turned for home.",
-  "at": "2026-12-28T05:03:27+08:00"
+  "at": "2026-12-28T05:09:02+08:00"
  },
  "tally": [
   [
