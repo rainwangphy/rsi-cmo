@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T05:18:37+08:00",
+ "updated": "2026-12-28T05:24:12+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "26:43",
+  "now": "26:54",
   "score": 1075,
   "scoreAt": "26:43",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T05:18:37+08:00"
+  "at": "2026-12-28T05:24:12+08:00"
  },
  "thresholds": [
   1000,
@@ -67,11 +67,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_051837.jpg",
-  "t": "26:43",
+  "src": "live/shots/auto_052412.jpg",
+  "t": "26:54",
   "cap": "第 3 次尝试：登陆成功 +1000，下一步清防空、空降。",
   "cap_en": "Attempt 3: the landing scored +1000; next, clear the air defences and drop.",
-  "at": "2026-12-28T05:18:37+08:00"
+  "at": "2026-12-28T05:24:12+08:00"
  },
  "tally": [
   [
