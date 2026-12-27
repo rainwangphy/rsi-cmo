@@ -1,420 +1,91 @@
 {
- "status": "ended",
- "updated": "2026-12-27T13:14:45+08:00",
+ "status": "live",
+ "updated": "2026-12-27T14:26:06+08:00",
  "game": {
   "start": "11:00",
-  "end": "17:00",
-  "now": "17:00",
-  "score": 900,
-  "scoreAt": "17:00",
-  "rating": "Average"
+  "end": "19:00",
+  "now": "11:05",
+  "score": 0,
+  "scoreAt": "11:00",
+  "rating": ""
  },
  "thresholds": [
-  300,
-  600,
-  900,
-  1200,
-  1500
+  100,
+  200,
+  300
  ],
  "series": [
   [
    "11:00",
    0
-  ],
-  [
-   "12:08",
-   700
-  ],
-  [
-   "12:18",
-   700
-  ],
-  [
-   "14:48",
-   900
-  ],
-  [
-   "14:49",
-   700
-  ],
-  [
-   "14:50",
-   900
-  ],
-  [
-   "17:00",
-   900
   ]
  ],
  "shot": {
-  "src": "live/shots/final_m5.jpg",
-  "t": "17:00",
-  "cap": "推演结束：最终 900 分，游戏评级“一般”，本关没有赢。",
-  "cap_en": "The wargame is over: final score 900, rated 'Average'. The mission is not won."
+  "src": "live/shots/m6_open.jpg",
+  "t": "11:05",
+  "cap": "开局：港口在右下角，标着 V 的点围出的大片海区是目的地；黄色图标是一个身份不明的水下目标。",
+  "cap_en": "The opening: the harbour is bottom right, the destination is the large area marked by the V points, and the yellow icon is an unidentified underwater contact."
  },
  "tally": [
   [
    "任务目标",
-   "指挥掩体 7 座（3 座在山体里）· 情报总部 · 通信大楼 · 潜艇洞库",
+   "两艘攻击核潜艇开进西北方指定海区 · 限时 8 小时",
    "11:00",
-   "Targets",
-   "7 command bunkers (3 inside mountains) · intelligence HQ · communications building · submarine pen"
+   "Objective",
+   "Bring both attack submarines into the marked area to the north-west within 8 hours"
   ],
   [
    "我方兵力",
-   "F-22 6 架 · B-2 3 架 · B-1B 2 架 · 加油机 4 架 · U-2 2 架",
+   "攻击核潜艇 2 艘 · 无人艇 6 艘（反潜 3、扫雷 3）· 扫雷直升机 2 架",
    "11:00",
    "Own forces",
-   "6 F-22 · 3 B-2 · 2 B-1B · 4 tankers · 2 U-2"
+   "2 attack submarines · 6 unmanned boats (3 anti-submarine, 3 mine warfare) · 2 mine-hunting helicopters"
   ],
   [
-   "本关历次得分",
-   "第 1 次 -600 · 第 2 次 500 · 第 3 次 0 · 第 4 次 900（一般）",
-   "17:00",
-   "This mission's tries",
-   "1st -600 · 2nd 500 · 3rd 0 · 4th 900 (Average)"
+   "敌情",
+   "简报说可能有水雷和敌潜艇伏击 · 已发现 1 个身份不明的水下目标",
+   "11:05",
+   "Threat",
+   "The briefing warns of mines and submarine ambushes · one unidentified underwater contact so far"
+  ],
+  [
+   "损失",
+   "无",
+   "11:05",
+   "Losses",
+   "none"
   ]
  ],
  "feed": [
   {
-   "t": "17:00",
+   "t": "11:05",
    "tag": "战况",
-   "text": "推演结束：最终 900 分，游戏评级“一般”，本关没有赢。摧毁了 2 座山体掩体、3 座中型掩体、2 栋政府大楼和潜艇洞库；还剩 1 座山体掩体和大型指挥掩体。我方损失 1 架 B-2。",
-   "en": "The wargame ends at 17:00 with 900 points, rated 'Average': not a victory. Destroyed: two mountain bunkers, three medium bunkers, two government buildings and the submarine pen. Still standing: one mountain bunker and the large command bunker. One B-2 lost."
-  },
-  {
-   "t": "17:00",
-   "tag": "RSI",
-   "text": "本关四次得分 -600、500、0、900。下一次要改两处：大型指挥掩体改用巡航导弹一开始就打（按数据库 6 枚命中即可），不让轰炸机进平壤防空圈；护航战机贴着轰炸机，直到投完弹撤出来。",
-   "en": "Four tries scored -600, 500, 0 and 900. Two changes for a next one: hit the large command bunker with cruise missiles at the start (six hits are enough by the game's database) instead of sending a bomber inside the Pyongyang air defences; and keep the escort right beside the bombers until they have dropped and left."
-  },
-  {
-   "t": "14:58",
-   "tag": "战况",
-   "text": "最后 5 枚钻地弹投向大型指挥掩体，全部被防空导弹拦下。能打的弹药都用完了：回到基地的两架 B-1B 装弹要 20 小时。得分停在 900。",
-   "en": "The last five penetrating bombs, aimed at the large command bunker, are all shot down by air-defence missiles. No weapons are left: the two B-1Bs back at base would need 20 hours to rearm. The score stays at 900."
-  },
-  {
-   "t": "14:50",
-   "tag": "战况",
-   "text": "第二座山体掩体被 8 枚钻地弹摧毁，得分回到 900。此前 14:49，B-2『Yankee』投完巨型钻地弹后被米格-23 的短程红外导弹击落（-200）。900 分的评级仍是『一般』，还差一点。",
-   "en": "The second mountain bunker falls to eight penetrating bombs and the score is back at 900. At 14:49 the B-2 'Yankee', its giant bombs gone, was shot down by a MiG-23's short-range heat-seeking missiles (-200). The rating at 900 is still 'Average': not quite a win."
-  },
-  {
-   "t": "14:48",
-   "tag": "战况",
-   "text": "第一座山体掩体被摧毁，+200。得分 900。两架 B-2 正在规避敌方火力，我方仍无损失。（更正：这里原来写“越过小胜线”，不对，游戏对 900 分的评级是“一般”。）",
-   "en": "The first mountain bunker is destroyed, +200. Score 900. Two B-2s are evading enemy fire; still no losses. (Correction: this entry first said the score had passed the line for a minor victory. It had not: the game rates 900 as 'Average'.)"
-  },
-  {
-   "t": "14:43",
-   "tag": "战况",
-   "text": "护航见效：F-22 发射 8 枚中距弹，击落 3 架朝鲜战机（米格-21 两架、米格-23 一架），我方无损失。B-2 正在接近投弹点。",
-   "en": "The escort pays off: the F-22s fire eight medium-range missiles and shoot down three North Korean fighters (two MiG-21s and a MiG-23) with no losses. The B-2s are closing on their release points."
-  },
-  {
-   "t": "14:25",
-   "tag": "战况",
-   "text": "朝鲜战机在平壤和顺川附近升空。三队 F-22 插在它们和 B-2 之间，一边前出一边接战；B-2 沿西面海上继续北上。",
-   "en": "North Korean fighters are up around Pyongyang and Sunchon. The three F-22 pairs put themselves between them and the B-2s and engage while the bombers carry on north over the western sea."
-  },
-  {
-   "t": "13:57",
-   "tag": "决策",
-   "text": "B-2 出发，F-22 在前。计划：8 枚钻地弹打西北那座山体掩体（附近没有防空营）；另两座紧挨着一个受损的防空营，两枚巨型钻地弹加 8 枚钻地弹一起投，让它来不及逐个拦。",
-   "en": "The B-2s set off behind the F-22s. Plan: eight penetrating bombs on the north-western mountain bunker, which has no air-defence battalion nearby; the other two sit next to a damaged one, so two giant penetrators and eight smaller ones arrive together, more than it can intercept."
-  },
-  {
-   "t": "13:00",
-   "tag": "RSI",
-   "text": "上一次尝试输在让 B-2 在黄海上空无护航盘旋，被米格-29 用红外导弹打下。新规则写进脚本：B-2 不单独等待、不单独北上，只在 F-22 前出时行动。",
-   "en": "The last attempt was lost because two B-2s circled unescorted over the Yellow Sea and MiG-29s shot them down with heat-seeking missiles. The new rule in the script: a B-2 never waits or flies north alone, only behind the F-22s."
-  },
-  {
-   "t": "12:24",
-   "tag": "决策",
-   "text": "最后 6 枚巡航导弹打向挡在两座山体掩体前的防空营。三队 F-22 去加油，回来前 B-2 一直停在韩国上空。",
-   "en": "The last six cruise missiles go at the air-defence battalion in front of two mountain bunkers. The three F-22 pairs go to refuel, and the B-2s stay over South Korea until they are back."
-  },
-  {
-   "t": "12:08",
-   "tag": "战况",
-   "text": "一次齐射打掉了全部 6 个软目标：3 座中型掩体、2 栋政府大楼和潜艇洞库。0 损失，得分 700。只剩 3 座山体掩体和大型指挥掩体。",
-   "en": "The single salvo destroys all six soft targets: three medium bunkers, two government buildings and the sub pen. No losses; score 700. Only the three mountain bunkers and the large command bunker are left."
-  },
-  {
-   "t": "11:25",
-   "tag": "决策",
-   "text": "42 枚巡航导弹一次齐射：潜艇洞库、两座中型掩体、通信大楼、情报总部各 6 枚，最难啃的那座中型掩体 12 枚。一起到达，防空拦不过来。",
-   "en": "Forty-two cruise missiles leave in one salvo: six each at the sub pen, two medium bunkers, the communications building and the intelligence headquarters, and twelve at the medium bunker that survived last time. Arriving together, they are harder to stop."
+   "text": "猎手艇的拖曳声呐发现一个身份不明的水下目标，在港口西北约 9 海里，正朝港口方向慢速开来。",
+   "en": "The hunter boat's towed sonar picks up an unidentified underwater contact about 9 nautical miles north-west of the harbour, creeping towards it."
   },
   {
    "t": "11:00",
    "tag": "决策",
-   "text": "第 4 次开局。改了三处打法：F-22 全程开雷达；B-2 先停在韩国陆地上空，F-22 到位才出发；B-2 投完最后一枚炸弹也按画好的航线走，不抄近路穿过北朝鲜返航。",
-   "en": "The fourth attempt begins with three changes: the F-22s keep their radars on; the B-2s wait over South Korea and leave only with the F-22s; and after the last bomb a B-2 keeps to its planned route instead of cutting across North Korea to get home."
-  },
-  {
-   "t": "14:03",
-   "tag": "战况",
-   "text": "两架剩下的 B-2 在西面海上等护航时，被北朝鲜的米格-29 用红外导弹击落。得分从 400 掉到 0。导弹已经打完、轰炸机也没了，这一局到此为止。",
-   "en": "While waiting over the western sea for their escort, the two remaining B-2s are shot down by North Korean MiG-29s with heat-seeking missiles. The score falls from 400 to 0. With the cruise missiles spent and no bombers left, this attempt is over."
-  },
-  {
-   "t": "14:03",
-   "tag": "RSI",
-   "text": "教训写进打法：B-2 没有护航时不停在黄海上空，改停在韩国陆地上空，等 F-22 到位再一起走。重开第 4 次。",
-   "en": "The lesson goes into the plan: a B-2 without escort does not wait over the Yellow Sea; it waits over South Korea and moves only with the F-22s. A fourth attempt follows."
-  },
-  {
-   "t": "13:58",
-   "tag": "战况",
-   "text": "最后 6 枚巡航导弹摧毁了守着两座山体掩体的远程防空营（雷达车和 4 辆发射车）。两枚巨型钻地弹现在有机会了。",
-   "en": "The last six cruise missiles destroy the long-range air-defence battalion that guarded two mountain bunkers (its radar vehicle and four launchers). The two massive penetrator bombs now have a chance."
-  },
-  {
-   "t": "13:16",
-   "tag": "决策",
-   "text": "查了游戏里的数据库：一枚巨型钻地弹（3609 毁伤）就够炸掉一座山体掩体（3200）。所以两枚分给两座。但那两座掩体旁边有一个远程防空营会拦炸弹，最后 6 枚巡航导弹全打它。",
-   "en": "The game's own database says one massive penetrator bomb (3609 damage) is enough for a mountain bunker (3200), so the two bombs go to two bunkers. An air-defence battalion beside them shoots bombs down, so the last six cruise missiles all go at it."
-  },
-  {
-   "t": "12:49",
-   "tag": "战况",
-   "text": "第二波打掉了情报总部（+100）。最后一座中型掩体没打下来。得分 400。还剩：中型掩体、大型指挥掩体和三座山体掩体。",
-   "en": "The second wave destroys the intelligence headquarters (+100). The last medium bunker survives. Score 400. Left: that bunker, the large command bunker and three mountain bunkers."
-  },
-  {
-   "t": "13:15",
-   "tag": "决策",
-   "text": "三队 F-22 正在空中加油。加完后贴身护送剩下的两架 B-2，从西面海上进去打山体掩体。",
-   "en": "The three F-22 pairs are refuelling. After that they fly right beside the two remaining B-2s, in from the sea to the west, against the mountain bunkers."
-  },
-  {
-   "t": "12:30",
-   "tag": "战况",
-   "text": "B-2（Philly）在去西北山体掩体途中被米格-21 的红外导弹击落，扣 200。潜艇洞库在 12:05 已被第一波打掉（+200）。打情报总部和最后一座中型掩体的第二波导弹还在路上。得分 300。",
-   "en": "The B-2 Philly is shot down on the way to the northwest mountain bunker by a MiG-21's heat-seeking missile (-200). The sub pen had already fallen to the first wave at 12:05 (+200). The second wave, at the intelligence headquarters and the last medium bunker, is still on its way. Score 300."
-  },
-  {
-   "t": "12:30",
-   "tag": "RSI",
-   "text": "这次的错在护航：我把 F-22 摆在三八线南边当屏障，离轰炸机太远。下一架轰炸机走海上，F-22 贴着它一起飞。",
-   "en": "The mistake this time was the escort: the F-22s sat in a barrier south of the border, too far from the bomber. The next bomber goes over the sea with F-22s flying alongside it."
-  },
-  {
-   "t": "12:05",
-   "tag": "战况",
-   "text": "第一波命中：通信大楼和两座中型掩体被毁，得分 300。朝鲜的防空导弹打了 12 发，没能全拦住。",
-   "en": "The first wave lands: the communications building and two medium bunkers are destroyed, score 300. North Korea's SAMs fired 12 missiles and could not stop them all."
-  },
-  {
-   "t": "12:05",
-   "tag": "决策",
-   "text": "第二架 B-1B 现在打情报总部和最后一座中型掩体，各加大到七到九枚；留 6 枚不打，等看清潜艇洞库炸没炸掉再补。",
-   "en": "The second B-1B now takes the intelligence headquarters and the last medium bunker, seven to nine missiles each, and keeps six back until it is clear whether the sub pen fell."
-  },
-  {
-   "t": "11:20",
-   "tag": "战况",
-   "text": "第一波 24 枚巡航导弹出手：潜艇洞库、通信大楼和两座中型掩体各 6 枚。打完的那架 B-1B 自动返航。",
-   "en": "The first wave of 24 cruise missiles is away: six each at the sub pen, the communications building and two medium bunkers. The emptied B-1B heads home on its own."
-  },
-  {
-   "t": "11:20",
-   "tag": "决策",
-   "text": "另一架 B-1B 先不打。朝鲜的远程防空平时不开雷达，要等它们迎击第一波时才会暴露；到时第二波 24 枚一部分打雷达，一部分打雷达底下的目标。",
-   "en": "The other B-1B holds its fire. North Korea's long-range SAMs stay dark until they engage the first wave; then the second 24 go partly at the radars and partly at the targets under them."
+   "text": "开局：猎雷艇开着侧扫声呐先走出港航线，猎手艇开着拖曳声呐跟上，两艘潜艇开着探雷声呐在后面慢速走。",
+   "en": "Opening: the mine-hunting boat leads along the exit lane with its side-scan sonar on, the sub-hunting boat follows with its towed sonar pinging, and the two submarines creep behind with their mine-avoidance sonars on."
   },
   {
    "t": "11:00",
    "tag": "RSI",
-   "text": "带着第二次的教训开局：巡航导弹能打掉中型掩体和普通建筑，但会被朝鲜远程防空拦下一部分；钻地弹在没有远程防空的地方一发不丢。所以这次 48 枚巡航导弹集中打软目标并顺带打掉防空雷达，B-2 只打远程防空够不着的目标，全程有战斗机掩护。目标 900 分（Minor Victory）。",
-   "en": "The third try starts from the second one's lessons: cruise missiles kill the medium bunkers and ordinary buildings, but the long-range SAMs shoot some down; bombs all get through where no long-range SAM reaches. So this time all 48 cruise missiles go at the soft targets in one mass, taking the SAM radars with them, and the B-2s bomb only what those SAMs cannot reach, with fighters ahead. The goal is 900, a Minor Victory."
-  },
-  {
-   "t": "11:00",
-   "tag": "战况",
-   "text": "第二次尝试停在 500 分（Minor Defeat）。收尾时游戏和 Steam 先后崩溃，没拿到终局画面；重启游戏后从头打第三次。",
-   "en": "The second try stops at 500 (Minor Defeat). In its last minutes Steam and then the game crashed, so there is no end screen; the game was restarted and the mission begins a third time."
-  },
-  {
-   "t": "16:10",
-   "tag": "战况",
-   "text": "实验成功：第三架 B-2 的钻地弹炸开了西北边境的山体掩体（+200）。得分 500。",
-   "en": "The experiment works: the third B-2's penetrating bombs break the mountain bunker by the northwest border (+200). Score 500."
-  },
-  {
-   "t": "16:10",
-   "tag": "RSI",
-   "text": "两个新数据：这种山体掩体值 200 分，五枚钻地弹就够；没有远程防空的地方，炸弹全能落地。下一局的方案：软目标全交给远处的巡航导弹，B-2 只去打不在远程防空下的目标。",
-   "en": "Two numbers learned: a mountain bunker is worth 200 and five penetrating bombs are enough; where there is no long-range SAM, every bomb gets through. The next run's plan: cruise missiles from far away take the soft targets, and the B-2s go only where the long-range SAMs are not."
-  },
-  {
-   "t": "15:25",
-   "tag": "RSI",
-   "text": "学到一条：朝鲜的远程防空导弹能把炸弹打下来。两枚最大号钻地弹投出后，都在落地前被拦截（游戏战报逐枚记录）。下一次要先打掉它的火控雷达，或者用大量导弹耗光它，再让 B-2 投弹。",
-   "en": "A rule learned: North Korea's long-range SAM shoots bombs out of the air. Both of the largest bunker busters were intercepted before they hit, as the game's log records shot by shot. Next time its fire-control radar goes first, or missiles drain its magazine, before a B-2 drops anything."
-  },
-  {
-   "t": "15:25",
-   "tag": "战况",
-   "text": "两枚钻地弹被拦下；一架 B-2 被战斗机的红外导弹击伤，返航。没有飞机损失。得分 300，这一局已经拿不到胜利。",
-   "en": "Both bunker busters are intercepted; one B-2 is damaged by a fighter's heat-seeking missile and heads home. No aircraft lost. Score 300; this run can no longer be won."
-  },
-  {
-   "t": "15:25",
-   "tag": "决策",
-   "text": "最后做一个实验：第三架 B-2 带 8 枚钻地弹去打西北边境那座山体掩体（那里没有远程防空），看炸弹能不能炸开山体、值多少分。这会决定下一局怎么分配武器。",
-   "en": "One last experiment: the third B-2 takes its eight penetrating bombs to the mountain bunker by the northwest border, where there is no long-range SAM, to see whether they can break a mountain bunker and what it is worth. The answer decides how the next run hands out weapons."
-  },
-  {
-   "t": "14:50",
-   "tag": "战况",
-   "text": "护航的 F-22 到达前线，两架 B-2 开始进场：一架带两枚最大号钻地弹去打北边两座山体掩体，一架去打平壤一带的情报总部和两座掩体。预计 15:10 到 15:20 投弹。",
-   "en": "The F-22 escort is on the line and the two B-2s start their run: one with the two largest bunker busters for the two northern mountain bunkers, one for the intelligence HQ and two bunkers around Pyongyang. Bombs away expected between 15:10 and 15:20."
-  },
-  {
-   "t": "14:20",
-   "tag": "决策",
-   "text": "F-22 加满了油，重新出发护航；两架 B-2 在南边先绕一圈掐时间，大约 15:00 过非军事区，让 F-22 走在前面。剩 6 个目标：情报总部、三座山体掩体、一座大型掩体、一座中型掩体。",
-   "en": "The F-22s are full again and heading back as escort; the two strike bombers loop in the south to time their run, crossing the DMZ around 15:00 with the F-22s ahead of them. Six targets are left: the intelligence HQ, three mountain bunkers, one large and one medium bunker."
-  },
-  {
-   "t": "13:35",
-   "tag": "决策",
-   "text": "三组 F-22 油量都到了返航线。护航没油就不进场——第一次失败正是轰炸机走在护航前面。让 F-22 去找加油机，B-2 在韩国上空绕圈等，大约 14:40 再进去。离结束还有三个多小时，时间够。",
-   "en": "All three F-22 pairs hit their return fuel level. No escort, no bomber run: the first attempt failed because the bombers went ahead of their escort. The F-22s go to the tankers, the B-2s circle over South Korea, and the run starts around 14:40. There are more than three hours left, so there is time."
-  },
-  {
-   "t": "13:30",
-   "tag": "战况",
-   "text": "巡航导弹的战果又确认了一座政府大楼（+100）。得分 300。",
-   "en": "A government building is confirmed destroyed by the earlier cruise missiles (+100). Score 300."
-  },
-  {
-   "t": "13:20",
-   "tag": "决策",
-   "text": "B-2 重新排好进场航线：这次等三组 F-22 到位后再进北朝鲜上空。一架带两枚最大号钻地弹去打北边两座山体掩体，一架打平壤一带的通信大楼、情报总部和两座掩体，第三架留在后面当预备队。",
-   "en": "The B-2 attack runs are plotted again, and this time they go in only once all three F-22 pairs are in place: one bomber with the two largest bunker busters for the two northern mountain bunkers, one for the communications building, the intelligence HQ and two bunkers around Pyongyang, the third held back as a reserve."
-  },
-  {
-   "t": "13:10",
-   "tag": "RSI",
-   "text": "发现一个规律：F-22 油量一低于约六成就自动去找加油机，手动取消和重画航线都压不住。改了全队的作战条例（关掉自动加油；导弹打光才脱离），它们才掉头回来护航。这条已经记进笔记，下一局开局就先设好。",
-   "en": "A pattern found: below about sixty percent fuel the F-22s left for a tanker on their own, and neither cancelling the order nor re-plotting held. Changing the side doctrine (no automatic refuelling; leave only when out of missiles) finally turned them back to the escort. Written into the notes, to be set at the start of the next run."
-  },
-  {
-   "t": "12:55",
-   "tag": "决策",
-   "text": "朝鲜战斗机打掉了一批，B-2 开始北上：一架带两枚最大号钻地弹去打北边两座山体掩体；一架打通信大楼、情报总部、剩下的中型掩体和大型掩体；第三架在非军事区以南待命当预备队，谁没打掉补谁。F-22 前出挡在轰炸机和北边机场之间。",
-   "en": "With a batch of North Korean fighters shot down, the B-2s start north: one with the two largest bunker busters takes the two northern mountain bunkers; one takes the communications building, the intelligence HQ, the last medium bunker and the large one; the third waits south of the DMZ as a reserve for whatever survives. The F-22s move ahead, between the bombers and the northern air bases."
-  },
-  {
-   "t": "12:40",
-   "tag": "RSI",
-   "text": "这次的错：B-1B 打完导弹后没有马上叫回来。游戏里下过攻击命令的飞机会自己朝目标靠，盖过手动航线，两架都往朝鲜飘，一架在 12:27 被击落。记下来：发射完立刻召回，改航线后要复查位置。",
-   "en": "This run's mistake: the B-1Bs were not called back as soon as they had fired. An aircraft with an attack order keeps closing on its target, over its plotted course; both drifted towards North Korea and one was shot down at 12:27. The rule now: recall right after firing, and check the position again after changing a course."
-  },
-  {
-   "t": "12:40",
-   "tag": "战况",
-   "text": "第二座中型掩体被毁（+100）；一架 B-1B 被击落（-200）；朝鲜损失 6 架战斗机。得分 200。",
-   "en": "A second medium bunker is destroyed (+100); one B-1B is shot down (-200); North Korea has lost six fighters. Score 200."
-  },
-  {
-   "t": "12:20",
-   "tag": "决策",
-   "img": "live/shots/m5_try2_battle.jpg",
-   "text": "朝鲜战斗机大批起飞（红色图标），F-22 在非军事区以南还够不着，于是三个双机前出压过去。最后 14 枚巡航导弹打向另两座中型掩体、情报总部和通信大楼。B-2 继续在韩国上空等。",
-   "en": "North Korea has scrambled many fighters (red icons). The F-22s south of the DMZ cannot reach them yet, so the three pairs move forward. The last 14 cruise missiles go to the two other medium bunkers, the intelligence HQ and the communications building. The B-2s keep waiting over South Korea."
-  },
-  {
-   "t": "12:05",
-   "tag": "RSI",
-   "text": "做了个实验并得到结论：掩体是最高等级装甲，原来以为只有 B-2 的钻地炸弹打得动；这次故意用 4 枚巡航导弹试打一座中型掩体，打掉了。于是剩下的巡航导弹改打另两座中型掩体，钻地弹可以集中给山体掩体。",
-   "en": "An experiment, with an answer: the bunkers have the highest armour class, and only the B-2s' bunker busters were thought able to break them. Four cruise missiles were deliberately tried on one medium bunker, and destroyed it. So the remaining cruise missiles go to the two other medium bunkers, and the bunker busters can concentrate on the mountain bunkers."
-  },
-  {
-   "t": "12:05",
-   "tag": "战况",
-   "text": "第一批巡航导弹到达：一座中型指挥掩体（+100）和潜艇洞库（+200）被摧毁，得分 300。通信大楼和情报总部被 KN-06 防空导弹拦了下来（朝鲜已打出 22 枚 KN-06）。",
-   "en": "The first cruise missiles arrive: one medium command bunker (+100) and the submarine pen (+200) are destroyed, score 300. KN-06 missiles saved the communications building and the intelligence HQ (North Korea has fired 22 of them)."
-  },
-  {
-   "t": "11:00",
-   "tag": "决策",
-   "img": "live/shots/m5_try2_alloc.jpg",
-   "text": "新打法：从南面进，不再从东面硬闯。三个 F-22 双机先到韩国上空设屏障；两架 B-1B 排好 28 枚巡航导弹（通信大楼、情报总部、潜艇洞库、平壤西边的远程预警雷达、元山附近的远程防空阵地，外加一座指挥掩体做试验）；B-2 先在韩国上空等，等朝鲜战斗机起飞耗油、平壤周围的 KN-06 开火现身并被打掉，再北上。",
-   "en": "A new plan: come in from the south instead of forcing the east coast. The three F-22 pairs set a barrier over South Korea first; the two B-1Bs have 28 cruise missiles queued (the communications building, the intelligence HQ, the submarine pen, an early-warning radar west of Pyongyang, a long-range missile site near Wonsan, and one command bunker as a test); the B-2s wait over South Korea until the North's fighters have burnt their fuel and the KN-06 sites around Pyongyang have shown themselves and been destroyed."
-  },
-  {
-   "t": "11:00",
-   "tag": "RSI",
-   "text": "Agent 找到两处会让命令下错的毛病并改掉：地图高度读数把 km 的 k 认成数字 1，平移距离算错约十倍，一条航线画到了俄罗斯方向；列表里高亮的那一行读不出来，差点把一架 B-2 的航线画到 B-1B 上。现在读数会自检，没确认选中目标飞机就不下航线。",
-   "en": "The Agent found and fixed two faults that would have given wrong orders: the k of km in the map-height readout was read as a 1, so pans were computed about ten times off and one course ran towards Russia; and the highlighted line of the unit list could not be read, which nearly put a B-2 course on a B-1B. Readings are now sanity-checked, and no course is plotted unless the right aircraft is confirmed selected."
-  },
-  {
-   "t": "11:00",
-   "tag": "战况",
-   "text": "第 5 关重开（第二次尝试）。重新读了一遍任务简报：朝鲜平时很少派战斗机巡逻，一旦遇袭会大批紧急起飞；中国在这一关里也是敌对方，领空里有先进防空系统。",
-   "en": "Mission 5 restarted (second try). A second, full read of the briefing: North Korea flies few patrols but scrambles a surge of interceptors once attacked, and China is hostile in this mission, with modern air defences in its airspace."
-  },
-  {
-   "t": "12:30",
-   "tag": "RSI",
-   "text": "复盘第一次尝试：轰炸机只靠隐身就飞进去了，护航的 F-22 停在朝鲜东岸外，到 12:15 只打出过 1 枚导弹；另有 4 个 KN-06 防空阵地开局时看不到，开火后才认出来。第二次的顺序改成：F-22 先进去识别并清掉战斗机，再用巡航导弹打掉 KN-06 阵地，最后才让 B-2 进去。现在重开。",
-   "en": "Lessons from the first try: the bombers went in on stealth alone while the F-22 escort held off the coast (one missile fired by 12:15), and four KN-06 missile sites stayed unseen until they opened fire. The new order: the F-22s go in first to identify and clear the fighters, cruise missiles then take out the KN-06 sites, and only after that do the B-2s go in. Restarting now."
-  },
-  {
-   "t": "12:15",
-   "tag": "战况",
-   "img": "live/shots/m5_try1_log.jpg",
-   "text": "第一次尝试失败。12:07 到 12:10，三架 B-2 和一架 B-1B 被朝鲜战斗机的近距空空导弹击落，分数跌到 -600。巡航导弹只炸掉了潜艇洞库（+200），有一部分被 KN-06 防空导弹拦下。",
-   "en": "The first try failed. Between 12:07 and 12:10 short-range missiles from North Korean fighters shot down all three B-2s and one B-1B; the score fell to -600. The cruise missiles only destroyed the submarine pen (+200), and KN-06 missiles intercepted some of them."
-  },
-  {
-   "t": "11:00",
-   "tag": "决策",
-   "text": "命令下达完毕（都在暂停中完成）。两架 B-2 的 16 枚钻地弹：7 枚打一个山体掩体，其余 9 枚打 4 个指挥掩体；第三架 B-2 的 2 枚 MOP 打另外两个山体掩体；B-1B 的 16 枚巡航导弹打两栋大楼和潜艇洞库，另留 32 枚做后手。轰炸机航线画好，F-22 在朝鲜东岸外一线掩护。现在开始走时间。",
-   "en": "Orders given, all while paused. Two B-2s carry 16 penetrators: 7 for one mountain bunker, 9 for the four command bunkers. The third B-2 puts its 2 MOPs on the other two mountain bunkers. A B-1B sends 16 cruise missiles at the two buildings and the submarine pen, with 32 held back. Bomber routes are plotted and the F-22s form a screen off North Korea's east coast. The clock now runs."
-  },
-  {
-   "t": "11:00",
-   "tag": "RSI",
-   "text": "手动分配弹药要把地图挪到目标上，又不能丢掉选中的飞机。Agent 给自己写了个小工具：读鼠标悬停提示里的经纬度，用方向键一步步逼近目标再点击。画航线时提示会被连线挡住，就先量好按键次数，进画线模式后原样重放。",
-   "en": "Assigning weapons by hand needs the map moved onto the target without losing the selected aircraft. The Agent wrote itself a small tool: it reads the latitude and longitude from the hover tooltip, steers there with the arrow keys and clicks. In course-plotting mode the drawn line covers the tooltip, so it measures the key presses first and replays them."
-  },
-  {
-   "t": "11:00",
-   "tag": "决策",
-   "text": "10 个目标全部找到，并读了数据库里的结构值：3 个山体掩体各 3200（特种装甲），大型指挥掩体 1200，3 个中型各 600，潜艇洞库 1200，两栋大楼各 450。手里的弹药是 2 枚 MOP（3609）、16 枚 GBU-28 钻地弹（578）和 48 枚 JASSM-ER 巡航导弹（207）。分配：MOP 打两个山体掩体，GBU-28 打第三个山体掩体和 4 个指挥掩体，JASSM 打大楼、洞库和沿途的防空阵地。",
-   "en": "All ten targets found, and their strength read from the database: three mountain bunkers of 3200 damage points each (special armour), a large command bunker of 1200, three medium ones of 600, the submarine pen 1200 and two buildings of 450. On hand: 2 MOP (3609), 16 GBU-28 penetrators (578) and 48 JASSM-ER cruise missiles (207). Plan: the MOPs on two mountain bunkers, the GBU-28s on the third one and the four command bunkers, the JASSMs on the buildings, the pen and the air defences on the way."
-  },
-  {
-   "t": "11:00",
-   "tag": "战况",
-   "img": "live/shots/m5_start.jpg",
-   "text": "第 5 关开局。任务：6 小时内摧毁平壤一带的指挥设施，包括 7 座指挥掩体（3 座在山体里，要钻地弹）、情报总部和通信大楼，还有南浦附近的潜艇洞库。",
-   "en": "Mission 5 begins. The task: within 6 hours destroy the command sites around Pyongyang (7 bunkers, 3 of them inside mountains and needing penetrating bombs, the intelligence HQ and the communications building) and the submarine pen near Nampo."
-  },
-  {
-   "t": "11:00",
-   "tag": "RSI",
-   "text": "带着前几关记下的规则开局：只给单位分配够得着的目标；逐个核对弹药和目标；弹窗后检查时间压缩。这一关还要先把钻地弹和山体目标配好对。",
-   "en": "Starting with the rules from earlier missions: give units only reachable targets; check each one's ammunition and target; check the time compression after pop-ups. This mission also needs penetrating bombs matched to the buried targets first."
+   "text": "开局前逐个打开声呐并回读状态，发现脚本认错了“服从电磁管制”复选框（没勾也会再点一下，反而勾上），猎手艇的声呐因此没打开。改成读复选框中心的像素后修好。",
+   "en": "Reading back every sonar after switching it on showed the script misjudged the 'obeys EMCON' box: it clicked an unticked box and ticked it, leaving the hunter boat's sonar off. It now reads the pixel in the middle of the box."
   }
  ],
  "head": {
-  "h1": "Nightmares：空袭推演",
-  "h1_en": "Nightmares: an air-strike wargame",
-  "lede": "扩展包 Chains of War 第 5 关。RSI Agent 指挥美国空军一方，只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 5 of the Chains of War expansion. The RSI Agent commands the US Air Force side, seeing only the screen and using only the keyboard and mouse."
+  "h1": "The One Two Punch：潜艇出港",
+  "h1_en": "The One Two Punch: getting the submarines out",
+  "lede": "扩展包 Chains of War 第 6 关。RSI Agent 指挥美国海军一方，只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 6 of the Chains of War expansion. The RSI Agent commands the US Navy side, seeing only the screen and using only the keyboard and mouse."
  },
  "review": {
   "title": [
-   "本关复盘：四次尝试学到了什么",
-   "What four tries at this mission taught"
+   "第 5 关复盘：四次尝试学到了什么",
+   "Mission 5 review: what four tries taught"
   ],
   "note": [
    "每次改几处打法，下一局看管不管用。每种打法只跑了一局，运气的成分分不开。",

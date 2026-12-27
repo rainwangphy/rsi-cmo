@@ -158,14 +158,6 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 </div></header>
 
 <main>
-<section class="band grey" id="review" hidden><div class="wrap">
-<div class="top"><h2 id="rvTitle"></h2><p id="rvNote"></p></div>
-<table class="tries num" id="rvTries"></table>
-<p class="foot" id="rvFoot"></p>
-<ol class="lessons" id="rvLessons"></ol>
-<div class="next dark"><h3><t-zh>下一次要改什么（还没试过）</t-zh><t-en>What to change next time (not tried yet)</t-en></h3><ul id="rvNext"></ul></div>
-</div></section>
-
 <section class="band"><div class="wrap data">
 <div>
 <h3><t-zh>得分随游戏时间的变化</t-zh><t-en>Score over game time</t-en></h3>
@@ -198,7 +190,15 @@ details table{margin-top:8px;border-collapse:collapse}details td{padding:2px 32p
 </aside>
 </div></section>
 
-<section class="band" id="rsi"><div class="wrap">
+<section class="band" id="review" hidden><div class="wrap">
+<div class="top"><h2 id="rvTitle"></h2><p id="rvNote"></p></div>
+<table class="tries num" id="rvTries"></table>
+<p class="foot" id="rvFoot"></p>
+<ol class="lessons" id="rvLessons"></ol>
+<div class="next dark"><h3><t-zh>下一次要改什么（还没试过）</t-zh><t-en>What to change next time (not tried yet)</t-en></h3><ul id="rvNext"></ul></div>
+</div></section>
+
+<section class="band grey" id="rsi"><div class="wrap">
 <div class="top"><h2><t-zh>权重不变，打法在变</t-zh><t-en>Fixed weights, changing play</t-en></h2>
 <p><t-zh>这就是递归自我改进（RSI）：变的是它写的脚本、它的打法和它记下的教训。CMO 上这条循环现在还是同一个 Agent 一轮一轮手动跑，自动改进流水线还没启动；本页这一局是现场指挥的单局，没有做重复评测。</t-zh><t-en>This is Recursive Self-Improvement (RSI): what changes is the scripts it writes, its tactics and the lessons it records. On CMO the same agent still runs the loop by hand, round by round; the automated pipeline has not been started. This is a single game commanded live, not a repeated evaluation.</t-en></p></div>
 <ol class="cycle">
@@ -255,8 +255,8 @@ function chart(){
  const el=$("chart"),W=el.clientWidth,H=el.clientHeight,L=8,R=52,T0=14,B=28;
  const t0=mins(data.game.start),t1=mins(data.game.end);
  const pts=data.series.map(([t,v])=>({t,v:+v,m:mins(t)-t0}));
- const top=Math.max(...data.thresholds,...pts.map(p=>p.v))*1.05;
- const x=m=>L+(W-L-R)*m/(t1-t0),y=v=>T0+(H-T0-B)*(1-v/top),last=pts[pts.length-1];
+ const top=Math.max(...data.thresholds,...pts.map(p=>p.v))*1.05,low=Math.min(0,...pts.map(p=>p.v))*1.1;
+ const x=m=>L+(W-L-R)*m/(t1-t0),y=v=>T0+(H-T0-B)*(top-v)/(top-low),last=pts[pts.length-1];
  const line=pts.map(p=>x(p.m)+","+y(p.v)).join(" ");
  let s=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="score over game time">`;
  for(const v of [0,...data.thresholds])s+=`<line x1="${L}" x2="${W-R}" y1="${y(v)}" y2="${y(v)}" stroke="var(--line)"${v?' stroke-dasharray="2 5"':""}/><text x="${W-R+10}" y="${y(v)+5}">${v}</text>`;
