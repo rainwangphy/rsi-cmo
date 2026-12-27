@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T12:40:02+08:00",
+ "updated": "2026-12-27T12:45:33+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "15:00",
+  "now": "15:11",
   "score": 900,
   "scoreAt": "14:50",
   "rating": "Average"
@@ -43,10 +43,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_123957.jpg",
-  "t": "15:02",
-  "cap": "两座山体掩体被摧毁，但 B-2『Yankee』被米格-23 的红外导弹击落。当前 900 分，还差一点才算胜利；另一架 B-2 还有 5 枚钻地弹。",
-  "cap_en": "Two mountain bunkers are down, but the B-2 'Yankee' was shot down by a MiG-23's heat-seeking missiles. Score 900, not yet a win; one B-2 still carries five penetrating bombs."
+  "src": "live/shots/auto_124532.jpg",
+  "t": "15:11",
+  "cap": "最后 5 枚钻地弹被防空导弹全部拦截。弹药打完了，得分停在 900（评级『一般』）。现在护送飞机返航，走到 17:00 结算。",
+  "cap_en": "Air-defence missiles stopped all five of the last penetrating bombs. Nothing is left to drop; the score stays at 900 (rated 'Average'). The aircraft now fly home and the clock runs to 17:00."
  },
  "tally": [
   [
