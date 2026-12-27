@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T10:17:21+08:00",
+ "updated": "2026-12-27T10:22:56+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "12:45",
+  "now": "13:00",
   "score": 700,
   "scoreAt": "12:18",
   "rating": "Average"
@@ -31,8 +31,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_101721.jpg",
-  "t": "12:45",
+  "src": "live/shots/auto_102256.jpg",
+  "t": "13:00",
   "cap": "最后 6 枚导弹打向山体掩体旁的防空营。三队 F-22 正飞去空中加油，回来后护送 B-2 打山体掩体。得分 700。",
   "cap_en": "The last six missiles head for the air-defence battalion beside the mountain bunkers. The three F-22 pairs are off to refuel and will then escort the B-2s. Score 700."
  },
