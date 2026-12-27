@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T08:28:41+08:00",
+ "updated": "2026-12-27T08:34:16+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "13:59",
+  "now": "13:58",
   "score": 400,
-  "scoreAt": "13:15",
+  "scoreAt": "13:58",
   "rating": "Minor Defeat"
  },
  "thresholds": [
@@ -36,11 +36,15 @@
   [
    "13:15",
    400
+  ],
+  [
+   "13:58",
+   400
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_082841.jpg",
-  "t": "13:59",
+  "src": "live/shots/auto_083415.jpg",
+  "t": "13:58",
   "cap": "14:00：B-2 在西面海上等 F-22 集结。F-22 刚加完油，改为打开雷达护航。得分 400。",
   "cap_en": "14:00: the B-2s wait over the western sea for the F-22s, which have just refuelled and now fly with their radars on. Score 400."
  },
