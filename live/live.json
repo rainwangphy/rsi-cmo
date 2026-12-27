@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T12:39:57+08:00",
+ "updated": "2026-12-27T12:40:02+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "15:02",
+  "now": "15:00",
   "score": 900,
   "scoreAt": "14:50",
   "rating": "Average"
@@ -72,6 +72,12 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:58",
+   "tag": "战况",
+   "text": "最后 5 枚钻地弹投向大型指挥掩体，全部被防空导弹拦下。能打的弹药都用完了：回到基地的两架 B-1B 装弹要 20 小时。得分停在 900。",
+   "en": "The last five penetrating bombs, aimed at the large command bunker, are all shot down by air-defence missiles. No weapons are left: the two B-1Bs back at base would need 20 hours to rearm. The score stays at 900."
+  },
   {
    "t": "14:50",
    "tag": "战况",
