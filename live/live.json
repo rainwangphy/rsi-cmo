@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T15:45:08+08:00",
+ "updated": "2026-12-27T15:50:38+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "12:02",
+  "now": "12:01",
   "score": 50,
   "scoreAt": "11:17",
   "rating": "Average"
@@ -55,10 +55,10 @@
   ],
   [
    "敌情",
-   "击沉 1 艘基洛级 · 另 1 艘潜艇下落不明 · 西北偏西有新的水下目标 · 港口外有锚雷和沉底雷",
-   "11:44",
+   "击沉 1 艘基洛级 · 另有潜艇在射击（导弹、鱼雷）· 西北偏西有一个未识别的水下目标 · 港口外有锚雷和沉底雷",
+   "12:01",
    "Threat",
-   "One Kilo sunk · a second submarine still unlocated · a new underwater contact to the west-north-west · moored and bottom mines outside the harbour"
+   "One Kilo sunk · another submarine keeps firing (missiles and torpedoes) · an unidentified contact to the west-north-west · moored and bottom mines outside the harbour"
   ],
   [
    "损失",
@@ -76,6 +76,30 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:01",
+   "tag": "决策",
+   "text": "潜艇改走偏南路线：离西北偏西那个目标 6 海里以上，过了雷区再提速。",
+   "en": "The submarines switch to a southern route that stays more than 6 nautical miles from that contact, and will speed up once past the mines."
+  },
+  {
+   "t": "11:59",
+   "tag": "战况",
+   "text": "敌方又射来一条鱼-6 鱼雷，追着扫雷艇去，没打中，燃料耗尽。",
+   "en": "Another Yu-6 torpedo comes in and chases the mine-hunting boat; it misses and runs out of fuel."
+  },
+  {
+   "t": "11:45",
+   "tag": "RSI",
+   "text": "上一关把“发现新武器”的弹窗关掉了，这关改回来，第一次就派上用场：鱼雷一出现时间就停住。水雷弹窗也一起打开。",
+   "en": "The pop-up for new weapon contacts, switched off last mission, is back on and paid off at once: the clock stopped the moment a torpedo appeared. Mine warnings are on too."
+  },
+  {
+   "t": "11:44",
+   "tag": "RSI",
+   "text": "上次的修法不够：缩放步子估大了，又缩到读不出高度、照默认值点。现在读不出高度就先拉远，拉远后仍读不出就什么也不点。",
+   "en": "The last fix was not enough: an overshooting zoom step left the height unreadable again and clicks were placed by a default. Now it backs out until the height can be read, and places nothing if it still cannot."
+  },
   {
    "t": "11:44",
    "tag": "决策",
