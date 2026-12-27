@@ -229,7 +229,7 @@ const TUT=M.slice(0,5),list=$("list"),v=$("v"),MAX=600,f=x=>x.toFixed(1);
 list.innerHTML=TUT.map((m,i)=>`<button data-i="${i}"><img src="media/${m.img}.jpg" alt=""><span><em>${m.tag}</em>${m.name}</span></button>`).join("");
 
 $("rows").innerHTML=`<div class="hd"><span>${T("关卡","Level")}</span><div class="axis">${[0,100,200,300,400,500,600].map(x=>`<span style="left:${x/MAX*100}%">${x}${x?"":T(" 秒"," s")}</span>`).join("")}</div><span>${T("各局用时（秒）","Run times (s)")}</span><span class="r">${T("成绩","Score")}</span><span>${T("状态","Status")}</span></div>`+
-M.map(m=>{
+[...M.slice(5),...TUT].map(m=>{          // the replays lead the table, the tutorials follow
  const n=`<div class="n"><em>${m.tag}</em><strong>${m.name}</strong></div>`;
  if(m.once)return `<div>${n}<div class="times">${m.once}</div><span></span><span class="big">—</span><span class="st no">${T("未评测","Not evaluated")}</span></div>`;
  const lost=m.lost||[],w=lost.length?null:Math.max(...m.runs);
