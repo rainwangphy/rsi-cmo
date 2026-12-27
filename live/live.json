@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T09:04:07+08:00",
+ "updated": "2026-12-27T09:08:29+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
   "now": "11:01",
   "score": 0,
-  "scoreAt": "14:28",
+  "scoreAt": "11:00",
   "rating": "Disaster"
  },
  "thresholds": [
@@ -19,30 +19,6 @@
  "series": [
   [
    "11:00",
-   0
-  ],
-  [
-   "12:05",
-   500
-  ],
-  [
-   "12:30",
-   300
-  ],
-  [
-   "12:45",
-   300
-  ],
-  [
-   "13:15",
-   400
-  ],
-  [
-   "13:58",
-   400
-  ],
-  [
-   "14:03",
    0
   ]
  ],
@@ -69,13 +45,19 @@
   ],
   [
    "本关历次得分",
-   "第 1 次 -600 · 第 2 次 500 · 第 3 次 0 · 第 4 次准备中",
+   "第 1 次 -600 · 第 2 次 500 · 第 3 次 0 · 第 4 次进行中",
    "11:00",
    "This mission's tries",
-   "1st -600 · 2nd 500 · 3rd 0 · 4th being set up"
+   "1st -600 · 2nd 500 · 3rd 0 · 4th under way"
   ]
  ],
  "feed": [
+  {
+   "t": "11:00",
+   "tag": "决策",
+   "text": "第 4 次开局。改了三处打法：F-22 全程开雷达；B-2 先停在韩国陆地上空，F-22 到位才出发；B-2 投完最后一枚炸弹也按画好的航线走，不抄近路穿过北朝鲜返航。",
+   "en": "The fourth attempt begins with three changes: the F-22s keep their radars on; the B-2s wait over South Korea and leave only with the F-22s; and after the last bomb a B-2 keeps to its planned route instead of cutting across North Korea to get home."
+  },
   {
    "t": "14:03",
    "tag": "战况",
