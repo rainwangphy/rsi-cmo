@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T07:45:08+08:00",
+ "updated": "2026-12-28T07:50:24+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "31:18",
+  "now": "32:23",
   "score": 1125,
-  "scoreAt": "29:42",
+  "scoreAt": "32:23",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T07:45:08+08:00"
+  "at": "2026-12-28T07:50:24+08:00"
  },
  "thresholds": [
   1000,
@@ -94,6 +94,11 @@
    "29:42",
    1125,
    "2026-12-28T07:26:25+08:00"
+  ],
+  [
+   "32:23",
+   1125,
+   "2026-12-28T07:50:24+08:00"
   ]
  ],
  "shot": {
@@ -162,6 +167,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "32:23",
+   "tag": "战况",
+   "text": "防空打击出动：反辐射机加上 4 架歼轰-7A（滑翔炸弹）和 8 架苏-30MKK2（空地导弹），目标是冲绳上的 20 个防空目标（雷达、导弹阵地、机动单位）。全部打掉约能到 2100 分。",
+   "en": "The strike on the air defences is airborne: the anti-radar aircraft plus 4 JH-7A with glide bombs and 8 Su-30MKK2 with air-to-ground missiles, on 20 air-defence targets on Okinawa (radars, missile sites, mobile units). Destroying them all would bring the score to about 2100.",
+   "at": "2026-12-28T07:50:24+08:00"
+  },
   {
    "t": "29:42",
    "tag": "战况",
@@ -813,8 +825,8 @@
    "Air-defence suppression",
    "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
    "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
-   "等反辐射机陆续备好，一次齐出，先打雷达",
-   "waiting until all anti-radar aircraft are ready, then one mass strike on the radars"
+   "32:23 出动：反辐射机一波齐出，另有 12 架带滑翔炸弹和空地导弹打 20 个防空目标",
+   "32:23 launched: anti-radar aircraft together, plus 12 with glide bombs and missiles on 20 air-defence targets"
   ],
   [
    "反舰与反潜",
