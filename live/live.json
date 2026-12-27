@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T14:50:09+08:00",
+ "updated": "2026-12-27T14:55:50+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "11:34",
+  "now": "11:35",
   "score": 50,
   "scoreAt": "11:17",
   "rating": "Average"
@@ -29,10 +29,10 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_144830.jpg",
+  "src": "live/shots/auto_145550.jpg",
   "t": "11:35",
-  "cap": "开局：两艘潜艇跟在猎雷艇和猎手艇后面出港。",
-  "cap_en": "Opening: the two submarines leave harbour behind the mine-hunting and sub-hunting boats."
+  "cap": "港口外有水雷和敌潜艇：已击沉一艘基洛级，两艘潜艇还停在港内等时机。",
+  "cap_en": "Mines and submarines off the harbour: one Kilo sunk, and our two submarines still wait inside for a clear moment."
  },
  "tally": [
   [
