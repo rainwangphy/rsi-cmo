@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T11:05:17+08:00",
+ "updated": "2026-12-27T11:10:54+08:00",
  "game": {
   "start": "11:00",
   "end": "17:00",
-  "now": "13:56",
+  "now": "14:15",
   "score": 700,
   "scoreAt": "12:18",
   "rating": "Average"
@@ -31,8 +31,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_110517.jpg",
-  "t": "13:56",
+  "src": "live/shots/auto_111054.jpg",
+  "t": "14:15",
   "cap": "F-22 加满油回来了。三架 B-2 从韩国上空出发，沿西面海上北上，F-22 在前面开路，目标是 3 座山体掩体。得分 700。",
   "cap_en": "The F-22s are back with full tanks. The three B-2s leave South Korea and go north along the western sea behind them, heading for the three mountain bunkers. Score 700."
  },
