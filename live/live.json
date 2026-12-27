@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T16:03:24+08:00",
+ "updated": "2026-12-27T16:09:58+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "12:34",
+  "now": "13:06",
   "score": 50,
-  "scoreAt": "11:17",
+  "scoreAt": "12:34",
   "rating": "Average"
  },
  "thresholds": [
@@ -30,13 +30,17 @@
   [
    "11:17",
    50
+  ],
+  [
+   "12:34",
+   50
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_160243.jpg",
-  "t": "12:34",
-  "cap": "潜艇改走偏南的路线慢速出港，绕开西北偏西方向那个还没认清的水下目标。",
-  "cap_en": "The submarines head out slowly on a route further south, keeping clear of the unidentified contact to the west-north-west."
+  "src": "live/shots/auto_160958.jpg",
+  "t": "13:06",
+  "cap": "两艘潜艇已过雷区，在跃变层下面以 12 节向西北方的任务区前进。",
+  "cap_en": "Both submarines are past the minefield and head north-west for the objective area, below the thermal layer at 12 knots."
  },
  "tally": [
   [
