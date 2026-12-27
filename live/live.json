@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T03:46:40+08:00",
+ "updated": "2026-12-28T03:52:11+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "11:59",
+  "now": "13:10",
   "score": 25,
   "scoreAt": "11:59",
   "rating": "Disaster",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T03:46:40+08:00"
+  "at": "2026-12-28T03:52:11+08:00"
  },
  "thresholds": [
   1000,
@@ -37,11 +37,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_034150.jpg",
-  "t": "11:03",
-  "cap": "第 3 次尝试：开局布置完成。",
-  "cap_en": "Attempt 3: the opening orders are in.",
-  "at": "2026-12-28T03:41:50+08:00"
+  "src": "live/shots/auto_035210.jpg",
+  "t": "13:10",
+  "cap": "第 3 次尝试：舰队在路上，反辐射机在冲绳上空。",
+  "cap_en": "Attempt 3: the fleet on its way, the anti-radar jets over Okinawa.",
+  "at": "2026-12-28T03:52:11+08:00"
  },
  "tally": [
   [
