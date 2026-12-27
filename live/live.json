@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T06:32:24+08:00",
+ "updated": "2026-12-28T06:38:54+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "26:58",
+  "now": "27:03",
   "score": 1125,
-  "scoreAt": "26:58",
+  "scoreAt": "27:03",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T06:32:24+08:00"
+  "at": "2026-12-28T06:38:54+08:00"
  },
  "thresholds": [
   1000,
@@ -79,14 +79,19 @@
    "26:58",
    1125,
    "2026-12-28T06:32:24+08:00"
+  ],
+  [
+   "27:03",
+   1125,
+   "2026-12-28T06:38:54+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_062908.jpg",
-  "t": "26:54",
-  "cap": "第 3 次尝试：船坞运输舰被潜艇击沉，读档从登陆处重来。",
-  "cap_en": "Attempt 3: a dock ship sunk by a submarine; reloading from the landing.",
-  "at": "2026-12-28T06:29:09+08:00"
+  "src": "live/shots/auto_063854.jpg",
+  "t": "27:03",
+  "cap": "第 3 次尝试：登陆部队开始摧毁敌方雷达。",
+  "cap_en": "Attempt 3: the landed troops start destroying enemy radars.",
+  "at": "2026-12-28T06:38:54+08:00"
  },
  "tally": [
   [
