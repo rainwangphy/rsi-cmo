@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-27T14:48:30+08:00",
+ "updated": "2026-12-27T14:50:09+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "11:35",
-  "score": 0,
-  "scoreAt": "11:07",
+  "now": "11:34",
+  "score": 50,
+  "scoreAt": "11:17",
   "rating": "Average"
  },
  "thresholds": [
@@ -22,6 +22,10 @@
   [
    "11:07",
    0
+  ],
+  [
+   "11:17",
+   50
   ]
  ],
  "shot": {
@@ -47,20 +51,63 @@
   ],
   [
    "敌情",
-   "简报说可能有水雷和敌潜艇伏击 · 已发现 1 个身份不明的水下目标",
-   "11:05",
+   "击沉 1 艘基洛级 · 另 1 艘潜艇（打过导弹和鱼雷）下落不明 · 港口出口外有水雷",
+   "11:34",
    "Threat",
-   "The briefing warns of mines and submarine ambushes · one unidentified underwater contact so far"
+   "One Kilo sunk · a second submarine (it has fired missiles and torpedoes) still unlocated · a mine outside the harbour mouth"
   ],
   [
    "损失",
-   "无",
-   "11:05",
+   "无人艇 1 艘（猎手艇），不扣分",
+   "11:06",
    "Losses",
-   "none"
+   "One unmanned boat (the sub hunter); no points lost"
+  ],
+  [
+   "消耗",
+   "Mk48 鱼雷 2 条",
+   "11:17",
+   "Expended",
+   "2 Mk48 torpedoes"
   ]
  ],
  "feed": [
+  {
+   "t": "11:32",
+   "tag": "战况",
+   "text": "对方向这边打来的两条鱼-6 鱼雷耗尽燃料自毁，没有打中。潜艇一直停在港内没动。",
+   "en": "The two Yu-6 torpedoes sent this way run out of fuel and self-destruct without a hit. The submarines have not moved from inside the harbour."
+  },
+  {
+   "t": "11:17",
+   "tag": "战况",
+   "text": "两条 Mk48 鱼雷都命中目标，击沉一艘基洛级潜艇，得 50 分。",
+   "en": "Both Mk48 torpedoes hit: a Kilo-class submarine is sunk, worth 50 points."
+  },
+  {
+   "t": "11:08",
+   "tag": "战况",
+   "text": "扫雷艇在港口出口外发现一枚水雷，潜艇出港时要从它北面绕开。",
+   "en": "The mine-hunting boat finds a mine just outside the harbour mouth; the submarines will have to pass north of it."
+  },
+  {
+   "t": "11:07",
+   "tag": "决策",
+   "text": "潜艇原地停车、不出港；North Carolina 号向已发现的水下目标发射两条 Mk48。",
+   "en": "The submarines stop where they are, inside the harbour; North Carolina fires two Mk48s at the contact."
+  },
+  {
+   "t": "11:06",
+   "tag": "战况",
+   "text": "敌潜艇齐射反舰导弹（YJ-82），猎手无人艇中弹沉没。",
+   "en": "An enemy submarine fires anti-ship missiles (YJ-82); the sub-hunting unmanned boat is hit and sinks."
+  },
+  {
+   "t": "11:05",
+   "tag": "RSI",
+   "text": "推进时间的脚本原来见弹窗就点掉继续走，鱼雷或损失告警也会被跳过。改成只有“发现新目标”才自动关掉，其他一律停下来看。",
+   "en": "The script that runs the clock used to dismiss every pop-up and carry on, which would skip torpedo or loss warnings. Now only new-contact notices are dismissed; anything else stops the clock to be read."
+  },
   {
    "t": "11:05",
    "tag": "战况",
