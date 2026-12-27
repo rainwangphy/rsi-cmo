@@ -1,10 +1,10 @@
 {
  "status": "live",
- "updated": "2026-12-27T15:56:13+08:00",
+ "updated": "2026-12-27T16:02:43+08:00",
  "game": {
   "start": "11:00",
   "end": "19:00",
-  "now": "12:19",
+  "now": "12:34",
   "score": 50,
   "scoreAt": "11:17",
   "rating": "Average"
@@ -33,8 +33,8 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_155612.jpg",
-  "t": "12:19",
+  "src": "live/shots/auto_160243.jpg",
+  "t": "12:34",
   "cap": "潜艇改走偏南的路线慢速出港，绕开西北偏西方向那个还没认清的水下目标。",
   "cap_en": "The submarines head out slowly on a route further south, keeping clear of the unidentified contact to the west-north-west."
  },
