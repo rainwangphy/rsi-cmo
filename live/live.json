@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-27T18:40:38+08:00",
+ "updated": "2026-12-27T18:46:14+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -23,7 +23,7 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_184038.jpg",
+  "src": "live/shots/auto_184613.jpg",
   "t": "10:00",
   "cap": "第 7 关开局，正在部署各类任务。",
   "cap_en": "Mission 7 has begun; the missions are being set up."
