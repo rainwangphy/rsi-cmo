@@ -1,15 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T03:30:33+08:00",
+ "updated": "2026-12-28T03:36:15+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "09:00",
+  "now": "09:47",
   "score": 0,
-  "scoreAt": "09:00",
+  "scoreAt": "09:28",
   "rating": "Disaster",
   "zulu_offset": 8,
-  "began": "2026-12-28T03:30:33+08:00"
+  "began": "2026-12-28T03:30:33+08:00",
+  "at": "2026-12-28T03:36:15+08:00"
  },
  "thresholds": [
   1000,
@@ -18,13 +19,19 @@
   2125,
   2500
  ],
- "series": [],
+ "series": [
+  [
+   "09:28",
+   0,
+   "2026-12-28T03:36:15+08:00"
+  ]
+ ],
  "shot": {
-  "src": "live/shots/m7_try3_start.jpg",
-  "t": "09:00",
-  "cap": "第 3 次尝试：开局布置完成，时间还没开始走。",
-  "cap_en": "Attempt 3: the opening orders are in; the clock has not started.",
-  "at": "2026-12-28T03:30:33+08:00"
+  "src": "live/shots/auto_033615.jpg",
+  "t": "09:47",
+  "cap": "第 3 次尝试：开局布置完成。",
+  "cap_en": "Attempt 3: the opening orders are in.",
+  "at": "2026-12-28T03:36:15+08:00"
  },
  "tally": [
   [
