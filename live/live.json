@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T02:36:08+08:00",
+ "updated": "2026-12-29T02:47:15+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "29:16",
-  "score": 3315,
-  "scoreAt": "29:10",
+  "now": "29:19",
+  "score": 3145,
+  "scoreAt": "29:18",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T02:36:08+08:00"
+  "at": "2026-12-29T02:47:15+08:00"
  },
  "thresholds": [
   700,
@@ -129,14 +129,19 @@
    "29:10",
    3315,
    "2026-12-29T02:36:08+08:00"
+  ],
+  [
+   "29:18",
+   3145,
+   "2026-12-29T02:47:15+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_023608.jpg",
-  "t": "29:16",
+  "src": "live/shots/auto_024714.jpg",
+  "t": "29:19",
   "cap": "天亮前的总攻：反辐射机群打军舰，钻地弹机群飞向地下掩体。",
   "cap_en": "The push before daybreak: anti-radiation flights against warships, penetrating-bomb flights heading for the underground bunkers.",
-  "at": "2026-12-29T02:36:08+08:00"
+  "at": "2026-12-29T02:47:15+08:00"
  },
  "tally": [
   [
