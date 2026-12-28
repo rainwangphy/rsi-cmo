@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T11:43:28+08:00",
+ "updated": "2026-12-28T11:49:05+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
   "now": "52:45",
   "score": 1375,
-  "scoreAt": "48:49",
+  "scoreAt": "52:45",
   "rating": "Minor Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T11:43:28+08:00"
+  "at": "2026-12-28T11:49:05+08:00"
  },
  "thresholds": [
   1000,
@@ -149,14 +149,19 @@
    "48:49",
    1375,
    "2026-12-28T11:26:33+08:00"
+  ],
+  [
+   "52:45",
+   1375,
+   "2026-12-28T11:49:05+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_114320.jpg",
-  "t": "51:37",
+  "src": "live/shots/auto_114904.jpg",
+  "t": "52:45",
   "cap": "第 3 次尝试：读档到 10:45，让驱逐舰开到冲绳西岸，用舰炮打营区和防空雷达。",
   "cap_en": "Attempt 3: reloaded to 10:45; the destroyers head for Okinawa's west coast to shell the camps and air-defence radars.",
-  "at": "2026-12-28T11:43:20+08:00"
+  "at": "2026-12-28T11:49:05+08:00"
  },
  "tally": [
   [
