@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T00:54:13+08:00",
+ "updated": "2026-12-29T00:54:35+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "26:41",
+  "now": "26:45",
   "score": 2885,
   "scoreAt": "26:41",
   "rating": "Minor Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T00:54:13+08:00"
+  "at": "2026-12-29T00:54:35+08:00"
  },
  "thresholds": [
   700,
@@ -134,11 +134,11 @@
   ],
   [
    "我方兵力",
-   "苏-30 钻地弹 50 枚（等天亮）、导弹艇 3 艘（正前出打护卫舰）",
-   "25:06",
+   "歼-11B 8 架带 32 枚反辐射导弹（出击护卫舰）、苏-30 钻地弹（等天亮）、导弹艇 1 艘（导弹已打光）",
+   "26:45",
    "Own forces",
-   "50 penetrating bombs for the Su-30s (waiting for dawn), 3 missile boats (moving up on the frigates)",
-   "2026-12-29T00:26:22+08:00"
+   "8 J-11B with 32 anti-radiation missiles (heading for the frigates), Su-30 penetrating bombs (waiting for dawn), 1 missile boat (out of missiles)",
+   "2026-12-29T00:54:35+08:00"
   ],
   [
    "敌情",
@@ -150,11 +150,11 @@
   ],
   [
    "损失",
-   "歼-11B 3 架、歼-10A 2 架、导弹艇 9 艘",
-   "25:06",
+   "歼-11B 3 架、歼-10A 2 架、导弹艇 11 艘",
+   "26:41",
    "Losses",
-   "3 J-11B and 2 J-10A fighters, 9 missile boats",
-   "2026-12-29T00:26:22+08:00"
+   "3 J-11B and 2 J-10A fighters, 11 missile boats",
+   "2026-12-29T00:54:35+08:00"
   ],
   [
    "消耗",
@@ -166,22 +166,36 @@
   ],
   [
    "战果",
-   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 导弹艇 4 艘 · 机库 44 座 · 敌机 88 架（目标 80，已超过）",
-   "25:06",
+   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 护卫舰 1 艘 · 导弹艇 4 艘 · 机库 47 座 · 敌机 91 架（目标 80，已超过）",
+   "26:41",
    "Results",
-   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 4 missile boats, 44 hangars, 88 aircraft (goal of 80 passed)",
-   "2026-12-29T00:26:22+08:00"
+   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 1 frigate, 4 missile boats, 47 hangars, 91 aircraft (goal of 80 passed)",
+   "2026-12-29T00:54:35+08:00"
   ],
   [
    "得分",
-   "2755，评级「小胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
-   "25:06",
+   "2885，评级「小胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
+   "26:41",
    "Score",
-   "2755, rated Minor Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-29T00:26:22+08:00"
+   "2885, rated Minor Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-29T00:54:35+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "26:45",
+   "tag": "决策",
+   "text": "查编成时发现还有能打军舰的飞机：8 架歼-11B 挂着反辐射导弹在基地待命（每架 4 枚，沿雷达信号找目标），半径够得着。起飞打剩下的护卫舰。",
+   "en": "A look through the order of battle turned up aircraft that can hit ships after all: 8 J-11B sitting ready with anti-radiation missiles (4 each, homing on radar emissions), well within range. Launched at the remaining frigates.",
+   "at": "2026-12-29T00:54:35+08:00"
+  },
+  {
+   "t": "26:25",
+   "tag": "战果",
+   "text": "导弹艇贴近到射程内齐射 10 枚反舰导弹，击沉 1 艘护卫舰（+100），顺带 2 架直升机（+20）。两艘发射艇随后被击沉，不扣分。第三艘艇又打出 8 枚，没再击沉。",
+   "en": "The missile boats closed to firing range and salvoed 10 anti-ship missiles: 1 frigate sunk (+100), plus 2 helicopters (+20). Both launching boats were then lost, which costs no points. The third boat fired its 8 missiles without a further sinking.",
+   "at": "2026-12-29T00:54:35+08:00"
+  },
   {
    "t": "25:06",
    "tag": "战果",
