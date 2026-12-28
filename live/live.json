@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T06:31:11+08:00",
+ "updated": "2026-12-29T06:32:21+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "35:36",
+  "now": "35:39",
   "score": 3110,
   "scoreAt": "35:16",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T06:31:11+08:00"
+  "at": "2026-12-29T06:32:21+08:00"
  },
  "thresholds": [
   700,
@@ -194,27 +194,27 @@
   ],
   [
    "我方兵力",
-   "约 12 架挂反舰导弹的歼轰-7A 在 3 个机场装弹，上午 11 点起陆续完毕；空中的战机正在返航",
-   "30:45",
+   "4 架歼轰-7A（16 枚反舰导弹）飞向西南编队；5 架歼-11B 和 3 架电子战机飞向海峡北部；其余返航",
+   "35:39",
    "Own forces",
-   "About 12 JH-7A with anti-ship missiles rearming at 3 fields, ready from 11:00; the aircraft in the air are heading home",
-   "2026-12-29T04:33:22+08:00"
+   "4 JH-7A with 16 anti-ship missiles heading for the south-western group; 5 J-11B and 3 jammers heading for the northern strait; the rest returning",
+   "2026-12-29T06:32:21+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体还在；台北外海 1 艘驱逐舰和 1 艘受损护卫舰，东北、西南还有两支水面编队",
-   "30:45",
+   "5 个地下指挥掩体还在；西南外海 4 艘军舰，台北外海 2 艘",
+   "35:39",
    "Threat",
-   "The 5 underground bunkers still stand; a destroyer and a damaged frigate off Taipei, two more surface groups north-east and south-west",
-   "2026-12-29T04:33:22+08:00"
+   "The 5 underground bunkers still stand; 4 warships off the south-west and 2 off Taipei",
+   "2026-12-29T06:32:21+08:00"
   ],
   [
    "损失",
-   "苏-30 19 架、歼-11B 3 架、歼-10A 2 架、导弹艇 11 艘",
-   "30:45",
+   "苏-30 19 架、歼-11B 3 架、歼-10A 2 架、导弹艇 12 艘，另有防空阵地装备若干",
+   "35:16",
    "Losses",
-   "19 Su-30, 3 J-11B and 2 J-10A, 11 missile boats",
-   "2026-12-29T04:33:22+08:00"
+   "19 Su-30, 3 J-11B and 2 J-10A, 12 missile boats, and some air-defence site equipment",
+   "2026-12-29T06:32:21+08:00"
   ],
   [
    "消耗",
@@ -226,22 +226,29 @@
   ],
   [
    "战果",
-   "护卫舰 5 艘 · 导弹艇 4 艘 · 预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 48 座 · 敌机 97 架（目标 80，已超过）",
-   "28:17",
+   "护卫舰 5 艘 · 导弹护卫艇和导弹艇 5 艘 · 预警雷达 9 部 · 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 48 座 · 敌机 105 架（目标 80，已超过）和直升机 6 架",
+   "35:16",
    "Results",
-   "5 frigates · 4 missile boats · 9 early-warning radars (1 long-range) · 35 Sky Bow air-defence launch units · 2 listed buildings · 48 hangars · 97 aircraft (goal of 80 passed)",
-   "2026-12-29T01:51:23+08:00"
+   "5 frigates · 5 corvettes and missile boats · 9 early-warning radars · 35 Sky Bow air-defence launch units · 2 listed buildings · 48 hangars · 105 aircraft (goal of 80 passed) and 6 helicopters",
+   "2026-12-29T06:32:21+08:00"
   ],
   [
    "得分",
-   "3345，评级「大胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
-   "28:17",
+   "3110，评级「大胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
+   "35:16",
    "Score",
-   "3345, rated Major Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-29T01:51:23+08:00"
+   "3110, rated Major Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-29T06:32:21+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "35:39",
+   "tag": "决策",
+   "text": "最后 20 分钟：唯一幸存的导弹艇在 11:15 用 8 枚反舰导弹击沉 1 艘导弹护卫艇（+100，分数 3110）。预警机重新找到两支水面编队：西南 4 艘军舰，台北外海 2 艘。4 架挂反舰导弹的歼轰-7A（共 16 枚）正扑向西南编队，但导弹射程只有 97 海里：1 架约 11:44 开火，另外 3 架要到约 11:50，它们的导弹会卡着 12:00 的终点到达。赶不及的 8 架已经返航。",
+   "en": "Last 20 minutes: at 11:15 the one surviving missile boat sank a missile corvette with 8 anti-ship missiles (+100, score 3110). The AEW aircraft found two surface groups again: 4 warships to the south-west and 2 off Taipei. Four JH-7A carrying 16 anti-ship missiles are closing on the south-western group, but the missiles reach only 97 nm: one fires at about 11:44, the other three not until about 11:50, so their missiles arrive right at the 12:00 finish. Eight aircraft that could not get there in time have turned back.",
+   "at": "2026-12-29T06:32:21+08:00"
+  },
   {
    "t": "30:45",
    "tag": "复盘",
