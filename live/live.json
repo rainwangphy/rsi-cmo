@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T09:10:26+08:00",
+ "updated": "2026-12-28T09:15:20+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
   "now": "34:45",
-  "score": 725,
-  "scoreAt": "37:31",
-  "rating": "Disaster",
+  "score": 1125,
+  "scoreAt": "34:45",
+  "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T09:10:26+08:00"
+  "at": "2026-12-28T09:15:20+08:00"
  },
  "thresholds": [
   1000,
@@ -119,14 +119,19 @@
    "37:31",
    725,
    "2026-12-28T09:03:56+08:00"
+  ],
+  [
+   "34:46",
+   1125,
+   "2026-12-28T09:15:20+08:00"
   ]
  ],
  "shot": {
   "src": "live/shots/auto_091026.jpg",
   "t": "34:45",
-  "cap": "第 3 次尝试：先打外岛跑道和防空雷达，清掉之后再空投。",
-  "cap_en": "Attempt 3: hit the island runways and air-defence radars first, then drop the paratroopers.",
-  "at": "2026-12-28T09:10:26+08:00"
+  "cap": "第 3 次尝试：读档到 10:45，试着走海路把舰上剩下的部队送上空降区。",
+  "cap_en": "Attempt 3: reloaded to 10:45, trying to put the troops still aboard into the landing zone by sea.",
+  "at": "2026-12-28T09:15:20+08:00"
  },
  "tally": [
   [
@@ -179,14 +184,28 @@
   ],
   [
    "得分",
-   "575（登陆 +1000 · 关键设施 +75 · 船坞运输舰 -500）",
-   "29:18",
+   "1125（登陆 +1000 · 关键设施 +75 · 机动单位 +50）",
+   "34:45",
    "Score",
-   "575 (+1000 landing, +75 facilities, -500 dock ship)",
-   "2026-12-28T05:55:42+08:00"
+   "1125 (+1000 landing, +75 facilities, +50 mobile unit)",
+   "2026-12-28T09:15:20+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "34:45",
+   "tag": "RSI",
+   "text": "读档回到 10:45（1125 分）。两架运输机硬闯过不去，换个办法：让两艘船坞运输舰开回去接应没油的气垫艇，把舰上剩下的部队从海路送上空降区，看能不能拿到空降那一份分。",
+   "en": "Reloaded to 10:45 (1125 points). Two transports cannot force their way in, so try another way: bring the dock ships back to the stranded hovercraft and send the troops still aboard into the drop zone by sea, to see whether that earns the airborne points.",
+   "at": "2026-12-28T09:15:20+08:00"
+  },
+  {
+   "t": "37:29",
+   "tag": "战况",
+   "text": "13:29，两架伊尔-76 在冲绳西侧被地空导弹击落，每架 -200，得分 1125 掉到 725。这一段已录进页面上方的回顾视频。",
+   "en": "13:29: missiles shot down both Il-76 just west of Okinawa, -200 each: the score fell from 1125 to 725. The run is in the recap video at the top of the page.",
+   "at": "2026-12-28T09:15:20+08:00"
+  },
   {
    "t": "36:27",
    "tag": "战况",
@@ -930,5 +949,11 @@
  "plan_note": [
   "任务都已下达，等游戏时间推进；另有时间安排的单独注明。",
   "All ordered and waiting for the clock; separate timings are noted."
- ]
+ ],
+ "clip": {
+  "src": "live/clips/m7.mp4?v=1",
+  "poster": "live/clips/m7.jpg?v=1",
+  "cap": "回顾视频：本局到 D2 13:30 为止的关键节点（放完后显示最新画面）",
+  "cap_en": "Recap of this game up to D2 13:30; the latest picture follows"
+ }
 }
