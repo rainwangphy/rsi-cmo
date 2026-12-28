@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T23:06:44+08:00",
+ "updated": "2026-12-28T23:07:57+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "24:14",
-  "score": 2065,
-  "scoreAt": "23:26",
+  "now": "00:13",
+  "score": 2215,
+  "scoreAt": "00:13",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T23:06:44+08:00"
+  "at": "2026-12-28T23:07:57+08:00"
  },
  "thresholds": [
   700,
@@ -94,6 +94,11 @@
    "23:26",
    2065,
    "2026-12-28T23:01:08+08:00"
+  ],
+  [
+   "00:13",
+   2215,
+   "2026-12-28T23:07:57+08:00"
   ]
  ],
  "shot": {
@@ -146,27 +151,41 @@
   ],
   [
    "战果",
-   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 25 座 · 敌机 59 架（含预警机 2 架，目标 80 架）",
-   "23:26",
+   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 37 座 · 敌机 74 架（含预警机 2 架，目标 80 架）",
+   "00:13",
    "Results",
-   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 25 hangars, 59 aircraft (2 AEW; goal 80)",
-   "2026-12-28T23:01:08+08:00"
+   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 37 hangars, 74 aircraft (2 AEW; goal 80)",
+   "2026-12-28T23:07:57+08:00"
   ],
   [
    "得分",
-   "2065（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
-   "23:26",
+   "2215（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
+   "00:13",
    "Score",
-   "2065 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-28T23:01:08+08:00"
+   "2215 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-28T23:07:57+08:00"
   ]
  ],
  "feed": [
   {
+   "t": "00:13",
+   "tag": "更正",
+   "text": "前面写的“2100 分是小胜线”不对：那只是仪表盘的刻度。现在 2215 分，游戏评级仍是“一般”（Average），下一档要多少分还不知道。",
+   "en": "An earlier note was wrong: 2100 is only a mark on the gauge, not the Minor Victory line. At 2215 the game still rates this Average, and the score needed for the next rating is not known.",
+   "at": "2026-12-28T23:07:57+08:00"
+  },
+  {
+   "t": "00:13",
+   "tag": "战果",
+   "text": "装填后的第二批弹道导弹又打中一批机库：敌机累计 74 架（目标 80 架），机库 37 座，得分 2215。",
+   "en": "The second round of ballistic missiles, fired after reloading, hits more hangars: 74 enemy aircraft lost so far (goal 80), 37 hangars, 2215 points.",
+   "at": "2026-12-28T23:07:57+08:00"
+  },
+  {
    "t": "23:26",
    "tag": "战果",
-   "text": "这一轮打对了地方：25 座机库被毁，停在里面的敌机跟着报废，敌机总数到 59 架，得分 2065。离下一档评级（2100，小胜）只差 35 分。",
-   "en": "This round hit the right places: 25 hangars are destroyed, the aircraft inside go with them, enemy aircraft lost reaches 59 and the score 2065, 35 points short of the next rating (Minor Victory, 2100).",
+   "text": "这一轮打对了地方：25 座机库被毁，停在里面的敌机跟着报废，敌机总数到 59 架，得分 2065。",
+   "en": "This round hit the right places: 25 hangars are destroyed, the aircraft inside go with them, enemy aircraft lost reaches 59 and the score 2065.",
    "at": "2026-12-28T23:01:08+08:00"
   },
   {
