@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T20:08:06+08:00",
+ "updated": "2026-12-28T20:20:07+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "15:04",
-  "score": 1700,
-  "scoreAt": "14:54",
+  "now": "15:16",
+  "score": 1735,
+  "scoreAt": "15:16",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T20:08:06+08:00"
+  "at": "2026-12-28T20:20:07+08:00"
  },
  "thresholds": [
   700,
@@ -69,14 +69,19 @@
    "14:54",
    1700,
    "2026-12-28T20:08:06+08:00"
+  ],
+  [
+   "15:16",
+   1735,
+   "2026-12-28T20:20:07+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_200806.jpg",
-  "t": "15:04",
+  "src": "live/shots/auto_202007.jpg",
+  "t": "15:16",
   "cap": "空中巡逻已加派；苏-30 带钻地炸弹的打击已下达，第二批正在换装。",
   "cap_en": "The fighter patrol is reinforced; Su-30s with penetrating bombs are tasked and a second batch is re-arming.",
-  "at": "2026-12-28T20:08:06+08:00"
+  "at": "2026-12-28T20:20:07+08:00"
  },
  "tally": [
   [
