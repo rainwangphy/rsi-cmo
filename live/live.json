@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T17:44:17+08:00",
+ "updated": "2026-12-28T17:52:38+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "13:02",
+  "now": "13:03",
   "score": 170,
   "scoreAt": "13:02",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T17:44:17+08:00"
+  "at": "2026-12-28T17:52:38+08:00"
  },
  "thresholds": [
   700,
@@ -37,11 +37,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_174417.jpg",
-  "t": "13:02",
+  "src": "live/shots/auto_175238.jpg",
+  "t": "13:03",
   "cap": "第 8 关进行中：导弹打击阶段。",
   "cap_en": "Mission 8 in progress: the missile strike phase.",
-  "at": "2026-12-28T17:44:17+08:00"
+  "at": "2026-12-28T17:52:38+08:00"
  },
  "tally": [
   [
