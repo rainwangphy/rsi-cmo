@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T18:40:30+08:00",
+ "updated": "2026-12-28T18:42:58+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "13:45",
+  "now": "13:44",
   "score": 1570,
   "scoreAt": "13:41",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T18:40:30+08:00"
+  "at": "2026-12-28T18:42:58+08:00"
  },
  "thresholds": [
   700,
@@ -69,19 +69,19 @@
   ],
   [
    "我方兵力",
-   "常规弹道导弹约 330 枚、远程火箭炮、作战飞机 200 多架、导弹艇 12 艘",
-   "13:21",
+   "常规弹道导弹约 300 枚、远程火箭炮、作战飞机 200 多架、导弹艇 12 艘",
+   "13:44",
    "Own forces",
-   "About 330 conventional ballistic missiles left, long-range rocket artillery, over 200 aircraft, 12 missile boats",
-   "2026-12-28T17:57:48+08:00"
+   "About 300 conventional ballistic missiles left, long-range rocket artillery, over 200 aircraft, 12 missile boats",
+   "2026-12-28T18:42:58+08:00"
   ],
   [
    "敌情",
-   "爱国者拦下了一部分导弹；5 个地下指挥掩体还在；战斗机和预警机仍在空中",
-   "13:21",
+   "5 个地下指挥掩体和另 1 座指定建筑还在；战斗机和预警机仍在空中",
+   "13:44",
    "Threat",
-   "Patriots intercepted part of the salvo; the 5 underground bunkers still stand; fighters and AEW aircraft remain airborne",
-   "2026-12-28T17:57:48+08:00"
+   "The 5 underground bunkers and one more listed building still stand; fighters and AEW aircraft remain airborne",
+   "2026-12-28T18:42:58+08:00"
   ],
   [
    "损失",
@@ -93,30 +93,51 @@
   ],
   [
    "消耗",
-   "弹道导弹 60 枚 · 高空电磁脉冲弹 2 枚 · 远程火箭弹 144 发",
-   "13:21",
+   "弹道导弹 82 枚 · 高空电磁脉冲弹 2 枚 · 远程火箭弹 144 发 · 中距空空导弹 24 枚",
+   "13:44",
    "Expended",
-   "60 ballistic missiles, 2 high-altitude EMP missiles, 144 long-range rockets",
-   "2026-12-28T17:57:48+08:00"
+   "82 ballistic missiles, 2 high-altitude EMP missiles, 144 long-range rockets, 24 medium-range air-to-air missiles",
+   "2026-12-28T18:42:58+08:00"
   ],
   [
    "战果",
-   "预警雷达 6 部（含远程预警雷达 1 部）· 天弓三防空阵地 2 处 · 指定建筑 1 座 · 敌机 7 架",
-   "13:21",
+   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓三防空阵地 5 处 · 指定建筑 1 座 · 敌机 7 架",
+   "13:41",
    "Results",
-   "6 early-warning radars (1 long-range), 2 Sky Bow III air-defence sites, 1 listed building, 7 aircraft",
-   "2026-12-28T17:57:48+08:00"
+   "9 early-warning radars (1 long-range), 5 Sky Bow III air-defence sites, 1 listed building, 7 aircraft",
+   "2026-12-28T18:42:58+08:00"
   ],
   [
    "得分",
-   "970（雷达、阵地和指定目标每个 +100 · 敌机每架 +10）",
-   "13:21",
+   "1570（雷达、阵地和指定目标每个 +100 · 敌机每架 +10）",
+   "13:41",
    "Score",
-   "970 (+100 per radar, site or listed target, +10 per aircraft)",
-   "2026-12-28T17:57:48+08:00"
+   "1570 (+100 per radar, site or listed target, +10 per aircraft)",
+   "2026-12-28T18:42:58+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "13:44",
+   "tag": "决策",
+   "text": "地下掩体要钻地弹头才打得动。弹道导弹装的是普通高爆弹头（之前两条把它写成“钻地弹”“子母弹”，说错了，已改正），能钻地的是苏-30 挂的 1500 公斤钻地炸弹。派 6 架苏-30 带 12 枚炸两处掩体，另 6 架带反辐射导弹护航；再给 11 架苏-30 换装钻地弹，准备打第二波。空中巡逻加派 33 架歼-10A，另用 8 枚弹道导弹打剩下的那座指定建筑。",
+   "en": "The underground bunkers only yield to penetrating warheads. The ballistic missiles carry ordinary high explosive (two earlier entries called them penetrators and submunitions; that was wrong and is corrected), so the weapon is the Su-30's 1,500 kg penetrating bomb. Six Su-30s take 12 of them to two bunkers, escorted by six more with anti-radar missiles; another 11 are re-arming for a second wave. 33 J-10As join the fighter patrol, and 8 ballistic missiles go to the remaining listed building.",
+   "at": "2026-12-28T18:42:58+08:00"
+  },
+  {
+   "t": "13:44",
+   "tag": "RSI",
+   "text": "改了脚本：展开任务编辑器里的机型分组，按行的位置选整个中队（文字识别常把编号漏掉）；打击任务的目标从联系人列表逐个添加。",
+   "en": "Script changes: open an aircraft group in the mission editor and pick a whole squadron by row position (text recognition often drops the aircraft numbers), and add strike targets one by one from the contact list.",
+   "at": "2026-12-28T18:42:58+08:00"
+  },
+  {
+   "t": "13:41",
+   "tag": "战况",
+   "text": "排队的导弹装填后陆续发射：又摧毁 3 部预警雷达和 3 处天弓三防空阵地，得分 1570，评级到“一般”。我方无损失。",
+   "en": "The queued missiles fire after reloading: 3 more early-warning radars and 3 more Sky Bow III air-defence sites are destroyed. 1570 points, an average rating, with no losses.",
+   "at": "2026-12-28T18:42:58+08:00"
+  },
   {
    "t": "13:21",
    "tag": "战况",
@@ -134,15 +155,15 @@
   {
    "t": "13:02",
    "tag": "决策",
-   "text": "电磁脉冲过后打开中方雷达。第一波只用发射架上装好的导弹：地下掩体先各打 2 到 4 枚钻地弹试一试，看战果再决定剩下的 24 枚给谁。",
-   "en": "With the pulses over, China's radars go back on. The first salvo uses only the missiles already on launchers: 2 to 4 penetrators on each bunker as a test, keeping the other 24 until the damage is known.",
+   "text": "电磁脉冲过后打开中方雷达。第一波只用发射架上装好的导弹：地下掩体先各打 2 到 4 枚弹道导弹试一试，看战果再决定剩下的 24 枚给谁。",
+   "en": "With the pulses over, China's radars go back on. The first salvo uses only the missiles already on launchers: 2 to 4 missiles on each bunker as a test, keeping the other 24 until the damage is known.",
    "at": "2026-12-28T17:57:48+08:00"
   },
   {
    "t": "13:02",
    "tag": "决策",
-   "text": "下一步分配弹道导弹：地下指挥中心用钻地弹头的 DF-16A，防空阵地用子母弹头的 DF-16B，雷达和建筑用 DF-11A、DF-15。",
-   "en": "Next, the ballistic missiles: DF-16A penetrators on the underground command centres, DF-16B submunitions on the air-defence sites, DF-11A and DF-15 on radars and buildings.",
+   "text": "下一步分配弹道导弹：地下指挥中心用 DF-16A，防空阵地用 DF-16B，雷达和建筑用 DF-11A、DF-15。",
+   "en": "Next, the ballistic missiles: DF-16A on the underground command centres, DF-16B on the air-defence sites, DF-11A and DF-15 on radars and buildings.",
    "at": "2026-12-28T17:22:40+08:00"
   },
   {
