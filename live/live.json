@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T01:41:49+08:00",
+ "updated": "2026-12-29T01:49:15+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -10,7 +10,7 @@
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T01:41:49+08:00"
+  "at": "2026-12-29T01:49:15+08:00"
  },
  "thresholds": [
   700,
@@ -127,11 +127,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_014149.jpg",
+  "src": "live/shots/auto_014914.jpg",
   "t": "28:20",
   "cap": "大胜之后：歼轰-7A 绕东海去打台北外海的水面编队。",
   "cap_en": "After the Major Victory: JH-7A go round the East China Sea to hit the surface group off Taipei.",
-  "at": "2026-12-29T01:41:49+08:00"
+  "at": "2026-12-29T01:49:15+08:00"
  },
  "tally": [
   [
