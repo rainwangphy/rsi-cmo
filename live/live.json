@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T22:57:09+08:00",
+ "updated": "2026-12-28T23:01:08+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "23:01",
-  "score": 1895,
-  "scoreAt": "23:01",
+  "now": "23:26",
+  "score": 2065,
+  "scoreAt": "23:26",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T22:57:09+08:00"
+  "at": "2026-12-28T23:01:08+08:00"
  },
  "thresholds": [
   700,
@@ -89,6 +89,11 @@
    "23:01",
    1895,
    "2026-12-28T22:06:32+08:00"
+  ],
+  [
+   "23:26",
+   2065,
+   "2026-12-28T23:01:08+08:00"
   ]
  ],
  "shot": {
@@ -109,11 +114,11 @@
   ],
   [
    "我方兵力",
-   "弹道导弹约 200 枚、苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（装弹中）、导弹艇 6 艘，另有几架轰-6 带着巡航导弹未出动",
-   "21:40",
+   "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（装弹中）、导弹艇；弹道导弹大部分已打出",
+   "23:26",
    "Own forces",
-   "About 200 ballistic missiles, 50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (arming), 6 missile boats, and a few H-6 bombers with cruise missiles not yet launched",
-   "2026-12-28T21:55:12+08:00"
+   "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (arming), missile boats; most ballistic missiles fired",
+   "2026-12-28T23:01:08+08:00"
   ],
   [
    "敌情",
@@ -125,11 +130,11 @@
   ],
   [
    "损失",
-   "歼-11B 3 架（1 架被击落、2 架油尽坠毁）、导弹艇 6 艘",
-   "15:16",
+   "歼-11B 3 架、歼-10A 2 架、导弹艇 7 艘",
+   "23:26",
    "Losses",
-   "3 J-11B fighters (1 shot down, 2 ran out of fuel), 6 missile boats",
-   "2026-12-28T20:30:25+08:00"
+   "3 J-11B and 2 J-10A fighters, 7 missile boats",
+   "2026-12-28T23:01:08+08:00"
   ],
   [
    "消耗",
@@ -141,22 +146,36 @@
   ],
   [
    "战果",
-   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 敌机 36 架（含预警机 2 架）",
-   "21:21",
+   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 25 座 · 敌机 59 架（含预警机 2 架，目标 80 架）",
+   "23:26",
    "Results",
-   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 36 aircraft (2 AEW)",
-   "2026-12-28T21:55:12+08:00"
+   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 25 hangars, 59 aircraft (2 AEW; goal 80)",
+   "2026-12-28T23:01:08+08:00"
   ],
   [
    "得分",
-   "1885（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
-   "21:21",
+   "2065（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
+   "23:26",
    "Score",
-   "1885 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-28T21:55:12+08:00"
+   "2065 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-28T23:01:08+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "23:26",
+   "tag": "战果",
+   "text": "这一轮打对了地方：25 座机库被毁，停在里面的敌机跟着报废，敌机总数到 59 架，得分 2065。离下一档评级（2100，小胜）只差 35 分。",
+   "en": "This round hit the right places: 25 hangars are destroyed, the aircraft inside go with them, enemy aircraft lost reaches 59 and the score 2065, 35 points short of the next rating (Minor Victory, 2100).",
+   "at": "2026-12-28T23:01:08+08:00"
+  },
+  {
+   "t": "23:01",
+   "tag": "RSI",
+   "text": "复盘发现还有 4 个导弹营开局以来一枚没打。同时学会了在地图上框选整座机场，一次把几十个设施加进目标列表，比一个个点快得多。约 130 枚弹道导弹分给机库、停机位和移动单元。",
+   "en": "A review found that 4 missile battalions had not fired at all. The script also learnt to box-select a whole air base on the map, adding dozens of facilities at once instead of one by one. About 130 ballistic missiles go to hangars, parking spots and mobile units.",
+   "at": "2026-12-28T23:01:08+08:00"
+  },
   {
    "t": "21:40",
    "tag": "决策",
