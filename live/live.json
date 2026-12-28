@@ -1,12 +1,12 @@
 {
  "status": "live",
- "updated": "2026-12-28T23:33:14+08:00",
+ "updated": "2026-12-28T23:59:45+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "00:19",
+  "now": "24:19",
   "score": 2215,
-  "scoreAt": "00:13",
+  "scoreAt": "24:13",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
@@ -96,14 +96,14 @@
    "2026-12-28T23:01:08+08:00"
   ],
   [
-   "00:13",
+   "24:13",
    2215,
    "2026-12-28T23:07:57+08:00"
   ]
  ],
  "shot": {
   "src": "live/shots/auto_232435.jpg",
-  "t": "00:13",
+  "t": "24:13",
   "cap": "深夜：弹道导弹打掉敌方机库；苏-30 等天亮打地下掩体。",
   "cap_en": "Late night: ballistic missiles have knocked out enemy hangars; the Su-30s wait for dawn to strike the bunkers.",
   "at": "2026-12-28T23:24:35+08:00"
@@ -120,7 +120,7 @@
   [
    "我方兵力",
    "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（已起飞）、弹道导弹约 80 枚（正在分配）、导弹艇",
-   "00:19",
+   "24:19",
    "Own forces",
    "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (airborne), about 80 ballistic missiles (being allocated), missile boats",
    "2026-12-28T23:33:14+08:00"
@@ -152,7 +152,7 @@
   [
    "战果",
    "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 37 座 · 敌机 74 架（含预警机 2 架，目标 80 架）",
-   "00:13",
+   "24:13",
    "Results",
    "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 37 hangars, 74 aircraft (2 AEW; goal 80)",
    "2026-12-28T23:07:57+08:00"
@@ -160,7 +160,7 @@
   [
    "得分",
    "2215（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
-   "00:13",
+   "24:13",
    "Score",
    "2215 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
    "2026-12-28T23:07:57+08:00"
@@ -168,21 +168,21 @@
  ],
  "feed": [
   {
-   "t": "00:19",
+   "t": "24:19",
    "tag": "命令",
    "text": "12 架歼轰-7A（48 枚反舰导弹）起飞，飞向澎湖方向打护卫舰；剩下约 80 枚弹道导弹准备继续打机库。",
    "en": "12 JH-7A strike aircraft with 48 anti-ship missiles take off for the frigates off Penghu; about 80 remaining ballistic missiles are being lined up on more hangars.",
    "at": "2026-12-28T23:33:14+08:00"
   },
   {
-   "t": "00:13",
+   "t": "24:13",
    "tag": "更正",
    "text": "前面写的“2100 分是小胜线”不对：那只是仪表盘的刻度。现在 2215 分，游戏评级仍是“一般”（Average），下一档要多少分还不知道。",
    "en": "An earlier note was wrong: 2100 is only a mark on the gauge, not the Minor Victory line. At 2215 the game still rates this Average, and the score needed for the next rating is not known.",
    "at": "2026-12-28T23:07:57+08:00"
   },
   {
-   "t": "00:13",
+   "t": "24:13",
    "tag": "战果",
    "text": "装填后的第二批弹道导弹又打中一批机库：敌机累计 74 架（目标 80 架），机库 37 座，得分 2215。",
    "en": "The second round of ballistic missiles, fired after reloading, hits more hangars: 74 enemy aircraft lost so far (goal 80), 37 hangars, 2215 points.",
