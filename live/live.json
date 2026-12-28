@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T20:29:23+08:00",
+ "updated": "2026-12-28T20:30:25+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -94,54 +94,89 @@
   ],
   [
    "我方兵力",
-   "常规弹道导弹约 300 枚、远程火箭炮、作战飞机 200 多架、导弹艇 12 艘",
-   "13:44",
+   "弹道导弹约 200 枚、轰-6 巡航导弹数十枚、苏-30 钻地弹 50 枚（装弹中）、反舰导弹 48 枚（装弹中）、导弹艇 6 艘",
+   "15:16",
    "Own forces",
-   "About 300 conventional ballistic missiles left, long-range rocket artillery, over 200 aircraft, 12 missile boats",
-   "2026-12-28T18:42:58+08:00"
+   "About 200 ballistic missiles, several dozen cruise missiles on H-6 bombers, 50 penetrating bombs for the Su-30s (arming), 48 anti-ship missiles (arming), 6 missile boats",
+   "2026-12-28T20:30:25+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体和另 1 座指定建筑还在；战斗机和预警机仍在空中",
-   "13:44",
+   "5 个地下指挥掩体还在；空中约 25 个敌机目标；发现护卫舰 4 艘和 8 个未识别水面目标",
+   "15:16",
    "Threat",
-   "The 5 underground bunkers and one more listed building still stand; fighters and AEW aircraft remain airborne",
-   "2026-12-28T18:42:58+08:00"
+   "The 5 underground bunkers still stand; about 25 air contacts; 4 frigates and 8 unidentified surface contacts seen",
+   "2026-12-28T20:30:25+08:00"
   ],
   [
    "损失",
-   "无",
-   "13:02",
+   "歼-11B 3 架（1 架被击落、2 架油尽坠毁）、导弹艇 6 艘",
+   "15:16",
    "Losses",
-   "none",
-   "2026-12-28T17:22:40+08:00"
+   "3 J-11B fighters (1 shot down, 2 ran out of fuel), 6 missile boats",
+   "2026-12-28T20:30:25+08:00"
   ],
   [
    "消耗",
-   "弹道导弹 82 枚 · 高空电磁脉冲弹 2 枚 · 远程火箭弹 144 发 · 中距空空导弹 24 枚",
-   "13:44",
+   "常规弹道导弹 186 枚 · 高空电磁脉冲弹头 2 个 · 火箭弹 164 发 · 空空导弹 131 枚 · 防空导弹 48 枚",
+   "15:16",
    "Expended",
-   "82 ballistic missiles, 2 high-altitude EMP missiles, 144 long-range rockets, 24 medium-range air-to-air missiles",
-   "2026-12-28T18:42:58+08:00"
+   "186 conventional ballistic missiles, 2 high-altitude EMP warheads, 164 rockets, 131 air-to-air missiles, 48 surface-to-air missiles",
+   "2026-12-28T20:30:25+08:00"
   ],
   [
    "战果",
-   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓三防空阵地 5 处 · 指定建筑 1 座 · 敌机 7 架",
-   "13:41",
+   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 敌机 21 架（含预警机 1 架）",
+   "15:16",
    "Results",
-   "9 early-warning radars (1 long-range), 5 Sky Bow III air-defence sites, 1 listed building, 7 aircraft",
-   "2026-12-28T18:42:58+08:00"
+   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 21 aircraft (1 AEW)",
+   "2026-12-28T20:30:25+08:00"
   ],
   [
    "得分",
-   "1570（雷达、阵地和指定目标每个 +100 · 敌机每架 +10）",
-   "13:41",
+   "1735（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
+   "15:16",
    "Score",
-   "1570 (+100 per radar, site or listed target, +10 per aircraft)",
-   "2026-12-28T18:42:58+08:00"
+   "1735 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-28T20:30:25+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "15:16",
+   "tag": "决策",
+   "text": "掩体打击改在天亮时。浙江衢州基地离台北约 270 海里（长沙基地要 470 多），那里的 8 架苏-30 换挂钻地弹，这样共有 25 架苏-30、50 枚钻地弹。这种电视制导炸弹只能白天用，所以先停用打击任务，免得它们半夜自己起飞。",
+   "en": "The bunker strike moves to dawn. Quzhou air base in Zhejiang is about 270 nm from Taipei (the Changsha base is over 470), so its 8 other Su-30s re-arm with penetrating bombs: 25 Su-30s with 50 bombs in all. The TV-guided bomb works only in daylight, so the strike mission is switched off to keep them from leaving in the night.",
+   "at": "2026-12-28T20:30:25+08:00"
+  },
+  {
+   "t": "15:16",
+   "tag": "RSI",
+   "text": "脚本新增：把我方单位清单（300 多行）和敌情清单整页读完再按类型汇总。一读就发现 6 架轰-6K 带着 36 枚巡航导弹，从开局就待命，一直没用上。教训：开局先把兵力清单读全。",
+   "en": "New script: read the whole own-unit list (over 300 lines) and the contact list, then summarise them by type. It showed at once that 6 H-6K bombers with 36 cruise missiles had been standing ready since the start, unused. Lesson: read the full order of battle before planning.",
+   "at": "2026-12-28T20:30:25+08:00"
+  },
+  {
+   "t": "15:16",
+   "tag": "战况",
+   "text": "打跑道的 98 枚导弹一条跑道也没打掉（对方发射了 64 枚爱国者拦截弹，跑道又是重装甲目标，具体原因没查清）。长沙起飞的第一批苏-30 没投弹就返航了，原因也还不确定，推测是航程太紧。这段时间空中巡逻打下多架敌机，得分 1735。",
+   "en": "The 98 missiles aimed at runways destroyed none (64 Patriot interceptors were fired and runways are heavily armoured; the exact cause is not established). The first Su-30 wave from Changsha came home without releasing its bombs, probably short of range margin, though that is not confirmed. Meanwhile the fighter patrol shot down several more aircraft: 1735 points.",
+   "at": "2026-12-28T20:30:25+08:00"
+  },
+  {
+   "t": "14:18",
+   "tag": "决策",
+   "text": "敌机大多在空中，改打跑道：98 枚导弹分给 28 条跑道和滑行道，想让它们没地方降落。",
+   "en": "Most enemy aircraft are airborne, so the runways become the target: 98 missiles spread over 28 runways and taxiways, to leave them nowhere to land.",
+   "at": "2026-12-28T20:30:25+08:00"
+  },
+  {
+   "t": "13:55",
+   "tag": "战况",
+   "text": "8 枚弹道导弹打掉了另一座指定建筑，加 100 分。",
+   "en": "Eight ballistic missiles destroy the other listed building: 100 more points.",
+   "at": "2026-12-28T20:30:25+08:00"
+  },
   {
    "t": "13:44",
    "tag": "决策",
@@ -475,26 +510,26 @@
   [
    "第二步",
    "Step 2",
-   "弹道导弹齐射（正在分配）",
-   "Ballistic missile salvos (being allocated)",
-   "地下指挥中心用钻地弹头，防空阵地用子母弹头，雷达和建筑用常规弹头。",
-   "Penetrators on the underground command centres, submunitions on air-defence sites, unitary warheads on radars and buildings."
+   "弹道导弹齐射（大部分已打出）",
+   "Ballistic missile salvos (mostly fired)",
+   "打雷达、防空阵地和建筑，用的都是普通高爆弹头。打跑道的一轮没打掉任何跑道。",
+   "Radars, air-defence sites and buildings, all with ordinary high-explosive warheads. The one salvo at the runways destroyed none."
   ],
   [
    "第三步",
    "Step 3",
-   "开雷达，战斗机出击",
-   "Radars on, fighters up",
-   "每架敌机 10 分，目标 80 架。",
-   "Each enemy aircraft is worth 10 points; the goal is 80."
+   "开雷达，战斗机出击（进行中）",
+   "Radars on, fighters up (under way)",
+   "每架敌机 10 分，目标 80 架；我机每损失一架扣 25 分。",
+   "Each enemy aircraft is worth 10 points and the goal is 80; each own aircraft lost costs 25."
   ],
   [
    "第四步",
    "Step 4",
-   "机场、机库和舰艇",
-   "Airfields, shelters, ships",
-   "打停在地面的飞机，清掉出现的军舰。",
-   "Aircraft on the ground and any warships that show up."
+   "天亮炸地下掩体，夜里打军舰",
+   "Bunkers at dawn, ships at night",
+   "掩体要靠苏-30 的钻地炸弹，只能白天投；军舰用反舰导弹。",
+   "The bunkers need the Su-30's penetrating bombs, daylight only; the warships take anti-ship missiles."
   ]
  ],
  "plan_note": [
