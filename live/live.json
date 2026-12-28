@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T03:39:13+08:00",
+ "updated": "2026-12-29T03:41:03+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -10,7 +10,7 @@
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T03:39:13+08:00"
+  "at": "2026-12-29T03:41:03+08:00"
  },
  "thresholds": [
   700,
@@ -159,27 +159,27 @@
   ],
   [
    "我方兵力",
-   "在飞：苏-30 6 架带 24 枚反辐射导弹、歼-10B 6 架带 12 枚（打军舰）；苏-30 14 架带 28 枚钻地弹（分 5 队去 5 个地下掩体）",
-   "28:22",
+   "在飞：挂钻地弹的苏-30 约 10 架（去 3 个地下掩体）、歼-11B 10 架扫清空域、电子战机 3 架干扰雷达",
+   "29:32",
    "Own forces",
-   "Airborne: 6 Su-30 with 24 anti-radiation missiles and 6 J-10B with 12 (against warships); 14 Su-30 with 28 penetrating bombs (in 5 flights, for the 5 underground bunkers)",
-   "2026-12-29T01:51:23+08:00"
+   "Airborne: about 10 Su-30 with penetrating bombs (for 3 of the bunkers), 10 J-11B to clear the air, 3 jamming aircraft",
+   "2026-12-29T03:41:03+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体还在；台北外海 1 艘驱逐舰和 1 艘受损护卫舰，东北、西南还有两支水面编队（约 7 艘）；少量战机仍在飞",
-   "28:22",
+   "5 个地下指挥掩体还在；台北外海 1 艘驱逐舰和 1 艘受损护卫舰，东北、西南还有两支水面编队；对方战机仍在拦截",
+   "29:32",
    "Threat",
-   "The 5 underground bunkers still stand; a destroyer and a damaged frigate off Taipei, two more surface groups (about 7 ships) north-east and south-west; a few fighters still flying",
-   "2026-12-29T01:51:23+08:00"
+   "The 5 underground bunkers still stand; a destroyer and a damaged frigate off Taipei, two more surface groups north-east and south-west; their fighters still intercept",
+   "2026-12-29T03:41:03+08:00"
   ],
   [
    "损失",
-   "歼-11B 3 架、歼-10A 2 架、导弹艇 11 艘",
-   "27:34",
+   "苏-30 14 架、歼-11B 3 架、歼-10A 2 架、导弹艇 11 艘",
+   "29:29",
    "Losses",
-   "3 J-11B and 2 J-10A fighters, 11 missile boats",
-   "2026-12-29T01:10:07+08:00"
+   "14 Su-30, 3 J-11B and 2 J-10A, 11 missile boats",
+   "2026-12-29T03:41:03+08:00"
   ],
   [
    "消耗",
@@ -207,6 +207,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "29:30",
+   "tag": "复盘",
+   "text": "第一波钻地弹一枚没投：挂弹机躲战机和防空导弹时把油耗光，而我们刚关掉了“低油返航”，一批油尽坠毁、几架被击落，分数 3345 → 3045。改法：长沙再起飞 9 架挂弹苏-30，改在近岸机场降落，让油量判断按近处算；派 10 架歼-11B 和 3 架电子战机掩护。",
+   "en": "The first bomb wave released nothing: the carriers burned their fuel dodging fighters and SAMs, and we had just switched off return-on-low-fuel; several ran dry, a few were shot down, score 3345 to 3045. The fix: 9 more bomb-carrying Su-30s from Changsha, re-based to a coastal field so fuel is judged against a near runway, covered by 10 J-11B and 3 jamming aircraft.",
+   "at": "2026-12-29T03:41:03+08:00"
+  },
   {
    "t": "28:22",
    "tag": "决策",
