@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T04:36:39+08:00",
+ "updated": "2026-12-29T04:42:19+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "30:45",
+  "now": "32:14",
   "score": 3000,
   "scoreAt": "30:45",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T04:33:22+08:00"
+  "at": "2026-12-29T04:42:19+08:00"
  },
  "thresholds": [
   700,
@@ -167,11 +167,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_042843.jpg",
-  "t": "30:28",
-  "cap": "天亮前的总攻：反辐射机群打军舰，钻地弹机群飞向地下掩体。",
-  "cap_en": "The push before daybreak: anti-radiation flights against warships, penetrating-bomb flights heading for the underground bunkers.",
-  "at": "2026-12-29T04:28:43+08:00"
+  "src": "live/shots/auto_044219.jpg",
+  "t": "32:14",
+  "cap": "对地下掩体的突击停止，飞机返航；等上午 11 点后反舰机群装弹完毕。",
+  "cap_en": "The bunker attacks are over and the aircraft are heading home; waiting for the anti-ship flights to be ready after 11:00.",
+  "at": "2026-12-29T04:42:19+08:00"
  },
  "tally": [
   [
