@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T12:12:22+08:00",
+ "updated": "2026-12-28T12:21:00+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -222,6 +222,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "53:40",
+   "tag": "决策",
+   "text": "带 AKD-88 的 6 架歼轰-7A 飞到半路油量不够，已返航（这个挂载作战半径只有 240 海里）。改派 6 架苏-30MKK2 挂 Kh-59M，约 6 小时整备好；反辐射机约 2 小时后出动。计划：先打掉防空雷达，再清空降场周边的车辆，最后空投。",
+   "en": "The six JH-7A with AKD-88 turned back short of fuel (that loadout reaches only 240 nm). Six Su-30MKK2 are being armed with Kh-59M instead, ready in about 6 hours; the anti-radar jets fly in about 2 hours. The plan: kill the air-defence radars, clear the vehicles around the drop zone, then drop.",
+   "at": "2026-12-28T12:21:00+08:00"
+  },
   {
    "t": "47:10",
    "tag": "战况",
