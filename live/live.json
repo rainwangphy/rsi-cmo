@@ -1,766 +1,147 @@
 {
- "status": "paused",
- "updated": "2026-12-28T16:22:09+08:00",
+ "status": "live",
+ "updated": "2026-12-28T17:23:32+08:00",
  "game": {
-  "start": "09:00",
-  "end": "81:00",
-  "now": "81:00",
-  "score": 2250,
-  "scoreAt": "81:00",
-  "rating": "Minor Victory",
+  "start": "12:00",
+  "end": "36:00",
+  "now": "13:02",
+  "score": 170,
+  "scoreAt": "13:02",
+  "rating": "Major Defeat",
   "zulu_offset": 8,
-  "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T16:22:09+08:00"
+  "began": "2026-12-28T16:32:00+08:00"
  },
  "thresholds": [
-  1000,
-  1375,
-  1750,
-  2125,
-  2500
+  700,
+  1400,
+  2100,
+  2800,
+  3500
  ],
  "series": [
   [
-   "09:28",
+   "12:00",
    0,
-   "2026-12-28T03:36:15+08:00"
+   "2026-12-28T17:22:40+08:00"
   ],
   [
-   "09:00",
-   0,
-   "2026-12-28T03:46:40+08:00"
+   "12:03",
+   100,
+   "2026-12-28T17:22:40+08:00"
   ],
   [
-   "11:59",
-   25,
-   "2026-12-28T03:46:40+08:00"
-  ],
-  [
-   "16:08",
-   25,
-   "2026-12-28T04:08:58+08:00"
-  ],
-  [
-   "21:59",
-   25,
-   "2026-12-28T04:40:04+08:00"
-  ],
-  [
-   "23:52",
-   25,
-   "2026-12-28T05:10:07+08:00"
-  ],
-  [
-   "26:00",
-   1025,
-   "2026-12-28T05:10:07+08:00"
-  ],
-  [
-   "26:23",
-   1075,
-   "2026-12-28T05:10:07+08:00"
-  ],
-  [
-   "28:51",
-   575,
-   "2026-12-28T05:55:42+08:00"
-  ],
-  [
-   "29:18",
-   575,
-   "2026-12-28T05:55:42+08:00"
-  ],
-  [
-   "26:43",
-   1075,
-   "2026-12-28T05:09:02+08:00"
-  ],
-  [
-   "26:58",
-   1125,
-   "2026-12-28T06:32:24+08:00"
-  ],
-  [
-   "27:03",
-   1125,
-   "2026-12-28T06:38:54+08:00"
-  ],
-  [
-   "28:12",
-   1125,
-   "2026-12-28T07:16:56+08:00"
-  ],
-  [
-   "29:42",
-   1125,
-   "2026-12-28T07:26:25+08:00"
-  ],
-  [
-   "32:23",
-   1125,
-   "2026-12-28T07:50:24+08:00"
-  ],
-  [
-   "33:29",
-   1125,
-   "2026-12-28T08:01:34+08:00"
-  ],
-  [
-   "36:27",
-   1125,
-   "2026-12-28T08:52:47+08:00"
-  ],
-  [
-   "37:31",
-   725,
-   "2026-12-28T09:03:56+08:00"
-  ],
-  [
-   "34:45",
-   1125,
-   "2026-12-28T08:07:10+08:00"
-  ],
-  [
-   "41:29",
-   1225,
-   "2026-12-28T10:12:18+08:00"
-  ],
-  [
-   "42:46",
-   1225,
-   "2026-12-28T10:29:04+08:00"
-  ],
-  [
-   "46:04",
-   1375,
-   "2026-12-28T10:51:26+08:00"
-  ],
-  [
-   "46:35",
-   1375,
-   "2026-12-28T10:57:01+08:00"
-  ],
-  [
-   "47:40",
-   1375,
-   "2026-12-28T11:20:58+08:00"
-  ],
-  [
-   "48:49",
-   1375,
-   "2026-12-28T11:26:33+08:00"
-  ],
-  [
-   "52:45",
-   1375,
-   "2026-12-28T11:49:05+08:00"
-  ],
-  [
-   "57:03",
-   1400,
-   "2026-12-28T12:43:25+08:00"
-  ],
-  [
-   "57:54",
-   1400,
-   "2026-12-28T12:49:00+08:00"
-  ],
-  [
-   "59:40",
-   1400,
-   "2026-12-28T13:00:11+08:00"
-  ],
-  [
-   "61:27",
-   1450,
-   "2026-12-28T13:24:23+08:00"
-  ],
-  [
-   "65:02",
-   1250,
-   "2026-12-28T14:09:31+08:00"
-  ],
-  [
-   "65:03",
-   2250,
-   "2026-12-28T14:17:54+08:00"
-  ],
-  [
-   "66:01",
-   2250,
-   "2026-12-28T14:23:27+08:00"
-  ],
-  [
-   "75:30",
-   2050,
-   "2026-12-28T15:03:31+08:00"
-  ],
-  [
-   "79:00",
-   2250,
-   "2026-12-28T16:08:36+08:00"
-  ],
-  [
-   "81:00",
-   2250,
-   "2026-12-28T16:19:47+08:00"
+   "13:02",
+   170,
+   "2026-12-28T17:22:40+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/m7_result.jpg",
-  "t": "81:00",
-  "cap": "剧本结束，游戏的结算画面：2250 分，小胜。",
-  "cap_en": "The scenario is over. The game's evaluation: 2250, minor victory.",
-  "at": "2026-12-28T16:22:09+08:00"
+  "src": "live/shots/m8_open.jpg",
+  "t": "13:02",
+  "cap": "开局一小时后：左边蓝色是中方的导弹营和机场，右边是台湾一带的敌方目标和空中的敌机。",
+  "cap_en": "An hour in: China's missile battalions and air bases (blue) on the left; the targets and enemy aircraft around Taiwan on the right.",
+  "at": "2026-12-28T17:22:40+08:00"
  },
  "tally": [
   [
    "任务目标",
-   "登陆部队在嘉手纳以南上岸，空降兵在更南面着陆，打掉标记目标和琉球各机场跑道 · 限时 3 天",
-   "09:00",
+   "24 小时内打掉指定的地下指挥中心等目标、预警雷达、远程防空和海上舰艇，击毁敌机 80 架",
+   "12:00",
    "Objective",
-   "Land marines just south of Kadena and paratroops further south, destroy the marked targets and the island chain's runways, within 3 days",
-   "2026-12-27T17:09:05+08:00"
+   "Within 24 hours: the listed underground command centres and other targets, early-warning radars, long-range air defences, any warships, and 80 aircraft",
+   "2026-12-28T17:22:40+08:00"
   ],
   [
    "我方兵力",
-   "约 290 架军机 · 登陆舰 6 艘（4 艘留后）· 驱护舰和导弹艇 24 艘 · 潜艇 8 艘",
-   "09:00",
+   "常规弹道导弹约 390 枚、远程火箭炮、作战飞机 200 多架、导弹艇 12 艘，另有 2 个高空电磁脉冲导弹营",
+   "12:00",
    "Own forces",
-   "About 290 aircraft, 6 amphibious ships (4 held back), 24 escorts and missile boats, 8 submarines",
-   "2026-12-28T03:30:33+08:00"
+   "About 390 conventional ballistic missiles, long-range rocket artillery, over 200 aircraft, 12 missile boats, and 2 battalions with high-altitude EMP missiles",
+   "2026-12-28T17:22:40+08:00"
   ],
   [
    "敌情",
-   "日美海空力量正在恢复，至少 5 艘潜艇在外海；台湾未参战，尽量不去招惹",
-   "09:00",
+   "爱国者和天弓防空，预警机和大批战斗机在空中；海上舰艇还没发现",
+   "13:02",
    "Threat",
-   "Japanese and US sea and air forces are recovering, with at least 5 submarines at sea; Taiwan has not joined and is best left alone",
-   "2026-12-27T17:09:05+08:00"
+   "Patriot and Sky Bow air defences; AEW aircraft and many fighters airborne; no warships found yet",
+   "2026-12-28T17:22:40+08:00"
   ],
   [
    "损失",
-   "有人机 52 架（含直升机 17）· 无人机 12 · 舰艇 20 艘 · 气垫艇 2 · 雷达 2 部 · 码头 6 座（只有运输机扣分）",
-   "81:00",
+   "无",
+   "13:02",
    "Losses",
-   "52 crewed aircraft (17 of them helicopters), 12 drones, 20 ships, 2 hovercraft, 2 radars, 6 piers; only the transport cost points",
-   "2026-12-28T16:22:09+08:00"
+   "none",
+   "2026-12-28T17:22:40+08:00"
   ],
   [
    "消耗",
-   "敌方 爱国者 140 · 舰空导弹 76 · 其他地空导弹 158 · 鱼雷 36 · 战斧 32",
-   "81:00",
+   "高空电磁脉冲弹 2 枚 · 远程火箭弹 144 发",
+   "13:02",
    "Expended",
-   "Theirs: 140 Patriot, 76 naval SAMs, 158 other SAMs, 36 torpedoes, 32 Tomahawk",
-   "2026-12-28T16:22:09+08:00"
+   "2 high-altitude EMP missiles, 144 long-range rockets",
+   "2026-12-28T17:22:40+08:00"
   ],
   [
    "战果",
-   "F-15J 11、F-15K 7、预警巡逻机和加油机 3、美军潜艇 1、爱国者与霍克发射车 21、中程地空 4、反舰导弹车 23、雷达 4",
-   "81:00",
+   "预警雷达 1 部 · 敌机 7 架",
+   "13:02",
    "Results",
-   "11 F-15J, 7 F-15K, 3 patrol and tanker aircraft, 1 US submarine, 21 Patriot and HAWK launchers, 4 Chu-SAM, 23 anti-ship missile trucks, 4 radars",
-   "2026-12-28T16:22:09+08:00"
+   "1 early-warning radar, 7 aircraft",
+   "2026-12-28T17:22:40+08:00"
   ],
   [
    "得分",
-   "2250，小胜（登陆 +1000 · 空降 +1000 · 关键设施 +100 · 机动单位 +350 · 运输机 -200）",
-   "81:00",
+   "170（雷达 +100 · 敌机每架 +10）",
+   "13:02",
    "Score",
-   "2250, minor victory (+1000 landing, +1000 airdrop, +100 facilities, +350 mobile units, -200 transport)",
-   "2026-12-28T16:22:09+08:00"
+   "170 (+100 for the radar, +10 per aircraft)",
+   "2026-12-28T17:22:40+08:00"
   ]
  ],
  "feed": [
   {
-   "t": "81:00",
-   "tag": "复盘",
-   "text": "剧本结束（D4 09:00）：终分 2250，游戏评级“小胜”。第 7 关打了三次尝试，第三次中途读档三次才走到这里。三点教训：运输机要等降场的防空打掉再放；落在框外的伞兵走进框内才算分；目标一达成就停掉任务。",
-   "en": "The scenario ends (D4 09:00): final score 2250, rated Minor Victory. Mission 7 took three attempts, and the third needed three reloads. Three lessons: hold the transports until the drop zone's air defences are gone; paratroops outside the box score nothing until they walk in; stop a mission as soon as its goal is met.",
-   "at": "2026-12-28T16:22:09+08:00"
-  },
-  {
-   "t": "65:05",
-   "tag": "RSI",
-   "text": "过关后出了一个差错：空降任务没有关，返航的那架伊尔-76 在后来（D4 01:31）被击落，得分从 2250 掉到 2050、跌出小胜，很可能是任务又让它出动了。读档回到过关后（D3 18:19），关掉空降任务、撤下运输机，再接着跑完。学到的：目标达成后马上把任务停掉。",
-   "en": "A slip after the win: the airdrop mission was left active, and the returning Il-76 was destroyed later (D4 01:31), taking the score from 2250 to 2050, below a minor victory; the mission had very likely sent it out again. Reloaded to just after the win (D3 18:19), switched the mission off, released the transport, and played on. Lesson: stop a mission as soon as its goal is met.",
-   "at": "2026-12-28T15:35:02+08:00"
-  },
-  {
-   "t": "65:03",
-   "tag": "RSI",
-   "text": "空降成功，过关。第一架的伞兵落在空降场西边线外约 500 米，整点过了也没加分；放大地图看清后下令部队向东走进框内，一分钟后 +1000：得分 2250，小胜。",
-   "en": "The airdrop scores and the mission is won. The first transport's troops had landed about 500 m west of the drop zone, and no points came; after zooming in, the Agent ordered them to walk east into the box, and +1000 followed within a minute: 2250, a minor victory.",
-   "at": "2026-12-28T14:17:54+08:00"
-  },
-  {
-   "t": "64:46",
-   "tag": "战况",
-   "text": "两架伊尔-76 到达冲绳南端：第一架投下 48 名伞兵和 16 挺机枪后返航，第二架被防空导弹击落（-200，得分一度 1250）。",
-   "en": "Both Il-76 reach the south end of Okinawa: the first drops 48 paratroops with 16 machine guns and turns home, the second is shot down (-200, the score briefly 1250).",
-   "at": "2026-12-28T14:17:54+08:00"
-  },
-  {
-   "t": "62:45",
-   "tag": "空降",
-   "text": "苏-30 的 Kh-59M 打掉了降场里的防空导弹连，反辐射攻击又毁掉几部雷达，得分 1450。降场周边还剩三个受损的防空阵地。两架伊尔-76（共 96 名伞兵）已起飞，从西南方向进场空投。",
-   "en": "Kh-59M strikes destroyed the SAM battery inside the drop zone and anti-radar attacks took out more radars; score 1450. Three damaged air-defence sites remain nearby. Two Il-76 with 96 paratroops are on the way and will come in from the south-west.",
-   "at": "2026-12-28T13:47:03+08:00"
-  },
-  {
-   "t": "53:40",
+   "t": "13:02",
    "tag": "决策",
-   "text": "带 AKD-88 的 6 架歼轰-7A 飞到半路油量不够，已返航（这个挂载作战半径只有 240 海里）。改派 6 架苏-30MKK2 挂 Kh-59M，约 6 小时整备好；反辐射机约 2 小时后出动。计划：先打掉防空雷达，再清空降场周边的车辆，最后空投。",
-   "en": "The six JH-7A with AKD-88 turned back short of fuel (that loadout reaches only 240 nm). Six Su-30MKK2 are being armed with Kh-59M instead, ready in about 6 hours; the anti-radar jets fly in about 2 hours. The plan: kill the air-defence radars, clear the vehicles around the drop zone, then drop.",
-   "at": "2026-12-28T12:21:00+08:00"
+   "text": "下一步分配弹道导弹：地下指挥中心用钻地弹头的 DF-16A，防空阵地用子母弹头的 DF-16B，雷达和建筑用 DF-11A、DF-15。",
+   "en": "Next, the ballistic missiles: DF-16A penetrators on the underground command centres, DF-16B submunitions on the air-defence sites, DF-11A and DF-15 on radars and buildings.",
+   "at": "2026-12-28T17:22:40+08:00"
   },
   {
-   "t": "47:10",
+   "t": "13:00",
    "tag": "战况",
-   "text": "潜艇鱼雷接连命中：8 艘护卫舰和驱逐舰、4 艘导弹艇沉没。本局护航舰艇沉没不扣分，剩下 7 艘继续沿西岸南下。",
-   "en": "Submarine torpedoes hit one after another: 8 destroyers and frigates and 4 missile boats are sunk. Escorts cost no points in this scenario; the 7 ships left push on south along the west coast.",
-   "at": "2026-12-28T11:14:27+08:00"
+   "text": "两枚高空电磁脉冲弹起爆（飞行约 1 小时）：空中 7 架敌机坠落，每架 +10，得分 170。地面防空被打瘫了多少，从画面上看不出来。",
+   "en": "The two high-altitude EMP bursts go off after about an hour of flight: 7 enemy aircraft fall, +10 each, 170 points. How much of the ground air defence went down cannot be seen from the screen.",
+   "at": "2026-12-28T17:22:40+08:00"
   },
   {
-   "t": "47:40",
-   "tag": "RSI",
-   "text": "重读记分日志：每摧毁一个机动单位（防空、导弹、雷达车）都给 +50，可以反复拿，之前以为只算一次是看错了。分数 1375。下一步清掉剩下的防空阵地（舰炮和反辐射机），再空投两架运输机（+1000）。",
-   "en": "Rereading the score log: every mobile unit destroyed (air defence, missile or radar vehicles) gives +50, again and again; I had it down as once only. Score 1375. Next: clear the last air-defence sites with naval guns and anti-radar jets, then drop the two loaded transports (+1000).",
-   "at": "2026-12-28T11:14:27+08:00"
-  },
-  {
-   "t": "34:45",
-   "tag": "RSI",
-   "text": "海路上岸的办法放弃：气垫艇都没油了，剩下那艘载着部队的舵也坏了。换个思路：舰炮能打陆地目标（130 毫米炮射程 11 海里），防空导弹又拦不住炮弹。19 艘驱护舰和导弹艇以 32 节开向冲绳西岸打营区和雷达，雷达打掉了再空投；两艘船坞运输舰单独回港。",
-   "en": "The sea route is off: the hovercraft are out of fuel, and the one still carrying troops has a broken rudder. A new idea: naval guns can hit land targets (the 130 mm guns reach 11 nm), and no air-defence missile can stop a shell. 19 destroyers, frigates and missile boats head for Okinawa's west coast at 32 knots to shell the camps and radars; the airdrop follows once the radars are gone. The two dock ships go home on their own.",
-   "at": "2026-12-28T09:51:51+08:00"
-  },
-  {
-   "t": "34:45",
-   "tag": "RSI",
-   "text": "读档回到 10:45（1125 分）。两架运输机硬闯过不去，换个办法：让两艘船坞运输舰开回去接应没油的气垫艇，把舰上剩下的部队从海路送上空降区，看能不能拿到空降那一份分。",
-   "en": "Reloaded to 10:45 (1125 points). Two transports cannot force their way in, so try another way: bring the dock ships back to the stranded hovercraft and send the troops still aboard into the drop zone by sea, to see whether that earns the airborne points.",
-   "at": "2026-12-28T09:15:20+08:00"
-  },
-  {
-   "t": "37:29",
+   "t": "12:03",
    "tag": "战况",
-   "text": "13:29，两架伊尔-76 在冲绳西侧被地空导弹击落，每架 -200，得分 1125 掉到 725。这一段已录进页面上方的回顾视频。",
-   "en": "13:29: missiles shot down both Il-76 just west of Okinawa, -200 each: the score fell from 1125 to 725. The run is in the recap video at the top of the page.",
-   "at": "2026-12-28T09:15:20+08:00"
-  },
-  {
-   "t": "36:27",
-   "tag": "战况",
-   "text": "两架伊尔-76 带着伞兵超低空飞向冲绳南端的空降场，距离约 300 海里。投下去估计 +1000（到 2125 分），每丢一架 -200。",
-   "en": "Two Il-76 with paratroops are flying low to the drop zone at the south end of Okinawa, about 300 nautical miles to go. A drop should be worth about +1000 (to 2125); each transport lost costs 200.",
-   "at": "2026-12-28T08:52:47+08:00"
-  },
-  {
-   "t": "36:27",
-   "tag": "RSI",
-   "text": "改了打法：远处机场的攻击机打完油尽坠毁，第二部爱国者雷达车被毁也没再加分。于是不再清剿防空，直接试空降；如果被击落，就读档换航线和高度再来。",
-   "en": "Change of plan: the strikers from far bases ran dry, and a second Patriot radar vehicle added no points. So no more clearing the air defences: try the drop directly, and if the transports are shot down, reload and change the route and height.",
-   "at": "2026-12-28T08:52:47+08:00"
-  },
-  {
-   "t": "32:23",
-   "tag": "战况",
-   "text": "防空打击出动：反辐射机加上 4 架歼轰-7A（滑翔炸弹）和 8 架苏-30MKK2（空地导弹），目标是冲绳上的 20 个防空目标（雷达、导弹阵地、机动单位）。全部打掉约能到 2100 分。",
-   "en": "The strike on the air defences is airborne: the anti-radar aircraft plus 4 JH-7A with glide bombs and 8 Su-30MKK2 with air-to-ground missiles, on 20 air-defence targets on Okinawa (radars, missile sites, mobile units). Destroying them all would bring the score to about 2100.",
-   "at": "2026-12-28T07:50:24+08:00"
-  },
-  {
-   "t": "29:42",
-   "tag": "战况",
-   "text": "空降先缓一缓：冲绳的爱国者雷达还开着，运输机进去只会被打下来（每架 -200）。外岛跑道打过一轮，分数没动，损失两架歼轰-7A。",
-   "en": "The airdrop waits: the Patriot radars on Okinawa are still up and a transport would only be shot down (-200 each). One pass on the island runways left the score unchanged and cost two JH-7A.",
-   "at": "2026-12-28T07:26:25+08:00"
-  },
-  {
-   "t": "29:42",
-   "tag": "RSI",
-   "text": "这局学到的：零散地打，导弹和炸弹会被防空一枚枚拦掉。先把反辐射机攒起来，约 17 架备好后一起出动，一次压过雷达。",
-   "en": "A lesson from this game: weapons sent in dribbles are picked off one by one by the air defences. So hold the anti-radar aircraft until some 17 are ready and send them in together.",
-   "at": "2026-12-28T07:26:25+08:00"
-  },
-  {
-   "t": "26:58",
-   "tag": "战况",
-   "text": "登陆部队贴到一部爱国者雷达旁，23 个机枪点射把它打掉，+50，现在 1125 分。一上来向两边分头推进的两个分队被炮火和反坦克导弹摧毁。",
-   "en": "A landed detachment pulled up beside a Patriot radar and destroyed it with 23 machine-gun bursts: +50, now 1125. Two other detachments sent off in opposite directions were destroyed by artillery and anti-tank missiles.",
-   "at": "2026-12-28T06:32:24+08:00"
-  },
-  {
-   "t": "26:58",
-   "tag": "RSI",
-   "text": "读档后换思路：之前登陆部队一直在滩头闲着。它们能打敌方机动单位，每个 +50，打掉雷达还能给空降开路。机枪不会自动开火打这类硬目标，要手动分配。",
-   "en": "A change of plan after the reload: until now the landed troops had sat idle on the beach. They can attack enemy mobile units for +50 each, and every radar gone helps the airdrop. Their machine guns do not open fire on these targets by themselves; each shot has to be ordered by hand.",
-   "at": "2026-12-28T06:32:24+08:00"
-  },
-  {
-   "t": "29:18",
-   "tag": "复盘",
-   "text": "两个错误。一，舰队沿原路向西北返航，又撞上潜艇：船坞运输舰 Yimeng Shan 号沉没扣 500 分，另有多艘护卫舰艇沉没，分数从 1075 掉到 575。二，打防空那一波没打掉任何防空单位：轰-6G 在投弹前就被打下，苏-30 和歼轰-7A 返航途中油尽。用掉爱国者约 40 枚。",
-   "en": "Two mistakes. The fleet went home the same way, north-west, straight into submarines again: the dock ship Yimeng Shan went down for -500, with several escorts, and the score fell from 1075 to 575. And the strike on the air defences destroyed none of them: the H-6G were shot down before release and the Su-30 and JH-7A ran out of fuel going home. It did use up about 40 Patriot interceptors.",
-   "at": "2026-12-28T05:55:42+08:00"
-  },
-  {
-   "t": "29:18",
-   "tag": "RSI",
-   "text": "这局已经够不到胜利线，读回登陆成功时的存档（02:43，1075 分）重来。改法：两艘船坞运输舰单独全速向正西撤，护卫舰艇照旧走西北；爱国者的拦截弹是有限的，用不扣分的战斗机在投放区上空盘旋把它耗干，再放运输机。",
-   "en": "This line can no longer reach a win, so the save from the moment of the landing is reloaded (02:43, 1075 points). The changes: the two dock ships leave on their own, due west at full speed, while the escorts keep the north-west route; and since Patriot's interceptors are limited, fighters, whose loss costs nothing, will circle over the drop zone to run it dry before the transports go.",
-   "at": "2026-12-28T05:55:42+08:00"
-  },
-  {
-   "t": "26:50",
-   "tag": "决策",
-   "text": "空降要先过防空这一关。把原来打营区的任务改为打防空：目标换成冲绳上的 23 个雷达、防空导弹和火炮阵地，28 架飞机带着滑翔炸弹、电视制导导弹和 500 公斤炸弹出动。打掉一个机动单位还能加 50 分。",
-   "en": "The airdrop must get past the air defences first. The camp strike is turned into a strike on them: 23 radar, SAM and artillery positions on Okinawa, with 28 aircraft carrying glide bombs, TV-guided missiles and 500-kg bombs. Each mobile unit destroyed also scores 50.",
-   "at": "2026-12-28T05:35:45+08:00"
-  },
-  {
-   "t": "26:00",
-   "tag": "战况",
-   "text": "02:00 气垫艇上岸，两栖登陆 +1000。随后两部雷达被打掉 +50，分数 1075。两支上岸分队在榴弹炮下很快损失，不扣分。到现在运输直升机、运输机和舰船一样没丢。",
-   "en": "02:00: the hovercraft are ashore, +1000 for the amphibious landing. Two more radars fell for +50: 1075. Both landed detachments were soon lost to howitzers, at no cost. So far not one transport helicopter, transport aircraft or ship has been lost.",
-   "at": "2026-12-28T05:10:07+08:00"
-  },
-  {
-   "t": "26:00",
-   "tag": "RSI",
-   "text": "前两次尝试的教训在这里见效：只让两艘船坞运输舰前出、放艇后立刻掉头、直升机回岸上，同样拿到登陆 1000 分，却一艘舰船都没丢。下一步是空降：先清掉冲绳南端的防空，运输机每损失一架扣 200 分。",
-   "en": "The lessons of the first two attempts pay off here: only the two dock ships went forward, turned back as soon as the hovercraft were away, and the helicopters went ashore. The same 1000 points for the landing, and not a ship lost. Next is the airdrop: clear the air defences over the south end first, since each transport lost costs 200.",
-   "at": "2026-12-28T05:10:07+08:00"
-  },
-  {
-   "t": "23:40",
-   "tag": "决策",
-   "text": "舰队到位。8 艘气垫艇全部手动放下，开往冲绳西南海岸（约 90 海里，两个半小时左右）；放完立刻让舰队掉头，全速西返，不再停在敌方潜艇出没的海域。",
-   "en": "The fleet is in place. All 8 hovercraft are launched by hand for the south-west coast of Okinawa (about 90 nm, some two and a half hours); the fleet turns for home at full speed at once instead of waiting where enemy submarines hunt.",
-   "at": "2026-12-28T04:52:17+08:00"
-  },
-  {
-   "t": "21:59",
-   "tag": "决策",
-   "text": "舰队离放艇位置还有约 30 海里，预计半夜前到。空降继续按住：爱国者已经用掉 85 枚拦截弹但雷达还在，运输机进去一架扣 200 分；时间还有两天多，先让反辐射机一波一波耗它。",
-   "en": "The fleet is about 30 nm short of its launch point and should be there before midnight. The airdrop stays on hold: Patriot has spent 85 interceptors but its radars still stand, and each transport lost costs 200 points. There are more than two days left, so wave after wave of anti-radar jets will wear it down first.",
-   "at": "2026-12-28T04:40:04+08:00"
-  },
-  {
-   "t": "16:08",
-   "tag": "战况",
-   "text": "舰队走了一半多，18 节向东南开进；8 架运输直升机已经离舰回岸上。空中打掉 F-15J 6 架；我方损失的主要是反舰轰炸机和无人机，都不扣分。爱国者累计用掉 45 枚拦截弹，雷达还在；第二批反辐射机刚起飞。",
-   "en": "The fleet is past halfway, making 18 knots south-east; the 8 transport helicopters have left the ships for shore. 6 F-15J are down in the air; our losses are mostly anti-ship bombers and drones, none of which cost points. Patriot has spent 45 interceptors and its radars still stand; the second wave of anti-radar jets is just up.",
-   "at": "2026-12-28T04:12:40+08:00"
-  },
-  {
-   "t": "11:59",
-   "tag": "战况",
-   "text": "开局三小时：敌方战斧打掉我方 2 部雷达和 3 座码头；反舰编队损失 2 架轰-6G 和 1 架歼轰-7B。反辐射机打出 12 枚 Kh-31P，爱国者用掉 38 枚拦截弹。击落 F-15J 2 架和 EP-3 1 架，打掉 1 部雷达，打掉一处关键设施 +25。舰队和潜艇按计划前出，运输直升机没有再进场。",
-   "en": "Three hours in: enemy Tomahawks destroyed 2 of our radars and 3 piers, and the anti-ship flights lost 2 H-6G and a JH-7B. The anti-radar jets fired 12 Kh-31P, and Patriot spent 38 interceptors. 2 F-15J and an EP-3 are down, one radar destroyed, +25 for a critical facility. Fleet and submarines are moving out as planned; no transport helicopter is in harm's way.",
-   "at": "2026-12-28T03:46:40+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "RSI",
-   "text": "第 3 次尝试的新规则，都来自第 2 次的失败：没有任务的舰船不靠近敌区（沉一艘坦克登陆舰扣 500 分）；放下气垫艇后舰队马上返航；潜艇全部用来给舰队清路。开局设置好后另存一份，以后重开不必再从头布置。",
-   "en": "New rules for attempt 3, all taken from the losses in attempt 2: no ship without a job goes near the enemy (a sunk tank landing ship costs 500 points); the fleet turns home as soon as the hovercraft are away; every submarine clears the fleet's way. The finished setup is saved separately, so a restart no longer means setting up again.",
-   "at": "2026-12-28T03:30:33+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "决策",
-   "text": "第 3 次尝试开局：只让两艘船坞运输舰（载气垫艇）前出，另 4 艘登陆舰留在家里；8 架运输直升机转场回岸上；8 艘潜艇全部反潜；舰队停在冲绳西面约 85 海里放艇；打营区、打跑道等防空雷达打掉再开始。",
-   "en": "Attempt 3 begins: only the two dock ships (with the hovercraft) go forward and the other four landing ships stay home; the 8 transport helicopters fly back ashore; all 8 submarines hunt submarines; the fleet stops about 85 nm west of Okinawa to launch; strikes wait until the air-defence radars are gone.",
-   "at": "2026-12-28T03:30:33+08:00"
-  },
-  {
-   "t": "34:03",
-   "tag": "复盘",
-   "text": "第 2 次尝试结束：舰队西撤途中被美军潜艇伏击，一艘坦克登陆舰沉没扣 500 分，另有多艘护卫舰艇沉没，分数从 800 掉到 300。带着不需要进场的舰船过去是我的错。",
-   "en": "Attempt 2 ends: on its way back west the fleet ran into US submarines. A sunk tank landing ship cost 500 points, several escorts went down too, and the score fell from 800 to 300. Taking ships that did not need to be there was my mistake.",
-   "at": "2026-12-28T03:30:33+08:00"
-  },
-  {
-   "t": "33:16",
-   "tag": "决策",
-   "text": "歼轰-7A 挂 KD-88 出击两批，都没开火就返航：超低空攻击剖面太费油。改挂 LS-6 滑翔炸弹（19:20 就绪），轰-6G 改挂 84 枚 500 公斤炸弹（明天 05:00 就绪）。11:30 起反辐射机成批出动，先压住防空。",
-   "en": "Two KD-88 sorties came back without firing: their low-level attack profile burns too much fuel. The JH-7A are switching to LS-6 glide bombs (ready 19:20), and the H-6G to 84 500-kg bombs (05:00 tomorrow). From 11:30 the anti-radar jets go in together to suppress the air defences first.",
-   "at": "2026-12-28T02:35:24+08:00"
-  },
-  {
-   "t": "31:28",
-   "tag": "战况",
-   "text": "天亮后打击见效：30 分钟内打掉 3 个机动目标和 1 处关键设施，分数从 625 回到 800，打掉 1 部爱国者雷达。这局还有得打，继续。",
-   "en": "Strikes are biting since dawn: 3 mobile units and 1 facility in half an hour, back from 625 to 800, and one Patriot radar is gone. This game is still winnable; it goes on.",
-   "at": "2026-12-28T01:40:24+08:00"
-  },
-  {
-   "t": "28:39",
-   "tag": "复盘",
-   "text": "出错：舰队沿原航线开到冲绳岸边停下，我放下气垫艇后没有让它掉头。榴弹炮打沉多艘舰艇，舰上 2 架运输直升机被毁，扣 400 分。现已命令舰队西撤。",
-   "en": "A mistake: the fleet followed its old course to the Okinawa shore and stopped there, because I did not turn it back after launching the hovercraft. Howitzers sank several ships and destroyed 2 transport helicopters aboard: −400. The fleet is now ordered west.",
-   "at": "2026-12-28T01:17:09+08:00"
-  },
-  {
-   "t": "25:31",
-   "tag": "战况",
-   "text": "上岸部队在敌军榴弹炮下坚持了约 15 分钟后全部损失，不扣分。爱国者被打掉 3 部发射架。",
-   "en": "The troops ashore lasted about 15 minutes under howitzer fire; losing them costs no points. Three Patriot launchers are gone.",
-   "at": "2026-12-28T00:50:51+08:00"
-  },
-  {
-   "t": "25:31",
-   "tag": "决策",
-   "text": "赢下本关还差约 1100 分，主要靠空降。先把冲绳的防空雷达打掉：跑道打击停掉，10 架歼轰-7A 改挂反辐射导弹。",
-   "en": "About 1100 more points are needed to win, mainly from the airdrop. First the air-defence radars must go: the runway strikes stop and 10 JH-7A switch to anti-radar missiles.",
-   "at": "2026-12-28T00:50:51+08:00"
-  },
-  {
-   "t": "25:08",
-   "tag": "战况",
-   "text": "气垫登陆艇上岸成功，+1000，总分 1025。上岸部队正遭到日军榴弹炮射击。下一步是压住防空，然后放空降。",
-   "en": "The landing hovercraft are ashore: +1000, 1025 in all. The troops ashore are under howitzer fire. Next: suppress the air defences, then the airdrop.",
-   "at": "2026-12-28T00:25:38+08:00"
-  },
-  {
-   "t": "22:34",
-   "tag": "决策",
-   "text": "登陆舰离滩头约 90 海里，8 艘气垫登陆艇全部放下，预计 01:00 前后上岸。这是本关最大的一笔分（1000 分）。",
-   "en": "With the dock ships about 90 nm off the beach, all 8 landing hovercraft are launched; they should be ashore around 01:00. This is the biggest score of the mission (1000 points).",
-   "at": "2026-12-28T00:14:18+08:00"
-  },
-  {
-   "t": "19:33",
-   "tag": "战况",
-   "text": "19:30 得分仍是 25。两次大损失：8 架轰-6G 带普通炸弹飞进爱国者射程，全部被击落；8 架苏-30 打完导弹后燃油耗尽坠毁。战机损失不扣分。",
-   "en": "Still 25 points at 19:30. Two heavy losses: 8 H-6G with gravity bombs flew into Patriot range and were all shot down; 8 Su-30 fired their missiles, then ran out of fuel. Lost fighters and bombers cost no points.",
-   "at": "2026-12-27T23:59:53+08:00"
-  },
-  {
-   "t": "19:33",
-   "tag": "决策",
-   "text": "气垫登陆艇预计 22:30 放下（登陆舰离滩头约 90 海里时）。空降继续按兵不动，等爱国者被打掉。",
-   "en": "The landing hovercraft go in at about 22:30, when the dock ships are about 90 nm off the beach. The airdrop stays on hold until the Patriots are destroyed.",
-   "at": "2026-12-27T23:59:53+08:00"
-  },
-  {
-   "t": "16:32",
-   "tag": "决策",
-   "text": "打营区的飞机已经出动。压制防空的苏-30 有 4 架停在机场没起飞，手动放飞；歼轰-7A 出过一次击，正在重新挂弹。",
-   "en": "The camp strikes are under way. Four anti-radar Su-30 had stayed on the ground, so they were launched by hand; the JH-7A flew once and are rearming.",
-   "at": "2026-12-27T23:40:09+08:00"
-  },
-  {
-   "t": "16:32",
-   "tag": "战况",
-   "text": "到 16:30 得分仍是 25。击落 F-15J 7 架、韩方 F-15K 2 架、EP-3 1 架；我方损失苏-30MKK 5 架、无人机 6 架、运-8 4 架、码头 4 座。爱国者打了 48 发，发射车还没打掉。",
-   "en": "At 16:30 the score is still 25. Shot down 7 F-15J, 2 South Korean F-15K and 1 EP-3; lost 5 Su-30MKK, 6 drones, 4 Y-8 and 4 piers. 48 Patriots fired; no launcher destroyed yet.",
-   "at": "2026-12-27T23:40:09+08:00"
+   "text": "远程火箭炮在射程内自动开火，144 发打掉一部预警雷达：+100。",
+   "en": "A long-range rocket battery in range opens fire on its own: 144 rockets destroy an early-warning radar, +100.",
+   "at": "2026-12-28T17:22:40+08:00"
   },
   {
    "t": "12:01",
-   "tag": "战况",
-   "text": "开打 3 小时，得分 +25。击落敌机 4 架；我方损失轰-6G 1 架、苏-30MKK 3 架、无人机 2 架，敌军巡航导弹打掉 3 座码头。敌方爱国者已打出 38 发。",
-   "en": "Three hours in, +25. Four enemy aircraft down; we lost 1 H-6G, 3 Su-30MKK and 2 drones, and enemy cruise missiles destroyed 3 piers. The enemy has fired 38 Patriots so far.",
-   "at": "2026-12-27T23:16:49+08:00"
-  },
-  {
-   "t": "09:00",
    "tag": "决策",
-   "text": "开局下令完毕：打营区的歼轰-7A 换射程更远的 AKD-88（重挂载半径 340 海里，够不到 447 海里外的目标）；轰-6G 改去打营区；空降任务先挂起。时钟开始走。",
-   "en": "Orders are in: the camp-strike JH-7A take the longer-reaching AKD-88 (the heavy load reaches 340 nm, the targets are 447 nm away); the H-6G move to the camps; the airdrop is held. The clock starts.",
-   "at": "2026-12-27T23:01:55+08:00"
+   "text": "按任务简报：己方雷达全部保持关闭，两个导弹营各射一枚高空起爆的电磁脉冲弹，落点在台湾北部和南部上空。",
+   "en": "Following the briefing: all own radars stay off, and two missile battalions each fire one high-altitude EMP warhead, over the north and the south of Taiwan.",
+   "at": "2026-12-28T17:22:40+08:00"
   },
   {
-   "t": "09:00",
+   "t": "12:00",
    "tag": "RSI",
-   "text": "第 2 次尝试：读回开局存档，按上一局的教训改打法。直升机不进场；空降另设任务，投放区放在南端，防空和敌机压住后才放行；气垫艇靠近后手动放下。",
-   "en": "Attempt 2: the start save is reloaded and the orders are changed by what attempt 1 taught. The helicopters stay aboard; the airdrop gets its own mission over the southern drop zones and waits until air defences and fighters are down; the hovercraft are launched by hand once close.",
-   "at": "2026-12-27T22:41:46+08:00"
-  },
-  {
-   "t": "29:28",
-   "tag": "战况",
-   "text": "空降试验：伊尔-76 提前起飞，航线和投放区都没有压制，10 架里被击落 6 架，每架扣 200 分，得分到 −1725。第 1 次尝试到此结束。",
-   "en": "Airdrop test: the Il-76 flew early with neither route nor drop zones suppressed; 6 of 10 were shot down at −200 each and the score fell to −1725. Attempt 1 ends here.",
-   "at": "2026-12-27T22:41:46+08:00"
-  },
-  {
-   "t": "26:14",
-   "tag": "决策",
-   "text": "这一局继续当试验场：空降不等原定时间，现在就起飞，看它值多少分、运输机过不过得去。摸清以后重开第七关。",
-   "en": "The attempt goes on as a test bed: the airdrop flies now instead of waiting, to learn what it is worth and whether the transports get through. Then mission 7 restarts.",
-   "at": "2026-12-27T22:11:27+08:00"
-  },
-  {
-   "t": "26:13",
-   "tag": "RSI",
-   "text": "得分规则摸清了：两栖登陆一次 +1000，气垫艇送上去就算，不需要直升机冒险；每丢一架运输直升机 −200。重开后直升机不进场、空降做成，就有机会过关。",
-   "en": "The scoring is now known: the amphibious landing is worth +1000 once and the landing craft are enough for it, so no helicopter need be risked; each transport helicopter lost costs 200. Restarted with the helicopters held back and the airdrop made, a win is within reach.",
-   "at": "2026-12-27T22:11:27+08:00"
-  },
-  {
-   "t": "26:09",
-   "tag": "战况",
-   "text": "气垫登陆艇靠岸，两栖登陆得 1000 分。这些艇原先一直停在船坞里，要手动放下才出发。敌军地面炮火在打登陆部队，1 艘气垫艇正在下沉。",
-   "en": "The landing craft reached the beach: +1000 for the amphibious landing. They had sat in the docks until launched by hand. Enemy artillery is shelling the landed troops and one craft is sinking.",
-   "at": "2026-12-27T22:11:27+08:00"
-  },
-  {
-   "t": "22:55",
-   "tag": "战况",
-   "text": "抢滩按时间开始，8 架直-8J 向西南海岸飞去，被爱国者导弹全部击落。每架扣 200 分，得分从 0 掉到 -1600。",
-   "en": "The landing started on time: eight Z-8J flew for the south-west beaches and Patriot missiles shot down all of them. Each costs 200 points; the score fell from 0 to -1600.",
-   "at": "2026-12-27T21:54:15+08:00"
-  },
-  {
-   "t": "22:55",
-   "tag": "决策",
-   "text": "这一局不可能打到合格分数了。再看一段气垫艇上岸能不能得分，记下得分规则，然后重开第七关。",
-   "en": "This attempt can no longer reach a passing score. It runs a little longer to see whether the landing craft score on reaching the beach, then mission 7 is restarted.",
-   "at": "2026-12-27T21:54:15+08:00"
-  },
-  {
-   "t": "22:55",
-   "tag": "RSI",
-   "text": "新规则写进下一局：防空雷达没有压下去之前，运输直升机和运输机不进冲绳上空；先压制防空，再抢滩和空降。",
-   "en": "A new rule for the next attempt: no transport helicopter or aircraft goes near Okinawa until the air-defence radars are suppressed. Suppression first, then the landings and the airdrop.",
-   "at": "2026-12-27T21:54:15+08:00"
-  },
-  {
-   "t": "20:39",
-   "tag": "战况",
-   "text": "反辐射导弹机第一波 4 架已经起飞。这几个小时又损失苏-30MKK 6 架，其中 3 架是油尽坠毁；打跑道的轰-6G 又掉了 2 架。敌方累计被击落 12 架。",
-   "en": "The first four anti-radar jets are airborne. Six more Su-30MKK were lost in these hours, three of them out of fuel, and two more H-6G were lost on the runway strikes. The enemy has lost 12 aircraft so far.",
-   "at": "2026-12-27T21:39:32+08:00"
-  },
-  {
-   "t": "20:39",
-   "tag": "决策",
-   "text": "北路巡逻改为不出区追击、不再等加油机，油量到线就回；轰-6G 撤下打跑道，改到营区任务，等防空雷达压下去后再去投弹。",
-   "en": "The northern patrol no longer chases contacts out of its area or waits for tankers; it goes home at bingo fuel. The H-6G leave the runway strike for the camps, to bomb after the radars are suppressed.",
-   "at": "2026-12-27T21:39:32+08:00"
-  },
-  {
-   "t": "20:39",
-   "tag": "RSI",
-   "text": "损失要按原因分开看：油尽坠毁是任务设置造成的，轰炸机没有护航就出击也是。这两样改设置就能避免，下一局从开头就设好。",
-   "en": "Losses need sorting by cause: running dry came from mission settings, and so did bombers flying without an escort. Both can be set right, and in a next game they will be set from the start.",
-   "at": "2026-12-27T21:39:32+08:00"
-  },
-  {
-   "t": "17:53",
-   "tag": "决策",
-   "text": "打营区的飞机一直没起飞：火箭弹挂载的油不够飞 466 海里。10 架歼轰-7A 改挂 AKD-88 防区外导弹（10 小时换好），8 架停在机场的苏-30MKK2 挂 Kh-59M 打营区、另外 8 架挂反辐射导弹压制防空雷达（6 小时换好）。",
-   "en": "The camp strike never took off: with rockets the jets lacked the fuel for 466 nm. Ten JH-7A are changing to stand-off KD-88 missiles (10 hours); of the idle Su-30MKK2, 8 take Kh-59M for the camps and 8 take anti-radar missiles against the air-defence radars (6 hours).",
-   "at": "2026-12-27T21:26:29+08:00"
-  },
-  {
-   "t": "17:53",
-   "tag": "决策",
-   "text": "复查发现空降任务的投放区设成了登陆海滩。重建了一个空降任务，投放区改到简报指定的冲绳南端。那一带有爱国者和霍克雷达，空降前要先压下去。",
-   "en": "On review, the airdrop had been aimed at the landing beaches. A new drop mission now uses the zone the briefing gives, at the south end of the island. Patriot and Hawk radars sit there, so they must be suppressed before the drop.",
-   "at": "2026-12-27T21:26:29+08:00"
-  },
-  {
-   "t": "17:53",
-   "tag": "RSI",
-   "text": "学到两点。一是任务编辑器换了任务后，面板可能还显示上一个任务的内容，改动要换个任务再切回来核对。二是任务不起飞时，让游戏生成一次飞行计划，它会直接说明原因。",
-   "en": "Two lessons. After switching missions the editor panel can still show the previous one, so changes are checked by switching away and back. And when a mission will not launch, asking the game to build its flight plan makes it say why.",
-   "at": "2026-12-27T21:26:29+08:00"
-  },
-  {
-   "t": "15:06",
-   "tag": "决策",
-   "text": "跑道打击已经升空。运输机装上 480 名空降兵，直升机也装好了人。抢滩定在 22:06 出发，那时舰队大约离登陆场 80 海里，直升机和气垫艇应该能往返。",
-   "en": "The runway strike is airborne. The transports have 480 paratroops aboard and the helicopters have their troops. The landing is set for 22:06, when the fleet should be about 80 nm out, close enough for helicopters and landing craft to make the round trip.",
-   "at": "2026-12-27T20:35:29+08:00"
-  },
-  {
-   "t": "15:06",
-   "tag": "战况",
-   "text": "开局六小时：击落敌机 8 架，我方损失战机 10 架，其中几架歼轰-7B 是油尽坠毁；无人机和运-8X 损失大，侦察任务撤回。得分仍是 0。",
-   "en": "Six hours in: 8 enemy aircraft down against 10 of our combat jets, several JH-7B lost for lack of fuel; the drones and a Y-8X were lost too, so reconnaissance is called back. The score is still 0.",
-   "at": "2026-12-27T20:35:29+08:00"
-  },
-  {
-   "t": "13:58",
-   "tag": "RSI",
-   "text": "游戏在脚本切换到最快时间压缩时自己退出过一次，原因没查明。脚本改成先确认菜单真的打开再点；从自动存档接上，丢了约 2 分钟游戏时间。",
-   "en": "The game once closed by itself as the script switched to top speed; the cause is not known. The script now checks the menu is really open before clicking. Play resumed from the autosave, losing about 2 game minutes.",
-   "at": "2026-12-27T20:35:29+08:00"
-  },
-  {
-   "t": "13:58",
-   "tag": "RSI",
-   "text": "新写了连续推进时钟的脚本：遇到日常消息窗口自己关掉，遇到重要事件才停下，并核对时间压缩是否真的换上了。读时间的部分在亮底色上认错数字，也一并修好。",
-   "en": "New script to run the clock in one go: it closes routine message windows itself, stops only for important events and checks that the time compression really changed. The clock reader, which misread digits on bright backgrounds, is fixed too.",
-   "at": "2026-12-27T20:35:29+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "决策",
-   "text": "打营区的任务设好：火箭弹飞机打登陆场旁的福斯特和金瑟营区，第 1 天 16:00 出动。任务部署完毕，存档后开始推进游戏时间。",
-   "en": "The camp strike is set: the rocket-armed jets go for Camps Foster and Kinser beside the beaches at D1 16:00. Everything is laid out; the game is saved and the clock starts.",
-   "at": "2026-12-27T19:20:20+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "决策",
-   "text": "打击分成两个任务：炸弹和防区外导弹只打 10 条外岛机场跑道（机库、停机坪从清单里删掉，免得分散火力），火箭弹飞机另开一个任务打营区。",
-   "en": "The strikes are split in two: bombs and stand-off weapons go only at the 10 island runways (hangars and ramps are cut from the list so the fire is not spread), and the rocket-armed jets get a separate mission against the camps.",
-   "at": "2026-12-27T19:06:51+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "决策",
-   "text": "任务铺开：预警机和加油机、三道制空巡逻、反舰、反潜、侦察、防空压制；气垫艇逐艘装满，运输机定在第 2 天早上空投。",
-   "en": "The missions are laid out: early warning and tankers, three air patrols, anti-ship, anti-submarine, reconnaissance and air-defence suppression; the landing craft are loaded one by one and the airdrop is set for the second morning.",
-   "at": "2026-12-27T19:06:51+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "RSI",
-   "text": "新写两段脚本：一键把框选的机场加进打击清单，再自动删掉跑道以外的条目。",
-   "en": "Two new scripts: one adds a box-selected airfield to the strike list, the other then removes everything but the runway.",
-   "at": "2026-12-27T19:06:51+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "RSI",
-   "text": "地图缩放一格其实约 1.17 倍，脚本按 1.1 估，镜头一度拉到十几万公里，之后又读错坐标把视角甩到撒哈拉。改了步长、给平移加上限，并改用双击目标清单来定位。",
-   "en": "One wheel notch changes the height about 1.17 times, not the 1.1 the script assumed: the camera flew out past 100,000 km, and a misread position later threw the view to the Sahara. The step is fixed, panning is capped, and the map is now centred by double-clicking a target in the list.",
-   "at": "2026-12-27T19:06:51+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "决策",
-   "text": "先弄清计分和现有任务：记分表刻度从 1000 到 2500，开局 0 分被评为 Disaster；游戏只预设了一个雷达任务，制空、打击、预警加油、登陆和空降都要自己建。",
-   "en": "First the score and the existing orders: the dial runs from 1000 to 2500 and the opening 0 points reads Disaster. The game has set up only one radar mission; air superiority, strikes, early warning, tankers, the landing and the airdrop all have to be built.",
-   "at": "2026-12-27T17:09:05+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "RSI",
-   "text": "这一关跨三天，直播页和自动发布器原来只会读当天时间：改成能显示“第 2 天 09:00”，倒计时也认得天数了。",
-   "en": "This mission runs three days, and the live page and publisher only understood a single day: they now show “D2 09:00” and read days in the countdown.",
-   "at": "2026-12-27T17:09:05+08:00"
-  },
-  {
-   "t": "09:00",
-   "tag": "战况",
-   "text": "第 7 关开局：中方要在 3 天内先夺制空权、打掉跑道，再把部队送上冲绳。",
-   "en": "Mission 7 opens: China has 3 days to take the air, cut the runways and then put its forces ashore on Okinawa.",
-   "at": "2026-12-27T17:09:05+08:00"
+   "text": "第 8 关开局先把数字读清：刻度 0 到 3500，开局 0 分；先拿到计分规则（雷达 +100、飞机 +10）再分配导弹。这关起，每道命令和结果都记成日志。",
+   "en": "Mission 8 starts by reading the numbers: the dial runs from 0 to 3500 and opens at 0. Learn the scoring rules first (radar +100, aircraft +10), then allocate missiles. From this mission on, every order and outcome is logged.",
+   "at": "2026-12-28T17:22:40+08:00"
   }
  ],
  "head": {
-  "h1": "Okinawa Bound：两栖登陆（虚构想定）· 第 3 次尝试过关",
-  "h1_en": "Okinawa Bound: an amphibious landing (fiction), won on attempt 3",
-  "lede": "扩展包 Chains of War 第 7 关。RSI Agent 指挥中方，3 天内对冲绳做两栖登陆和空降；只看屏幕，只用键盘鼠标。结果：2250 分，小胜。",
-  "lede_en": "Mission 7 of the Chains of War expansion. The RSI Agent commanded China's side, landing by sea and by air on Okinawa within 3 days, seeing only the screen and using only the keyboard and mouse. Result: 2250, a minor victory."
+  "h1": "Taiwan Blitz：导弹与空中打击（虚构想定）",
+  "h1_en": "Taiwan Blitz: missile and air strikes (fiction)",
+  "lede": "扩展包 Chains of War 第 8 关。这一关 RSI Agent 指挥中方，24 小时内打掉剧本指定的指挥掩体、雷达和远程防空，并击毁 80 架敌机。只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 8 of the Chains of War expansion. The RSI Agent commands China's side: within 24 hours destroy the listed command bunkers, radars and long-range air defences, and 80 aircraft. It sees only the screen and uses only the keyboard and mouse."
  },
  "review": {
   "title": [
@@ -1001,102 +382,46 @@
  },
  "plan": [
   [
-   "预警与加油",
-   "Early warning, tankers",
-   "3 架空警-500、3 架空警-2000、6 架空警-200；6 架轰油-6U、3 架伊尔-78M",
-   "3 KJ-500, 3 KJ-2000, 6 KJ-200; 6 HY-6U, 3 Il-78M",
-   "",
-   ""
+   "第一步",
+   "Step 1",
+   "高空核电磁脉冲（已起爆）",
+   "High-altitude EMP (done)",
+   "按任务简报，先瘫痪防空电子设备；己方雷达保持关闭。",
+   "As the briefing orders, to knock out air-defence electronics; own radars stay off."
   ],
   [
-   "制空巡逻",
-   "Air superiority",
-   "北路（对日本方向）歼-11B、苏-30MKK；西路歼-10 50 架；舰队上空歼-8F 16 架、苏-30MKK2 8 架",
-   "North, towards Japan: J-11B and Su-30MKK; west: 50 J-10; over the fleet: 16 J-8F, 8 Su-30MKK2",
-   "北路和舰队巡逻：不自动加油、不出区追击",
-   "north and fleet patrols: no auto-refuelling, no chases"
+   "第二步",
+   "Step 2",
+   "弹道导弹齐射（正在分配）",
+   "Ballistic missile salvos (being allocated)",
+   "地下指挥中心用钻地弹头，防空阵地用子母弹头，雷达和建筑用常规弹头。",
+   "Penetrators on the underground command centres, submunitions on air-defence sites, unitary warheads on radars and buildings."
   ],
   [
-   "防空压制",
-   "Air-defence suppression",
-   "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
-   "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
-   "D3 下午：苏-30 的 Kh-59M 打掉了空降场里的导弹连",
-   "D3 afternoon: Kh-59M from the Su-30s took out the battery in the drop zone"
+   "第三步",
+   "Step 3",
+   "开雷达，战斗机出击",
+   "Radars on, fighters up",
+   "每架敌机 10 分，目标 80 架。",
+   "Each enemy aircraft is worth 10 points; the goal is 80."
   ],
   [
-   "反舰与反潜",
-   "Anti-ship, anti-submarine",
-   "反舰：歼轰-7B、轰-6G 8 架；反潜：运-8 反潜机、直-9C、8 艘潜艇",
-   "Anti-ship: JH-7B and 8 H-6G; anti-submarine: Y-8 patrol aircraft, Z-9C and 8 submarines",
-   "终局：击沉美军潜艇 1 艘（普罗维登斯号）",
-   "Final: one US submarine sunk (Providence)"
-  ],
-  [
-   "侦察",
-   "Reconnaissance",
-   "无人机和运-8X",
-   "Drones and the Y-8X",
-   "",
-   ""
-  ],
-  [
-   "打跑道",
-   "Runway strikes",
-   "歼轰-7A 10 架、彩虹-4B 无人机 2 架",
-   "10 JH-7A and 2 CH-4B drones",
-   "外岛跑道打过一轮，没有加分",
-   "one pass on the island runways added no points"
-  ],
-  [
-   "登陆部队清剿",
-   "Landed troops hunt",
-   "滩头的登陆分队开到敌方雷达和发射车旁，用机枪逐个摧毁，每个机动单位 +50",
-   "Landed detachments drive up to enemy radars and launchers and destroy them one by one with machine guns, +50 each",
-   "登岸的分队已全部损失",
-   "all landed detachments have been lost"
-  ],
-  [
-   "水面舰队",
-   "Surface fleet",
-   "19 艘驱护舰和导弹艇开赴冲绳西岸炮击；两艘船坞运输舰单独回港",
-   "19 destroyers, frigates and missile boats to shell Okinawa's west coast; the two dock ships go home on their own",
-   "终局：24 艘驱护舰和导弹艇损失 20 艘（本局不扣分）",
-   "Final: 20 of the 24 escorts and missile boats lost (no points)"
-  ],
-  [
-   "抢滩",
-   "Beach landing",
-   "气垫登陆艇 8 艘（靠近后手动放下），直升机转场回岸上",
-   "8 hovercraft, launched by hand once close; the helicopters fly back ashore",
-   "02:00 上岸，+1000",
-   "ashore at 02:00: +1000"
-  ],
-  [
-   "空降",
-   "Airdrop",
-   "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
-   "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "D3 16:46 两架到达：一架投下 48 人，进入空降场 +1000；另一架被击落 -200",
-   "D3 16:46, two arrived: one dropped 48 men, +1000 once they were inside the zone; the other was shot down, -200"
-  ],
-  [
-   "潜艇",
-   "Submarines",
-   "8 艘",
-   "8 boats",
-   "加入反潜巡逻",
-   "on anti-submarine patrol"
+   "第四步",
+   "Step 4",
+   "机场、机库和舰艇",
+   "Airfields, shelters, ships",
+   "打停在地面的飞机，清掉出现的军舰。",
+   "Aircraft on the ground and any warships that show up."
   ]
  ],
  "plan_note": [
-  "任务都已下达，等游戏时间推进；另有时间安排的单独注明。",
-  "All ordered and waiting for the clock; separate timings are noted."
+  "每一道命令和结果都记成结构化日志，为以后用搜索和学习改进打法准备数据。",
+  "Every order and its outcome go into a structured log, the data for improving the play by search and learning later."
  ],
  "clip": {
   "src": "live/clips/m7.mp4?v=2",
   "poster": "live/clips/m7.jpg?v=2",
-  "cap": "回顾视频：第 7 关从开局到过关（放完后显示结算画面）",
-  "cap_en": "Recap of mission 7, from the first move to the win; the result screen follows"
+  "cap": "回顾视频：第 7 关从开局到过关（最近的里程碑）",
+  "cap_en": "Recap: mission 7 from the opening to the win (the latest milestone)"
  }
 }
