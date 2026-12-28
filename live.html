@@ -281,7 +281,7 @@ const RECORD=[
  ["Salvo","Chains of War 第 4 关","Chains of War 4","停在 1080，Major Defeat","stuck at 1080, Major Defeat","2290，Major Victory","2290, Major Victory",1,"每个营只给够得着的目标；后期框选新基地加进打击清单。","Each battalion got only targets within reach; a new base was box-selected into the strike list late on."],
  ["Nightmares","Chains of War 第 5 关","Chains of War 5","−600","−600","900，Average，还没赢","900, Average, not won",0,"巡航导弹一次齐射、护航走在轰炸机前面；大型指挥掩体和一座山体掩体还在。","One cruise-missile salvo and escorts ahead of the bombers; the large bunker and one mountain bunker remain."],
  ["The One Two Punch","Chains of War 第 6 关","Chains of War 6","首局即赢","won first time","200，Minor Victory","200, Minor Victory",1,"接触先等声呐归类再转向；雷区下潜、12 节安静通过。","Let sonar classify contacts before turning; past the mines deep and quiet at 12 knots."],
- ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","进行中","in progress","","",null,"见上面的本局战报。","See the battle report above."],
+ ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","−1725，运输机出动太早","−1725, transports sent too early","2250，Minor Victory（第 3 次，中途读档 3 次）","2250, Minor Victory (3rd try, 3 reloads)",1,"先在防区外打掉空降场里的防空，再放运输机；落在框外的伞兵要走进框内才得分。","Cleared the air defences in the drop zone from a distance first; paratroops had to walk into the box to score."],
  ["贝尔格拉诺号","历史复盘","Replay","5 局过 1 局","1 of 5","5 局全过","5 of 5",1,"反复改写同一段自动打法程序，对局中不调用大模型。","Rewriting one playing program again and again; no model calls during play."],
  ["洞海海战","历史复盘","Replay","6 座建筑打掉 4 座","4 of 6 buildings","Triumph（单局）","Triumph (one game)",1,"修掉在编制列表里选错船的程序错误。","Fixed a bug that picked the wrong ship in the order of battle."],
  ["水面战教程 1–5","自动打法程序","automatic programs","—","—","第 1、2、3、5 关 5/5 Triumph","1, 2, 3 and 5: Triumph in 5 of 5",1,"第 4 关能通但不稳定，不算打通。","No. 4 can be won but not reliably, so it does not count."],
@@ -317,9 +317,13 @@ const KNOW=[
   ["过雷区潜到跃层下，12 节安静通过。","Pass minefields below the layer, quiet at 12 knots.","6"],
   ["靠近护航舰时不开主动声呐、不跑高速。","No active sonar or speed near escorts.","3"],
   ["鱼雷抵近到 6 海里内再打。","Close to 6 nm before firing a torpedo.","3"],
+  ["没有任务的舰船不靠近敌区：沉一艘坦克登陆舰扣 500 分。","Ships without a job stay away from the enemy: a sunk tank landing ship costs 500 points.","7"],
+ ]],
+ ["登陆与空降","Landing and airdrop",[
   ["气垫登陆艇不会自己离舰，要在船坞里手动放下。","Landing hovercraft do not leave the dock on their own; launch them by hand.","7"],
   ["放下气垫艇就让舰队掉头，否则它沿原航线开到岸边挨炮。","Turn the fleet home once the hovercraft are away, or it sails on into shore artillery.","7"],
-  ["没有任务的舰船不靠近敌区：沉一艘坦克登陆舰扣 500 分。","Ships without a job stay away from the enemy: a sunk tank landing ship costs 500 points.","7"],
+  ["空降兵落在框外不算分：放大看清位置，走进框内。","Paratroops outside the drop zone score nothing: zoom in and walk them inside.","7"],
+  ["目标一达成就停掉任务，否则游戏会把运输机再派出去。","Stop a mission once its goal is met, or the game sends the transport out again.","7"],
  ]],
  ["隔着屏幕操作游戏","Working the game through the screen",[
   ["读数要自检：km 的 k 曾被认成 1，航线画向了俄罗斯。","Check readings: the k of km once read as 1 and a course headed for Russia.","5"],
@@ -372,7 +376,7 @@ function chart(){
  const step=multi()?(W<480?1440:720):(W<480?120:60),tick=h=>!multi()?hm(h):(h-t0)%1440?hm(h%1440):Lt(hm(h)).split(" ")[0];
  for(let h=t0;h<=t1;h+=step)s+=`<text x="${x(h-t0)}" y="${H-6}" text-anchor="${h===t0?"start":h===t1?"end":"middle"}">${tick(h)}</text>`;
  s+=`<polygon points="${x(0)},${y(0)} ${line} ${x(last.m)},${y(0)}" fill="var(--hot)" opacity=".13"/><polyline points="${line}" fill="none" stroke="var(--hot)" stroke-width="3" stroke-linejoin="round"/>`;
- s+=`<circle cx="${x(last.m)}" cy="${y(last.v)}" r="6" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text class="val" x="${x(last.m)+12}" y="${y(last.v)+22>H-B?y(last.v)-10:y(last.v)+22}">${last.v}</text>`;
+ s+=`<circle cx="${x(last.m)}" cy="${y(last.v)}" r="6" fill="var(--hot)" stroke="var(--bg)" stroke-width="2"/><text class="val" x="${x(last.m)+(x(last.m)+64>W?-12:12)}" y="${x(last.m)+64>W||y(last.v)+22>H-B?y(last.v)-12:y(last.v)+22}" text-anchor="${x(last.m)+64>W?"end":"start"}">${last.v}</text>`;
  s+=`<line class="xh" y1="${T0}" y2="${H-B}" stroke="var(--dim)" visibility="hidden"/></svg><div class="tip" hidden></div>`;
  el.innerHTML=s;
  const svg=el.querySelector("svg"),xh=el.querySelector(".xh"),tip=el.querySelector(".tip");

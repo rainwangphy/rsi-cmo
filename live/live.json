@@ -1,6 +1,6 @@
 {
- "status": "live",
- "updated": "2026-12-28T16:19:47+08:00",
+ "status": "paused",
+ "updated": "2026-12-28T16:22:09+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Minor Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T16:19:47+08:00"
+  "at": "2026-12-28T16:22:09+08:00"
  },
  "thresholds": [
   1000,
@@ -207,11 +207,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_161947.jpg",
-  "t": "80:32",
-  "cap": "第 7 关过关：伞兵进入冲绳南端空降场，得分 2250（小胜）。现在把剩下的时间跑完。",
-  "cap_en": "Mission 7 won: the paratroops are in the drop zone at the south end of Okinawa, 2250 points (minor victory). Now playing out the remaining time.",
-  "at": "2026-12-28T16:19:47+08:00"
+  "src": "live/shots/m7_result.jpg",
+  "t": "81:00",
+  "cap": "剧本结束，游戏的结算画面：2250 分，小胜。",
+  "cap_en": "The scenario is over. The game's evaluation: 2250, minor victory.",
+  "at": "2026-12-28T16:22:09+08:00"
  },
  "tally": [
   [
@@ -240,38 +240,45 @@
   ],
   [
    "损失",
-   "有人机 16 架（轰-6G 4 · 歼-11B 3 · 苏-30 4 · 歼轰-7B 2 · 运-8 3）· 无人机 10 · 气垫艇 2 · 雷达 2 部 · 码头 6 座（都不扣分）",
-   "26:43",
+   "有人机 52 架（含直升机 17）· 无人机 12 · 舰艇 20 艘 · 气垫艇 2 · 雷达 2 部 · 码头 6 座（只有运输机扣分）",
+   "81:00",
    "Losses",
-   "16 crewed aircraft (4 H-6G, 3 J-11B, 4 Su-30, 2 JH-7B, 3 Y-8), 10 drones, 2 hovercraft, 2 radars, 6 piers; none cost points",
-   "2026-12-28T05:10:07+08:00"
+   "52 crewed aircraft (17 of them helicopters), 12 drones, 20 ships, 2 hovercraft, 2 radars, 6 piers; only the transport cost points",
+   "2026-12-28T16:22:09+08:00"
   ],
   [
    "消耗",
-   "敌方 爱国者 137 · 舰空导弹 76 · 中程地空 30 · 鱼雷 14",
-   "29:18",
+   "敌方 爱国者 140 · 舰空导弹 76 · 其他地空导弹 158 · 鱼雷 36 · 战斧 32",
+   "81:00",
    "Expended",
-   "Theirs: 137 Patriot, 76 naval SAMs, 30 other SAMs, 14 torpedoes",
-   "2026-12-28T05:55:42+08:00"
+   "Theirs: 140 Patriot, 76 naval SAMs, 158 other SAMs, 36 torpedoes, 32 Tomahawk",
+   "2026-12-28T16:22:09+08:00"
   ],
   [
    "战果",
-   "F-15J 11 架、EP-3 1 架、P-3C 1 架、雷达 3 部",
-   "26:43",
+   "F-15J 11、F-15K 7、预警巡逻机和加油机 3、美军潜艇 1、爱国者与霍克发射车 21、中程地空 4、反舰导弹车 23、雷达 4",
+   "81:00",
    "Results",
-   "11 F-15J, 1 EP-3, 1 P-3C, 3 radars",
-   "2026-12-28T05:10:07+08:00"
+   "11 F-15J, 7 F-15K, 3 patrol and tanker aircraft, 1 US submarine, 21 Patriot and HAWK launchers, 4 Chu-SAM, 23 anti-ship missile trucks, 4 radars",
+   "2026-12-28T16:22:09+08:00"
   ],
   [
    "得分",
-   "2250（登陆 +1000 · 空降 +1000 · 关键设施 +100 · 机动单位 +350 · 运输机 -200）",
-   "65:03",
+   "2250，小胜（登陆 +1000 · 空降 +1000 · 关键设施 +100 · 机动单位 +350 · 运输机 -200）",
+   "81:00",
    "Score",
-   "2250 (+1000 landing, +1000 airdrop, +100 facilities, +350 mobile units, -200 transport)",
-   "2026-12-28T14:17:54+08:00"
+   "2250, minor victory (+1000 landing, +1000 airdrop, +100 facilities, +350 mobile units, -200 transport)",
+   "2026-12-28T16:22:09+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "81:00",
+   "tag": "复盘",
+   "text": "剧本结束（D4 09:00）：终分 2250，游戏评级“小胜”。第 7 关打了三次尝试，第三次中途读档三次才走到这里。三点教训：运输机要等降场的防空打掉再放；落在框外的伞兵走进框内才算分；目标一达成就停掉任务。",
+   "en": "The scenario ends (D4 09:00): final score 2250, rated Minor Victory. Mission 7 took three attempts, and the third needed three reloads. Three lessons: hold the transports until the drop zone's air defences are gone; paratroops outside the box score nothing until they walk in; stop a mission as soon as its goal is met.",
+   "at": "2026-12-28T16:22:09+08:00"
+  },
   {
    "t": "65:05",
    "tag": "RSI",
@@ -750,10 +757,10 @@
   }
  ],
  "head": {
-  "h1": "Okinawa Bound：两栖登陆（虚构想定）· 第 3 次尝试",
-  "h1_en": "Okinawa Bound: an amphibious landing (fiction), attempt 3",
-  "lede": "扩展包 Chains of War 第 7 关。这一关 RSI Agent 指挥中方，3 天内对冲绳做两栖登陆和空降。只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 7 of the Chains of War expansion. In this one the RSI Agent commands China's side: land by sea and by air on Okinawa within 3 days. It sees only the screen and uses only the keyboard and mouse."
+  "h1": "Okinawa Bound：两栖登陆（虚构想定）· 第 3 次尝试过关",
+  "h1_en": "Okinawa Bound: an amphibious landing (fiction), won on attempt 3",
+  "lede": "扩展包 Chains of War 第 7 关。RSI Agent 指挥中方，3 天内对冲绳做两栖登陆和空降；只看屏幕，只用键盘鼠标。结果：2250 分，小胜。",
+  "lede_en": "Mission 7 of the Chains of War expansion. The RSI Agent commanded China's side, landing by sea and by air on Okinawa within 3 days, seeing only the screen and using only the keyboard and mouse. Result: 2250, a minor victory."
  },
  "review": {
   "title": [
@@ -1014,16 +1021,16 @@
    "Air-defence suppression",
    "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
    "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
-   "47:40：冲绳上还认得出 5 个防空阵地、2 个导弹发射单位；反辐射机约 D3 早上整备好再出击",
-   "47:40: 5 air-defence sites and 2 missile launcher units are still known on Okinawa; the anti-radar jets are ready again around the morning of D3"
+   "D3 下午：苏-30 的 Kh-59M 打掉了空降场里的导弹连",
+   "D3 afternoon: Kh-59M from the Su-30s took out the battery in the drop zone"
   ],
   [
    "反舰与反潜",
    "Anti-ship, anti-submarine",
    "反舰：歼轰-7B、轰-6G 8 架；反潜：运-8 反潜机、直-9C、8 艘潜艇",
    "Anti-ship: JH-7B and 8 H-6G; anti-submarine: Y-8 patrol aircraft, Z-9C and 8 submarines",
-   "潜艇本次全部派去反潜",
-   "all submarines are on anti-submarine patrol this time"
+   "终局：击沉美军潜艇 1 艘（普罗维登斯号）",
+   "Final: one US submarine sunk (Providence)"
   ],
   [
    "侦察",
@@ -1054,8 +1061,8 @@
    "Surface fleet",
    "19 艘驱护舰和导弹艇开赴冲绳西岸炮击；两艘船坞运输舰单独回港",
    "19 destroyers, frigates and missile boats to shell Okinawa's west coast; the two dock ships go home on their own",
-   "47:40：潜艇鱼雷接连命中，8 艘护卫舰和驱逐舰、4 艘导弹艇沉没（本局不扣分），剩下 7 艘继续南下炮击",
-   "47:40: submarine torpedoes have sunk 8 destroyers and frigates and 4 missile boats (no points lost in this scenario); the 7 ships left push south to shell"
+   "终局：24 艘驱护舰和导弹艇损失 20 艘（本局不扣分）",
+   "Final: 20 of the 24 escorts and missile boats lost (no points)"
   ],
   [
    "抢滩",
@@ -1087,9 +1094,9 @@
   "All ordered and waiting for the clock; separate timings are noted."
  ],
  "clip": {
-  "src": "live/clips/m7.mp4?v=1",
-  "poster": "live/clips/m7.jpg?v=1",
-  "cap": "回顾视频：本局到 D2 13:30 为止的关键节点（放完后显示最新画面）",
-  "cap_en": "Recap of this game up to D2 13:30; the latest picture follows"
+  "src": "live/clips/m7.mp4?v=2",
+  "poster": "live/clips/m7.jpg?v=2",
+  "cap": "回顾视频：第 7 关从开局到过关（放完后显示结算画面）",
+  "cap_en": "Recap of mission 7, from the first move to the win; the result screen follows"
  }
 }
