@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T18:04:25+08:00",
+ "updated": "2026-12-28T18:13:40+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "13:21",
-  "score": 970,
-  "scoreAt": "13:21",
-  "rating": "Minor Defeat",
+  "now": "13:41",
+  "score": 1570,
+  "scoreAt": "13:41",
+  "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T18:04:25+08:00"
+  "at": "2026-12-28T18:13:40+08:00"
  },
  "thresholds": [
   700,
@@ -44,14 +44,19 @@
    "13:21",
    970,
    "2026-12-28T17:57:48+08:00"
+  ],
+  [
+   "13:41",
+   1570,
+   "2026-12-28T18:13:40+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_180424.jpg",
+  "src": "live/shots/auto_181340.jpg",
   "t": "13:21",
   "cap": "第一波导弹命中之后，正在部署空中作战。",
   "cap_en": "After the first salvo; the air missions are being set up.",
-  "at": "2026-12-28T18:04:25+08:00"
+  "at": "2026-12-28T18:13:40+08:00"
  },
  "tally": [
   [
