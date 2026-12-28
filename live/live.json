@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T01:26:53+08:00",
+ "updated": "2026-12-29T01:35:17+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "27:40",
+  "now": "28:16",
   "score": 3225,
   "scoreAt": "27:34",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T01:26:53+08:00"
+  "at": "2026-12-29T01:35:17+08:00"
  },
  "thresholds": [
   700,
@@ -122,11 +122,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_012557.jpg",
-  "t": "27:39",
-  "cap": "大胜 3225 分。等天亮，苏-30 去打地下掩体。",
-  "cap_en": "Major Victory, 3225. Waiting for dawn: the Su-30s go after the bunkers.",
-  "at": "2026-12-29T01:25:57+08:00"
+  "src": "live/shots/auto_013517.jpg",
+  "t": "28:16",
+  "cap": "大胜之后：歼轰-7A 绕东海去打台北外海的水面编队。",
+  "cap_en": "After the Major Victory: JH-7A go round the East China Sea to hit the surface group off Taipei.",
+  "at": "2026-12-29T01:35:17+08:00"
  },
  "tally": [
   [
