@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T15:31:29+08:00",
+ "updated": "2026-12-28T15:35:02+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -262,6 +262,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "65:05",
+   "tag": "RSI",
+   "text": "过关后出了一个差错：空降任务没有关，返航的那架伊尔-76 在后来（D4 01:31）被击落，得分从 2250 掉到 2050、跌出小胜，很可能是任务又让它出动了。读档回到过关后（D3 18:19），关掉空降任务、撤下运输机，再接着跑完。学到的：目标达成后马上把任务停掉。",
+   "en": "A slip after the win: the airdrop mission was left active, and the returning Il-76 was destroyed later (D4 01:31), taking the score from 2250 to 2050, below a minor victory; the mission had very likely sent it out again. Reloaded to just after the win (D3 18:19), switched the mission off, released the transport, and played on. Lesson: stop a mission as soon as its goal is met.",
+   "at": "2026-12-28T15:35:02+08:00"
+  },
   {
    "t": "65:03",
    "tag": "RSI",
