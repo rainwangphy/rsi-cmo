@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T17:52:38+08:00",
+ "updated": "2026-12-28T17:57:48+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "13:03",
-  "score": 170,
-  "scoreAt": "13:02",
-  "rating": "Major Defeat",
+  "now": "13:21",
+  "score": 970,
+  "scoreAt": "13:21",
+  "rating": "Minor Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T17:52:38+08:00"
+  "at": "2026-12-28T17:57:48+08:00"
  },
  "thresholds": [
   700,
@@ -34,6 +34,16 @@
    "13:02",
    170,
    "2026-12-28T17:22:40+08:00"
+  ],
+  [
+   "13:12",
+   470,
+   "2026-12-28T17:57:48+08:00"
+  ],
+  [
+   "13:21",
+   970,
+   "2026-12-28T17:57:48+08:00"
   ]
  ],
  "shot": {
@@ -54,19 +64,19 @@
   ],
   [
    "我方兵力",
-   "常规弹道导弹约 390 枚、远程火箭炮、作战飞机 200 多架、导弹艇 12 艘，另有 2 个高空电磁脉冲导弹营",
-   "12:00",
+   "常规弹道导弹约 330 枚、远程火箭炮、作战飞机 200 多架、导弹艇 12 艘",
+   "13:21",
    "Own forces",
-   "About 390 conventional ballistic missiles, long-range rocket artillery, over 200 aircraft, 12 missile boats, and 2 battalions with high-altitude EMP missiles",
-   "2026-12-28T17:22:40+08:00"
+   "About 330 conventional ballistic missiles left, long-range rocket artillery, over 200 aircraft, 12 missile boats",
+   "2026-12-28T17:57:48+08:00"
   ],
   [
    "敌情",
-   "爱国者和天弓防空，预警机和大批战斗机在空中；海上舰艇还没发现",
-   "13:02",
+   "爱国者拦下了一部分导弹；5 个地下指挥掩体还在；战斗机和预警机仍在空中",
+   "13:21",
    "Threat",
-   "Patriot and Sky Bow air defences; AEW aircraft and many fighters airborne; no warships found yet",
-   "2026-12-28T17:22:40+08:00"
+   "Patriots intercepted part of the salvo; the 5 underground bunkers still stand; fighters and AEW aircraft remain airborne",
+   "2026-12-28T17:57:48+08:00"
   ],
   [
    "损失",
@@ -78,30 +88,51 @@
   ],
   [
    "消耗",
-   "高空电磁脉冲弹 2 枚 · 远程火箭弹 144 发",
-   "13:02",
+   "弹道导弹 60 枚 · 高空电磁脉冲弹 2 枚 · 远程火箭弹 144 发",
+   "13:21",
    "Expended",
-   "2 high-altitude EMP missiles, 144 long-range rockets",
-   "2026-12-28T17:22:40+08:00"
+   "60 ballistic missiles, 2 high-altitude EMP missiles, 144 long-range rockets",
+   "2026-12-28T17:57:48+08:00"
   ],
   [
    "战果",
-   "预警雷达 1 部 · 敌机 7 架",
-   "13:02",
+   "预警雷达 6 部（含远程预警雷达 1 部）· 天弓三防空阵地 2 处 · 指定建筑 1 座 · 敌机 7 架",
+   "13:21",
    "Results",
-   "1 early-warning radar, 7 aircraft",
-   "2026-12-28T17:22:40+08:00"
+   "6 early-warning radars (1 long-range), 2 Sky Bow III air-defence sites, 1 listed building, 7 aircraft",
+   "2026-12-28T17:57:48+08:00"
   ],
   [
    "得分",
-   "170（雷达 +100 · 敌机每架 +10）",
-   "13:02",
+   "970（雷达、阵地和指定目标每个 +100 · 敌机每架 +10）",
+   "13:21",
    "Score",
-   "170 (+100 for the radar, +10 per aircraft)",
-   "2026-12-28T17:22:40+08:00"
+   "970 (+100 per radar, site or listed target, +10 per aircraft)",
+   "2026-12-28T17:57:48+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "13:21",
+   "tag": "战况",
+   "text": "弹道导弹第一波到达：6 部预警雷达（含远程预警雷达）、2 处天弓三防空阵地和 1 座指定建筑被摧毁，得分 970，评级从大败升到小败。爱国者打下了一部分来袭导弹，5 个地下指挥掩体还在。",
+   "en": "The first ballistic salvo arrives: 6 early-warning radars (one of them long-range), 2 Sky Bow III air-defence sites and 1 listed building are destroyed. 970 points, and the rating rises from major to minor defeat. Patriots shot down part of the salvo, and the 5 underground command bunkers still stand.",
+   "at": "2026-12-28T17:57:48+08:00"
+  },
+  {
+   "t": "13:06",
+   "tag": "RSI",
+   "text": "分配导弹的脚本改成一次处理一个导弹营组：从联系人列表把目标批量加进分配窗口，比在地图上点更准。文字识别把番号里的 D 认成 O，改了匹配规则。",
+   "en": "The allocation script now handles one missile group at a time and adds targets from the contact list, which is more accurate than clicking the map. Text recognition read the D in unit names as O, so the matching was fixed.",
+   "at": "2026-12-28T17:57:48+08:00"
+  },
+  {
+   "t": "13:02",
+   "tag": "决策",
+   "text": "电磁脉冲过后打开中方雷达。第一波只用发射架上装好的导弹：地下掩体先各打 2 到 4 枚钻地弹试一试，看战果再决定剩下的 24 枚给谁。",
+   "en": "With the pulses over, China's radars go back on. The first salvo uses only the missiles already on launchers: 2 to 4 penetrators on each bunker as a test, keeping the other 24 until the damage is known.",
+   "at": "2026-12-28T17:57:48+08:00"
+  },
   {
    "t": "13:02",
    "tag": "决策",
