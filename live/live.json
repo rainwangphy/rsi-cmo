@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T21:55:12+08:00",
+ "updated": "2026-12-28T21:55:26+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -155,15 +155,15 @@
   {
    "t": "21:40",
    "tag": "决策",
-   "text": "天黑了，敌机多半停在机场。14 架轰-6 从内陆上空发射 52 枚巡航导弹，打 5 个机场的机库、掩体和停机位，一个位置一枚。停着的敌机每架同样 10 分，但传感器看不到机库里有没有飞机，这一轮带点赌的成分。",
-   "en": "After dark most enemy aircraft are probably on the ground. 14 H-6 bombers fire 52 cruise missiles from inland airspace at hangars, shelters and parking spots on 5 air bases, one per spot. A parked aircraft is worth the same 10 points, but the sensors cannot see inside the hangars, so this round is partly a bet.",
+   "text": "天黑了，敌机多半停在机场。14 架轰-6 从内陆上空发射 52 枚巡航导弹，打 5 个机场的机库、掩体和停机位，基本一个位置一枚。停着的敌机每架同样 10 分，但传感器看不到机库里有没有飞机，这一轮带点赌的成分。",
+   "en": "After dark most enemy aircraft are probably on the ground. 14 H-6 bombers fire 52 cruise missiles from inland airspace at hangars, shelters and parking spots on 5 air bases, mostly one per spot. A parked aircraft is worth the same 10 points, but the sensors cannot see inside the hangars, so this round is partly a bet.",
    "at": "2026-12-28T21:55:12+08:00"
   },
   {
    "t": "21:40",
    "tag": "RSI",
-   "text": "脚本改进：分配完武器后逐个目标核对数量。核对发现按键太快时列表会多走几格，好几枚导弹叠到了同一个目标上；撤回重分后，52 枚各对一个目标。",
-   "en": "Script improvement: after allocating weapons it now counts the missiles on every target. The count showed that fast key presses overshot the list and stacked several missiles on one spot; they were taken back and re-allocated, one missile per target.",
+   "text": "脚本改进：分配完武器后逐个目标核对数量。核对发现按键太快时列表会多走几格，好几枚导弹叠到了同一个目标上；撤回重分后，只剩一个位置还是两枚。",
+   "en": "Script improvement: after allocating weapons it now counts the missiles on every target. The count showed that fast key presses overshot the list and stacked several missiles on one spot; most were taken back and re-allocated, leaving one spot with two.",
    "at": "2026-12-28T21:55:12+08:00"
   },
   {
