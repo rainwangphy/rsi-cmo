@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T04:28:43+08:00",
+ "updated": "2026-12-29T04:33:22+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "30:28",
-  "score": 3035,
-  "scoreAt": "30:14",
+  "now": "30:45",
+  "score": 3000,
+  "scoreAt": "30:45",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T04:28:43+08:00"
+  "at": "2026-12-29T04:33:22+08:00"
  },
  "thresholds": [
   700,
@@ -159,6 +159,11 @@
    "30:14",
    3035,
    "2026-12-29T04:23:08+08:00"
+  ],
+  [
+   "30:45",
+   3000,
+   "2026-12-29T04:33:22+08:00"
   ]
  ],
  "shot": {
@@ -179,27 +184,27 @@
   ],
   [
    "我方兵力",
-   "在飞：挂钻地弹的苏-30 约 10 架（去 3 个地下掩体）、歼-11B 10 架扫清空域、电子战机 3 架干扰雷达",
-   "29:32",
+   "约 12 架挂反舰导弹的歼轰-7A 在 3 个机场装弹，上午 11 点起陆续完毕；空中的战机正在返航",
+   "30:45",
    "Own forces",
-   "Airborne: about 10 Su-30 with penetrating bombs (for 3 of the bunkers), 10 J-11B to clear the air, 3 jamming aircraft",
-   "2026-12-29T03:41:03+08:00"
+   "About 12 JH-7A with anti-ship missiles rearming at 3 fields, ready from 11:00; the aircraft in the air are heading home",
+   "2026-12-29T04:33:22+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体还在；台北外海 1 艘驱逐舰和 1 艘受损护卫舰，东北、西南还有两支水面编队；对方战机仍在拦截",
-   "29:32",
+   "5 个地下指挥掩体还在；台北外海 1 艘驱逐舰和 1 艘受损护卫舰，东北、西南还有两支水面编队",
+   "30:45",
    "Threat",
-   "The 5 underground bunkers still stand; a destroyer and a damaged frigate off Taipei, two more surface groups north-east and south-west; their fighters still intercept",
-   "2026-12-29T03:41:03+08:00"
+   "The 5 underground bunkers still stand; a destroyer and a damaged frigate off Taipei, two more surface groups north-east and south-west",
+   "2026-12-29T04:33:22+08:00"
   ],
   [
    "损失",
-   "苏-30 14 架、歼-11B 3 架、歼-10A 2 架、导弹艇 11 艘",
-   "29:29",
+   "苏-30 19 架、歼-11B 3 架、歼-10A 2 架、导弹艇 11 艘",
+   "30:45",
    "Losses",
-   "14 Su-30, 3 J-11B and 2 J-10A, 11 missile boats",
-   "2026-12-29T03:41:03+08:00"
+   "19 Su-30, 3 J-11B and 2 J-10A, 11 missile boats",
+   "2026-12-29T04:33:22+08:00"
   ],
   [
    "消耗",
@@ -227,6 +232,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "30:45",
+   "tag": "复盘",
+   "text": "第二波钻地弹仍然一枚没投下：一个编队飞到掩体正上方也没有投弹，原因还没查明。停止攻击掩体，剩下的挂弹机返航。掩护的歼-11B 和电子战机击落 8 架敌机（+80），歼-11B 无一损失。分数 3000。下一步：上午 11 点后反舰机群装弹完毕，从约 100 海里外打军舰（每艘 +100）。",
+   "en": "The second bomb wave released nothing either: one flight passed right over a bunker without dropping, cause not yet known. The bunker attacks stop and the remaining bombers head home. The covering J-11B and jammers shot down 8 aircraft (+80) with no J-11B lost. Score 3000. Next: the anti-ship flights are ready from 11:00, to fire on the ships from about 100 nm (+100 each).",
+   "at": "2026-12-29T04:33:22+08:00"
+  },
   {
    "t": "29:30",
    "tag": "复盘",
