@@ -1,13 +1,13 @@
 {
  "status": "live",
- "updated": "2026-12-28T14:15:06+08:00",
+ "updated": "2026-12-28T14:17:54+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
   "now": "65:51",
-  "score": 1250,
-  "scoreAt": "65:02",
-  "rating": "Major Defeat",
+  "score": 2250,
+  "scoreAt": "65:03",
+  "rating": "Minor Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
   "at": "2026-12-28T14:15:06+08:00"
@@ -179,6 +179,11 @@
    "65:02",
    1250,
    "2026-12-28T14:09:31+08:00"
+  ],
+  [
+   "65:03",
+   2250,
+   "2026-12-28T14:17:54+08:00"
   ]
  ],
  "shot": {
@@ -239,14 +244,28 @@
   ],
   [
    "得分",
-   "1125（登陆 +1000 · 关键设施 +75 · 机动单位 +50）",
-   "34:45",
+   "2250（登陆 +1000 · 空降 +1000 · 关键设施 +100 · 机动单位 +350 · 运输机 -200）",
+   "65:03",
    "Score",
-   "1125 (+1000 landing, +75 facilities, +50 mobile unit)",
-   "2026-12-28T09:15:20+08:00"
+   "2250 (+1000 landing, +1000 airdrop, +100 facilities, +350 mobile units, -200 transport)",
+   "2026-12-28T14:17:54+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "65:03",
+   "tag": "RSI",
+   "text": "空降成功，过关。第一架的伞兵落在空降场西边线外约 500 米，整点过了也没加分；放大地图看清后下令部队向东走进框内，一分钟后 +1000：得分 2250，小胜。",
+   "en": "The airdrop scores and the mission is won. The first transport's troops had landed about 500 m west of the drop zone, and no points came; after zooming in, the Agent ordered them to walk east into the box, and +1000 followed within a minute: 2250, a minor victory.",
+   "at": "2026-12-28T14:17:54+08:00"
+  },
+  {
+   "t": "64:46",
+   "tag": "战况",
+   "text": "两架伊尔-76 到达冲绳南端：第一架投下 48 名伞兵和 16 挺机枪后返航，第二架被防空导弹击落（-200，得分一度 1250）。",
+   "en": "Both Il-76 reach the south end of Okinawa: the first drops 48 paratroops with 16 machine guns and turns home, the second is shot down (-200, the score briefly 1250).",
+   "at": "2026-12-28T14:17:54+08:00"
+  },
   {
    "t": "62:45",
    "tag": "空降",
@@ -1024,8 +1043,8 @@
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "清掉南部的防空阵地后，D3 上午空投（两架运输机已装载）",
-   "after the southern air-defence sites are cleared, drop on the morning of D3 (two transports are loaded)"
+   "D3 16:46 两架到达：一架投下 48 人，进入空降场 +1000；另一架被击落 -200",
+   "D3 16:46, two arrived: one dropped 48 men, +1000 once they were inside the zone; the other was shot down, -200"
   ],
   [
    "潜艇",
