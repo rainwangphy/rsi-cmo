@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T23:59:45+08:00",
+ "updated": "2026-12-29T00:04:51+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -119,11 +119,11 @@
   ],
   [
    "我方兵力",
-   "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（已起飞）、弹道导弹约 80 枚（正在分配）、导弹艇",
+   "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（在途中）、导弹艇；能打的弹道导弹基本打光",
    "24:19",
    "Own forces",
-   "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (airborne), about 80 ballistic missiles (being allocated), missile boats",
-   "2026-12-28T23:33:14+08:00"
+   "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (on the way), missile boats; almost no ballistic missiles left that can be fired",
+   "2026-12-29T00:04:51+08:00"
   ],
   [
    "敌情",
@@ -167,6 +167,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "24:19",
+   "tag": "更正",
+   "text": "刚才说还有约 80 枚弹道导弹能用，说错了：其中大部分（东风-15B）这批发射车装不上，一直在弹药库里。实际只打出 8 枚：2 枚打一处防空阵地，6 枚打机库。",
+   "en": "An earlier note was wrong: most of the roughly 80 remaining ballistic missiles (DF-15B) cannot be loaded on these launchers and stay in the magazines. Only 8 were fired: 2 at an air-defence site, 6 at hangars.",
+   "at": "2026-12-29T00:04:51+08:00"
+  },
   {
    "t": "24:19",
    "tag": "命令",
