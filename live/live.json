@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T11:10:57+08:00",
+ "updated": "2026-12-28T11:14:27+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -207,6 +207,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "47:10",
+   "tag": "战况",
+   "text": "潜艇鱼雷接连命中：8 艘护卫舰和驱逐舰、4 艘导弹艇沉没。本局护航舰艇沉没不扣分，剩下 7 艘继续沿西岸南下。",
+   "en": "Submarine torpedoes hit one after another: 8 destroyers and frigates and 4 missile boats are sunk. Escorts cost no points in this scenario; the 7 ships left push on south along the west coast.",
+   "at": "2026-12-28T11:14:27+08:00"
+  },
+  {
+   "t": "47:40",
+   "tag": "RSI",
+   "text": "重读记分日志：每摧毁一个机动单位（防空、导弹、雷达车）都给 +50，可以反复拿，之前以为只算一次是看错了。分数 1375。下一步清掉剩下的防空阵地（舰炮和反辐射机），再空投两架运输机（+1000）。",
+   "en": "Rereading the score log: every mobile unit destroyed (air defence, missile or radar vehicles) gives +50, again and again; I had it down as once only. Score 1375. Next: clear the last air-defence sites with naval guns and anti-radar jets, then drop the two loaded transports (+1000).",
+   "at": "2026-12-28T11:14:27+08:00"
+  },
   {
    "t": "34:45",
    "tag": "RSI",
@@ -900,8 +914,8 @@
    "Air-defence suppression",
    "歼轰-7A 16 架 + 苏-30MKK2 8 架（反辐射导弹）+ 歼-11B 4 架，冲绳上空",
    "16 JH-7A and 8 Su-30MKK2 with anti-radar missiles, plus 4 J-11B, over Okinawa",
-   "36:27：这一波基本落空，7 架苏-30MKK2 和 4 架歼轰-7A 油尽坠毁；改为只留反辐射巡逻",
-   "36:27: that wave mostly failed, 7 Su-30MKK2 and 4 JH-7A ran out of fuel; only the anti-radar patrol stays on"
+   "47:40：冲绳上还认得出 5 个防空阵地、2 个导弹发射单位；反辐射机约 D3 早上整备好再出击",
+   "47:40: 5 air-defence sites and 2 missile launcher units are still known on Okinawa; the anti-radar jets are ready again around the morning of D3"
   ],
   [
    "反舰与反潜",
@@ -940,8 +954,8 @@
    "Surface fleet",
    "19 艘驱护舰和导弹艇开赴冲绳西岸炮击；两艘船坞运输舰单独回港",
    "19 destroyers, frigates and missile boats to shell Okinawa's west coast; the two dock ships go home on their own",
-   "38:46：舰队以 32 节东进，预计当晚到达",
-   "38:46: heading east at 32 knots, due there this evening"
+   "47:40：潜艇鱼雷接连命中，8 艘护卫舰和驱逐舰、4 艘导弹艇沉没（本局不扣分），剩下 7 艘继续南下炮击",
+   "47:40: submarine torpedoes have sunk 8 destroyers and frigates and 4 missile boats (no points lost in this scenario); the 7 ships left push south to shell"
   ],
   [
    "抢滩",
@@ -956,8 +970,8 @@
    "Airdrop",
    "伊尔-76 运输机 10 架、空降兵 480 人，投放区在冲绳南端",
    "10 Il-76 with 480 paratroops, drop zone at the south end of Okinawa",
-   "两架运输机被击落，读档后空投先等舰炮打掉防空雷达",
-   "both transports were shot down; after the reload the drop waits until naval gunfire has killed the air-defence radars"
+   "清掉南部的防空阵地后，D3 上午空投（两架运输机已装载）",
+   "after the southern air-defence sites are cleared, drop on the morning of D3 (two transports are loaded)"
   ],
   [
    "潜艇",
