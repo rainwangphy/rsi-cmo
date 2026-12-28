@@ -1,6 +1,6 @@
 {
- "status": "live",
- "updated": "2026-12-29T07:04:59+08:00",
+ "status": "ended",
+ "updated": "2026-12-29T07:07:52+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -10,7 +10,7 @@
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T07:04:59+08:00"
+  "at": "2026-12-29T07:05:16+08:00"
  },
  "thresholds": [
   700,
@@ -187,11 +187,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_070458.jpg",
+  "src": "live/shots/m8_final.jpg",
   "t": "36:00",
-  "cap": "对地下掩体的突击停止，飞机返航；等上午 11 点后反舰机群装弹完毕。",
-  "cap_en": "The bunker attacks are over and the aircraft are heading home; waiting for the anti-ship flights to be ready after 11:00.",
-  "at": "2026-12-29T07:04:59+08:00"
+  "cap": "第 8 关结束，游戏评级：大胜（Major Victory），3085 分。",
+  "cap_en": "Mission 8 is over. The game rates it a Major Victory with 3085 points.",
+  "at": "2026-12-29T07:05:16+08:00"
  },
  "tally": [
   [
@@ -204,54 +204,69 @@
   ],
   [
    "我方兵力",
-   "4 架歼轰-7A（16 枚反舰导弹）飞向西南编队；5 架歼-11B 和 3 架电子战机飞向海峡北部；其余返航",
-   "35:39",
+   "本局结束。最后两架歼轰-7A 在终点前 10 分钟打出 8 枚反舰导弹",
+   "36:00",
    "Own forces",
-   "4 JH-7A with 16 anti-ship missiles heading for the south-western group; 5 J-11B and 3 jammers heading for the northern strait; the rest returning",
-   "2026-12-29T06:32:21+08:00"
+   "The game is over; the last two JH-7A fired 8 anti-ship missiles ten minutes before the end",
+   "2026-12-29T07:05:16+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体还在；西南外海 4 艘军舰，台北外海 2 艘",
-   "35:39",
+   "5 个地下指挥掩体没有打掉；西南外海和台北外海仍有军舰",
+   "36:00",
    "Threat",
-   "The 5 underground bunkers still stand; 4 warships off the south-west and 2 off Taipei",
-   "2026-12-29T06:32:21+08:00"
+   "The 5 underground bunkers survived, and warships remain off the south-west and off Taipei",
+   "2026-12-29T07:05:16+08:00"
   ],
   [
    "损失",
-   "苏-30 19 架、歼-11B 3 架、歼-10A 2 架、导弹艇 12 艘，另有防空阵地装备若干",
-   "35:16",
+   "苏-30 19 架、歼-11B 3 架、歼-10A 2 架、歼轰-7A 1 架、导弹艇 12 艘，另有防空阵地装备若干",
+   "36:00",
    "Losses",
-   "19 Su-30, 3 J-11B and 2 J-10A, 12 missile boats, and some air-defence site equipment",
-   "2026-12-29T06:32:21+08:00"
+   "19 Su-30, 3 J-11B, 2 J-10A, 1 JH-7A and 12 missile boats, plus some air-defence site equipment",
+   "2026-12-29T07:05:16+08:00"
   ],
   [
    "消耗",
-   "常规弹道导弹 186 枚 · 高空电磁脉冲弹头 2 个 · 火箭弹 164 发 · 空空导弹 131 枚 · 防空导弹 48 枚",
-   "15:16",
+   "弹道导弹 315 枚 · 高空电磁脉冲弹头 2 个 · 巡航导弹 52 枚 · 火箭弹 164 发 · 空空导弹 411 枚 · 防空导弹 175 枚 · 反舰导弹 38 枚 · 反辐射导弹 44 枚",
+   "36:00",
    "Expended",
-   "186 conventional ballistic missiles, 2 high-altitude EMP warheads, 164 rockets, 131 air-to-air missiles, 48 surface-to-air missiles",
-   "2026-12-28T20:30:25+08:00"
+   "315 ballistic missiles, 2 high-altitude EMP warheads, 52 cruise missiles, 164 rockets, 411 air-to-air, 175 surface-to-air, 38 anti-ship and 44 anti-radiation missiles",
+   "2026-12-29T07:05:16+08:00"
   ],
   [
    "战果",
    "护卫舰 5 艘 · 导弹护卫艇和导弹艇 5 艘 · 预警雷达 9 部 · 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 48 座 · 敌机 105 架（目标 80，已超过）和直升机 6 架",
-   "35:16",
+   "36:00",
    "Results",
    "5 frigates · 5 corvettes and missile boats · 9 early-warning radars · 35 Sky Bow air-defence launch units · 2 listed buildings · 48 hangars · 105 aircraft (goal of 80 passed) and 6 helicopters",
-   "2026-12-29T06:32:21+08:00"
+   "2026-12-29T07:05:16+08:00"
   ],
   [
    "得分",
-   "3110，评级「大胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
-   "35:16",
+   "3085，评级「大胜」（最高时 3345；重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
+   "36:00",
    "Score",
-   "3110, rated Major Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-29T06:32:21+08:00"
+   "3085, rated Major Victory (peak 3345; +100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-29T07:05:16+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "36:00",
+   "tag": "结果",
+   "text": "第 8 关结束：大胜（Major Victory），3085 分。最后阶段：11:48 一架歼轰-7A 在接近时被击落（−25）；11:50 前后剩下两架从约 97 海里外打出 8 枚反舰导弹。时间到的时候导弹刚飞到军舰上空，没来得及算分。",
+   "en": "Mission 8 is over: Major Victory, 3085 points. At 11:48 one JH-7A was shot down on the run-in (−25); at about 11:50 the other two fired 8 anti-ship missiles from about 97 nm. When time ran out the missiles were just reaching the ships, too late to score.",
+   "img": "live/shots/m8_final_map.jpg",
+   "at": "2026-12-29T07:05:16+08:00"
+  },
+  {
+   "t": "35:51",
+   "tag": "RSI",
+   "text": "最后半小时新写了几个脚本：按名字在编制里找单位；撤销分配，把导弹改给更可能被击沉的目标；用 1 分钟和 15 秒的步进按钮走时间。",
+   "en": "New scripts in the last half hour: find a unit by name in the order of battle; take back an allocation and move its missiles to a ship more likely to sink; step the clock in 1-minute and 15-second steps.",
+   "at": "2026-12-29T07:05:16+08:00"
+  },
   {
    "t": "35:39",
    "tag": "决策",
@@ -760,26 +775,26 @@
   [
    "第二步",
    "Step 2",
-   "弹道导弹齐射（大部分已打出）",
-   "Ballistic missile salvos (mostly fired)",
-   "打雷达、防空阵地和建筑，用的都是普通高爆弹头。打跑道的一轮没打掉任何跑道。",
-   "Radars, air-defence sites and buildings, all with ordinary high-explosive warheads. The one salvo at the runways destroyed none."
+   "弹道导弹齐射（已打完）",
+   "Ballistic missile salvos (done)",
+   "打雷达、防空阵地、机库和建筑，用的都是普通高爆弹头。打跑道的一轮没打掉任何跑道。",
+   "Radars, air-defence sites, hangars and buildings, all with ordinary high-explosive warheads. The one salvo at the runways destroyed none."
   ],
   [
    "第三步",
    "Step 3",
-   "开雷达，战斗机出击（进行中）",
-   "Radars on, fighters up (under way)",
-   "每架敌机 10 分，目标 80 架；我机每损失一架扣 25 分。",
-   "Each enemy aircraft is worth 10 points and the goal is 80; each own aircraft lost costs 25."
+   "开雷达，战斗机出击（已完成）",
+   "Radars on, fighters up (done)",
+   "击毁敌机 105 架（目标 80），多数是导弹打在机库和停机位上。",
+   "105 aircraft destroyed (goal 80), most of them by missiles on hangars and parking."
   ],
   [
    "第四步",
    "Step 4",
-   "天亮炸地下掩体，夜里打军舰",
-   "Bunkers at dawn, ships at night",
-   "掩体要靠苏-30 的钻地炸弹，只能白天投；军舰用反舰导弹。",
-   "The bunkers need the Su-30's penetrating bombs, daylight only; the warships take anti-ship missiles."
+   "天亮炸地下掩体，夜里打军舰（掩体没打掉）",
+   "Bunkers at dawn, ships at night (bunkers held)",
+   "两波钻地炸弹一枚都没投下，5 个掩体全在；军舰击沉 5 艘护卫舰和 5 艘导弹艇。",
+   "Neither bomb wave released a single penetrator, so all 5 bunkers stand; 5 frigates and 5 missile craft were sunk."
   ]
  ],
  "plan_note": [
@@ -787,9 +802,9 @@
   "Every order and its outcome go into a structured log, the data for improving the play by search and learning later."
  ],
  "clip": {
-  "src": "live/clips/m8.mp4?v=2",
-  "poster": "live/clips/m8.jpg?v=2",
-  "cap": "回顾视频：第 8 关到今天清晨的主要节点（放完后显示最新画面）",
-  "cap_en": "Recap of mission 8's milestones up to daybreak; the latest picture follows"
+  "src": "live/clips/m8.mp4?v=3",
+  "poster": "live/clips/m8.jpg?v=3",
+  "cap": "回顾视频：第 8 关从开局到 24 小时结束（放完后显示结算画面）",
+  "cap_en": "Recap of mission 8 from the start to the end of its 24 hours; the final score screen follows"
  }
 }
