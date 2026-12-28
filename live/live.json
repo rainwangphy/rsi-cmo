@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T13:43:54+08:00",
+ "updated": "2026-12-28T13:47:03+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -242,6 +242,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "62:45",
+   "tag": "空降",
+   "text": "苏-30 的 Kh-59M 打掉了降场里的防空导弹连，反辐射攻击又毁掉几部雷达，得分 1450。降场周边还剩三个受损的防空阵地。两架伊尔-76（共 96 名伞兵）已起飞，从西南方向进场空投。",
+   "en": "Kh-59M strikes destroyed the SAM battery inside the drop zone and anti-radar attacks took out more radars; score 1450. Three damaged air-defence sites remain nearby. Two Il-76 with 96 paratroops are on the way and will come in from the south-west.",
+   "at": "2026-12-28T13:47:03+08:00"
+  },
   {
    "t": "53:40",
    "tag": "决策",
