@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T11:49:05+08:00",
+ "updated": "2026-12-28T11:54:40+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Minor Defeat",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T11:49:05+08:00"
+  "at": "2026-12-28T11:54:40+08:00"
  },
  "thresholds": [
   1000,
@@ -157,11 +157,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_114904.jpg",
+  "src": "live/shots/auto_115440.jpg",
   "t": "52:45",
   "cap": "第 3 次尝试：读档到 10:45，让驱逐舰开到冲绳西岸，用舰炮打营区和防空雷达。",
   "cap_en": "Attempt 3: reloaded to 10:45; the destroyers head for Okinawa's west coast to shell the camps and air-defence radars.",
-  "at": "2026-12-28T11:49:05+08:00"
+  "at": "2026-12-28T11:54:40+08:00"
  },
  "tally": [
   [
