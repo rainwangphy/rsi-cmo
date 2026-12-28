@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T17:29:07+08:00",
+ "updated": "2026-12-28T17:30:14+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -420,9 +420,9 @@
   "Every order and its outcome go into a structured log, the data for improving the play by search and learning later."
  ],
  "clip": {
-  "src": "live/clips/m7.mp4?v=2",
-  "poster": "live/clips/m7.jpg?v=2",
-  "cap": "回顾视频：第 7 关从开局到过关（最近的里程碑）",
-  "cap_en": "Recap: mission 7 from the opening to the win (the latest milestone)"
+  "src": "live/clips/m8.mp4?v=1",
+  "poster": "live/clips/m8.jpg?v=1",
+  "cap": "回顾视频：第 8 关开局到两枚电磁脉冲弹起爆（放完后显示最新画面）",
+  "cap_en": "Recap of mission 8 so far, up to the two pulse bursts; the latest picture follows"
  }
 }
