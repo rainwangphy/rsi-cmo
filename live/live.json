@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T14:17:54+08:00",
+ "updated": "2026-12-28T14:23:27+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
-  "now": "65:51",
+  "now": "66:16",
   "score": 2250,
-  "scoreAt": "65:03",
+  "scoreAt": "66:01",
   "rating": "Minor Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T14:15:06+08:00"
+  "at": "2026-12-28T14:23:27+08:00"
  },
  "thresholds": [
   1000,
@@ -184,14 +184,19 @@
    "65:03",
    2250,
    "2026-12-28T14:17:54+08:00"
+  ],
+  [
+   "66:01",
+   2250,
+   "2026-12-28T14:23:27+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_141506.jpg",
-  "t": "65:51",
-  "cap": "第 3 次尝试：读档到 10:45，让驱逐舰开到冲绳西岸，用舰炮打营区和防空雷达。",
-  "cap_en": "Attempt 3: reloaded to 10:45; the destroyers head for Okinawa's west coast to shell the camps and air-defence radars.",
-  "at": "2026-12-28T14:15:06+08:00"
+  "src": "live/shots/auto_142326.jpg",
+  "t": "66:16",
+  "cap": "第 7 关过关：伞兵进入冲绳南端空降场，得分 2250（小胜）。现在把剩下的时间跑完。",
+  "cap_en": "Mission 7 won: the paratroops are in the drop zone at the south end of Okinawa, 2250 points (minor victory). Now playing out the remaining time.",
+  "at": "2026-12-28T14:23:27+08:00"
  },
  "tally": [
   [
