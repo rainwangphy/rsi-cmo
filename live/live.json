@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T04:53:31+08:00",
+ "updated": "2026-12-29T05:02:46+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "34:08",
-  "score": 3000,
-  "scoreAt": "30:45",
+  "now": "35:04",
+  "score": 3010,
+  "scoreAt": "35:04",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T04:53:31+08:00"
+  "at": "2026-12-29T05:02:46+08:00"
  },
  "thresholds": [
   700,
@@ -164,14 +164,19 @@
    "30:45",
    3000,
    "2026-12-29T04:33:22+08:00"
+  ],
+  [
+   "35:04",
+   3010,
+   "2026-12-29T05:02:46+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_045330.jpg",
-  "t": "34:08",
+  "src": "live/shots/auto_050246.jpg",
+  "t": "35:04",
   "cap": "对地下掩体的突击停止，飞机返航；等上午 11 点后反舰机群装弹完毕。",
   "cap_en": "The bunker attacks are over and the aircraft are heading home; waiting for the anti-ship flights to be ready after 11:00.",
-  "at": "2026-12-29T04:53:31+08:00"
+  "at": "2026-12-29T05:02:46+08:00"
  },
  "tally": [
   [
