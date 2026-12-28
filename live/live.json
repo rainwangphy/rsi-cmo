@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T23:24:35+08:00",
+ "updated": "2026-12-28T23:33:14+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "00:13",
+  "now": "00:19",
   "score": 2215,
   "scoreAt": "00:13",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T23:24:35+08:00"
+  "at": "2026-12-28T23:33:14+08:00"
  },
  "thresholds": [
   700,
@@ -119,11 +119,11 @@
   ],
   [
    "我方兵力",
-   "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（装弹中）、导弹艇；弹道导弹大部分已打出",
-   "23:26",
+   "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（已起飞）、弹道导弹约 80 枚（正在分配）、导弹艇",
+   "00:19",
    "Own forces",
-   "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (arming), missile boats; most ballistic missiles fired",
-   "2026-12-28T23:01:08+08:00"
+   "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (airborne), about 80 ballistic missiles (being allocated), missile boats",
+   "2026-12-28T23:33:14+08:00"
   ],
   [
    "敌情",
@@ -167,6 +167,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "00:19",
+   "tag": "命令",
+   "text": "12 架歼轰-7A（48 枚反舰导弹）起飞，飞向澎湖方向打护卫舰；剩下约 80 枚弹道导弹准备继续打机库。",
+   "en": "12 JH-7A strike aircraft with 48 anti-ship missiles take off for the frigates off Penghu; about 80 remaining ballistic missiles are being lined up on more hangars.",
+   "at": "2026-12-28T23:33:14+08:00"
+  },
   {
    "t": "00:13",
    "tag": "更正",
