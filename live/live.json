@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T01:49:15+08:00",
+ "updated": "2026-12-29T01:51:23+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "28:20",
+  "now": "28:22",
   "score": 3345,
   "scoreAt": "28:17",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T01:49:15+08:00"
+  "at": "2026-12-29T01:51:23+08:00"
  },
  "thresholds": [
   700,
@@ -144,19 +144,19 @@
   ],
   [
    "我方兵力",
-   "歼轰-7A 6 架带 12 枚反辐射导弹（出击台北外海舰队）、苏-30 钻地弹 28 枚（等天亮）、歼轰-7A 反舰挂载约 03:10（当地 11:10）装挂完",
-   "27:40",
+   "在飞：苏-30 6 架带 24 枚反辐射导弹、歼-10B 6 架带 12 枚（打军舰）；苏-30 14 架带 28 枚钻地弹（分 5 队去 5 个地下掩体）",
+   "28:22",
    "Own forces",
-   "6 JH-7A with 12 anti-radiation missiles (heading for the group off Taipei), 28 Su-30 penetrating bombs (waiting for dawn), JH-7A with anti-ship missiles ready about 03:10Z (11:10 local)",
-   "2026-12-29T01:26:53+08:00"
+   "Airborne: 6 Su-30 with 24 anti-radiation missiles and 6 J-10B with 12 (against warships); 14 Su-30 with 28 penetrating bombs (in 5 flights, for the 5 underground bunkers)",
+   "2026-12-29T01:51:23+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体还在；护卫舰 4 艘和 8 个未识别水面目标；机库里停了多少飞机看不到",
-   "21:40",
+   "5 个地下指挥掩体还在；台北外海 1 艘驱逐舰和 1 艘受损护卫舰，东北、西南还有两支水面编队（约 7 艘）；少量战机仍在飞",
+   "28:22",
    "Threat",
-   "The 5 underground bunkers still stand; 4 frigates and 8 unidentified surface contacts; how many aircraft sit in the hangars cannot be seen",
-   "2026-12-28T21:55:12+08:00"
+   "The 5 underground bunkers still stand; a destroyer and a damaged frigate off Taipei, two more surface groups (about 7 ships) north-east and south-west; a few fighters still flying",
+   "2026-12-29T01:51:23+08:00"
   ],
   [
    "损失",
@@ -176,22 +176,36 @@
   ],
   [
    "战果",
-   "护卫舰 4 艘（全部）· 导弹艇 4 艘 · 预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 48 座 · 敌机 95 架（目标 80，已超过）",
-   "27:34",
+   "护卫舰 5 艘 · 导弹艇 4 艘 · 预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 48 座 · 敌机 97 架（目标 80，已超过）",
+   "28:17",
    "Results",
-   "All 4 frigates · 4 missile boats · 9 early-warning radars (1 long-range) · 35 Sky Bow air-defence launch units · 2 listed buildings · 48 hangars · 95 aircraft (goal of 80 passed)",
-   "2026-12-29T01:10:07+08:00"
+   "5 frigates · 4 missile boats · 9 early-warning radars (1 long-range) · 35 Sky Bow air-defence launch units · 2 listed buildings · 48 hangars · 97 aircraft (goal of 80 passed)",
+   "2026-12-29T01:51:23+08:00"
   ],
   [
    "得分",
-   "3225，评级「大胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
-   "27:34",
+   "3345，评级「大胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
+   "28:17",
    "Score",
-   "3225, rated Major Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-29T01:10:07+08:00"
+   "3345, rated Major Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-29T01:51:23+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "28:22",
+   "tag": "决策",
+   "text": "清点机场发现还有存货：6 架苏-30 挂着 24 枚反辐射导弹、6 架歼-10B 挂着 12 枚，马上起飞去打西南外海的编队和受损的护卫舰；另外 14 架苏-30 分 5 队带 28 枚钻地弹出发，天亮时到 5 个地下掩体上空。",
+   "en": "A check of the airfields turned up more: 6 Su-30 with 24 anti-radiation missiles and 6 J-10B with 12 take off at once for the surface group to the south-west and the damaged frigate; 14 more Su-30 in 5 flights carry 28 penetrating bombs to the 5 underground bunkers, to arrive at daybreak.",
+   "at": "2026-12-29T01:51:23+08:00"
+  },
+  {
+   "t": "28:14",
+   "tag": "战果",
+   "text": "台北外海编队：12 枚反辐射导弹分打两艘护卫舰，击沉 1 艘（+100，连带舰上 2 架直升机 +20），另 1 艘中度受损，没有损失飞机。分数 3345。",
+   "en": "Off Taipei: 12 anti-radiation missiles split over two frigates sank one (+100, plus its two helicopters +20) and left the other with medium damage, with no aircraft lost. Score 3345.",
+   "at": "2026-12-29T01:51:23+08:00"
+  },
   {
    "t": "27:40",
    "tag": "决策",
