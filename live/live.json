@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T22:12:08+08:00",
+ "updated": "2026-12-28T22:57:09+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -10,7 +10,7 @@
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T22:12:08+08:00"
+  "at": "2026-12-28T22:57:09+08:00"
  },
  "thresholds": [
   700,
@@ -92,11 +92,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_221208.jpg",
+  "src": "live/shots/auto_225708.jpg",
   "t": "23:01",
   "cap": "夜间：轰-6 向 5 个机场发射巡航导弹；苏-30 等天亮打地下掩体。",
   "cap_en": "Night: H-6 bombers fire cruise missiles at five air bases; the Su-30s wait for dawn to strike the bunkers.",
-  "at": "2026-12-28T22:12:08+08:00"
+  "at": "2026-12-28T22:57:09+08:00"
  },
  "tally": [
   [
