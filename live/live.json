@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T00:21:37+08:00",
+ "updated": "2026-12-29T00:26:22+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -10,7 +10,7 @@
   "rating": "Minor Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T00:21:37+08:00"
+  "at": "2026-12-29T00:26:22+08:00"
  },
  "thresholds": [
   700,
@@ -124,11 +124,11 @@
   ],
   [
    "我方兵力",
-   "苏-30 钻地弹 50 枚（等天亮）、反舰导弹 48 枚（在途中）、导弹艇；能打的弹道导弹基本打光",
-   "24:19",
+   "苏-30 钻地弹 50 枚（等天亮）、导弹艇 3 艘（正前出打护卫舰）",
+   "25:06",
    "Own forces",
-   "50 penetrating bombs for the Su-30s (waiting for dawn), 48 anti-ship missiles (on the way), missile boats; almost no ballistic missiles left that can be fired",
-   "2026-12-29T00:04:51+08:00"
+   "50 penetrating bombs for the Su-30s (waiting for dawn), 3 missile boats (moving up on the frigates)",
+   "2026-12-29T00:26:22+08:00"
   ],
   [
    "敌情",
@@ -140,11 +140,11 @@
   ],
   [
    "损失",
-   "歼-11B 3 架、歼-10A 2 架、导弹艇 7 艘",
-   "23:26",
+   "歼-11B 3 架、歼-10A 2 架、导弹艇 9 艘",
+   "25:06",
    "Losses",
-   "3 J-11B and 2 J-10A fighters, 7 missile boats",
-   "2026-12-28T23:01:08+08:00"
+   "3 J-11B and 2 J-10A fighters, 9 missile boats",
+   "2026-12-29T00:26:22+08:00"
   ],
   [
    "消耗",
@@ -156,22 +156,36 @@
   ],
   [
    "战果",
-   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 37 座 · 敌机 74 架（含预警机 2 架，目标 80 架）",
-   "24:13",
+   "预警雷达 9 部（含远程预警雷达 1 部）· 天弓防空发射单元 35 个 · 指定建筑 2 座 · 导弹艇 4 艘 · 机库 44 座 · 敌机 88 架（目标 80，已超过）",
+   "25:06",
    "Results",
-   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 37 hangars, 74 aircraft (2 AEW; goal 80)",
-   "2026-12-28T23:07:57+08:00"
+   "9 early-warning radars (1 long-range), 35 Sky Bow air-defence launch units, 2 listed buildings, 4 missile boats, 44 hangars, 88 aircraft (goal of 80 passed)",
+   "2026-12-29T00:26:22+08:00"
   ],
   [
    "得分",
-   "2215（雷达、阵地和指定目标每个 +100 · 敌机每架 +10 · 我机每架 −25）",
-   "24:13",
+   "2755，评级「小胜」（重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
+   "25:06",
    "Score",
-   "2215 (+100 per radar, site or listed target, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-28T23:07:57+08:00"
+   "2755, rated Minor Victory (+100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
+   "2026-12-29T00:26:22+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "25:06",
+   "tag": "战果",
+   "text": "评级升到「小胜」，2755 分。我方导弹艇贴身击沉 4 艘敌方导弹艇（每艘 +100）；刚打出的导弹又毁掉十几架停在机库里的战斗机，敌机累计 88 架，超过 80 架的目标。代价是 2 艘导弹艇，不扣分。",
+   "en": "Minor Victory, 2755. Our missile boats sank 4 Taiwanese missile boats at close range (+100 each), and the latest missiles destroyed a dozen more fighters in their hangars: 88 enemy aircraft, past the goal of 80. The price was 2 boats, which cost no points.",
+   "at": "2026-12-29T00:26:22+08:00"
+  },
+  {
+   "t": "25:00",
+   "tag": "决策",
+   "text": "12 架反舰轰炸机还没飞到发射阵位就油料告急返航：距离超出了它们的作战半径，是我事先没核对。改派剩下的导弹艇打护卫舰。",
+   "en": "The 12 anti-ship strike aircraft ran low on fuel short of their firing position and turned back: the range was beyond their combat radius, which I had not checked. The remaining missile boats go after the frigates instead.",
+   "at": "2026-12-29T00:26:22+08:00"
+  },
   {
    "t": "24:19",
    "tag": "更正",
