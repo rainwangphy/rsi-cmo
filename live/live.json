@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T23:07:57+08:00",
+ "updated": "2026-12-28T23:24:35+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
@@ -10,7 +10,7 @@
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T23:07:57+08:00"
+  "at": "2026-12-28T23:24:35+08:00"
  },
  "thresholds": [
   700,
@@ -102,11 +102,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_230644.jpg",
-  "t": "24:14",
+  "src": "live/shots/auto_232435.jpg",
+  "t": "00:13",
   "cap": "深夜：弹道导弹打掉敌方机库；苏-30 等天亮打地下掩体。",
   "cap_en": "Late night: ballistic missiles have knocked out enemy hangars; the Su-30s wait for dawn to strike the bunkers.",
-  "at": "2026-12-28T23:06:44+08:00"
+  "at": "2026-12-28T23:24:35+08:00"
  },
  "tally": [
   [
