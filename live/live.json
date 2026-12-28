@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T00:54:35+08:00",
+ "updated": "2026-12-29T01:00:19+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "26:45",
+  "now": "27:08",
   "score": 2885,
   "scoreAt": "26:41",
   "rating": "Minor Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T00:54:35+08:00"
+  "at": "2026-12-29T01:00:19+08:00"
  },
  "thresholds": [
   700,
@@ -117,11 +117,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_005413.jpg",
-  "t": "26:41",
-  "cap": "凌晨：导弹艇前出打护卫舰；苏-30 等天亮打地下掩体。",
-  "cap_en": "Small hours: the missile boats move up on the frigates; the Su-30s wait for dawn to strike the bunkers.",
-  "at": "2026-12-29T00:54:13+08:00"
+  "src": "live/shots/auto_010019.jpg",
+  "t": "27:08",
+  "cap": "凌晨：歼-11B 带反辐射导弹出击护卫舰；苏-30 等天亮打地下掩体。",
+  "cap_en": "Small hours: J-11B with anti-radiation missiles head for the frigates; the Su-30s wait for dawn to strike the bunkers.",
+  "at": "2026-12-29T01:00:19+08:00"
  },
  "tally": [
   [
