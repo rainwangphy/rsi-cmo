@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-28T15:35:02+08:00",
+ "updated": "2026-12-28T15:40:37+08:00",
  "game": {
   "start": "09:00",
   "end": "81:00",
@@ -10,7 +10,7 @@
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T03:30:33+08:00",
-  "at": "2026-12-28T15:31:29+08:00"
+  "at": "2026-12-28T15:40:37+08:00"
  },
  "thresholds": [
   1000,
@@ -197,11 +197,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_153129.jpg",
-  "t": "71:18",
+  "src": "live/shots/auto_154036.jpg",
+  "t": "73:10",
   "cap": "第 7 关过关：伞兵进入冲绳南端空降场，得分 2250（小胜）。现在把剩下的时间跑完。",
   "cap_en": "Mission 7 won: the paratroops are in the drop zone at the south end of Okinawa, 2250 points (minor victory). Now playing out the remaining time.",
-  "at": "2026-12-28T15:31:29+08:00"
+  "at": "2026-12-28T15:40:37+08:00"
  },
  "tally": [
   [
