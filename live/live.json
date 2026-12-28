@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T01:20:22+08:00",
+ "updated": "2026-12-29T01:25:57+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "27:34",
+  "now": "27:39",
   "score": 3225,
   "scoreAt": "27:34",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T01:20:22+08:00"
+  "at": "2026-12-29T01:25:57+08:00"
  },
  "thresholds": [
   700,
@@ -122,11 +122,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_012021.jpg",
-  "t": "27:34",
+  "src": "live/shots/auto_012557.jpg",
+  "t": "27:39",
   "cap": "大胜 3225 分。等天亮，苏-30 去打地下掩体。",
   "cap_en": "Major Victory, 3225. Waiting for dawn: the Su-30s go after the bunkers.",
-  "at": "2026-12-29T01:20:22+08:00"
+  "at": "2026-12-29T01:25:57+08:00"
  },
  "tally": [
   [
