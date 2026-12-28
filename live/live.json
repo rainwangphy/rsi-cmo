@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-28T20:35:59+08:00",
+ "updated": "2026-12-28T20:41:35+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "16:18",
+  "now": "17:03",
   "score": 1735,
   "scoreAt": "15:16",
   "rating": "Average",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-28T20:35:59+08:00"
+  "at": "2026-12-28T20:41:35+08:00"
  },
  "thresholds": [
   700,
@@ -77,11 +77,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_203558.jpg",
-  "t": "16:18",
+  "src": "live/shots/auto_204134.jpg",
+  "t": "17:03",
   "cap": "苏-30 换装钻地弹，等天亮再打地下掩体；空中巡逻继续。",
   "cap_en": "Su-30s are re-arming with penetrating bombs for a dawn strike on the bunkers; the fighter patrol carries on.",
-  "at": "2026-12-28T20:35:59+08:00"
+  "at": "2026-12-28T20:41:35+08:00"
  },
  "tally": [
   [
