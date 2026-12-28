@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T01:25:57+08:00",
+ "updated": "2026-12-29T01:26:53+08:00",
  "game": {
   "start": "12:00",
   "end": "36:00",
-  "now": "27:39",
+  "now": "27:40",
   "score": 3225,
   "scoreAt": "27:34",
   "rating": "Major Victory",
   "zulu_offset": 8,
   "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T01:25:57+08:00"
+  "at": "2026-12-29T01:26:53+08:00"
  },
  "thresholds": [
   700,
@@ -139,11 +139,11 @@
   ],
   [
    "我方兵力",
-   "苏-30 钻地弹（等天亮打地下掩体）；歼-11B 打完返航；导弹艇 1 艘",
-   "27:34",
+   "歼轰-7A 6 架带 12 枚反辐射导弹（出击台北外海舰队）、苏-30 钻地弹 28 枚（等天亮）、歼轰-7A 反舰挂载约 03:10（当地 11:10）装挂完",
+   "27:40",
    "Own forces",
-   "Su-30 penetrating bombs (waiting for dawn to strike the bunkers); J-11B returning after firing; 1 missile boat",
-   "2026-12-29T01:10:07+08:00"
+   "6 JH-7A with 12 anti-radiation missiles (heading for the group off Taipei), 28 Su-30 penetrating bombs (waiting for dawn), JH-7A with anti-ship missiles ready about 03:10Z (11:10 local)",
+   "2026-12-29T01:26:53+08:00"
   ],
   [
    "敌情",
@@ -187,6 +187,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "27:40",
+   "tag": "决策",
+   "text": "重读任务简报：海上还有三支敌方水面编队（共约 10 艘军舰），每艘 +100。先派 6 架歼轰-7A 从东海绕到台北西北方向打最近的一支。",
+   "en": "Re-reading the briefing: three more enemy surface groups (about 10 warships) are at sea, +100 each. 6 JH-7A go round over the East China Sea to strike the nearest one, off Taipei.",
+   "at": "2026-12-29T01:26:53+08:00"
+  },
   {
    "t": "27:29",
    "tag": "战果",
