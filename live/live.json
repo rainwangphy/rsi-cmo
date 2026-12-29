@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T17:12:30+08:00",
+ "updated": "2026-12-29T17:17:01+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -147,11 +147,11 @@
   ],
   [
    "损失",
-   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 3 架，雷达、防空阵地和建筑多处",
-   "14:44",
+   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 4 架，雷达、防空阵地和建筑多处",
+   "14:50",
    "Losses",
-   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 3 helicopters, plus radar, air-defence and building sites",
-   "2026-12-29T17:06:57+08:00"
+   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 4 helicopters, plus radar, air-defence and building sites",
+   "2026-12-29T17:17:01+08:00"
   ],
   [
    "消耗",
@@ -163,19 +163,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 36 处、装甲/机械化单位 12 个；掩体内火炮 132 门、火箭炮 35 门、高炮 177 门、坦克 22 辆",
-   "14:44",
+   "整处打光的掩体阵地约 37 处、装甲/机械化单位 12 个；掩体内火炮 137 门、火箭炮 37 门、高炮 177 门、坦克 22 辆",
+   "14:50",
    "Results",
-   "36 shelter sites destroyed outright, 12 armoured or mechanised units; 132 guns and 35 rocket launchers in shelters, 177 AA guns, 22 tanks",
-   "2026-12-29T17:06:57+08:00"
+   "About 37 shelter sites destroyed outright, 12 armoured or mechanised units; 137 guns and 37 rocket launchers in shelters, 177 AA guns, 22 tanks",
+   "2026-12-29T17:17:01+08:00"
   ],
   [
    "得分",
    "+1720（评分刻度 1800 / 2280 / 2760）",
-   "14:44",
+   "14:50",
    "Score",
    "+1720 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T17:06:57+08:00"
+   "2026-12-29T17:17:01+08:00"
   ],
   [
    "上次尝试",
@@ -187,6 +187,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:50",
+   "tag": "应对",
+   "text": "又损失一架直升机，但同时又打掉一处阵地，得分仍是 +1720。排查发现有直升机在 1.5 万英尺高空进攻，把巡逻改为最低高度。",
+   "en": "Another helicopter lost, but another site destroyed at the same time: the score holds at +1720. Some helicopters were attacking from 15,000 ft, so the patrol is now set to minimum altitude.",
+   "at": "2026-12-29T17:17:01+08:00"
+  },
   {
    "t": "14:44",
    "tag": "应对",
@@ -591,24 +598,24 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，累计 36 处。",
-   "+100 once a whole site is destroyed; 36 so far."
+   "整处打光 +100。",
+   "+100 once a whole site is destroyed."
   ],
   [
    "第二步",
    "Step 2",
-   "第二波战机装弹出动（进行中）",
-   "The second wave goes as it re-arms (under way)",
-   "当地时间 13:20 到 16:00 陆续可用。",
-   "Ready between 13:20 and 16:00 local."
+   "第二波战机装弹出动",
+   "The second wave as it re-arms",
+   "忠州的 F-16 约 15:30 装好弹。",
+   "The Chungju F-16s are armed again at about 15:30."
   ],
   [
    "第三步",
    "Step 3",
-   "直升机打整条掩体线，战斗机掩护",
-   "Helicopters work the whole shelter line under fighter cover",
-   "西扩后直升机遭敌机攻击，已手动派出 7 架停在机场的空战战斗机。",
-   "Enemy fighters hit the helicopters after the move west; 7 fighters that sat ready on the ground were launched by hand."
+   "直升机改为贴地飞行",
+   "The helicopters now fly at treetop height",
+   "发现有直升机爬到 1.5 万英尺，容易挨雷达防空导弹；全部改为最低高度。打完导弹的返场装弹再出动。",
+   "Some had climbed to 15,000 ft into radar missile range; all are now set to minimum altitude. Those out of missiles go home, re-arm and fly again."
   ],
   [
    "第四步",
