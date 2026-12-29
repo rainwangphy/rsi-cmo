@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T14:21:21+08:00",
+ "updated": "2026-12-29T14:21:39+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T14:21:21+08:00"
+  "at": "2026-12-29T14:21:39+08:00"
  },
  "thresholds": [
   1800,
@@ -97,11 +97,11 @@
   ],
   [
    "损失",
-   "飞机 1 架、直升机 1 架，雷达、防空阵地和建筑多处（25 分钟内没有新增）",
-   "09:57",
+   "飞机 4 架（含 3 架 A-10）、直升机 1 架，雷达、防空阵地和建筑多处",
+   "10:23",
    "Losses",
-   "1 aircraft and 1 helicopter, plus radar, air-defence and building sites (none new in 25 minutes)",
-   "2026-12-29T14:06:22+08:00"
+   "4 aircraft (3 of them A-10s) and 1 helicopter, plus radar, air-defence and building sites",
+   "2026-12-29T14:21:39+08:00"
   ],
   [
    "消耗",
@@ -113,19 +113,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 15 处、机械化单位 6 个；掩体内火炮 66 门、火箭炮 17 门、高炮 102 门",
-   "09:57",
+   "整处打光的掩体阵地 18 处、机械化单位 6 个；掩体内火炮 81 门、火箭炮 17 门、高炮 102 门",
+   "10:23",
    "Results",
-   "15 shelter sites destroyed outright, 6 mechanised units; 66 guns and 17 rocket launchers in shelters, 102 AA guns",
-   "2026-12-29T14:06:22+08:00"
+   "18 shelter sites destroyed outright, 6 mechanised units; 81 guns and 17 rocket launchers in shelters, 102 AA guns",
+   "2026-12-29T14:21:39+08:00"
   ],
   [
    "得分",
    "+260（评分刻度 1800 / 2280 / 2760）",
-   "09:57",
+   "10:23",
    "Score",
    "+260 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T14:06:22+08:00"
+   "2026-12-29T14:21:39+08:00"
   ],
   [
    "上次尝试",
@@ -137,6 +137,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "10:23",
+   "tag": "教训",
+   "text": "A-10 攻击机 25 分钟里被击落 3 架，扣掉 300 分，和同一时间新打掉的 3 处阵地正好抵消，得分停在 +260。A-10 飞得慢，每架只带很少的“小牛”导弹，在敌方防空火力圈里不划算，现在全部撤出巡逻，只留快速战机和轰炸机。",
+   "en": "Three A-10 attack aircraft were shot down in 25 minutes. The 300 points they cost cancel the three sites destroyed in the same time, so the score holds at +260. The A-10 is slow and carries few Maverick missiles; inside the air-defence zone it is not worth it, so all of them are off the patrol and only fast jets and bombers stay.",
+   "at": "2026-12-29T14:21:39+08:00"
+  },
   {
    "t": "09:57",
    "tag": "战况",
@@ -464,24 +471,24 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，已打掉 15 处。",
-   "+100 once a whole site is destroyed; 15 so far."
+   "整处打光 +100，已打掉 18 处。",
+   "+100 once a whole site is destroyed; 18 so far."
   ],
   [
    "第二步",
    "Step 2",
-   "把基地里待命的飞机都编进来（已见效）",
-   "Put the aircraft waiting at base on the patrol too (working)",
-   "25 分钟里又打掉 5 处。",
-   "Five more sites in 25 minutes."
+   "撤回 A-10（刚做）",
+   "Pull the A-10s back (just done)",
+   "25 分钟内损失 3 架，得不偿失。",
+   "Three lost in 25 minutes; not worth it."
   ],
   [
    "第三步",
    "Step 3",
-   "反装甲炸弹打机械化单位",
-   "Anti-armour bombs against the mechanised units",
-   "每个 +10，正在路上。",
-   "+10 each; on the way."
+   "快速战机和轰炸机继续打",
+   "Fast jets and bombers carry on",
+   "下午换装好的战机陆续加入。",
+   "Re-armed jets join in the afternoon."
   ],
   [
    "第四步",
