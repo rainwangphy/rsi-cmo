@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T10:25:15+08:00",
+ "updated": "2026-12-29T10:40:55+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T10:25:15+08:00"
+  "at": "2026-12-29T10:40:55+08:00"
  },
  "thresholds": [
   1800,
@@ -22,14 +22,19 @@
    "07:00",
    0,
    "2026-12-29T10:25:15+08:00"
+  ],
+  [
+   "07:01",
+   0,
+   "2026-12-29T10:40:55+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/m9_restart.jpg",
+  "src": "live/shots/auto_104054.jpg",
   "t": "07:01",
-  "cap": "第 2 次尝试，回到开局（游戏时间 07:01）：蓝色是我方，红色和黄色是已知的敌方雷达、防空和目标。",
-  "cap_en": "Second attempt, back at the start (07:01 game time): our side in blue; known enemy radars, air defences and targets in red and yellow.",
-  "at": "2026-12-29T10:25:15+08:00"
+  "cap": "第 9 关第 2 次尝试：回到开局重打。",
+  "cap_en": "Mission 9, second attempt: back at the start.",
+  "at": "2026-12-29T10:40:55+08:00"
  },
  "tally": [
   [
