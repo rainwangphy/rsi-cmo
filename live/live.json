@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T04:16:15+08:00",
+ "updated": "2026-12-30T04:19:52+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -187,11 +187,11 @@
   ],
   [
    "损失",
-   "3 架侦察无人机、2 架电子侦察机、9 架反潜巡逻机、1 架预警机",
-   "41:15",
+   "2 艘潜艇、3 架 F-22、2 架预警机、2 架电子侦察机、3 架侦察无人机、9 架反潜巡逻机",
+   "49:11",
    "Losses",
-   "3 recon drones, 2 SIGINT aircraft, 9 patrol aircraft, 1 radar plane",
-   "2026-12-30T03:15:33+08:00"
+   "2 submarines, 3 F-22, 2 radar planes, 2 SIGINT aircraft, 3 recon drones, 9 patrol aircraft",
+   "2026-12-30T04:19:52+08:00"
   ],
   [
    "战果",
@@ -211,6 +211,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "49:11",
+   "tag": "决策",
+   "text": "不急着开火：让最近的潜艇慢速静音靠到 5 海里以内（它的鱼雷射程短），射程远的那艘从南面赶来，战斗机清理对方反潜飞机给它们打掩护。离任务结束还有 31 小时。",
+   "en": "No rush to fire: the nearest boat creeps in quietly to within 5 nautical miles (its torpedoes are short-ranged), the longer-ranged one comes up from the south, and fighters clear the anti-submarine aircraft to cover them. 31 hours remain.",
+   "at": "2026-12-30T04:19:52+08:00"
+  },
+  {
+   "t": "49:11",
+   "tag": "战况",
+   "text": "战斗机雷达重新找到对方编队，还在原地打转；最近的潜艇离它约 15 海里。这几个小时损失不小：两艘潜艇先后被击沉（其中一艘是被反潜飞机投下的鱼雷击中）；早先升空的 3 架 F-22 燃油耗尽坠毁，这是我的失误，派出去后没盯着让它们返航。",
+   "en": "Fighter radar finds the group again, still circling where it was; our nearest submarine is about 15 nautical miles away. The hours in between were costly: two submarines sunk (one by a torpedo dropped by an anti-submarine aircraft), and three F-22s launched earlier crashed out of fuel. That is my mistake: after sending them up I never brought them home.",
+   "at": "2026-12-30T04:19:52+08:00"
+  },
   {
    "t": "43:05",
    "tag": "决策",
@@ -592,10 +606,10 @@
   [
    "第一步",
    "Step 1",
-   "找到航母（完成）",
-   "Find the carrier (done)",
-   "编队在苏北浅水区慢速打转，预警机被打掉前跟了两个多小时。",
-   "The group circled slowly in shallow water off northern Jiangsu; the radar plane held it until it was shot down."
+   "盯住航母（重新锁定）",
+   "Keep hold of the carrier (re-acquired)",
+   "战斗机雷达又找到了编队：还在苏北浅水区原地打转。",
+   "Fighter radar found the group again, still circling in shallow water off northern Jiangsu."
   ],
   [
    "第二步",
@@ -608,18 +622,18 @@
   [
    "第三步",
    "Step 3",
-   "远射程潜艇靠上去（正在进行）",
-   "Long-range boats close in (under way)",
-   "两艘鱼雷射程约 21 海里的潜艇担任主攻，约 8 小时后到位；另外几艘跟进。",
-   "Two boats whose torpedoes reach about 21 nautical miles lead the strike, arriving in about 8 hours; the others follow."
+   "两路潜艇靠近（正在进行）",
+   "Two submarines close in (under way)",
+   "最近的一艘静悄悄靠到 5 海里内；射程约 21 海里的那艘从南面赶来，约 4 小时后到位。",
+   "The nearest creeps to within 5 nautical miles; the boat whose torpedoes reach about 21 comes up from the south, in about 4 hours."
   ],
   [
    "第四步",
    "Step 4",
-   "一起发射鱼雷和导弹",
-   "Fire torpedoes and missiles together",
-   "第一轮 8 条重型鱼雷，潜射反舰导弹同时配合。",
-   "A first salvo of 8 heavy torpedoes, with submarine-launched missiles alongside."
+   "鱼雷加反舰导弹一起打",
+   "Torpedoes and missiles together",
+   "战斗机清理反潜飞机，给潜艇打掩护。",
+   "Fighters clear away the anti-submarine aircraft to cover the boats."
   ]
  ],
  "plan_note": null,
