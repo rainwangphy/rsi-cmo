@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T15:16:09+08:00",
+ "updated": "2026-12-29T15:19:37+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -112,11 +112,11 @@
   ],
   [
    "损失",
-   "飞机 5 架（含 3 架 A-10、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "11:50",
+   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
+   "12:50",
    "Losses",
-   "5 aircraft (3 A-10s and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T15:10:35+08:00"
+   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
+   "2026-12-29T15:19:37+08:00"
   ],
   [
    "消耗",
@@ -128,19 +128,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 19 处、机械化单位 8 个；掩体内火炮 85 门、火箭炮 18 门、高炮 118 门",
-   "11:50",
+   "整处打光的掩体阵地 21 处、机械化单位 8 个；掩体内火炮 87 门、火箭炮 18 门、高炮 118 门",
+   "12:50",
    "Results",
-   "19 shelter sites destroyed outright, 8 mechanised units; 85 guns and 18 rocket launchers in shelters, 118 AA guns",
-   "2026-12-29T15:10:35+08:00"
+   "21 shelter sites destroyed outright, 8 mechanised units; 87 guns and 18 rocket launchers in shelters, 118 AA guns",
+   "2026-12-29T15:19:37+08:00"
   ],
   [
    "得分",
-   "+280（评分刻度 1800 / 2280 / 2760）",
-   "11:50",
+   "+380（评分刻度 1800 / 2280 / 2760）",
+   "12:50",
    "Score",
-   "+280 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T15:10:35+08:00"
+   "+380 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T15:19:37+08:00"
   ],
   [
    "上次尝试",
@@ -152,6 +152,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "12:50",
+   "tag": "战况",
+   "text": "又打掉 2 处掩体阵地，得分 +380。11:54 一架 B-1B 轰炸机被击落，扣 100 分。12:21 情报称东海岸停战线附近有敌军部队调动，请求空中支援。第二波战机 13:20 起陆续装好弹。",
+   "en": "Two more shelter sites destroyed, score +380. A B-1B bomber was shot down at 11:54 (minus 100). At 12:21 air support was requested: enemy troops moving near the east-coast ceasefire line. The second wave starts to be re-armed from 13:20.",
+   "at": "2026-12-29T15:19:37+08:00"
+  },
   {
    "t": "11:50",
    "tag": "发现",
@@ -500,22 +507,22 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，已打掉 19 处。",
-   "+100 once a whole site is destroyed; 19 so far."
+   "整处打光 +100，已打掉 21 处。",
+   "+100 once a whole site is destroyed; 21 so far."
   ],
   [
    "第二步",
    "Step 2",
-   "加大每次投弹量（刚改）",
-   "Heavier releases (just changed)",
+   "加大每次投弹量（已改）",
+   "Heavier releases (done)",
    "对加固掩体每次投 4 枚，尽量一次打光整处；大炸弹不再用来打步兵。",
    "Four bombs per pass on reinforced shelters, to finish a site in one go; no more heavy bombs on infantry."
   ],
   [
    "第三步",
    "Step 3",
-   "等第二波战机装弹完毕",
-   "Wait for the second wave to re-arm",
+   "第二波战机装弹出动",
+   "Send the second wave as it re-arms",
    "当地时间 13:20 到 16:00 陆续可用。",
    "Ready between 13:20 and 16:00 local."
   ],
@@ -524,8 +531,8 @@
    "Step 4",
    "冲到第一档 1800 分",
    "Push on to the first mark, 1800",
-   "还差约 15 处掩体阵地。",
-   "About 15 more shelter sites to go."
+   "还差约 14 处掩体阵地，时间到 17:00。",
+   "About 14 more shelter sites to go before 17:00."
   ]
  ],
  "plan_note": [
