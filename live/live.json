@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T03:24:53+08:00",
+ "updated": "2026-12-30T03:31:23+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T03:24:53+08:00",
+  "at": "2026-12-30T03:31:23+08:00",
   "zulu_day0": "2018-07-21"
  },
  "thresholds": [
@@ -119,11 +119,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_032453.jpg",
-  "t": "41:15",
+  "src": "live/shots/auto_033123.jpg",
+  "t": "43:05",
   "cap": "第 10 关进行中：预警机盯着对方编队，潜艇正在靠近。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: the radar plane watches the opposing group while submarines close in. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T03:24:53+08:00"
+  "at": "2026-12-30T03:31:23+08:00"
  },
  "tally": [
   [
