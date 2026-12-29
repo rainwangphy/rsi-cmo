@@ -1,15 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T09:18:55+08:00",
+ "updated": "2026-12-29T09:24:30+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "07:02",
+  "now": "07:21",
   "score": 0,
   "scoreAt": "07:01",
   "rating": "Disaster",
   "zulu_offset": 9,
-  "began": "2026-12-29T09:18:55+08:00"
+  "began": "2026-12-29T09:18:55+08:00",
+  "at": "2026-12-29T09:24:30+08:00"
  },
  "thresholds": [
   1800,
@@ -21,14 +22,19 @@
    "07:00",
    0,
    "2026-12-29T09:18:55+08:00"
+  ],
+  [
+   "07:01",
+   0,
+   "2026-12-29T09:24:30+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/m9_open.jpg",
-  "t": "07:02",
-  "cap": "开局两分钟：蓝色是韩美一方的机场、防空和空中编队，红色和黄色是已知的敌方雷达、防空和目标。",
-  "cap_en": "Two minutes in: ROK-US bases, air defences and airborne flights in blue; known enemy radars, air defences and targets in red and yellow.",
-  "at": "2026-12-29T09:18:55+08:00"
+  "src": "live/shots/auto_092429.jpg",
+  "t": "07:21",
+  "cap": "第 9 关进行中：先压制雷达和防空导弹。",
+  "cap_en": "Mission 9 in progress: suppressing radars and SAMs first.",
+  "at": "2026-12-29T09:24:30+08:00"
  },
  "tally": [
   [
