@@ -277,6 +277,7 @@ function clocks(){
 
 // earlier games, newest first; the game under way joins when it ends: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
 const RECORD=[
+ ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","−3200，90 分钟丢 25 架","−3200, 25 aircraft lost in 90 minutes","2820，Major Victory（第 3 次）","2820, Major Victory (3rd try)",1,"地面巡逻区直飞打掩体；阿帕奇从 13:57 起半小时把分数从 380 打到 1780；最后全部返航保分。","A ground patrol flew straight to the shelters; from 13:57 the Apaches took the score from 380 to 1780 in half an hour; at the end everything was recalled to keep it."],
  ["Taiwan Blitz","Chains of War 第 8 关","Chains of War 8","首局即赢","won first time","3085，Major Victory","3085, Major Victory",1,"开局电磁脉冲和弹道导弹打掉雷达、防空和地面上的飞机；32 枚反辐射导弹一次击沉 3 艘护卫舰。","EMP and ballistic missiles first took out radars, air defences and parked aircraft; later 32 anti-radiation missiles sank three frigates at once."],
  ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","−1725，运输机出动太早","−1725, transports sent too early","2250，Minor Victory（第 3 次，中途读档 3 次）","2250, Minor Victory (3rd try, 3 reloads)",1,"先在防区外打掉空降场里的防空，再放运输机；落在框外的伞兵要走进框内才得分。","Cleared the air defences in the drop zone from a distance first; paratroops had to walk into the box to score."],
  ["The One Two Punch","Chains of War 第 6 关","Chains of War 6","首局即赢","won first time","200，Minor Victory","200, Minor Victory",1,"接触先等声呐归类再转向；雷区下潜、12 节安静通过。","Let sonar classify contacts before turning; past the mines deep and quiet at 12 knots."],
@@ -306,6 +307,7 @@ const KNOW=[
   ["护航先加满油再关掉自动找加油机，否则到时会自己掉头。","Tank the escorts, then turn automatic refuelling off, or they turn home on their own.","5"],
   ["别让机群进远程防空的射程。","Keep flights out of long-range air-defence rings.","2"],
   ["无人侦察机开局就在前线上空，会被打下来：一开始就召回。","Drones start airborne near the front and get shot: recall them at once.","9"],
+  ["空中巡逻任务可能让装好弹的战机一直停在地面：按编队手动起飞。","An air patrol mission can leave armed fighters parked: launch the flights by hand.","9"],
   ["不要为了硬冲关掉油料不足自动返航，大部分会把油烧光；给空中的飞机改一个更近的返航机场。","Never switch off the low-fuel return to force a strike through; most ran dry. Give airborne aircraft a nearer home base instead.","8"],
   ["运输机、运输直升机每被击落一架扣 200 分：防空和敌机压住前不出动。","Each transport shot down costs 200 points: hold them until air defences and fighters are down.","7"],
  ]],
@@ -320,6 +322,8 @@ const KNOW=[
   ["目标要整处打光才得分：每处一次多投几枚。","A site scores only when all of it is destroyed: put more weapons on each per pass.","9"],
   ["别让带短程弹药的飞机闯防空射程去压制：90 分钟丢了 25 架，只能重开。","Do not send short-range aircraft into SAM coverage to suppress it: 25 aircraft lost in 90 minutes and a restart.","9"],
   ["慢速的 A-10 在防空圈里吃亏：25 分钟被打下 3 架，只留快速战机和轰炸机。","Slow A-10s suffer inside the air defences: three were shot down in 25 minutes; keep to fast jets and bombers.","9"],
+  ["直升机打掩体比喷气机快得多：阿帕奇半小时拿下约 1400 分；但要低空打近处，深入后接连被击落。","Helicopters clear shelters far faster than jets: the Apaches made about 1400 points in half an hour. Keep them low and on near sites; pushed deeper they were shot down.","9"],
+  ["终局前早点叫飞机回家：最后半小时几架 F-16 油尽坠毁，分数从 3120 掉到 2820。","Call aircraft home before the end: several F-16s ran dry in the last half hour and the score fell from 3120 to 2820.","9"],
   ["挂在停用任务里的飞机不会起飞：每个机场查一遍出动清单，改派过来。","Aircraft left on a switched-off mission never launch: check every base's list and reassign them.","9"],
   ["开局先把全部兵力和每个机场的出动清单读一遍：有弹道导弹营和反辐射挂载的飞机闲置了很久。","Read the whole order of battle and every base's ready list at the start: missile battalions and anti-radiation aircraft sat idle for hours.","8"],
   ["弹道导弹打机库和停机坪，摧毁敌机最多；反辐射导弹能打开着雷达的军舰。","Ballistic missiles on hangars and parking destroy the most aircraft; anti-radiation missiles can hit a ship with its radar on.","8"],
@@ -348,7 +352,7 @@ const KNOW=[
   ["弹窗按钮的位置随消息长短变化：按图标认按钮，不按固定坐标。","Pop-up buttons move with the message length: find them by their icon, not by fixed position.","9"],
  ]],
 ];
-const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game"},UNDER_WAY=9;
+const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces"},UNDER_WAY=10;
 function know(){
  const all=KNOW.flatMap(([sz,se,list])=>list.map(([z,e,m])=>({sz,se,z,e,m:+m})));
  $("know").innerHTML=[...new Set(all.map(l=>l.m))].sort((a,b)=>b-a).map(m=>`<li><h3>${T("第 "+m+" 关","Mission "+m)}<small>${MISSION[m]||""}${m===UNDER_WAY?T("，进行中",", in progress"):""}</small></h3><ul>${all.filter(l=>l.m===m).map(l=>`<li>${T(l.z,l.e)}<small>${T(l.sz,l.se)}</small></li>`).join("")}</ul></li>`).join("");

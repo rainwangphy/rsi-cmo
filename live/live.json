@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T19:06:28+08:00",
+ "updated": "2026-12-29T19:09:55+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -741,9 +741,9 @@
   "Every order and its outcome go into a structured log, the data for improving the play by search and learning later."
  ],
  "clip": {
-  "src": "live/clips/m8.mp4?v=3",
-  "poster": "live/clips/m8.jpg?v=3",
-  "cap": "回顾视频：第 8 关从开局到 24 小时结束（最近的里程碑）",
-  "cap_en": "Recap: mission 8 from the start to the end of its 24 hours (the latest milestone)"
+  "src": "live/clips/m9.mp4?v=1",
+  "poster": "live/clips/m9.jpg?v=1",
+  "cap": "回顾视频：第 9 关第 3 次尝试，从开局到大胜（放完后显示最新画面）",
+  "cap_en": "Recap of mission 9, third attempt, from the start to Major Victory; the latest picture follows"
  }
 }
