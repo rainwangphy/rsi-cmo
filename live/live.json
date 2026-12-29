@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T12:59:20+08:00",
+ "updated": "2026-12-29T13:01:42+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T12:59:20+08:00"
+  "at": "2026-12-29T13:01:42+08:00"
  },
  "thresholds": [
   1800,
@@ -77,35 +77,35 @@
   ],
   [
    "损失",
-   "飞机 1 架（F-16CJ），雷达、防空阵地和建筑 9 处",
-   "07:50",
+   "飞机 1 架、直升机 1 架，雷达、防空阵地和建筑多处",
+   "08:47",
    "Losses",
-   "1 aircraft (F-16CJ) and 9 radar, air-defence and building sites",
-   "2026-12-29T12:16:42+08:00"
+   "1 aircraft and 1 helicopter, plus radar, air-defence and building sites",
+   "2026-12-29T13:01:42+08:00"
   ],
   [
    "消耗",
-   "钻地型 JDAM 32 枚、金牛座 16 枚、反辐射导弹 10 枚、AMRAAM 29 枚，防空导弹多发",
-   "07:50",
+   "钻地型 JDAM 64 枚、小型和制导炸弹 100 多枚、金牛座 16 枚、反辐射导弹 24 枚",
+   "08:47",
    "Expended",
-   "32 penetrating JDAM, 16 Taurus, 10 HARM, 29 AMRAAM, and air-defence missiles",
-   "2026-12-29T12:16:42+08:00"
+   "64 penetrating JDAM, over 100 small and guided bombs, 16 Taurus, 24 HARM",
+   "2026-12-29T13:01:42+08:00"
   ],
   [
    "战果",
-   "掩体内火炮 18 门、敌机 29 架、高炮 16 门、SA-2 发射架 2 部、雷达和制导车辆 6 部",
-   "07:50",
+   "整处打光的掩体阵地 7 处、机械化单位 6 个；掩体内火炮 41 门、火箭炮 17 门、高炮 59 门、敌机和直升机 47 架",
+   "08:47",
    "Results",
-   "18 guns in shelters, 29 aircraft, 16 AA guns, 2 SA-2 launchers, 6 radar and guidance vehicles",
-   "2026-12-29T12:16:42+08:00"
+   "7 shelter sites destroyed outright, 6 mechanised units; 41 guns and 17 rocket launchers in shelters, 59 AA guns, 47 aircraft and helicopters",
+   "2026-12-29T13:01:42+08:00"
   ],
   [
    "得分",
-   "−1000（评分刻度 1800 / 2280 / 2760）",
-   "07:49",
+   "−540（评分刻度 1800 / 2280 / 2760）",
+   "08:47",
    "Score",
-   "−1000 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T12:16:42+08:00"
+   "−540 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T13:01:42+08:00"
   ],
   [
    "上次尝试",
@@ -117,6 +117,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "08:47",
+   "tag": "战况",
+   "text": "得分 −540。加固掩体阵地开始整处被打光：已有 7 处（每处 +100），另有 6 个机械化单位（每个 +10）。敌军在临津江渡口、首尔附近机场和东海岸停战线一带发起进攻，地面部队请求近距空中支援。",
+   "en": "Score −540. Shelter sites are now being destroyed outright: 7 so far (+100 each), plus 6 mechanised units (+10 each). The other side is attacking at an Imjin river crossing, at an airport near Seoul and near the east-coast armistice line, and ground forces are calling for close air support.",
+   "at": "2026-12-29T13:01:42+08:00"
+  },
   {
    "t": "07:50",
    "tag": "战况",
@@ -421,34 +428,34 @@
   [
    "第一步",
    "Step 1",
-   "地面巡逻区直飞打加固掩体（进行中）",
+   "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "每处掩体一次投 2 到 4 枚，整处打光 +100。",
-   "2 to 4 weapons per shelter per pass; +100 once a whole site is destroyed."
+   "整处打光 +100，已打掉 7 处。",
+   "+100 once a whole site is destroyed; 7 so far."
   ],
   [
    "第二步",
    "Step 2",
    "返场飞机装弹后再出动",
    "Rearm returning aircraft and send them again",
-   "剩下的时间够打第二轮。",
-   "There is time for a second wave."
+   "第一批换装约 14:30 可出动。",
+   "The first re-armed flights can go at about 14:30."
   ],
   [
    "第三步",
    "Step 3",
-   "再打防空阵地",
-   "Then the SAM sites",
-   "每处 +100。",
-   "+100 each."
+   "近距支援停战线附近的地面部队",
+   "Support the ground forces near the armistice line",
+   "敌军正在几个方向进攻。",
+   "The other side is attacking in several places."
   ],
   [
    "第四步",
    "Step 4",
-   "应对反击和近距支援呼叫",
-   "Meet the counter-attack and support calls",
-   "阿帕奇待命。",
-   "Apaches held ready."
+   "再打防空阵地",
+   "Then the SAM sites",
+   "每处 +100。",
+   "+100 each."
   ]
  ],
  "plan_note": [
