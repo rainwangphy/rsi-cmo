@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T16:30:12+08:00",
+ "updated": "2026-12-29T16:35:06+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -133,10 +133,10 @@
   [
    "损失",
    "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "14:27",
+   "14:32",
    "Losses",
    "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T16:30:12+08:00"
+   "2026-12-29T16:35:06+08:00"
   ],
   [
    "消耗",
@@ -148,19 +148,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 32 处、机械化单位 8 个；掩体内火炮 120 门、火箭炮 35 门、高炮 152 门",
-   "14:27",
+   "整处打光的掩体阵地 35 处、机械化单位 8 个；掩体内火炮 126 门、火箭炮 35 门、高炮 164 门、坦克 5 辆",
+   "14:32",
    "Results",
-   "32 shelter sites destroyed outright, 8 mechanised units; 120 guns and 35 rocket launchers in shelters, 152 AA guns",
-   "2026-12-29T16:30:12+08:00"
+   "35 shelter sites destroyed outright, 8 mechanised units; 126 guns and 35 rocket launchers in shelters, 164 AA guns, 5 tanks",
+   "2026-12-29T16:35:06+08:00"
   ],
   [
    "得分",
-   "+1480（评分刻度 1800 / 2280 / 2760）",
-   "14:27",
+   "+1780（评分刻度 1800 / 2280 / 2760）",
+   "14:32",
    "Score",
-   "+1480 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T16:30:12+08:00"
+   "+1780 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T16:35:06+08:00"
   ],
   [
    "上次尝试",
@@ -172,6 +172,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:32",
+   "tag": "战况",
+   "text": "四分钟内又打掉 3 处阵地，得分 +1780，离第一档只差 20。直升机大部队已铺开，累计打出 282 枚“地狱火”。",
+   "en": "Three more sites in four minutes: score +1780, 20 short of the first mark. The main helicopter wave is in action, 282 Hellfires fired in all.",
+   "at": "2026-12-29T16:35:06+08:00"
+  },
   {
    "t": "14:27",
    "tag": "战况",
@@ -555,8 +562,8 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，累计 32 处。",
-   "+100 once a whole site is destroyed; 32 so far."
+   "整处打光 +100，累计 35 处。",
+   "+100 once a whole site is destroyed; 35 so far."
   ],
   [
    "第二步",
@@ -569,18 +576,18 @@
   [
    "第三步",
    "Step 3",
-   "直升机大部队抵达前线",
-   "The main helicopter wave reaches the front",
-   "几十架阿帕奇用“地狱火”打掩体，同时回应两处空中支援请求。",
-   "Dozens of Apaches hit the shelters with Hellfires while two air-support requests come in."
+   "直升机大部队压上（见效）",
+   "The main helicopter wave presses in (it works)",
+   "几十架阿帕奇在停战线一带轮流发射“地狱火”。",
+   "Dozens of Apaches take turns firing Hellfires along the ceasefire line."
   ],
   [
    "第四步",
    "Step 4",
-   "冲到第一档 1800 分",
-   "Push on to the first mark, 1800",
-   "得分 1480，还差 320，约 4 处阵地。",
-   "Score 1480, 320 to go, about 4 sites."
+   "过第一档 1800 分，往更高冲",
+   "Pass the first mark, 1800, then keep climbing",
+   "得分 1780，只差 20。",
+   "Score 1780, 20 short of the mark."
   ]
  ],
  "plan_note": [
