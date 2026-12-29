@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T18:40:44+08:00",
+ "updated": "2026-12-29T18:44:45+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Major Victory",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T18:40:44+08:00"
+  "at": "2026-12-29T18:44:45+08:00"
  },
  "thresholds": [
   1800,
@@ -212,6 +212,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:56",
+   "tag": "得分",
+   "text": "进入大胜区间：+2820。12 分钟里又打掉 7 个掩体和防空阵地，只损失 1 架油尽坠毁的 KF-16。还剩 1 小时 4 分。",
+   "en": "Into Major Victory: +2820. Seven more shelters and SAM sites destroyed in 12 minutes, for one KF-16 lost out of fuel. 1 h 04 min to go.",
+   "at": "2026-12-29T18:44:45+08:00"
+  },
   {
    "t": "15:44",
    "tag": "战况",
