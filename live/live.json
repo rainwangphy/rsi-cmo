@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T22:09:25+08:00",
+ "updated": "2026-12-29T22:15:05+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
-  "now": "14:54",
+  "now": "16:19",
   "score": 0,
   "scoreAt": "09:55",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-29T22:03:59+08:00"
+  "at": "2026-12-29T22:15:05+08:00"
  },
  "thresholds": [
   500
@@ -28,11 +28,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_220359.jpg",
-  "t": "14:54",
-  "cap": "第 10 关进行中：巡逻机当雷达哨前出，加油机待命。蓝色是己方，黄色和红色是探测到的对方。",
-  "cap_en": "Mission 10 in progress: patrol aircraft move up as radar pickets, tankers stand by. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-29T22:03:59+08:00"
+  "src": "live/shots/auto_221505.jpg",
+  "t": "16:19",
+  "cap": "第 10 关进行中：24 枚反舰导弹正飞向航母。蓝色是己方，黄色和红色是探测到的对方。",
+  "cap_en": "Mission 10 in progress: 24 anti-ship missiles are on their way to the carrier. Ours in blue; the opposing side as detected in yellow and red.",
+  "at": "2026-12-29T22:15:05+08:00"
  },
  "tally": [
   [
