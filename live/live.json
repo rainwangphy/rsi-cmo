@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T23:22:22+08:00",
+ "updated": "2026-12-29T23:25:21+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -85,6 +85,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "21:10",
+   "tag": "战况",
+   "text": "天黑了，航母还没有重新找到。第一架预警机被对方战斗机逼近、油量告急返航，第二架正在北上，4 架 F-22 前去护航。7 架挂好反舰导弹的巡逻机在地面待命。一艘潜艇在苏北外海发现对方潜艇，已标为敌方。",
+   "en": "Night has fallen and the carrier is not yet found again. The first radar plane, with enemy fighters closing and fuel running short, has turned for home; the second is heading north with 4 F-22s on the way to cover it. 7 patrol aircraft wait on the ground with anti-ship missiles loaded. One of our submarines has found an enemy submarine and marked it hostile.",
+   "at": "2026-12-29T23:25:21+08:00"
+  },
   {
    "t": "17:35",
    "tag": "决策",
