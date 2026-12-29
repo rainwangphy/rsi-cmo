@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T11:00:26+08:00",
+ "updated": "2026-12-29T11:01:31+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T11:00:26+08:00"
+  "at": "2026-12-29T11:01:31+08:00"
  },
  "thresholds": [
   1800,
@@ -68,35 +68,35 @@
   ],
   [
    "损失",
-   "无（本次）",
-   "07:01",
+   "4 部 FPS-117 雷达、1 个 I-HAWK 和 2 个 KM-SAM 防空阵地、3 座大型建筑、2 架无人机；战斗机 0",
+   "07:40",
    "Losses",
-   "none (this attempt)",
-   "2026-12-29T10:25:15+08:00"
+   "4 FPS-117 radars, 1 I-HAWK and 2 KM-SAM batteries, 3 large buildings, 2 drones; no fighters",
+   "2026-12-29T11:01:31+08:00"
   ],
   [
    "消耗",
-   "无（本次）",
-   "07:01",
+   "敌方打出 KN-09 火箭弹 64 发、KN-06 导弹 6 枚、SA-2 12 枚、肩扛防空导弹 21 枚",
+   "07:40",
    "Expended",
-   "none (this attempt)",
-   "2026-12-29T10:25:15+08:00"
+   "enemy fired 64 KN-09 rockets, 6 KN-06, 12 SA-2 and 21 shoulder-fired missiles",
+   "2026-12-29T11:01:31+08:00"
   ],
   [
    "战果",
-   "无（本次）",
-   "07:01",
+   "敌机 30 架、高炮 25 门、火控雷达车 7 辆、雷达 1 部、掩体内火箭炮 1 门",
+   "07:40",
    "Results",
-   "none (this attempt)",
-   "2026-12-29T10:25:15+08:00"
+   "30 aircraft, 25 AA guns, 7 fire-control radar vehicles, 1 radar, 1 rocket launcher in a shelter",
+   "2026-12-29T11:01:31+08:00"
   ],
   [
    "得分",
-   "0（评分刻度 1800 / 2280 / 2760）",
-   "07:01",
+   "−1200（评分刻度 1800 / 2280 / 2760）",
+   "07:40",
    "Score",
-   "0 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T09:18:55+08:00"
+   "−1200 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T11:01:31+08:00"
   ],
   [
    "上次尝试",
@@ -108,6 +108,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "07:40",
+   "tag": "战况",
+   "text": "开局 40 分钟，得分 −1200。敌军跨停战线发动总攻，掩体里的火炮和导弹打掉我方 4 部远程雷达、3 个防空阵地和 3 座大型建筑（每处 −100），2 架侦察无人机被击落。战斗机没有损失。掩体和防空阵地的打击机群已经起飞，余下 2 架前沿无人机下令返航。",
+   "en": "40 minutes in, score −1200. A general attack across the armistice line; artillery and missiles from hardened shelters destroyed 4 long-range radars, 3 air-defence batteries and 3 large buildings (−100 each), and 2 reconnaissance drones were shot down. No fighters lost. The strikes on the shelters and air defences are airborne; the 2 forward drones still flying were ordered home.",
+   "at": "2026-12-29T11:01:31+08:00"
+  },
   {
    "t": "07:01",
    "tag": "决策",
