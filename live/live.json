@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T16:10:44+08:00",
+ "updated": "2026-12-29T16:19:04+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -128,10 +128,10 @@
   [
    "损失",
    "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "12:50",
+   "13:57",
    "Losses",
    "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T15:19:37+08:00"
+   "2026-12-29T16:19:04+08:00"
   ],
   [
    "消耗",
@@ -143,19 +143,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 21 处、机械化单位 8 个；掩体内火炮 87 门、火箭炮 18 门、高炮 118 门",
-   "12:50",
+   "整处打光的掩体阵地 28 处、机械化单位 8 个；掩体内火炮 110 门、火箭炮 33 门、高炮 137 门",
+   "13:57",
    "Results",
-   "21 shelter sites destroyed outright, 8 mechanised units; 87 guns and 18 rocket launchers in shelters, 118 AA guns",
-   "2026-12-29T15:19:37+08:00"
+   "28 shelter sites destroyed outright, 8 mechanised units; 110 guns and 33 rocket launchers in shelters, 137 AA guns",
+   "2026-12-29T16:19:04+08:00"
   ],
   [
    "得分",
-   "+380（评分刻度 1800 / 2280 / 2760）",
-   "12:50",
+   "+1080（评分刻度 1800 / 2280 / 2760）",
+   "13:57",
    "Score",
-   "+380 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T15:19:37+08:00"
+   "+1080 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T16:19:04+08:00"
   ],
   [
    "上次尝试",
@@ -167,6 +167,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:57",
+   "tag": "突破",
+   "text": "直升机打开局面：给直升机巡逻补上停战线以北的“接敌区”后，8 架阿帕奇很快开火，打出 91 枚“地狱火”，4 分钟内连续打掉 7 处阵地，得分从 380 跳到 1080，这一段没有损失。现在把其余可用的阿帕奇全部派上去。",
+   "en": "The helicopters break it open. Once the helicopter patrol was given an engagement area north of the ceasefire line, 8 Apaches opened fire with 91 Hellfire missiles and took out 7 sites in 4 minutes: the score jumped from 380 to 1080 with no new loss. Every other usable Apache is now being sent in.",
+   "at": "2026-12-29T16:19:04+08:00"
+  },
   {
    "t": "13:07",
    "tag": "应对",
@@ -529,32 +536,32 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，已打掉 21 处。",
-   "+100 once a whole site is destroyed; 21 so far."
+   "整处打光 +100，累计 28 处。",
+   "+100 once a whole site is destroyed; 28 so far."
   ],
   [
    "第二步",
    "Step 2",
-   "第二波战机装弹出动",
-   "Send the second wave as it re-arms",
+   "第二波战机装弹出动（进行中）",
+   "The second wave goes as it re-arms (under way)",
    "当地时间 13:20 到 16:00 陆续可用。",
    "Ready between 13:20 and 16:00 local."
   ],
   [
    "第三步",
    "Step 3",
-   "直升机拦截南下的装甲部队（刚开始）",
-   "Helicopters meet the armour coming south (just started)",
-   "先派 8 架阿帕奇试一轮，看战果和损失再加派。",
-   "Eight Apaches first; more only if the results and losses justify it."
+   "直升机全部出动（见效）",
+   "All the helicopters go in (it works)",
+   "阿帕奇用“地狱火”导弹打掩体，禁用机炮和火箭弹，避免贴近。",
+   "Apaches hit the shelters with Hellfire missiles; gun and rockets are switched off so they do not close in."
   ],
   [
    "第四步",
    "Step 4",
    "冲到第一档 1800 分",
    "Push on to the first mark, 1800",
-   "得分 380，还差 1420。",
-   "Score 380, 1420 to go."
+   "得分 1080，还差 720，约 8 处阵地。",
+   "Score 1080, 720 to go, about 8 sites."
   ]
  ],
  "plan_note": [
