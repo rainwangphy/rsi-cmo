@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T01:42:37+08:00",
+ "updated": "2026-12-30T01:48:12+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T01:42:37+08:00",
+  "at": "2026-12-30T01:48:12+08:00",
   "zulu_day0": "2018-07-21"
  },
  "thresholds": [
@@ -79,11 +79,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_014237.jpg",
+  "src": "live/shots/auto_014812.jpg",
   "t": "33:33",
   "cap": "第 10 关进行中：第二波空中攻击失利后，改由潜艇在对方南下路线上设伏。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: after the second air strike failed, submarines are setting an ambush along the route south. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T01:42:37+08:00"
+  "at": "2026-12-30T01:48:12+08:00"
  },
  "tally": [
   [
