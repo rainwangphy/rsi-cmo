@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T16:51:54+08:00",
+ "updated": "2026-12-29T16:52:31+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -143,10 +143,10 @@
   [
    "损失",
    "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "14:32",
+   "14:39",
    "Losses",
    "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T16:35:06+08:00"
+   "2026-12-29T16:52:31+08:00"
   ],
   [
    "消耗",
@@ -158,19 +158,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 35 处、机械化单位 8 个；掩体内火炮 126 门、火箭炮 35 门、高炮 164 门、坦克 5 辆",
-   "14:32",
+   "整处打光的掩体阵地 35 处、装甲/机械化单位 11 个；掩体内火炮 126 门、火箭炮 35 门、高炮 177 门、坦克 19 辆",
+   "14:39",
    "Results",
-   "35 shelter sites destroyed outright, 8 mechanised units; 126 guns and 35 rocket launchers in shelters, 164 AA guns, 5 tanks",
-   "2026-12-29T16:35:06+08:00"
+   "35 shelter sites destroyed outright, 11 armoured or mechanised units; 126 guns and 35 rocket launchers in shelters, 177 AA guns, 19 tanks",
+   "2026-12-29T16:52:31+08:00"
   ],
   [
    "得分",
-   "+1780（评分刻度 1800 / 2280 / 2760）",
-   "14:32",
+   "+1810（评分刻度 1800 / 2280 / 2760）",
+   "14:39",
    "Score",
-   "+1780 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T16:35:06+08:00"
+   "+1810 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T16:52:31+08:00"
   ],
   [
    "上次尝试",
@@ -182,6 +182,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:39",
+   "tag": "突破",
+   "text": "得分 +1810，过了第一档，评级从“灾难”升到“重大失败”。直升机累计打出 505 枚“地狱火”，打坦克每个单位 +10；这一轮直升机没有损失。现在把直升机的接敌区向西扩到整条掩体线，优先打掩体。",
+   "en": "Score +1810: past the first mark, and the rating rose from Disaster to Major Defeat. The helicopters have fired 505 Hellfires (each armoured unit counts +10) with no helicopter lost in this run. Their engagement area is now extended west along the whole line of shelters, with shelters first.",
+   "at": "2026-12-29T16:52:31+08:00"
+  },
   {
    "t": "14:32",
    "tag": "战况",
@@ -586,18 +593,18 @@
   [
    "第三步",
    "Step 3",
-   "直升机大部队压上（见效）",
-   "The main helicopter wave presses in (it works)",
-   "几十架阿帕奇在停战线一带轮流发射“地狱火”。",
-   "Dozens of Apaches take turns firing Hellfires along the ceasefire line."
+   "直升机扩大打击范围（刚改）",
+   "The helicopters get a wider area (just changed)",
+   "接敌区向西扩到整条掩体线，并让直升机优先打加固掩体。",
+   "Their engagement area now runs west along the whole line of shelters, and shelters come first."
   ],
   [
    "第四步",
    "Step 4",
-   "过第一档 1800 分，往更高冲",
-   "Pass the first mark, 1800, then keep climbing",
-   "得分 1780，只差 20。",
-   "Score 1780, 20 short of the mark."
+   "第一档已过，向 2280 前进",
+   "First mark passed, on to 2280",
+   "得分 1810，评级升为“重大失败”，还差 470 到第二档。",
+   "Score 1810, the rating moved up to Major Defeat; 470 to the second mark."
   ]
  ],
  "plan_note": [
