@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-30T06:55:57+08:00",
+ "updated": "2026-12-30T06:57:36+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
   "now": "59:14",
-  "score": 0,
-  "scoreAt": "59:11",
-  "rating": "Disaster",
+  "score": 500,
+  "scoreAt": "59:14",
+  "rating": "Triumph",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T06:55:57+08:00",
+  "at": "2026-12-30T06:57:36+08:00",
   "zulu_day0": "2018-07-21"
  },
  "thresholds": [
@@ -236,14 +236,19 @@
    "59:11",
    0,
    "2026-12-30T06:51:48+08:00"
+  ],
+  [
+   "59:14",
+   500,
+   "2026-12-30T06:57:35+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_065557.jpg",
+  "src": "live/shots/m10_won.jpg",
   "t": "59:14",
-  "cap": "第 10 关进行中：两次鱼雷齐射都没击沉航母，最后两艘潜艇正慢慢靠近。蓝色是己方，黄色和红色是探测到的对方。",
-  "cap_en": "Mission 10 in progress: two torpedo salvos have not sunk the carrier; the last two submarines creep closer. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T06:55:57+08:00"
+  "cap": "第 10 关胜利结束：航母被击沉，游戏评定 Triumph（大胜），得分 500，满分。",
+  "cap_en": "Mission 10 won: the carrier is sunk. The game rates it a Triumph, 500 points of 500.",
+  "at": "2026-12-30T06:57:36+08:00"
  },
  "tally": [
   [
@@ -272,30 +277,52 @@
   ],
   [
    "损失",
-   "4 艘潜艇、3 架 F-22、2 架预警机、2 架电子侦察机、3 架侦察无人机、9 架反潜巡逻机",
-   "55:18",
+   "4 艘潜艇、3 架 F-22、2 架预警机、2 架电子侦察机、3 架侦察无人机、9 架反潜巡逻机（游戏不扣分）",
+   "59:14",
    "Losses",
-   "4 submarines, 3 F-22, 2 radar planes, 2 SIGINT aircraft, 3 recon drones, 9 patrol aircraft",
-   "2026-12-30T06:25:14+08:00"
+   "4 submarines, 3 F-22, 2 radar planes, 2 SIGINT aircraft, 3 recon drones, 9 patrol aircraft (not scored by the game)",
+   "2026-12-30T06:57:36+08:00"
   ],
   [
    "战果",
-   "对方 14 架战斗机、3 架直升机；航母早先观察到轻伤",
-   "56:09",
+   "航母被击沉；对方共损失 30 架战斗机、4 架直升机（多数随航母一起）",
+   "59:14",
    "Results",
-   "14 enemy fighters, 3 helicopters; light damage to the carrier seen earlier",
-   "2026-12-30T06:25:14+08:00"
+   "Carrier sunk; 30 enemy fighters and 4 helicopters lost in all, most of them with the carrier",
+   "2026-12-30T06:57:36+08:00"
   ],
   [
    "得分",
-   "0（表盘满分 500）",
-   "59:11",
+   "500（表盘满分 500）",
+   "59:14",
    "Score",
-   "0 (dial maximum 500)",
-   "2026-12-30T06:51:48+08:00"
+   "500 (dial maximum 500)",
+   "2026-12-30T06:57:35+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "59:14",
+   "tag": "战况",
+   "text": "航母被击沉！游戏评定 Triumph（大胜），得分 500，满分。关卡就此结束，比时限早约 21 小时。开火的潜艇到结束时仍在。",
+   "en": "The carrier is sunk. The game rates it a Triumph with 500 points, the maximum, and ends the mission about 21 hours early. The submarine that fired was still afloat at the end.",
+   "img": "live/shots/m10_won.jpg",
+   "at": "2026-12-30T06:57:36+08:00"
+  },
+  {
+   "t": "59:08",
+   "tag": "决策",
+   "text": "最后两艘潜艇中的一艘发现航母只在约 5 海里外：先存档，再把全部 16 条重型鱼雷分配给它，开火后转向撤离。",
+   "en": "One of the last two submarines finds the carrier only about 5 nautical miles away: save the game, put all 16 heavy torpedoes on it, fire, then turn away.",
+   "at": "2026-12-30T06:57:36+08:00"
+  },
+  {
+   "t": "58:04",
+   "tag": "决策",
+   "text": "两艘潜艇先设成“不许自动开火”，避免没靠近就暴露；同时派两架战斗机往前侦察。",
+   "en": "Both submarines are first told not to fire on their own, so that they do not give themselves away early; two fighters go ahead to scout.",
+   "at": "2026-12-30T06:57:36+08:00"
+  },
   {
    "t": "56:09",
    "tag": "决策",
@@ -728,8 +755,8 @@
    "Step 1",
    "找到航母（几次丢失又找回）",
    "Find the carrier (lost and found several times)",
-   "它一直在苏北近岸的浅水区打转，位置变化不大。",
-   "It keeps circling in the same shallow water off northern Jiangsu."
+   "它一直在苏北近岸的浅水区打转。",
+   "It kept circling in shallow water off northern Jiangsu."
   ],
   [
    "第二步",
@@ -744,16 +771,16 @@
    "Step 3",
    "潜艇鱼雷（两次齐射都没击沉）",
    "Submarine torpedoes (two salvos, no sinking)",
-   "一艘抵近到约 3.5 海里打，一艘在约 18 海里外打，共 18 枚鱼雷；两艘潜艇都没能回来。",
-   "One boat fired from about 3.5 nautical miles, one from about 18: 18 torpedoes in all. Neither boat came back."
+   "一次在约 3.5 海里打，一次在约 18 海里外打；开火的两艘潜艇都没能回来。",
+   "One from about 3.5 nautical miles, one from about 18; neither boat came back."
   ],
   [
    "第四步",
    "Step 4",
-   "最后两艘潜艇（正在靠近）",
-   "The last two submarines (closing in)",
-   "慢速静音靠上去，战斗机带着加油机掩护、报位置，拿到新的位置再开火。",
-   "They creep in quietly while fighters, with tankers, cover them and report positions; they fire only on a fresh fix."
+   "第三次鱼雷齐射（击沉）",
+   "Third torpedo salvo (carrier sunk)",
+   "最后两艘潜艇中的一艘悄悄靠到约 5 海里，向航母分配全部 16 条重型鱼雷。",
+   "One of the last two submarines crept to about 5 nautical miles and put all 16 of its heavy torpedoes on the carrier."
   ]
  ],
  "plan_note": null,
