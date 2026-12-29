@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T16:19:04+08:00",
+ "updated": "2026-12-29T16:24:33+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -128,10 +128,10 @@
   [
    "损失",
    "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "13:57",
+   "14:12",
    "Losses",
    "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T16:19:04+08:00"
+   "2026-12-29T16:24:33+08:00"
   ],
   [
    "消耗",
@@ -143,19 +143,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 28 处、机械化单位 8 个；掩体内火炮 110 门、火箭炮 33 门、高炮 137 门",
-   "13:57",
+   "整处打光的掩体阵地 31 处、机械化单位 8 个；掩体内火炮 113 门、火箭炮 35 门、高炮 147 门",
+   "14:12",
    "Results",
-   "28 shelter sites destroyed outright, 8 mechanised units; 110 guns and 33 rocket launchers in shelters, 137 AA guns",
-   "2026-12-29T16:19:04+08:00"
+   "31 shelter sites destroyed outright, 8 mechanised units; 113 guns and 35 rocket launchers in shelters, 147 AA guns",
+   "2026-12-29T16:24:33+08:00"
   ],
   [
    "得分",
-   "+1080（评分刻度 1800 / 2280 / 2760）",
-   "13:57",
+   "+1380（评分刻度 1800 / 2280 / 2760）",
+   "14:12",
    "Score",
-   "+1080 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T16:19:04+08:00"
+   "+1380 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T16:24:33+08:00"
   ],
   [
    "上次尝试",
@@ -167,6 +167,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:12",
+   "tag": "战况",
+   "text": "又打掉 3 处阵地，得分 +1380。首批 8 架阿帕奇的 128 枚导弹全部打完，没有新损失；后续几十架从原州、春川方向北上。",
+   "en": "Three more sites down, score +1380. The first 8 Apaches have fired all 128 of their missiles with no new loss; dozens more are flying north from the Wonju and Chuncheon side.",
+   "at": "2026-12-29T16:24:33+08:00"
+  },
   {
    "t": "13:57",
    "tag": "突破",
@@ -536,8 +543,8 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，累计 28 处。",
-   "+100 once a whole site is destroyed; 28 so far."
+   "整处打光 +100，累计 31 处。",
+   "+100 once a whole site is destroyed; 31 so far."
   ],
   [
    "第二步",
@@ -552,16 +559,16 @@
    "Step 3",
    "直升机全部出动（见效）",
    "All the helicopters go in (it works)",
-   "阿帕奇用“地狱火”导弹打掩体，禁用机炮和火箭弹，避免贴近。",
-   "Apaches hit the shelters with Hellfire missiles; gun and rockets are switched off so they do not close in."
+   "首批 8 架把导弹打完返航，其余几十架正在飞往前线。",
+   "The first 8 have fired all their missiles and are going home; dozens more are on the way to the front."
   ],
   [
    "第四步",
    "Step 4",
    "冲到第一档 1800 分",
    "Push on to the first mark, 1800",
-   "得分 1080，还差 720，约 8 处阵地。",
-   "Score 1080, 720 to go, about 8 sites."
+   "得分 1380，还差 420，约 5 处阵地。",
+   "Score 1380, 420 to go, about 5 sites."
   ]
  ],
  "plan_note": [
