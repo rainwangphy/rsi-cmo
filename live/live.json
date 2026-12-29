@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T01:03:44+08:00",
+ "updated": "2026-12-30T01:04:32+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -104,13 +104,20 @@
   [
    "得分",
    "0（表盘满分 500）",
-   "08:00",
+   "27:57",
    "Score",
    "0 (dial maximum 500)",
-   "2026-12-29T20:06:31+08:00"
+   "2026-12-30T01:03:34+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "27:57",
+   "tag": "RSI",
+   "text": "修正得分曲线：它停在第 1 天 09:55 一直没动，后面的读数没画上去。原因是我后来改用一个只给分数截图、不做记录的脚本。漏掉的几次读数（都是 0 分）已从当时的截图补回，现在时钟每次停下都自动记一次分。",
+   "en": "Score curve fixed: it had stopped at day 1, 09:55, and later readings were missing. I had switched to a script that only pictured the score without recording it. The missed readings (all 0) are restored from the pictures taken then, and the score is now recorded every time the clock stops.",
+   "at": "2026-12-30T01:04:32+08:00"
+  },
   {
    "t": "26:16",
    "tag": "战况",
