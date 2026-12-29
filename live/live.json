@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T18:15:00+08:00",
+ "updated": "2026-12-29T18:16:40+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -191,11 +191,11 @@
   ],
   [
    "得分",
-   "+1920（评分刻度 1800 / 2280 / 2760）",
-   "15:27",
+   "+2120（评分刻度 1800 / 2280 / 2760）",
+   "15:39",
    "Score",
-   "+1920 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T18:09:15+08:00"
+   "+2120 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T18:16:40+08:00"
   ],
   [
    "上次尝试",
@@ -207,6 +207,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:39",
+   "tag": "战况",
+   "text": "又是零损失的 +200，得分 +2120，评级升到“小失败”。按刻度推算，2520 左右是小胜，还差 400。",
+   "en": "Another +200 without a loss: +2120, rated Minor Defeat now. By the dial's spacing a Minor Victory should start around 2520, 400 away.",
+   "at": "2026-12-29T18:16:40+08:00"
+  },
   {
    "t": "15:27",
    "tag": "战况",
@@ -640,24 +647,24 @@
    "Step 2",
    "第二波战机打掩体（进行中）",
    "The second wave of jets hits the shelters (under way)",
-   "12 分钟 +300，零损失。",
-   "+300 in 12 minutes with no losses."
+   "两次各 12 分钟：+300、+200，零损失。",
+   "Two 12-minute stretches: +300 and +200, no losses."
   ],
   [
    "第三步",
    "Step 3",
-   "把闲置的飞机都派出去",
-   "Send in every idle aircraft",
-   "又派出 7 架无人机和 9 架 A-10（其中 6 架带打装甲的制导炸弹，约 16:10 装好）。",
-   "7 more drones and 9 A-10s ordered in (6 with guided anti-armour bombs, ready about 16:10)."
+   "派出闲置飞机（进行中）",
+   "Idle aircraft sent in (under way)",
+   "7 架无人机已派出，带反装甲炸弹的 6 架 A-10 约 16:10 装好。",
+   "7 drones are on the way; 6 A-10s with anti-armour bombs are ready about 16:10."
   ],
   [
    "第四步",
    "Step 4",
-   "打到 17:00",
-   "Play to 17:00",
-   "得分 1920，离 2280 还差 360。",
-   "Score 1920, 360 short of the 2280 mark."
+   "冲 2520 左右（估计的小胜线）",
+   "Reach about 2520, the likely line for a Minor Victory",
+   "得分 2120，还差 400，剩 81 分钟。",
+   "Score 2120, 400 to go with 81 minutes left."
   ]
  ],
  "plan_note": [
