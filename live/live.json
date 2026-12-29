@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T19:02:23+08:00",
+ "updated": "2026-12-29T19:06:28+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "16:40",
+  "now": "17:00",
   "score": 2820,
-  "scoreAt": "16:40",
+  "scoreAt": "17:00",
   "rating": "Major Victory",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T19:02:23+08:00"
+  "at": "2026-12-29T19:06:28+08:00"
  },
  "thresholds": [
   1800,
@@ -151,14 +151,19 @@
    "16:40",
    2820,
    "2026-12-29T19:02:23+08:00"
+  ],
+  [
+   "17:00",
+   2820,
+   "2026-12-29T19:06:28+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_185651.jpg",
-  "t": "16:26",
-  "cap": "第 9 关：已进入大胜区间（+2820）。低空攻击机停飞保分，高空投弹继续。",
-  "cap_en": "Mission 9: in Major Victory (+2820). The low-level attack jets stay down to protect it; high-altitude bombing goes on.",
-  "at": "2026-12-29T18:56:51+08:00"
+  "src": "live/shots/m9_final.jpg",
+  "t": "17:00",
+  "cap": "第 9 关终局：大胜（Major Victory），2820 分。",
+  "cap_en": "Mission 9 final evaluation: Major Victory, 2820.",
+  "at": "2026-12-29T19:06:28+08:00"
  },
  "tally": [
   [
@@ -187,11 +192,11 @@
   ],
   [
    "损失",
-   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 8 架，雷达、防空阵地和建筑多处",
-   "15:01",
+   "飞机 20 架（A-10 3、阿帕奇 8、F-16 5、F-15K、F-4E、B-1B、E-7A 各 1），另有雷达、防空阵地和建筑",
+   "17:00",
    "Losses",
-   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 8 helicopters, plus radar, air-defence and building sites",
-   "2026-12-29T17:42:13+08:00"
+   "20 aircraft (3 A-10, 8 Apache, 5 F-16, 1 each of F-15K, F-4E, B-1B, E-7A), plus radar, air-defence and building sites",
+   "2026-12-29T19:06:28+08:00"
   ],
   [
    "消耗",
@@ -203,19 +208,19 @@
   ],
   [
    "战果",
-   "掩体内火炮 153 门、火箭炮 57 门，高炮 177 门、坦克 22 辆（游戏战损表）",
-   "15:00",
+   "掩体内火炮 282 门、敌机 53 架、高炮 182 门、坦克 22 辆",
+   "17:00",
    "Results",
-   "153 guns and 57 rocket launchers in shelters, 177 AA guns and 22 tanks (the game's loss report)",
-   "2026-12-29T17:42:13+08:00"
+   "282 guns in shelters, 53 aircraft, 182 AA guns, 22 tanks",
+   "2026-12-29T19:06:28+08:00"
   ],
   [
    "得分",
    "+2820（大胜；最高到过 +3120）",
-   "16:40",
+   "17:00",
    "Score",
    "+2820 (Major Victory; +3120 at its highest)",
-   "2026-12-29T19:02:23+08:00"
+   "2026-12-29T19:06:28+08:00"
   ],
   [
    "上次尝试",
@@ -227,6 +232,22 @@
   ]
  ],
  "feed": [
+  {
+   "t": "17:00",
+   "tag": "战况",
+   "text": "终局：大胜（Major Victory），+2820，第 9 关打通。掩体内火炮 282 门、敌机 53 架被摧毁，我方损失飞机 20 架。",
+   "en": "Final: Major Victory, +2820, mission 9 won. 282 guns in shelters and 53 enemy aircraft destroyed, for 20 of our aircraft.",
+   "img": "live/shots/m9_final.jpg",
+   "at": "2026-12-29T19:06:28+08:00"
+  },
+  {
+   "t": "17:00",
+   "tag": "RSI",
+   "text": "整局得分曲线（第 3 次尝试）：开局一路跌到约 −1300，地面巡逻区拉回正分，13:57 阿帕奇上阵后猛涨。前两次都在 −3200 左右放弃，每次的教训写进下一次的打法。",
+   "en": "The score over this third attempt: down to about −1300 early on, back above zero with the ground patrol, then a jump when the Apaches went in at 13:57. The first two tries were abandoned at about −3200, and each one's lessons went into the next.",
+   "img": "live/shots/m9_graph.jpg",
+   "at": "2026-12-29T19:06:28+08:00"
+  },
   {
    "t": "16:40",
    "tag": "战况",
@@ -685,34 +706,34 @@
   [
    "第一步",
    "Step 1",
-   "第二波战机打掩体（完成）",
-   "The second wave of jets hits the shelters (done)",
-   "16:31 一度打到 +3120。",
-   "+3120 at 16:31."
+   "地面巡逻区直飞打掩体（完成）",
+   "A ground patrol flies straight to the shelters (done)",
+   "先把分数从低谷拉回来。",
+   "It brought the score back from deep below zero."
   ],
   [
    "第二步",
    "Step 2",
-   "停飞低空攻击机（完成）",
-   "Low-level attack jets held on the ground (done)",
-   "A-10 对加固掩体作用小，又容易被击落。",
-   "A-10s do little against hardened shelters and are easy to shoot down."
+   "阿帕奇直升机上阵（完成）",
+   "Apache helicopters sent in (done)",
+   "13:57 起半小时从 380 打到 1780。",
+   "From 13:57, 380 to 1780 in half an hour."
   ],
   [
    "第三步",
    "Step 3",
-   "全部飞机返航（进行中）",
-   "Every aircraft ordered home (under way)",
-   "几架 F-16 油尽坠毁，每架扣 100 分。",
-   "Several F-16s ran out of fuel and crashed, 100 points each."
+   "第二波战机打掩体（完成）",
+   "A second wave of jets (done)",
+   "16:31 最高到过 +3120。",
+   "+3120 at its highest, 16:31."
   ],
   [
    "第四步",
    "Step 4",
-   "守住大胜到 17:00",
-   "Hold Major Victory until 17:00",
-   "大胜线约 2760，现在 +2820。",
-   "Major Victory starts at about 2760; the score is +2820."
+   "全部返航守住大胜（完成）",
+   "All aircraft home to hold Major Victory (done)",
+   "终局 +2820，第 9 关打通。",
+   "Final +2820: mission 9 won."
   ]
  ],
  "plan_note": [
