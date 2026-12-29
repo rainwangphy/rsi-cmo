@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T20:54:57+08:00",
+ "updated": "2026-12-29T20:59:51+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -61,11 +61,11 @@
   ],
   [
    "损失",
-   "无",
-   "08:15",
+   "2 架侦察无人机",
+   "10:30",
    "Losses",
-   "none",
-   "2026-12-29T20:06:31+08:00"
+   "2 recon drones",
+   "2026-12-29T20:59:51+08:00"
   ],
   [
    "战果",
@@ -85,6 +85,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:13",
+   "tag": "决策",
+   "text": "身份确认之前先不开火：远程反舰导弹只够打一轮齐射。打开预警机雷达（沿岸一下冒出大批飞机和雷达），预警机、电子侦察机和最后一架侦察无人机向西靠近；轰炸机转向距目标约 200 海里的发射点，4 架 F-35B 前出护航。",
+   "en": "No shot until the target is identified: there is only enough for one salvo of long-range anti-ship missiles. The AEW radar goes on (a crowd of aircraft and radars appears along the coast); the AEW and SIGINT aircraft and the last recon drone move west; the bomber turns for a launch point about 200 nm from the target, with four F-35B ahead of it as escorts.",
+   "at": "2026-12-29T20:59:51+08:00"
+  },
+  {
+   "t": "10:30",
+   "tag": "战况",
+   "text": "又一架侦察无人机被击落，只剩一架。它被击落前在青岛外海看到两个以约 15 节向南航行的水面目标——很可能是航母编队，身份还没确认。",
+   "en": "Another recon drone is shot down; one is left. Before it went it saw two surface contacts off Qingdao heading south at about 15 knots: probably the carrier group, not yet identified.",
+   "at": "2026-12-29T20:59:51+08:00"
+  },
   {
    "t": "08:15",
    "tag": "决策",
