@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T07:23:32+08:00",
+ "updated": "2026-12-30T07:29:14+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -10,7 +10,8 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
-  "began": "2026-12-30T07:23:32+08:00"
+  "began": "2026-12-30T07:23:32+08:00",
+  "at": "2026-12-30T07:29:14+08:00"
  },
  "thresholds": [
   4500
@@ -28,11 +29,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m11_open.jpg",
+  "src": "live/shots/auto_072913.jpg",
   "t": "22:47",
   "cap": "第 11 关进行中：四个编队从爪哇海出发。蓝色是己方。",
   "cap_en": "Mission 11 in progress: the four groups set out from the Java Sea. Ours in blue.",
-  "at": "2026-12-30T07:23:32+08:00"
+  "at": "2026-12-30T07:29:14+08:00"
  },
  "tally": [
   [
