@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T12:15:27+08:00",
+ "updated": "2026-12-29T12:16:42+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
   "now": "07:50",
-  "score": -3200,
-  "scoreAt": "08:30",
+  "score": -1000,
+  "scoreAt": "07:49",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T12:15:27+08:00"
+  "at": "2026-12-29T12:16:42+08:00"
  },
  "thresholds": [
   1800,
@@ -20,41 +20,25 @@
  "series": [
   [
    "07:00",
-   0,
-   "2026-12-29T10:25:15+08:00"
+   0
   ],
   [
-   "07:01",
-   0,
-   "2026-12-29T10:40:55+08:00"
+   "07:31",
+   -700,
+   "2026-12-29T11:58:28+08:00"
   ],
   [
-   "07:40",
-   -1200,
-   "2026-12-29T11:00:26+08:00"
-  ],
-  [
-   "08:03",
-   -2300,
-   "2026-12-29T11:15:22+08:00"
-  ],
-  [
-   "08:16",
-   -2400,
-   "2026-12-29T11:26:57+08:00"
-  ],
-  [
-   "08:30",
-   -3200,
-   "2026-12-29T11:26:34+08:00"
+   "07:49",
+   -1000,
+   "2026-12-29T12:05:15+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_121526.jpg",
+  "src": "live/shots/m9_try3.jpg",
   "t": "07:50",
-  "cap": "第 9 关第 2 次尝试：回到开局重打。",
-  "cap_en": "Mission 9, second attempt: back at the start.",
-  "at": "2026-12-29T12:15:27+08:00"
+  "cap": "第 3 次尝试：蓝色是我方，红色和黄色是已知的敌方雷达、防空和目标，红色方块是巡逻区和打击区。",
+  "cap_en": "Third attempt: our side in blue; known enemy radars, air defences and targets in red and yellow; the red blocks are the patrol and strike zones.",
+  "at": "2026-12-29T12:16:42+08:00"
  },
  "tally": [
   [
@@ -83,46 +67,60 @@
   ],
   [
    "损失",
-   "飞机 19 架（F-16CM 8、F-4E 6、F-15K 2、阿帕奇 1、无人机 2），雷达、防空阵地和建筑 13 处",
-   "08:30",
+   "飞机 1 架（F-16CJ），雷达、防空阵地和建筑 9 处",
+   "07:50",
    "Losses",
-   "19 aircraft (8 F-16CM, 6 F-4E, 2 F-15K, 1 Apache, 2 drones) and 13 radar, air-defence and building sites",
-   "2026-12-29T11:26:57+08:00"
+   "1 aircraft (F-16CJ) and 9 radar, air-defence and building sites",
+   "2026-12-29T12:16:42+08:00"
   ],
   [
    "消耗",
-   "反辐射导弹 16 枚、AMRAAM 27 枚、重型钻地弹 6 枚、JDAM 2 枚，防空导弹多发",
-   "08:30",
+   "钻地型 JDAM 32 枚、金牛座 16 枚、反辐射导弹 10 枚、AMRAAM 29 枚，防空导弹多发",
+   "07:50",
    "Expended",
-   "16 HARM, 27 AMRAAM, 6 heavy penetrator bombs, 2 JDAM, and air-defence missiles",
-   "2026-12-29T11:26:57+08:00"
+   "32 penetrating JDAM, 16 Taurus, 10 HARM, 29 AMRAAM, and air-defence missiles",
+   "2026-12-29T12:16:42+08:00"
   ],
   [
    "战果",
-   "敌机 48 架、高炮 25 门、火控雷达车 7 辆、雷达 1 部、掩体内火炮 6 门",
-   "08:30",
+   "掩体内火炮 18 门、敌机 29 架、高炮 16 门、SA-2 发射架 2 部、雷达和制导车辆 6 部",
+   "07:50",
    "Results",
-   "48 aircraft, 25 AA guns, 7 fire-control vehicles, 1 radar, 6 artillery pieces in shelters",
-   "2026-12-29T11:26:57+08:00"
+   "18 guns in shelters, 29 aircraft, 16 AA guns, 2 SA-2 launchers, 6 radar and guidance vehicles",
+   "2026-12-29T12:16:42+08:00"
   ],
   [
    "得分",
-   "−3200（评分刻度 1800 / 2280 / 2760）",
-   "08:30",
+   "−1000（评分刻度 1800 / 2280 / 2760）",
+   "07:49",
    "Score",
-   "−3200 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T11:26:57+08:00"
+   "−1000 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T12:16:42+08:00"
   ],
   [
    "上次尝试",
-   "90 分钟 −3200 分，丢了 25 架飞机，回到开局重打",
+   "第 2 次到 08:30 时 −3200（14 架油尽坠毁）；第 1 次 90 分钟 −3200",
    "07:01",
-   "First attempt",
-   "−3200 after 90 minutes with 25 aircraft lost; restarted",
-   "2026-12-29T10:25:15+08:00"
+   "Earlier attempts",
+   "2nd try −3200 by 08:30 (14 aircraft lost to fuel); 1st try −3200 in 90 minutes",
+   "2026-12-29T12:16:42+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "07:50",
+   "tag": "战况",
+   "text": "得分 −1000（敌方火炮和导弹打掉了我方一些雷达、防空阵地和建筑）。第一批 32 枚钻地型 JDAM 和 16 枚金牛座打掉掩体里 18 门火炮，但阵地要整处打光才得分，还没有一处打光。现在改成每处加固掩体一次投 2 到 4 枚；B-2、F-22、F-15E、F-2 共 26 架带着 170 多枚弹药正在路上。",
+   "en": "Score −1000 (enemy artillery and missiles destroyed some of our radar, air-defence and building sites). The first 32 penetrating JDAM and 16 Taurus knocked out 18 guns in shelters, but a site only scores when all of it is destroyed, and none is yet. Now 2 to 4 weapons per shelter per pass; 26 B-2, F-22, F-15E and F-2 with over 170 weapons are on the way.",
+   "at": "2026-12-29T12:16:42+08:00"
+  },
+  {
+   "t": "07:01",
+   "tag": "RSI",
+   "text": "第 3 次尝试，回到开局（游戏时间倒回 07:01）。上次的教训：打击任务的自动航线为绕开远程防空圈飞到很远的海上，14 架飞机油尽坠毁。这次在停战线南侧划一个地面巡逻区，飞机直飞过去，对打击区里的掩体和阵地投弹；无人侦察机一开局就召回。",
+   "en": "Third attempt, back at the start (game time returns to 07:01). Lesson from last time: the strike planner routed flights far out over the sea to stay outside the long-range SAM ring, and 14 aircraft ran out of fuel. This time a ground patrol zone just south of the armistice line: aircraft fly straight there and drop on shelters and sites in the strike zone; drones are recalled at once.",
+   "at": "2026-12-29T12:16:42+08:00"
+  },
   {
    "t": "08:30",
    "tag": "战况",
@@ -413,26 +411,26 @@
   [
    "第一步",
    "Step 1",
-   "反辐射导弹在停战线后方巡逻（进行中）",
-   "Anti-radiation patrol behind the armistice line (under way)",
-   "雷达一开机就打，不往里闯。",
-   "Shoot radars when they emit; do not push in."
+   "地面巡逻区直飞打加固掩体（进行中）",
+   "A ground patrol flies straight to the shelters (under way)",
+   "每处掩体一次投 2 到 4 枚，整处打光 +100。",
+   "2 to 4 weapons per shelter per pass; +100 once a whole site is destroyed."
   ],
   [
    "第二步",
    "Step 2",
-   "远距离弹药打火炮掩体和防空阵地",
-   "Stand-off weapons on artillery sites and SAMs",
-   "每摧毁一处 +100：这是得分的主要来源。",
-   "+100 for each site destroyed: the main source of points."
+   "返场飞机装弹后再出动",
+   "Rearm returning aircraft and send them again",
+   "剩下的时间够打第二轮。",
+   "There is time for a second wave."
   ],
   [
    "第三步",
    "Step 3",
-   "防空压下去后再打跑道和装甲",
-   "Runways and armour once air defences are down",
-   "短程弹药的飞机最后出动。",
-   "Short-range weapons go last."
+   "再打防空阵地",
+   "Then the SAM sites",
+   "每处 +100。",
+   "+100 each."
   ],
   [
    "第四步",
