@@ -1,469 +1,104 @@
 {
  "status": "live",
- "updated": "2026-12-29T19:09:55+08:00",
+ "updated": "2026-12-29T20:06:31+08:00",
  "game": {
-  "start": "07:00",
-  "end": "17:00",
-  "now": "17:00",
-  "score": 2820,
-  "scoreAt": "17:00",
-  "rating": "Major Victory",
+  "start": "08:00",
+  "end": "80:00",
+  "now": "08:15",
+  "score": 0,
+  "scoreAt": "08:00",
+  "rating": "Disaster",
   "zulu_offset": 9,
-  "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T19:06:28+08:00"
+  "began": "2026-12-29T20:06:31+08:00"
  },
  "thresholds": [
-  1800,
-  2280,
-  2760
+  500
  ],
  "series": [
   [
-   "07:00",
-   0
-  ],
-  [
-   "07:31",
-   -700,
-   "2026-12-29T11:58:28+08:00"
-  ],
-  [
-   "07:49",
-   -1000,
-   "2026-12-29T12:05:15+08:00"
-  ],
-  [
-   "08:29",
-   -970,
-   "2026-12-29T12:47:14+08:00"
-  ],
-  [
-   "08:47",
-   -540,
-   "2026-12-29T12:59:20+08:00"
-  ],
-  [
-   "09:06",
-   -240,
-   "2026-12-29T13:23:13+08:00"
-  ],
-  [
-   "09:32",
-   -240,
-   "2026-12-29T13:30:39+08:00"
-  ],
-  [
-   "09:57",
-   260,
-   "2026-12-29T14:12:05+08:00"
-  ],
-  [
-   "10:23",
-   260,
-   "2026-12-29T14:21:21+08:00"
-  ],
-  [
-   "10:49",
-   260,
-   "2026-12-29T14:33:36+08:00"
-  ],
-  [
-   "11:19",
-   260,
-   "2026-12-29T14:51:17+08:00"
-  ],
-  [
-   "11:50",
-   280,
-   "2026-12-29T15:10:03+08:00"
-  ],
-  [
-   "12:50",
-   380,
-   "2026-12-29T15:28:00+08:00"
-  ],
-  [
-   "13:37",
-   380,
-   "2026-12-29T16:05:08+08:00"
-  ],
-  [
-   "13:49",
-   380,
-   "2026-12-29T16:10:44+08:00"
-  ],
-  [
-   "14:27",
-   1480,
-   "2026-12-29T16:30:06+08:00"
-  ],
-  [
-   "14:31",
-   1780,
-   "2026-12-29T16:40:43+08:00"
-  ],
-  [
-   "14:39",
-   1810,
-   "2026-12-29T16:46:18+08:00"
-  ],
-  [
-   "14:44",
-   1720,
-   "2026-12-29T17:12:30+08:00"
-  ],
-  [
-   "14:50",
-   1720,
-   "2026-12-29T17:22:35+08:00"
-  ],
-  [
-   "15:00",
-   1520,
-   "2026-12-29T17:28:11+08:00"
-  ],
-  [
-   "15:15",
-   1620,
-   "2026-12-29T17:53:22+08:00"
-  ],
-  [
-   "15:27",
-   1920,
-   "2026-12-29T18:09:09+08:00"
-  ],
-  [
-   "15:56",
-   2820,
-   "2026-12-29T18:40:44+08:00"
-  ],
-  [
-   "16:06",
-   2820,
-   "2026-12-29T18:51:16+08:00"
-  ],
-  [
-   "16:16",
-   2820,
-   "2026-12-29T18:56:51+08:00"
-  ],
-  [
-   "16:40",
-   2820,
-   "2026-12-29T19:02:23+08:00"
-  ],
-  [
-   "17:00",
-   2820,
-   "2026-12-29T19:06:28+08:00"
+   "08:00",
+   0,
+   "2026-12-29T20:06:31+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/m9_final.jpg",
-  "t": "17:00",
-  "cap": "第 9 关终局：大胜（Major Victory），2820 分。",
-  "cap_en": "Mission 9 final evaluation: Major Victory, 2820.",
-  "at": "2026-12-29T19:06:28+08:00"
+  "src": "live/shots/m10_open.jpg",
+  "t": "08:15",
+  "cap": "开局一刻钟：蓝色是己方基地和潜艇，红色和黄色是探测到的对方基地、雷达和飞机。航母还没找到。",
+  "cap_en": "A quarter of an hour in: our bases and submarines in blue; detected bases, radars and aircraft in red and yellow. The carrier is not found yet.",
+  "at": "2026-12-29T20:06:31+08:00"
  },
  "tally": [
   [
    "任务目标",
-   "10 小时内压制前线机场，打掉固定防空和大量加固火炮掩体，打击前线和开往前线的装甲机械化部队，再顶住反击",
-   "07:00",
+   "3 天内，在航母南下到达指定海域之前击沉它",
+   "08:00",
    "Objective",
-   "Within 10 hours: close the forward airfields, destroy the fixed air defences and many hardened artillery shelters, hit the armour at and moving to the front, then meet the counter-attack",
-   "2026-12-29T09:18:55+08:00"
+   "Within 3 days, sink the carrier before it gets as far south as the set line",
+   "2026-12-29T20:06:31+08:00"
   ],
   [
    "我方兵力",
-   "约 430 架飞机（其中阿帕奇 72 架），已编入任务约 210 架：掩体 72、装甲 39、跑道 38、压制防空 28、巡逻 22、预警和加油 13",
-   "07:02",
+   "轰炸机 1 架（24 枚远程反舰导弹）、F-35B 12 架、F-22 6 架、反潜巡逻机 9 架、预警机 2 架、电子侦察机 2 架、侦察无人机 3 架、加油机 8 架、潜艇 6 艘",
+   "08:00",
    "Own forces",
-   "About 430 aircraft (72 of them Apaches), about 210 tasked: shelters 72, armour 39, runways 38, air-defence suppression 28, patrols 22, AEW and tankers 13",
-   "2026-12-29T09:18:55+08:00"
+   "1 bomber with 24 long-range anti-ship missiles, 12 F-35B, 6 F-22, 9 maritime patrol aircraft, 2 AEW, 2 SIGINT, 3 recon drones, 8 tankers, 6 submarines",
+   "2026-12-29T20:06:31+08:00"
   ],
   [
    "敌情",
-   "SA-2、SA-3 防空导弹和米格-21、米格-23 等战机；停战线附近高炮和肩扛防空导弹密集；可能有弹道导弹和苏-25 反扑",
-   "07:00",
+   "航母编队带驱逐舰和护卫舰护航；沿岸大量战斗机和防空导弹；水下有多艘潜艇",
+   "08:00",
    "Threat",
-   "SA-2 and SA-3 SAMs, MiG-21, MiG-23 and older fighters; dense guns and shoulder-fired missiles near the armistice line; ballistic missiles and Su-25 counter-strikes possible",
-   "2026-12-29T09:18:55+08:00"
+   "The carrier has destroyer and frigate escorts; many fighters and SAMs along the coast; several submarines",
+   "2026-12-29T20:06:31+08:00"
   ],
   [
    "损失",
-   "飞机 20 架（A-10 3、阿帕奇 8、F-16 5、F-15K、F-4E、B-1B、E-7A 各 1），另有雷达、防空阵地和建筑",
-   "17:00",
+   "无",
+   "08:15",
    "Losses",
-   "20 aircraft (3 A-10, 8 Apache, 5 F-16, 1 each of F-15K, F-4E, B-1B, E-7A), plus radar, air-defence and building sites",
-   "2026-12-29T19:06:28+08:00"
-  ],
-  [
-   "消耗",
-   "钻地型 JDAM 64 枚、小型和制导炸弹 100 多枚、金牛座 16 枚、反辐射导弹 24 枚",
-   "08:47",
-   "Expended",
-   "64 penetrating JDAM, over 100 small and guided bombs, 16 Taurus, 24 HARM",
-   "2026-12-29T13:01:42+08:00"
+   "none",
+   "2026-12-29T20:06:31+08:00"
   ],
   [
    "战果",
-   "掩体内火炮 282 门、敌机 53 架、高炮 182 门、坦克 22 辆",
-   "17:00",
+   "无",
+   "08:15",
    "Results",
-   "282 guns in shelters, 53 aircraft, 182 AA guns, 22 tanks",
-   "2026-12-29T19:06:28+08:00"
+   "none",
+   "2026-12-29T20:06:31+08:00"
   ],
   [
    "得分",
-   "+2820（大胜；最高到过 +3120）",
-   "17:00",
+   "0（表盘满分 500）",
+   "08:00",
    "Score",
-   "+2820 (Major Victory; +3120 at its highest)",
-   "2026-12-29T19:06:28+08:00"
-  ],
-  [
-   "上次尝试",
-   "第 2 次到 08:30 时 −3200（14 架油尽坠毁）；第 1 次 90 分钟 −3200",
-   "07:01",
-   "Earlier attempts",
-   "2nd try −3200 by 08:30 (14 aircraft lost to fuel); 1st try −3200 in 90 minutes",
-   "2026-12-29T12:16:42+08:00"
+   "0 (dial maximum 500)",
+   "2026-12-29T20:06:31+08:00"
   ]
  ],
  "feed": [
   {
-   "t": "17:00",
-   "tag": "战况",
-   "text": "终局：大胜（Major Victory），+2820，第 9 关打通。掩体内火炮 282 门、敌机 53 架被摧毁，我方损失飞机 20 架。",
-   "en": "Final: Major Victory, +2820, mission 9 won. 282 guns in shelters and 53 enemy aircraft destroyed, for 20 of our aircraft.",
-   "img": "live/shots/m9_final.jpg",
-   "at": "2026-12-29T19:06:28+08:00"
-  },
-  {
-   "t": "17:00",
-   "tag": "RSI",
-   "text": "整局得分曲线（第 3 次尝试）：开局一路跌到约 −1300，地面巡逻区拉回正分，13:57 阿帕奇上阵后猛涨。前两次都在 −3200 左右放弃，每次的教训写进下一次的打法。",
-   "en": "The score over this third attempt: down to about −1300 early on, back above zero with the ground patrol, then a jump when the Apaches went in at 13:57. The first two tries were abandoned at about −3200, and each one's lessons went into the next.",
-   "img": "live/shots/m9_graph.jpg",
-   "at": "2026-12-29T19:06:28+08:00"
-  },
-  {
-   "t": "16:40",
-   "tag": "战况",
-   "text": "16:31 打到最高 +3120，随后几架 F-16 油尽坠毁，回到 +2820。只剩 20 分钟、大胜线只余 60 分，于是让全部飞机返航。",
-   "en": "+3120 at 16:31, then several F-16s ran out of fuel and crashed: back to +2820. With 20 minutes left and only 60 points above the Major Victory line, every aircraft is ordered home.",
-   "at": "2026-12-29T19:02:23+08:00"
-  },
-  {
-   "t": "15:56",
-   "tag": "得分",
-   "text": "进入大胜区间：+2820。12 分钟里又打掉 7 个掩体和防空阵地，只损失 1 架油尽坠毁的 KF-16。还剩 1 小时 4 分。",
-   "en": "Into Major Victory: +2820. Seven more shelters and SAM sites destroyed in 12 minutes, for one KF-16 lost out of fuel. 1 h 04 min to go.",
-   "at": "2026-12-29T18:44:45+08:00"
-  },
-  {
-   "t": "15:44",
-   "tag": "战况",
-   "text": "重启游戏、读取存档后继续：内存从 31.7 GB 降到 3.7 GB。得分 +2120，还剩 1 小时 15 分。",
-   "en": "The game was restarted and the save loaded: its memory use fell from 31.7 GB to 3.7 GB. Score +2120, 1 h 15 min to go.",
-   "at": "2026-12-29T18:35:09+08:00"
-  },
-  {
-   "t": "15:44",
-   "tag": "战况",
-   "text": "电脑内存不足，推进脚本被系统停掉，游戏暂停并已存档。得分 +2120（小失败），还剩 1 小时 15 分。",
-   "en": "The computer ran low on memory and the run script was stopped; the game is paused and saved. Score +2120 (Minor Defeat), 1 h 15 min left.",
-   "at": "2026-12-29T18:22:36+08:00"
-  },
-  {
-   "t": "15:39",
-   "tag": "战况",
-   "text": "又是零损失的 +200，得分 +2120，评级升到“小失败”。按刻度推算，2520 左右是小胜，还差 400。",
-   "en": "Another +200 without a loss: +2120, rated Minor Defeat now. By the dial's spacing a Minor Victory should start around 2520, 400 away.",
-   "at": "2026-12-29T18:16:40+08:00"
-  },
-  {
-   "t": "15:27",
-   "tag": "战况",
-   "text": "固定翼第二波开始见效：12 分钟 +300、零损失，得分升到 +1920，评级从“灾难”变为“重大失败”。又查出一批一直闲置的无人机和 A-10，全部派去打地面目标。",
-   "en": "The second wave of jets is paying off: +300 in 12 minutes without a loss, score up to +1920 and the rating from Disaster to Major Defeat. Idle drones and A-10s found on the ground were sent in too.",
-   "at": "2026-12-29T18:09:15+08:00"
-  },
-  {
-   "t": "15:01",
-   "tag": "决定",
-   "text": "直升机 10 分钟丢了 4 架、只打掉 2 处阵地，得分降到 +1520。已下令全部返航，改由固定翼第二波和战斗机掩护打到 17:00。教训：直升机第一波从近处打掩体很划算（半小时 +1400），深入西线后被肩射导弹和高炮打得不偿失。",
-   "en": "The helicopters lost 4 aircraft for only 2 sites in 10 minutes, taking the score down to +1520. All are ordered home; jets in the second wave, with fighter cover, play on to 17:00. Lesson: the first helicopter wave against the nearest shelters paid off (+1400 in half an hour); pushing deep into the west cost more than it won.",
-   "at": "2026-12-29T17:42:13+08:00"
-  },
-  {
-   "t": "14:50",
-   "tag": "应对",
-   "text": "又损失一架直升机，但同时又打掉一处阵地，得分仍是 +1720。排查发现有直升机在 1.5 万英尺高空进攻，把巡逻改为最低高度。",
-   "en": "Another helicopter lost, but another site destroyed at the same time: the score holds at +1720. Some helicopters were attacking from 15,000 ft, so the patrol is now set to minimum altitude.",
-   "at": "2026-12-29T17:17:01+08:00"
-  },
-  {
-   "t": "14:44",
-   "tag": "应对",
-   "text": "直升机西进后两架被击落（各扣 100 分），得分回落到 +1720。检查发现空中掩护的战斗机一直停在机场没起飞，手动派出 7 架 F-16 掩护。",
-   "en": "After moving west, two helicopters were shot down (100 points each), taking the score back to +1720. The fighter patrol turned out to be sitting on the ground, so 7 F-16s were launched by hand as cover.",
-   "at": "2026-12-29T17:06:57+08:00"
-  },
-  {
-   "t": "14:39",
-   "tag": "突破",
-   "text": "得分 +1810，过了第一档，评级从“灾难”升到“重大失败”。直升机累计打出 505 枚“地狱火”，打坦克每个单位 +10；这一轮直升机没有损失。现在把直升机的接敌区向西扩到整条掩体线，优先打掩体。",
-   "en": "Score +1810: past the first mark, and the rating rose from Disaster to Major Defeat. The helicopters have fired 505 Hellfires (each armoured unit counts +10) with no helicopter lost in this run. Their engagement area is now extended west along the whole line of shelters, with shelters first.",
-   "at": "2026-12-29T16:52:31+08:00"
-  },
-  {
-   "t": "14:32",
-   "tag": "战况",
-   "text": "四分钟内又打掉 3 处阵地，得分 +1780，离第一档只差 20。直升机大部队已铺开，累计打出 282 枚“地狱火”。",
-   "en": "Three more sites in four minutes: score +1780, 20 short of the first mark. The main helicopter wave is in action, 282 Hellfires fired in all.",
-   "at": "2026-12-29T16:35:06+08:00"
-  },
-  {
-   "t": "14:27",
-   "tag": "战况",
-   "text": "得分 +1480。14:17 和 14:20 先后收到两处空中支援请求（停战线东段、东海岸），称对方步兵和部队正在调动。直升机大部队已到前线，至今没有新损失。",
-   "en": "Score +1480. Two air-support requests arrived at 14:17 and 14:20 (the eastern ceasefire line and the east coast), reporting enemy infantry and troops on the move. The main helicopter wave is now at the front, with no new loss so far.",
-   "at": "2026-12-29T16:30:12+08:00"
-  },
-  {
-   "t": "14:12",
-   "tag": "战况",
-   "text": "又打掉 3 处阵地，得分 +1380。首批 8 架阿帕奇的 128 枚导弹全部打完，没有新损失；后续几十架从原州、春川方向北上。",
-   "en": "Three more sites down, score +1380. The first 8 Apaches have fired all 128 of their missiles with no new loss; dozens more are flying north from the Wonju and Chuncheon side.",
-   "at": "2026-12-29T16:24:33+08:00"
-  },
-  {
-   "t": "13:57",
-   "tag": "突破",
-   "text": "直升机打开局面：给直升机巡逻补上停战线以北的“接敌区”后，8 架阿帕奇很快开火，打出 91 枚“地狱火”，4 分钟内连续打掉 7 处阵地，得分从 380 跳到 1080，这一段没有损失。现在把其余可用的阿帕奇全部派上去。",
-   "en": "The helicopters break it open. Once the helicopter patrol was given an engagement area north of the ceasefire line, 8 Apaches opened fire with 91 Hellfire missiles and took out 7 sites in 4 minutes: the score jumped from 380 to 1080 with no new loss. Every other usable Apache is now being sent in.",
-   "at": "2026-12-29T16:19:04+08:00"
-  },
-  {
-   "t": "13:07",
-   "tag": "应对",
-   "text": "急报：敌军装甲和机械化部队分三路南下，反击开始了。先派 8 架阿帕奇武装直升机在停战线南侧设伏，只用“地狱火”导弹，不让机炮贴近射击。第二波战机 13:20 起开始装好弹。",
-   "en": "Flash message: enemy armour and mechanised columns are moving south on three axes, the counter-attack has begun. Eight Apache helicopters are sent to wait south of the ceasefire line, using Hellfire missiles only so they never close in with the gun. The second wave of jets is re-armed from 13:20.",
-   "at": "2026-12-29T15:53:02+08:00"
-  },
-  {
-   "t": "12:50",
-   "tag": "战况",
-   "text": "又打掉 2 处掩体阵地，得分 +380。11:54 一架 B-1B 轰炸机被击落，扣 100 分。12:21 情报称东海岸停战线附近有敌军部队调动，请求空中支援。第二波战机 13:20 起陆续装好弹。",
-   "en": "Two more shelter sites destroyed, score +380. A B-1B bomber was shot down at 11:54 (minus 100). At 12:21 air support was requested: enemy troops moving near the east-coast ceasefire line. The second wave starts to be re-armed from 13:20.",
-   "at": "2026-12-29T15:19:37+08:00"
-  },
-  {
-   "t": "11:50",
-   "tag": "发现",
-   "text": "情报发现一处敌军团级指挥部，列为重点目标。得分 +280（又打掉 2 个机械化单位）。同时改了投弹规则：对加固掩体每次投 4 枚，尽量一次打光整处（只有整处打光才给分），大炸弹不再用来打步兵。眼下空中战机很少，第二波要到 13:20 之后才装好弹。",
-   "en": "Intelligence found a DPRK regimental headquarters, marked as a priority target. Score +280 after two more mechanised units. Release rules changed too: four bombs per pass on reinforced shelters, to finish a whole site at once (only a finished site scores), and no more heavy bombs on infantry. Few aircraft are airborne now; the second wave is re-armed only from 13:20.",
-   "at": "2026-12-29T15:10:35+08:00"
-  },
-  {
-   "t": "11:19",
-   "tag": "发现",
-   "text": "逐个机场查过后发现，9 架挂着钻地炸弹的 F-15K 一直停在一个早先停用的打击任务里，没人叫它们起飞。改编到巡逻任务后马上出动。同一段时间打掉 1 处阵地、损失 1 架 F-15K，得分不变。",
-   "en": "A base-by-base check found nine F-15Ks carrying bunker-buster bombs parked on a strike mission I had switched off earlier, so nobody was launching them. Moved to the patrol, they took off at once. In the same stretch one site was destroyed and one F-15K lost, so the score is unchanged.",
-   "at": "2026-12-29T14:55:16+08:00"
-  },
-  {
-   "t": "10:23",
-   "tag": "教训",
-   "text": "A-10 攻击机 25 分钟里被击落 3 架，扣掉 300 分，和同一时间新打掉的 3 处阵地正好抵消，得分停在 +260。A-10 飞得慢，每架只带很少的“小牛”导弹，在敌方防空火力圈里不划算，现在全部撤出巡逻，只留快速战机和轰炸机。",
-   "en": "Three A-10 attack aircraft were shot down in 25 minutes. The 300 points they cost cancel the three sites destroyed in the same time, so the score holds at +260. The A-10 is slow and carries few Maverick missiles; inside the air-defence zone it is not worth it, so all of them are off the patrol and only fast jets and bombers stay.",
-   "at": "2026-12-29T14:21:39+08:00"
-  },
-  {
-   "t": "09:57",
-   "tag": "战况",
-   "text": "得分转正：+260。刚编进来的待命飞机起了作用，9:47 到 9:57 十分钟里又整处打掉 5 个加固掩体阵地，目前共 15 处，没有新的损失。照这个速度，离第一档 1800 分还差约 15 处。",
-   "en": "The score is positive: +260. The aircraft that just joined are paying off: five more shelter sites destroyed outright between 09:47 and 09:57, 15 in all, with no new losses. About 15 more are needed for the first mark at 1800.",
-   "at": "2026-12-29T14:06:22+08:00"
-  },
-  {
-   "t": "09:32",
-   "tag": "战况",
-   "text": "得分回升到 −240：整处打掉的掩体阵地增加到 10 处，没有新的损失。然后把基地里待命的飞机也编进地面巡逻：A-10 攻击机、挂反装甲炸弹的轰炸机、挂“小牛”导弹的战机等约 40 架，另有 12 架正在换挂钻地炸弹。为了避免低空冒险，这次把无制导炸弹和 A-10 机炮对地攻击都关掉了。",
-   "en": "Score back up to −240: ten shelter sites destroyed outright, with no new losses. Then the aircraft waiting at base joined the ground patrol too: about 40, including A-10 attack aircraft, bombers with anti-armour bombs and jets with Maverick missiles, with 12 more switching to penetrating bombs. To avoid low-level risk, unguided bombs and A-10 gun runs are switched off.",
-   "at": "2026-12-29T13:57:29+08:00"
-  },
-  {
-   "t": "08:47",
-   "tag": "战况",
-   "text": "得分 −540。加固掩体阵地开始整处被打光：已有 7 处（每处 +100），另有 6 个机械化单位（每个 +10）。敌军在临津江渡口、首尔附近机场和东海岸停战线一带发起进攻，地面部队请求近距空中支援。",
-   "en": "Score −540. Shelter sites are now being destroyed outright: 7 so far (+100 each), plus 6 mechanised units (+10 each). The other side is attacking at an Imjin river crossing, at an airport near Seoul and near the east-coast armistice line, and ground forces are calling for close air support.",
-   "at": "2026-12-29T13:01:42+08:00"
-  },
-  {
-   "t": "07:50",
-   "tag": "战况",
-   "text": "得分 −1000（敌方火炮和导弹打掉了我方一些雷达、防空阵地和建筑）。第一批 32 枚钻地型 JDAM 和 16 枚金牛座打掉掩体里 18 门火炮，但阵地要整处打光才得分，还没有一处打光。现在改成每处加固掩体一次投 2 到 4 枚；B-2、F-22、F-15E、F-2 共 26 架带着 170 多枚弹药正在路上。",
-   "en": "Score −1000 (enemy artillery and missiles destroyed some of our radar, air-defence and building sites). The first 32 penetrating JDAM and 16 Taurus knocked out 18 guns in shelters, but a site only scores when all of it is destroyed, and none is yet. Now 2 to 4 weapons per shelter per pass; 26 B-2, F-22, F-15E and F-2 with over 170 weapons are on the way.",
-   "at": "2026-12-29T12:16:42+08:00"
-  },
-  {
-   "t": "07:01",
-   "tag": "RSI",
-   "text": "第 3 次尝试，回到开局（游戏时间倒回 07:01）。上次的教训：打击任务的自动航线为绕开远程防空圈飞到很远的海上，14 架飞机油尽坠毁。这次在停战线南侧划一个地面巡逻区，飞机直飞过去，对打击区里的掩体和阵地投弹；无人侦察机一开局就召回。",
-   "en": "Third attempt, back at the start (game time returns to 07:01). Lesson from last time: the strike planner routed flights far out over the sea to stay outside the long-range SAM ring, and 14 aircraft ran out of fuel. This time a ground patrol zone just south of the armistice line: aircraft fly straight there and drop on shelters and sites in the strike zone; drones are recalled at once.",
-   "at": "2026-12-29T12:16:42+08:00"
-  },
-  {
-   "t": "08:30",
-   "tag": "战况",
-   "text": "得分 −3200。飞机的油料是新问题：从日本起飞的 8 架 F-16CM 到了油量下限仍继续进场，油尽坠毁；之前 6 架挂防区外导弹的 F-4E 也一样。第一波远程打击（B-2、F-22、F-2 等，带两百多枚弹药）还在海上，快到投弹点。",
-   "en": "Score −3200. Fuel is the new problem: 8 F-16CM flying from Japan pressed on past bingo fuel and crashed, as 6 F-4E with stand-off missiles had before them. The first long-range wave (B-2, F-22, F-2 and others, with over two hundred weapons) is still over the sea, nearing its release points.",
-   "at": "2026-12-29T11:26:57+08:00"
-  },
-  {
-   "t": "07:40",
-   "tag": "战况",
-   "text": "开局 40 分钟，得分 −1200。敌军跨停战线发动总攻，掩体里的火炮和导弹打掉我方 4 部远程雷达、3 个防空阵地和 3 座大型建筑（每处 −100），2 架侦察无人机被击落。战斗机没有损失。掩体和防空阵地的打击机群已经起飞，余下 2 架前沿无人机下令返航。",
-   "en": "40 minutes in, score −1200. A general attack across the armistice line; artillery and missiles from hardened shelters destroyed 4 long-range radars, 3 air-defence batteries and 3 large buildings (−100 each), and 2 reconnaissance drones were shot down. No fighters lost. The strikes on the shelters and air defences are airborne; the 2 forward drones still flying were ordered home.",
-   "at": "2026-12-29T11:01:31+08:00"
-  },
-  {
-   "t": "07:01",
+   "t": "08:15",
    "tag": "决策",
-   "text": "第 2 次尝试，回到开局。计分记录里学到：摧毁一处加固火炮掩体或防空阵地 +100，丢一架飞机或一处设施 −100。这次只让远距离弹药靠近，带反辐射导弹的飞机在停战线后方巡逻，带短程弹药的飞机等防空压下去再出动。",
-   "en": "Second attempt, back at the start. The scoring log taught: +100 for each hardened artillery site or air-defence site destroyed, −100 for each aircraft or facility lost. This time only stand-off weapons go close, anti-radiation aircraft patrol behind the armistice line, and aircraft with short-range weapons wait until the air defences are down.",
-   "at": "2026-12-29T10:25:15+08:00"
+   "text": "轰炸机、预警机和电子侦察机起飞；三架侦察无人机打开雷达向黄海和东海前出；黄海里的两艘常规潜艇开到航母南下的路上设伏。",
+   "en": "The bomber, an AEW aircraft and a SIGINT aircraft take off; three drones switch their radars on and head for the Yellow and East China Seas; the two diesel submarines in the Yellow Sea move onto the carrier's way south.",
+   "at": "2026-12-29T20:06:31+08:00"
   },
   {
-   "t": "08:30",
+   "t": "08:00",
    "tag": "RSI",
-   "text": "第 1 次尝试（90 分钟，−3200 分）当作侦察：让带短程弹药的飞机进防空导弹和肩扛导弹的射程是主要亏损；分值从计分记录里学到；又修了自动处理弹窗的脚本：按钮位置随消息长短变化，改成认按钮图标。",
-   "en": "The first try (90 minutes, −3200) is kept as reconnaissance: sending short-range aircraft into SAM and shoulder-fired coverage caused most of the loss; the point values came from the scoring log; and the pop-up handler was fixed, as button positions move with the message length, so it now finds them by their icon.",
-   "at": "2026-12-29T10:25:15+08:00"
-  },
-  {
-   "t": "07:02",
-   "tag": "决策",
-   "text": "推演开始。带反辐射导弹的机群先打雷达和防空导弹阵地；掩体、跑道、装甲三个打击先挂起，等防空压下去再放。两处战斗机巡逻在停战线以南，预警机和 11 架加油机在后方。",
-   "en": "Time starts. The anti-radiation aircraft go first against radar and SAM sites; the shelter, runway and armour strikes stay on hold until the air defences are thinned. Two fighter patrols south of the armistice line; AEW aircraft and 11 tankers behind.",
-   "at": "2026-12-29T09:18:55+08:00"
-  },
-  {
-   "t": "07:00",
-   "tag": "RSI",
-   "text": "第 9 关开局：已知目标约 675 个，各类值多少分还不知道。先打第一批，从计分记录里学出分值，再调整兵力。分派飞机用了新写的脚本：翻页勾选、按颜色跳过维修中的飞机，分完逐个任务核对清单，发现两个巡逻编队派错了区域，当场改回。",
-   "en": "Mission 9 begins with about 675 known targets and no point values. Strike a first wave, learn the values from the scoring log, then shift forces. Aircraft were tasked with a new script that pages the unit list and skips those in maintenance by colour; checking the lists afterwards caught two patrol flights sent to the wrong area, moved back on the spot.",
-   "at": "2026-12-29T09:18:55+08:00"
+   "text": "第 10 关开局。表盘满分只有 500 分，主要分值应在航母上。决定胜负的是轰炸机挂的 24 枚远程反舰导弹：先找到航母，再在对方够不到的地方一次打出去；同时算好潜艇的拦截点。",
+   "en": "Mission 10 begins. The dial tops out at 500, so the carrier should be most of it. The deciding weapon is the bomber's 24 long-range anti-ship missiles: find the carrier first, then fire them all at once from out of its reach, with submarines placed to intercept.",
+   "at": "2026-12-29T20:06:31+08:00"
   }
  ],
  "head": {
-  "h1": "Korean Ground Game：朝鲜半岛空地战（虚构想定）",
-  "h1_en": "Korean Ground Game: air and ground war in Korea (fiction)",
-  "lede": "扩展包 Chains of War 第 9 关。这一关 RSI Agent 指挥韩美一方，10 小时内压制前线机场和固定防空，打掉加固火炮掩体和前线装甲部队，再应对反击。只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 9 of the Chains of War expansion. The RSI Agent commands the ROK-US side: in 10 hours close the forward airfields, destroy the fixed air defences, the hardened artillery shelters and the armour at the front, then meet the counter-attack. It sees only the screen and uses only the keyboard and mouse."
+  "h1": "Showpieces：东海猎航母（虚构想定）",
+  "h1_en": "Showpieces: hunting a carrier in the East China Sea (fiction)",
+  "lede": "扩展包 Chains of War 第 10 关。这一关 RSI Agent 指挥蓝方：3 天内，在对方航母编队南下到达指定海域之前把它击沉。只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 10 of the Chains of War expansion. The RSI Agent commands the blue side: within 3 days, sink the opposing carrier before it gets as far south as a set line. It sees only the screen and uses only the keyboard and mouse."
  },
  "review": {
   "title": [
@@ -706,44 +341,41 @@
   [
    "第一步",
    "Step 1",
-   "地面巡逻区直飞打掩体（完成）",
-   "A ground patrol flies straight to the shelters (done)",
-   "先把分数从低谷拉回来。",
-   "It brought the score back from deep below zero."
+   "找到航母（进行中）",
+   "Find the carrier (under way)",
+   "侦察无人机、电子侦察机和预警机前出。",
+   "Recon drones, a SIGINT aircraft and an AEW aircraft forward."
   ],
   [
    "第二步",
    "Step 2",
-   "阿帕奇直升机上阵（完成）",
-   "Apache helicopters sent in (done)",
-   "13:57 起半小时从 380 打到 1780。",
-   "From 13:57, 380 to 1780 in half an hour."
+   "防区外一次齐射",
+   "One salvo from outside",
+   "轰炸机挂 24 枚远程反舰导弹，在对方防空够不到的地方发射。",
+   "A bomber with 24 long-range anti-ship missiles fires from beyond the air defences."
   ],
   [
    "第三步",
    "Step 3",
-   "第二波战机打掩体（完成）",
-   "A second wave of jets (done)",
-   "16:31 最高到过 +3120。",
-   "+3120 at its highest, 16:31."
+   "潜艇设伏（进行中）",
+   "Submarine ambush (under way)",
+   "两艘常规潜艇在黄海拦截，核潜艇向南机动。",
+   "Two diesel boats wait in the Yellow Sea; the nuclear boats move south."
   ],
   [
    "第四步",
    "Step 4",
-   "全部返航守住大胜（完成）",
-   "All aircraft home to hold Major Victory (done)",
-   "终局 +2820，第 9 关打通。",
-   "Final +2820: mission 9 won."
+   "补刀",
+   "Finish it",
+   "没沉就用反潜巡逻机的反舰导弹和鱼雷补。",
+   "If it survives: patrol-aircraft missiles and torpedoes."
   ]
  ],
- "plan_note": [
-  "每一道命令和结果都记成结构化日志，为以后用搜索和学习改进打法准备数据。",
-  "Every order and its outcome go into a structured log, the data for improving the play by search and learning later."
- ],
+ "plan_note": null,
  "clip": {
   "src": "live/clips/m9.mp4?v=1",
   "poster": "live/clips/m9.jpg?v=1",
-  "cap": "回顾视频：第 9 关第 3 次尝试，从开局到大胜（放完后显示最新画面）",
-  "cap_en": "Recap of mission 9, third attempt, from the start to Major Victory; the latest picture follows"
+  "cap": "回顾视频：第 9 关从开局到结束（最近的里程碑）",
+  "cap_en": "Recap: mission 9 from start to finish (the latest milestone)"
  }
 }
