@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T09:48:36+08:00",
+ "updated": "2026-12-29T09:54:12+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "07:52",
+  "now": "08:00",
   "score": -2300,
   "scoreAt": "07:52",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T09:48:36+08:00"
+  "at": "2026-12-29T09:54:12+08:00"
  },
  "thresholds": [
   1800,
@@ -45,11 +45,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_094836.jpg",
-  "t": "07:42",
+  "src": "live/shots/auto_095412.jpg",
+  "t": "08:00",
   "cap": "第 9 关进行中：先压制雷达和防空导弹。",
   "cap_en": "Mission 9 in progress: suppressing radars and SAMs first.",
-  "at": "2026-12-29T09:48:36+08:00"
+  "at": "2026-12-29T09:54:12+08:00"
  },
  "tally": [
   [
