@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T15:52:13+08:00",
+ "updated": "2026-12-29T15:53:02+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -157,6 +157,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:07",
+   "tag": "应对",
+   "text": "急报：敌军装甲和机械化部队分三路南下，反击开始了。先派 8 架阿帕奇武装直升机在停战线南侧设伏，只用“地狱火”导弹，不让机炮贴近射击。第二波战机 13:20 起开始装好弹。",
+   "en": "Flash message: enemy armour and mechanised columns are moving south on three axes, the counter-attack has begun. Eight Apache helicopters are sent to wait south of the ceasefire line, using Hellfire missiles only so they never close in with the gun. The second wave of jets is re-armed from 13:20.",
+   "at": "2026-12-29T15:53:02+08:00"
+  },
   {
    "t": "12:50",
    "tag": "战况",
@@ -518,26 +525,26 @@
   [
    "第二步",
    "Step 2",
-   "加大每次投弹量（已改）",
-   "Heavier releases (done)",
-   "对加固掩体每次投 4 枚，尽量一次打光整处；大炸弹不再用来打步兵。",
-   "Four bombs per pass on reinforced shelters, to finish a site in one go; no more heavy bombs on infantry."
-  ],
-  [
-   "第三步",
-   "Step 3",
    "第二波战机装弹出动",
    "Send the second wave as it re-arms",
    "当地时间 13:20 到 16:00 陆续可用。",
    "Ready between 13:20 and 16:00 local."
   ],
   [
+   "第三步",
+   "Step 3",
+   "直升机拦截南下的装甲部队（刚开始）",
+   "Helicopters meet the armour coming south (just started)",
+   "先派 8 架阿帕奇试一轮，看战果和损失再加派。",
+   "Eight Apaches first; more only if the results and losses justify it."
+  ],
+  [
    "第四步",
    "Step 4",
    "冲到第一档 1800 分",
    "Push on to the first mark, 1800",
-   "还差约 14 处掩体阵地，时间到 17:00。",
-   "About 14 more shelter sites to go before 17:00."
+   "得分 380，还差 1420。",
+   "Score 380, 1420 to go."
   ]
  ],
  "plan_note": [
