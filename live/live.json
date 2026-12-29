@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T18:51:16+08:00",
+ "updated": "2026-12-29T18:56:51+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "16:06",
+  "now": "16:26",
   "score": 2820,
-  "scoreAt": "16:06",
+  "scoreAt": "16:16",
   "rating": "Major Victory",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T18:51:16+08:00"
+  "at": "2026-12-29T18:56:51+08:00"
  },
  "thresholds": [
   1800,
@@ -141,14 +141,19 @@
    "16:06",
    2820,
    "2026-12-29T18:51:16+08:00"
+  ],
+  [
+   "16:16",
+   2820,
+   "2026-12-29T18:56:51+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_185116.jpg",
-  "t": "16:06",
-  "cap": "第 9 关第 3 次尝试：第二波战机打掩体，直升机已撤回。",
-  "cap_en": "Mission 9, third attempt: a second wave of jets hits the shelters; the helicopters are pulled out.",
-  "at": "2026-12-29T18:51:16+08:00"
+  "src": "live/shots/auto_185651.jpg",
+  "t": "16:26",
+  "cap": "第 9 关：已进入大胜区间（+2820）。低空攻击机停飞保分，高空投弹继续。",
+  "cap_en": "Mission 9: in Major Victory (+2820). The low-level attack jets stay down to protect it; high-altitude bombing goes on.",
+  "at": "2026-12-29T18:56:51+08:00"
  },
  "tally": [
   [
