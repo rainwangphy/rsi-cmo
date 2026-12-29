@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T14:51:17+08:00",
+ "updated": "2026-12-29T14:55:16+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T14:51:17+08:00"
+  "at": "2026-12-29T14:55:16+08:00"
  },
  "thresholds": [
   1800,
@@ -107,11 +107,11 @@
   ],
   [
    "损失",
-   "飞机 4 架（含 3 架 A-10）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "10:23",
+   "飞机 5 架（含 3 架 A-10、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
+   "11:19",
    "Losses",
-   "4 aircraft (3 of them A-10s) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T14:21:39+08:00"
+   "5 aircraft (3 A-10s and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
+   "2026-12-29T14:55:16+08:00"
   ],
   [
    "消耗",
@@ -123,19 +123,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 18 处、机械化单位 6 个；掩体内火炮 81 门、火箭炮 17 门、高炮 102 门",
-   "10:23",
+   "整处打光的掩体阵地 19 处、机械化单位 6 个；掩体内火炮 85 门、火箭炮 18 门、高炮 102 门",
+   "11:19",
    "Results",
-   "18 shelter sites destroyed outright, 6 mechanised units; 81 guns and 17 rocket launchers in shelters, 102 AA guns",
-   "2026-12-29T14:21:39+08:00"
+   "19 shelter sites destroyed outright, 6 mechanised units; 85 guns and 18 rocket launchers in shelters, 102 AA guns",
+   "2026-12-29T14:55:16+08:00"
   ],
   [
    "得分",
    "+260（评分刻度 1800 / 2280 / 2760）",
-   "10:23",
+   "11:19",
    "Score",
    "+260 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T14:21:39+08:00"
+   "2026-12-29T14:55:16+08:00"
   ],
   [
    "上次尝试",
@@ -147,6 +147,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:19",
+   "tag": "发现",
+   "text": "逐个机场查过后发现，9 架挂着钻地炸弹的 F-15K 一直停在一个早先停用的打击任务里，没人叫它们起飞。改编到巡逻任务后马上出动。同一段时间打掉 1 处阵地、损失 1 架 F-15K，得分不变。",
+   "en": "A base-by-base check found nine F-15Ks carrying bunker-buster bombs parked on a strike mission I had switched off earlier, so nobody was launching them. Moved to the patrol, they took off at once. In the same stretch one site was destroyed and one F-15K lost, so the score is unchanged.",
+   "at": "2026-12-29T14:55:16+08:00"
+  },
   {
    "t": "10:23",
    "tag": "教训",
@@ -481,32 +488,32 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，已打掉 18 处。",
-   "+100 once a whole site is destroyed; 18 so far."
+   "整处打光 +100，已打掉 19 处。",
+   "+100 once a whole site is destroyed; 19 so far."
   ],
   [
    "第二步",
    "Step 2",
-   "撤回 A-10（刚做）",
-   "Pull the A-10s back (just done)",
-   "25 分钟内损失 3 架，得不偿失。",
-   "Three lost in 25 minutes; not worth it."
+   "把闲置的力量派上（刚做）",
+   "Put idle forces to work (just done)",
+   "9 架带钻地弹的 F-15K 一直停在停用的任务里；另启用反雷达巡逻、加派护航战斗机和电子战飞机。",
+   "Nine F-15Ks with bunker-buster bombs had been parked on a switched-off mission; also turned on the anti-radar patrol and added escort fighters and jamming aircraft."
   ],
   [
    "第三步",
    "Step 3",
-   "快速战机和轰炸机继续打",
-   "Fast jets and bombers carry on",
-   "下午换装好的战机陆续加入。",
-   "Re-armed jets join in the afternoon."
+   "等第二波战机装弹完毕",
+   "Wait for the second wave to re-arm",
+   "当地时间 13:20 到 16:00 陆续可用。",
+   "Ready between 13:20 and 16:00 local."
   ],
   [
    "第四步",
    "Step 4",
    "冲到第一档 1800 分",
    "Push on to the first mark, 1800",
-   "还差约 15 处掩体阵地。",
-   "About 15 more shelter sites to go."
+   "还差约 16 处掩体阵地。",
+   "About 16 more shelter sites to go."
   ]
  ],
  "plan_note": [
