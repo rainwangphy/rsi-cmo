@@ -1,306 +1,97 @@
 {
  "status": "live",
- "updated": "2026-12-30T07:20:23+08:00",
+ "updated": "2026-12-30T07:23:32+08:00",
  "game": {
-  "start": "08:00",
-  "end": "80:00",
-  "now": "59:14",
-  "score": 500,
-  "scoreAt": "59:14",
-  "rating": "Triumph",
-  "zulu_offset": 9,
-  "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T07:20:23+08:00",
-  "zulu_day0": "2018-07-21"
+  "start": "21:00",
+  "end": "165:00",
+  "now": "22:47",
+  "score": 0,
+  "scoreAt": "22:47",
+  "rating": "Disaster",
+  "zulu_offset": 8,
+  "zulu_day0": "2018-07-24",
+  "began": "2026-12-30T07:23:32+08:00"
  },
  "thresholds": [
-  500
+  4500
  ],
  "series": [
   [
-   "08:00",
+   "21:00",
    0,
-   "2026-12-29T20:06:31+08:00"
+   "2026-12-30T07:23:32+08:00"
   ],
   [
-   "09:55",
+   "22:47",
    0,
-   "2026-12-29T20:35:26+08:00"
-  ],
-  [
-   "11:28",
-   0,
-   "2026-12-29T21:05:59+08:00"
-  ],
-  [
-   "15:31",
-   0,
-   "2026-12-29T22:11:49+08:00"
-  ],
-  [
-   "23:16",
-   0,
-   "2026-12-29T23:41:06+08:00"
-  ],
-  [
-   "26:16",
-   0,
-   "2026-12-30T00:31:48+08:00"
-  ],
-  [
-   "27:57",
-   0,
-   "2026-12-30T01:03:34+08:00"
-  ],
-  [
-   "29:31",
-   0,
-   "2026-12-30T01:09:37+08:00"
-  ],
-  [
-   "31:01",
-   0,
-   "2026-12-30T01:17:25+08:00"
-  ],
-  [
-   "33:04",
-   0,
-   "2026-12-30T01:24:04+08:00"
-  ],
-  [
-   "33:14",
-   0,
-   "2026-12-30T01:33:48+08:00"
-  ],
-  [
-   "33:33",
-   0,
-   "2026-12-30T01:40:20+08:00"
-  ],
-  [
-   "34:08",
-   0,
-   "2026-12-30T01:58:46+08:00"
-  ],
-  [
-   "34:25",
-   0,
-   "2026-12-30T02:06:12+08:00"
-  ],
-  [
-   "35:23",
-   0,
-   "2026-12-30T02:12:13+08:00"
-  ],
-  [
-   "37:04",
-   0,
-   "2026-12-30T02:40:41+08:00"
-  ],
-  [
-   "38:49",
-   0,
-   "2026-12-30T02:48:19+08:00"
-  ],
-  [
-   "39:37",
-   0,
-   "2026-12-30T02:51:42+08:00"
-  ],
-  [
-   "41:15",
-   0,
-   "2026-12-30T02:56:48+08:00"
-  ],
-  [
-   "43:05",
-   0,
-   "2026-12-30T03:21:17+08:00"
-  ],
-  [
-   "45:09",
-   0,
-   "2026-12-30T03:38:43+08:00"
-  ],
-  [
-   "46:35",
-   0,
-   "2026-12-30T03:42:25+08:00"
-  ],
-  [
-   "46:43",
-   0,
-   "2026-12-30T03:50:03+08:00"
-  ],
-  [
-   "48:17",
-   0,
-   "2026-12-30T03:57:01+08:00"
-  ],
-  [
-   "48:25",
-   0,
-   "2026-12-30T04:03:40+08:00"
-  ],
-  [
-   "49:05",
-   0,
-   "2026-12-30T04:08:02+08:00"
-  ],
-  [
-   "49:11",
-   0,
-   "2026-12-30T04:11:20+08:00"
-  ],
-  [
-   "51:24",
-   0,
-   "2026-12-30T04:25:35+08:00"
-  ],
-  [
-   "52:28",
-   0,
-   "2026-12-30T04:36:35+08:00"
-  ],
-  [
-   "52:49",
-   0,
-   "2026-12-30T04:48:20+08:00"
-  ],
-  [
-   "53:06",
-   0,
-   "2026-12-30T04:52:58+08:00"
-  ],
-  [
-   "53:17",
-   0,
-   "2026-12-30T05:03:50+08:00"
-  ],
-  [
-   "53:47",
-   0,
-   "2026-12-30T05:10:06+08:00"
-  ],
-  [
-   "53:54",
-   0,
-   "2026-12-30T05:16:48+08:00"
-  ],
-  [
-   "54:15",
-   0,
-   "2026-12-30T05:25:57+08:00"
-  ],
-  [
-   "54:19",
-   0,
-   "2026-12-30T05:35:31+08:00"
-  ],
-  [
-   "54:52",
-   0,
-   "2026-12-30T05:44:06+08:00"
-  ],
-  [
-   "55:05",
-   0,
-   "2026-12-30T05:55:22+08:00"
-  ],
-  [
-   "55:32",
-   0,
-   "2026-12-30T06:03:22+08:00"
-  ],
-  [
-   "56:02",
-   0,
-   "2026-12-30T06:17:26+08:00"
-  ],
-  [
-   "58:04",
-   0,
-   "2026-12-30T06:30:44+08:00"
-  ],
-  [
-   "58:08",
-   0,
-   "2026-12-30T06:36:20+08:00"
-  ],
-  [
-   "59:08",
-   0,
-   "2026-12-30T06:42:06+08:00"
-  ],
-  [
-   "59:11",
-   0,
-   "2026-12-30T06:51:48+08:00"
-  ],
-  [
-   "59:14",
-   500,
-   "2026-12-30T06:57:35+08:00"
+   "2026-12-30T07:23:32+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_072023.jpg",
-  "t": "59:14",
-  "cap": "第 10 关胜利结束：航母被击沉，游戏评定 Triumph（大胜），得分 500，满分。",
-  "cap_en": "Mission 10 won: the carrier is sunk. The game rates it a Triumph, 500 points of 500.",
-  "at": "2026-12-30T07:20:23+08:00"
+  "src": "live/shots/m11_open.jpg",
+  "t": "22:47",
+  "cap": "第 11 关进行中：四个编队从爪哇海出发。蓝色是己方。",
+  "cap_en": "Mission 11 in progress: the four groups set out from the Java Sea. Ours in blue.",
+  "at": "2026-12-30T07:23:32+08:00"
  },
  "tally": [
   [
    "任务目标",
-   "3 天内，在航母南下到达指定海域之前击沉它",
-   "08:00",
+   "6 天内清除南海岛礁上的对方基地和舰机；两艘航母、两艘两栖舰进入棉兰老海；尽量少损失",
+   "21:00",
    "Objective",
-   "Within 3 days, sink the carrier before it gets as far south as the set line",
-   "2026-12-29T20:06:31+08:00"
+   "Within 6 days, knock out the opposing bases, ships and aircraft on the islands; two carriers and two assault ships into the Mindanao Sea; keep losses low",
+   "2026-12-30T07:23:32+08:00"
   ],
   [
    "我方兵力",
-   "轰炸机 1 架（24 枚远程反舰导弹）、F-35B 12 架、F-22 6 架、反潜巡逻机 9 架、预警机 2 架、电子侦察机 2 架、侦察无人机 3 架、加油机 8 架、潜艇 6 艘",
-   "08:00",
+   "2 艘航母、2 艘两栖攻击舰和护航舰艇；陆基轰炸机、战斗机、巡逻机、加油机；5 艘潜艇",
+   "21:00",
    "Own forces",
-   "1 bomber with 24 long-range anti-ship missiles, 12 F-35B, 6 F-22, 9 maritime patrol aircraft, 2 AEW, 2 SIGINT, 3 recon drones, 8 tankers, 6 submarines",
-   "2026-12-29T20:06:31+08:00"
+   "2 carriers and 2 assault ships with escorts; land-based bombers, fighters, patrol aircraft and tankers; 5 submarines",
+   "2026-12-30T07:23:32+08:00"
   ],
   [
    "敌情",
-   "航母编队带驱逐舰和护卫舰护航；沿岸大量战斗机和防空导弹；水下有多艘潜艇",
-   "08:00",
+   "岛礁机场上的战斗机、防空和反舰导弹；水面舰艇和潜艇；远程反舰弹道导弹",
+   "21:00",
    "Threat",
-   "The carrier has destroyer and frigate escorts; many fighters and SAMs along the coast; several submarines",
-   "2026-12-29T20:06:31+08:00"
+   "Fighters, SAMs and anti-ship missiles on the island airfields; surface ships and submarines; long-range anti-ship ballistic missiles",
+   "2026-12-30T07:23:32+08:00"
   ],
   [
    "损失",
-   "4 艘潜艇、3 架 F-22、2 架预警机、2 架电子侦察机、3 架侦察无人机、9 架反潜巡逻机（游戏不扣分）",
-   "59:14",
+   "无",
+   "22:47",
    "Losses",
-   "4 submarines, 3 F-22, 2 radar planes, 2 SIGINT aircraft, 3 recon drones, 9 patrol aircraft (not scored by the game)",
-   "2026-12-30T06:57:36+08:00"
+   "none",
+   "2026-12-30T07:23:32+08:00"
   ],
   [
    "战果",
-   "航母被击沉；对方共损失 30 架战斗机、4 架直升机（多数随航母一起）",
-   "59:14",
+   "无",
+   "22:47",
    "Results",
-   "Carrier sunk; 30 enemy fighters and 4 helicopters lost in all, most of them with the carrier",
-   "2026-12-30T06:57:36+08:00"
+   "none",
+   "2026-12-30T07:23:32+08:00"
   ],
   [
    "得分",
-   "500（表盘满分 500）",
-   "59:14",
+   "0（表盘满分 4500）",
+   "22:47",
    "Score",
-   "500 (dial maximum 500)",
-   "2026-12-30T06:57:35+08:00"
+   "0 (dial maximum 4500)",
+   "2026-12-30T07:23:32+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "22:47",
+   "tag": "决策",
+   "text": "第 11 关开局。这一关很大：两个航母打击群、两个两栖编队，加上澳大利亚和西太平洋的陆基飞机，时间 6 天。先读清兵力和简报，再定航线和打法。",
+   "en": "Mission 11 begins, and it is a big one: two carrier groups, two amphibious groups and land-based aircraft from Australia and the western Pacific, with 6 days. First read the forces and the briefing, then set routes and tactics.",
+   "at": "2026-12-30T07:23:32+08:00"
+  },
   {
    "t": "59:14",
    "tag": "战况",
@@ -507,10 +298,10 @@
   }
  ],
  "head": {
-  "h1": "Showpieces：东海猎航母（虚构想定）",
-  "h1_en": "Showpieces: hunting a carrier in the East China Sea (fiction)",
-  "lede": "扩展包 Chains of War 第 10 关。这一关 RSI Agent 指挥蓝方：3 天内，在对方航母编队南下到达指定海域之前把它击沉。只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 10 of the Chains of War expansion. The RSI Agent commands the blue side: within 3 days, sink the opposing carrier before it gets as far south as a set line. It sees only the screen and uses only the keyboard and mouse."
+  "h1": "Air Sea Battle：南海空海战（虚构想定）",
+  "h1_en": "Air Sea Battle: the South China Sea (fiction)",
+  "lede": "扩展包 Chains of War 第 11 关。RSI Agent 指挥蓝方两个航母打击群、两个两栖编队和陆基航空兵：6 天内拔掉南海岛礁上的对方基地和舰机，让 4 艘大型舰艇开进菲律宾南部的棉兰老海，并尽量少损失。只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 11 of the Chains of War expansion. The RSI Agent commands two carrier groups, two amphibious groups and land-based air. In 6 days it must knock out the opposing bases, ships and aircraft on the South China Sea islands, bring four capital ships into the Mindanao Sea in the southern Philippines, and keep losses low. It sees only the screen and uses only the keyboard and mouse."
  },
  "review": {
   "title": [
@@ -753,34 +544,34 @@
   [
    "第一步",
    "Step 1",
-   "找到航母（几次丢失又找回）",
-   "Find the carrier (lost and found several times)",
-   "它一直在苏北近岸的浅水区打转。",
-   "It kept circling in shallow water off northern Jiangsu."
+   "舰队出发（进行中）",
+   "The fleet sets out (under way)",
+   "四个编队分散开，经望加锡海峡和苏拉威西海北上棉兰老海。",
+   "The four groups spread out and go north by the Makassar Strait and the Celebes Sea to the Mindanao Sea."
   ],
   [
    "第二步",
    "Step 2",
-   "远程导弹（两波都没成）",
-   "Long-range missiles (two waves failed)",
-   "第一波 24 枚大多被拦下；第二波 7 架巡逻机没开火就被战斗机截住。",
-   "Most of the first 24 were stopped; fighters caught the 7 patrol aircraft of the second wave before they fired."
+   "防空和反潜警戒",
+   "Air and submarine screen",
+   "预警机和战斗机护住舰队，潜艇和反潜机在前面清路。",
+   "Radar planes and fighters cover the fleet; submarines and patrol aircraft clear the way."
   ],
   [
    "第三步",
    "Step 3",
-   "潜艇鱼雷（两次齐射都没击沉）",
-   "Submarine torpedoes (two salvos, no sinking)",
-   "一次在约 3.5 海里打，一次在约 18 海里外打；开火的两艘潜艇都没能回来。",
-   "One from about 3.5 nautical miles, one from about 18; neither boat came back."
+   "远程打击岛礁基地",
+   "Long-range strikes on the island bases",
+   "轰炸机和舰载机在防空圈外发射巡航导弹，先打雷达和防空。",
+   "Bombers and carrier aircraft fire cruise missiles from outside the air defences, radars and SAMs first."
   ],
   [
    "第四步",
    "Step 4",
-   "第三次鱼雷齐射（击沉）",
-   "Third torpedo salvo (carrier sunk)",
-   "最后两艘潜艇中的一艘悄悄靠到约 5 海里，向航母分配全部 16 条重型鱼雷。",
-   "One of the last two submarines crept to about 5 nautical miles and put all 16 of its heavy torpedoes on the carrier."
+   "清扫并抵达",
+   "Mop up and arrive",
+   "清掉剩下的舰机，四艘大舰开进指定海域。",
+   "Clear what is left and bring the four capital ships into the set area."
   ]
  ],
  "plan_note": null,
