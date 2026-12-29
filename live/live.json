@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T18:56:51+08:00",
+ "updated": "2026-12-29T19:02:23+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "16:26",
+  "now": "16:40",
   "score": 2820,
-  "scoreAt": "16:16",
+  "scoreAt": "16:40",
   "rating": "Major Victory",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T18:56:51+08:00"
+  "at": "2026-12-29T19:02:23+08:00"
  },
  "thresholds": [
   1800,
@@ -146,6 +146,11 @@
    "16:16",
    2820,
    "2026-12-29T18:56:51+08:00"
+  ],
+  [
+   "16:40",
+   2820,
+   "2026-12-29T19:02:23+08:00"
   ]
  ],
  "shot": {
@@ -206,11 +211,11 @@
   ],
   [
    "得分",
-   "+2120（评分刻度 1800 / 2280 / 2760）",
-   "15:44",
+   "+2820（大胜；最高到过 +3120）",
+   "16:40",
    "Score",
-   "+2120 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T18:22:36+08:00"
+   "+2820 (Major Victory; +3120 at its highest)",
+   "2026-12-29T19:02:23+08:00"
   ],
   [
    "上次尝试",
@@ -222,6 +227,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "16:40",
+   "tag": "战况",
+   "text": "16:31 打到最高 +3120，随后几架 F-16 油尽坠毁，回到 +2820。只剩 20 分钟、大胜线只余 60 分，于是让全部飞机返航。",
+   "en": "+3120 at 16:31, then several F-16s ran out of fuel and crashed: back to +2820. With 20 minutes left and only 60 points above the Major Victory line, every aircraft is ordered home.",
+   "at": "2026-12-29T19:02:23+08:00"
+  },
   {
    "t": "15:56",
    "tag": "得分",
@@ -673,34 +685,34 @@
   [
    "第一步",
    "Step 1",
-   "直升机已撤回",
-   "Helicopters pulled out (done)",
-   "改由固定翼打。",
-   "The jets took over."
+   "第二波战机打掩体（完成）",
+   "The second wave of jets hits the shelters (done)",
+   "16:31 一度打到 +3120。",
+   "+3120 at 16:31."
   ],
   [
    "第二步",
    "Step 2",
-   "第二波战机打掩体（进行中）",
-   "The second wave of jets hits the shelters (under way)",
-   "两次各 12 分钟：+300、+200，零损失。",
-   "Two 12-minute stretches: +300 and +200, no losses."
+   "停飞低空攻击机（完成）",
+   "Low-level attack jets held on the ground (done)",
+   "A-10 对加固掩体作用小，又容易被击落。",
+   "A-10s do little against hardened shelters and are easy to shoot down."
   ],
   [
    "第三步",
    "Step 3",
-   "派出闲置飞机（进行中）",
-   "Idle aircraft sent in (under way)",
-   "7 架无人机已派出，带反装甲炸弹的 6 架 A-10 约 16:10 装好。",
-   "7 drones are on the way; 6 A-10s with anti-armour bombs are ready about 16:10."
+   "全部飞机返航（进行中）",
+   "Every aircraft ordered home (under way)",
+   "几架 F-16 油尽坠毁，每架扣 100 分。",
+   "Several F-16s ran out of fuel and crashed, 100 points each."
   ],
   [
    "第四步",
    "Step 4",
-   "冲 2520 左右（估计的小胜线）",
-   "Reach about 2520, the likely line for a Minor Victory",
-   "得分 2120，还差 400，剩 81 分钟。",
-   "Score 2120, 400 to go with 81 minutes left."
+   "守住大胜到 17:00",
+   "Hold Major Victory until 17:00",
+   "大胜线约 2760，现在 +2820。",
+   "Major Victory starts at about 2760; the score is +2820."
   ]
  ],
  "plan_note": [
