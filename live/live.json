@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T23:51:24+08:00",
+ "updated": "2026-12-29T23:51:44+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -61,19 +61,19 @@
   ],
   [
    "损失",
-   "3 架侦察无人机、1 架电子侦察机、2 架反潜巡逻机",
-   "14:40",
+   "3 架侦察无人机、1 架电子侦察机、2 架反潜巡逻机、1 架预警机",
+   "23:30",
    "Losses",
-   "3 recon drones, 1 SIGINT aircraft, 2 patrol aircraft",
-   "2026-12-29T22:09:25+08:00"
+   "3 recon drones, 1 SIGINT aircraft, 2 patrol aircraft, 1 radar plane",
+   "2026-12-29T23:51:44+08:00"
   ],
   [
    "战果",
-   "对方 2 架舰载机",
-   "15:20",
+   "对方 4 架战斗机",
+   "23:30",
    "Results",
-   "2 enemy carrier fighters",
-   "2026-12-29T22:22:13+08:00"
+   "4 enemy fighters",
+   "2026-12-29T23:51:44+08:00"
   ],
   [
    "得分",
@@ -85,6 +85,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "24:05",
+   "tag": "决策",
+   "text": "重新发现目标：预警机在苏北外海找到一队舰艇（很可能就是航母编队，几个小时里几乎没挪窝），随后被对方战斗机击落。7 架带反舰导弹的巡逻机分两批起飞合击，潜艇也在靠近，F-22 空中加油后掩护。",
+   "en": "Found again: the radar plane picks up a group of ships off northern Jiangsu (very likely the carrier group, hardly moved in hours) and is then shot down by enemy fighters. 7 patrol aircraft with anti-ship missiles take off in two groups for a joint strike, a submarine closes in, and the F-22s refuel to cover them.",
+   "at": "2026-12-29T23:51:44+08:00"
+  },
   {
    "t": "21:10",
    "tag": "战况",
