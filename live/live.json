@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T00:14:56+08:00",
+ "updated": "2026-12-30T00:20:31+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T00:14:56+08:00"
+  "at": "2026-12-30T00:20:31+08:00"
  },
  "thresholds": [
   500
@@ -28,11 +28,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_001456.jpg",
+  "src": "live/shots/auto_002031.jpg",
   "t": "24:38",
   "cap": "第 10 关进行中：第二波合击出发，7 架反潜巡逻机带着反舰导弹飞向苏北外海的舰队。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: the second strike is on its way, 7 patrol aircraft carrying anti-ship missiles to the ships off northern Jiangsu. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T00:14:56+08:00"
+  "at": "2026-12-30T00:20:31+08:00"
  },
  "tally": [
   [
