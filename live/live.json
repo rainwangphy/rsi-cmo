@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T22:20:41+08:00",
+ "updated": "2026-12-29T22:22:13+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -69,11 +69,11 @@
   ],
   [
    "战果",
-   "无",
-   "08:15",
+   "对方 2 架舰载机",
+   "15:20",
    "Results",
-   "none",
-   "2026-12-29T20:06:31+08:00"
+   "2 enemy carrier fighters",
+   "2026-12-29T22:22:13+08:00"
   ],
   [
    "得分",
@@ -85,6 +85,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:20",
+   "tag": "战况",
+   "text": "第一波齐射没能击沉航母：对方舰队打出约 60 枚防空导弹拦截，航母随后高速南下。对方损失 2 架舰载机。下一步：潜艇在它南下的路上设伏，再组织一次多方向合击。",
+   "en": "The first salvo does not sink the carrier: the group fires about 60 air-defence missiles and the carrier then runs south at high speed. The other side loses 2 carrier fighters. Next: submarines lie in wait along its route, and a second strike from several directions.",
+   "at": "2026-12-29T22:22:13+08:00"
+  },
   {
    "t": "14:56",
    "tag": "决策",
