@@ -1,6 +1,6 @@
 {
- "status": "paused",
- "updated": "2026-12-29T18:22:36+08:00",
+ "status": "live",
+ "updated": "2026-12-29T18:35:09+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -207,6 +207,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:44",
+   "tag": "战况",
+   "text": "重启游戏、读取存档后继续：内存从 31.7 GB 降到 3.7 GB。得分 +2120，还剩 1 小时 15 分。",
+   "en": "The game was restarted and the save loaded: its memory use fell from 31.7 GB to 3.7 GB. Score +2120, 1 h 15 min to go.",
+   "at": "2026-12-29T18:35:09+08:00"
+  },
   {
    "t": "15:44",
    "tag": "战况",
