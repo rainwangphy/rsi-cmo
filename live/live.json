@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T17:42:13+08:00",
+ "updated": "2026-12-29T17:47:46+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "15:01",
+  "now": "15:12",
   "score": 1520,
   "scoreAt": "15:00",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T17:41:11+08:00"
+  "at": "2026-12-29T17:47:46+08:00"
  },
  "thresholds": [
   1800,
@@ -124,11 +124,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_174111.jpg",
-  "t": "15:01",
+  "src": "live/shots/auto_174746.jpg",
+  "t": "15:12",
   "cap": "第 9 关第 3 次尝试：阿帕奇直升机打掩体，范围扩到整条西线。",
   "cap_en": "Mission 9, third attempt: Apaches hit the shelters, now along the whole western front.",
-  "at": "2026-12-29T17:41:11+08:00"
+  "at": "2026-12-29T17:47:46+08:00"
  },
  "tally": [
   [
