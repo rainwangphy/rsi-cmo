@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T12:01:31+08:00",
+ "updated": "2026-12-29T12:08:57+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "07:38",
+  "now": "07:50",
   "score": -3200,
   "scoreAt": "08:30",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T12:01:31+08:00"
+  "at": "2026-12-29T12:08:57+08:00"
  },
  "thresholds": [
   1800,
@@ -50,11 +50,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_120131.jpg",
-  "t": "07:38",
+  "src": "live/shots/auto_120856.jpg",
+  "t": "07:50",
   "cap": "第 9 关第 2 次尝试：回到开局重打。",
   "cap_en": "Mission 9, second attempt: back at the start.",
-  "at": "2026-12-29T12:01:31+08:00"
+  "at": "2026-12-29T12:08:57+08:00"
  },
  "tally": [
   [
