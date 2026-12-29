@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-30T04:31:11+08:00",
+ "updated": "2026-12-30T04:38:37+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
-  "now": "51:24",
+  "now": "52:28",
   "score": 0,
-  "scoreAt": "51:24",
+  "scoreAt": "52:28",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T04:31:11+08:00",
+  "at": "2026-12-30T04:38:37+08:00",
   "zulu_day0": "2018-07-21"
  },
  "thresholds": [
@@ -156,14 +156,19 @@
    "51:24",
    0,
    "2026-12-30T04:25:35+08:00"
+  ],
+  [
+   "52:28",
+   0,
+   "2026-12-30T04:36:35+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_043111.jpg",
-  "t": "51:24",
+  "src": "live/shots/auto_043836.jpg",
+  "t": "52:28",
   "cap": "第 10 关进行中：潜艇正悄悄靠近对方编队。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: submarines creep up on the opposing group. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T04:31:11+08:00"
+  "at": "2026-12-30T04:38:37+08:00"
  },
  "tally": [
   [
@@ -209,10 +214,10 @@
   [
    "得分",
    "0（表盘满分 500）",
-   "51:24",
+   "52:28",
    "Score",
    "0 (dial maximum 500)",
-   "2026-12-30T04:25:35+08:00"
+   "2026-12-30T04:36:35+08:00"
   ]
  ],
  "feed": [
