@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T02:33:49+08:00",
+ "updated": "2026-12-30T02:37:41+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -127,11 +127,11 @@
   ],
   [
    "损失",
-   "3 架侦察无人机、1 架电子侦察机、8 架反潜巡逻机、1 架预警机",
-   "26:16",
+   "3 架侦察无人机、1 架电子侦察机、9 架反潜巡逻机、1 架预警机",
+   "35:41",
    "Losses",
-   "3 recon drones, 1 SIGINT aircraft, 8 patrol aircraft, 1 radar plane",
-   "2026-12-30T00:41:45+08:00"
+   "3 recon drones, 1 SIGINT aircraft, 9 patrol aircraft, 1 radar plane",
+   "2026-12-30T02:37:41+08:00"
   ],
   [
    "战果",
@@ -151,6 +151,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "35:41",
+   "tag": "决策",
+   "text": "改用鱼雷打：目标停在浅水里几乎不动，时间还剩 1 天 20 小时，潜艇赶得到。巡逻机发现航母 18 分钟后被战斗机打掉，但位置已经记下。5 艘潜艇北上集结，1 艘留在南面守航线。",
+   "en": "Torpedoes it is: the target sits nearly still in shallow water and 1 day 20 hours remain, enough for the submarines to get there. A fighter shot the patrol aircraft down 18 minutes after the find, but the position is recorded. Five submarines head north; one stays south to guard the route.",
+   "at": "2026-12-30T02:37:41+08:00"
+  },
+  {
+   "t": "35:23",
+   "tag": "战况",
+   "text": "找到航母了。最后一架反潜巡逻机开雷达往西搜索，在苏北近岸大约 20 米深的浅水区发现对方航母和一艘补给舰。它这 12 个多小时基本没挪地方。",
+   "en": "Found it. The last patrol aircraft searched west with its radar on and picked up the opposing carrier and a supply ship in water about 20 m deep off northern Jiangsu. It has hardly moved in more than 12 hours.",
+   "at": "2026-12-30T02:37:41+08:00"
+  },
   {
    "t": "27:57",
    "tag": "RSI",
@@ -497,10 +511,10 @@
   [
    "第一步",
    "Step 1",
-   "找到航母（两次找到，又跟丢了）",
-   "Find the carrier (found twice, lost again)",
-   "第一次定位引来了齐射；第二次的位置很快过时。",
-   "The first fix drew the salvo; the second went stale."
+   "找到航母（第三次，找到了）",
+   "Find the carrier (found, third time)",
+   "苏北近岸的浅水区，和上次定位几乎同一个地方。",
+   "In shallow water off northern Jiangsu, almost where it was last fixed."
   ],
   [
    "第二步",
@@ -513,18 +527,18 @@
   [
    "第三步",
    "Step 3",
-   "潜艇设伏（现在的主力）",
-   "Submarine ambush (now the main effort)",
-   "6 艘潜艇在对方南下的路线上分段等着。",
-   "6 submarines wait in a line along its route south."
+   "潜艇北上集结（现在的主力）",
+   "Submarines converge (now the main effort)",
+   "5 艘往北赶，最近的一艘约 6 小时后进入鱼雷射程；1 艘留在南面守航线。",
+   "Five head north, the nearest within torpedo range in about 6 hours; one stays south to guard the route."
   ],
   [
    "第四步",
    "Step 4",
-   "确认位置后用鱼雷打",
-   "Torpedoes once it is found",
-   "预警机整备好后在后方盯着，给潜艇报位置。",
-   "The radar plane returns after turnaround and cues the submarines from a safe distance."
+   "到位后用鱼雷打",
+   "Torpedoes once in range",
+   "预警机和电子侦察机整备好后接手盯位置。",
+   "The radar and SIGINT aircraft take over tracking once they are ready."
   ]
  ],
  "plan_note": null,
