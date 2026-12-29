@@ -283,7 +283,7 @@ const RECORD=[
  ["The One Two Punch","Chains of War 第 6 关","Chains of War 6","首局即赢","won first time","200，Minor Victory","200, Minor Victory",1,"接触先等声呐归类再转向；雷区下潜、12 节安静通过。","Let sonar classify contacts before turning; past the mines deep and quiet at 12 knots."],
  ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","−1725，运输机出动太早","−1725, transports sent too early","2250，Minor Victory（第 3 次，中途读档 3 次）","2250, Minor Victory (3rd try, 3 reloads)",1,"先在防区外打掉空降场里的防空，再放运输机；落在框外的伞兵要走进框内才得分。","Cleared the air defences in the drop zone from a distance first; paratroops had to walk into the box to score."],
  ["Taiwan Blitz","Chains of War 第 8 关","Chains of War 8","首局即赢","won first time","3085，Major Victory","3085, Major Victory",1,"开局电磁脉冲和弹道导弹打掉雷达、防空和地面上的飞机；32 枚反辐射导弹一次击沉 3 艘护卫舰。","EMP and ballistic missiles first took out radars, air defences and parked aircraft; later 32 anti-radiation missiles sank three frigates at once."],
- ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","—","—","进行中","in progress",null,"先用反辐射导弹压制雷达和防空导弹，再放掩体、跑道和装甲目标的打击。","Anti-radiation missiles on radars and SAMs first, then the strikes on shelters, runways and armour."],
+ ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","第 1 次 −3200，重开","1st try −3200, restarted","进行中","in progress",null,"远距离弹药打火炮掩体和防空阵地，反辐射导弹在后方巡逻；短程弹药的飞机最后出动。","Stand-off weapons on artillery sites and SAMs, an anti-radiation patrol behind the line; short-range aircraft go last."],
  ["贝尔格拉诺号","历史复盘","Replay","5 局过 1 局","1 of 5","5 局全过","5 of 5",1,"反复改写同一段自动打法程序，对局中不调用大模型。","Rewriting one playing program again and again; no model calls during play."],
  ["洞海海战","历史复盘","Replay","6 座建筑打掉 4 座","4 of 6 buildings","Triumph（单局）","Triumph (one game)",1,"修掉在编制列表里选错船的程序错误。","Fixed a bug that picked the wrong ship in the order of battle."],
  ["水面战教程 1–5","自动打法程序","automatic programs","—","—","第 1、2、3、5 关 5/5 Triumph","1, 2, 3 and 5: Triumph in 5 of 5",1,"第 4 关能通但不稳定，不算打通。","No. 4 can be won but not reliably, so it does not count."],
@@ -314,6 +314,7 @@ const KNOW=[
   ["远程弹药开局就手动分给最硬的目标。","Allocate long-range weapons to the hardest targets by hand at the start.","1"],
   ["凭印象的判断要先试：试射几枚就知道掩体打不打得动。","Test what you assume: a few missiles show whether a bunker falls.","5"],
   ["看打击半径选挂载：重挂载够不到就换轻的。","Pick loadouts by strike radius: if the heavy one cannot reach, take the lighter one.","7"],
+  ["别让带短程弹药的飞机闯防空射程去压制：90 分钟丢了 25 架，只能重开。","Do not send short-range aircraft into SAM coverage to suppress it: 25 aircraft lost in 90 minutes and a restart.","9"],
   ["开局先把全部兵力和每个机场的出动清单读一遍：有弹道导弹营和反辐射挂载的飞机闲置了很久。","Read the whole order of battle and every base's ready list at the start: missile battalions and anti-radiation aircraft sat idle for hours.","8"],
   ["弹道导弹打机库和停机坪，摧毁敌机最多；反辐射导弹能打开着雷达的军舰。","Ballistic missiles on hangars and parking destroy the most aircraft; anti-radiation missiles can hit a ship with its radar on.","8"],
  ]],
@@ -337,6 +338,8 @@ const KNOW=[
   ["弹窗之后看一眼时间倍率，它可能掉回 1 倍。","After a pop-up, check time compression; it may drop to 1x.","4"],
   ["大局里展开联系人列表会卡几分钟：等它，别结束进程。","Expanding the contact list in a big game hangs it for minutes: wait, do not kill it.","4"],
   ["地图读数出错会把视角甩很远：给平移和缩放设上限。","A misread can fling the map far away: cap how far one pan or zoom may go.","7"],
+  ["先打一局摸清计分记录：哪些目标值分、值多少，再决定打什么。","Learn the scoring from a first try: which targets count and for how much, then choose.","9"],
+  ["弹窗按钮的位置随消息长短变化：按图标认按钮，不按固定坐标。","Pop-up buttons move with the message length: find them by their icon, not by fixed position.","9"],
  ]],
 ];
 function know(){

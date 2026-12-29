@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T10:20:14+08:00",
+ "updated": "2026-12-29T10:25:15+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "08:30",
-  "score": -3200,
-  "scoreAt": "08:30",
+  "now": "07:01",
+  "score": 0,
+  "scoreAt": "07:01",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T10:20:14+08:00"
+  "at": "2026-12-29T10:25:15+08:00"
  },
  "thresholds": [
   1800,
@@ -21,50 +21,15 @@
   [
    "07:00",
    0,
-   "2026-12-29T09:18:55+08:00"
-  ],
-  [
-   "07:01",
-   0,
-   "2026-12-29T09:24:30+08:00"
-  ],
-  [
-   "07:32",
-   -800,
-   "2026-12-29T09:31:01+08:00"
-  ],
-  [
-   "07:42",
-   -1500,
-   "2026-12-29T09:37:31+08:00"
-  ],
-  [
-   "07:52",
-   -2300,
-   "2026-12-29T09:48:36+08:00"
-  ],
-  [
-   "08:04",
-   -2600,
-   "2026-12-29T09:59:48+08:00"
-  ],
-  [
-   "08:12",
-   -3000,
-   "2026-12-29T10:08:08+08:00"
-  ],
-  [
-   "08:30",
-   -3200,
-   "2026-12-29T10:20:14+08:00"
+   "2026-12-29T10:25:15+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_102014.jpg",
-  "t": "08:30",
-  "cap": "第 9 关进行中：先压制雷达和防空导弹。",
-  "cap_en": "Mission 9 in progress: suppressing radars and SAMs first.",
-  "at": "2026-12-29T10:20:14+08:00"
+  "src": "live/shots/m9_restart.jpg",
+  "t": "07:01",
+  "cap": "第 2 次尝试，回到开局（游戏时间 07:01）：蓝色是我方，红色和黄色是已知的敌方雷达、防空和目标。",
+  "cap_en": "Second attempt, back at the start (07:01 game time): our side in blue; known enemy radars, air defences and targets in red and yellow.",
+  "at": "2026-12-29T10:25:15+08:00"
  },
  "tally": [
   [
@@ -93,27 +58,27 @@
   ],
   [
    "损失",
-   "无",
-   "07:02",
+   "无（本次）",
+   "07:01",
    "Losses",
-   "none",
-   "2026-12-29T09:18:55+08:00"
+   "none (this attempt)",
+   "2026-12-29T10:25:15+08:00"
   ],
   [
    "消耗",
-   "无",
-   "07:02",
+   "无（本次）",
+   "07:01",
    "Expended",
-   "none",
-   "2026-12-29T09:18:55+08:00"
+   "none (this attempt)",
+   "2026-12-29T10:25:15+08:00"
   ],
   [
    "战果",
-   "无",
-   "07:02",
+   "无（本次）",
+   "07:01",
    "Results",
-   "none",
-   "2026-12-29T09:18:55+08:00"
+   "none (this attempt)",
+   "2026-12-29T10:25:15+08:00"
   ],
   [
    "得分",
@@ -122,9 +87,31 @@
    "Score",
    "0 (dial marks 1800 / 2280 / 2760)",
    "2026-12-29T09:18:55+08:00"
+  ],
+  [
+   "上次尝试",
+   "90 分钟 −3200 分，丢了 25 架飞机，回到开局重打",
+   "07:01",
+   "First attempt",
+   "−3200 after 90 minutes with 25 aircraft lost; restarted",
+   "2026-12-29T10:25:15+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "07:01",
+   "tag": "决策",
+   "text": "第 2 次尝试，回到开局。计分记录里学到：摧毁一处加固火炮掩体或防空阵地 +100，丢一架飞机或一处设施 −100。这次只让远距离弹药靠近，带反辐射导弹的飞机在停战线后方巡逻，带短程弹药的飞机等防空压下去再出动。",
+   "en": "Second attempt, back at the start. The scoring log taught: +100 for each hardened artillery site or air-defence site destroyed, −100 for each aircraft or facility lost. This time only stand-off weapons go close, anti-radiation aircraft patrol behind the armistice line, and aircraft with short-range weapons wait until the air defences are down.",
+   "at": "2026-12-29T10:25:15+08:00"
+  },
+  {
+   "t": "08:30",
+   "tag": "RSI",
+   "text": "第 1 次尝试（90 分钟，−3200 分）当作侦察：让带短程弹药的飞机进防空导弹和肩扛导弹的射程是主要亏损；分值从计分记录里学到；又修了自动处理弹窗的脚本：按钮位置随消息长短变化，改成认按钮图标。",
+   "en": "The first try (90 minutes, −3200) is kept as reconnaissance: sending short-range aircraft into SAM and shoulder-fired coverage caused most of the loss; the point values came from the scoring log; and the pop-up handler was fixed, as button positions move with the message length, so it now finds them by their icon.",
+   "at": "2026-12-29T10:25:15+08:00"
+  },
   {
    "t": "07:02",
    "tag": "决策",
@@ -387,34 +374,34 @@
   [
    "第一步",
    "Step 1",
-   "压制雷达和防空导弹（进行中）",
-   "Suppress radars and SAMs (under way)",
-   "28 架带反辐射导弹的战斗机打 40 个目标。",
-   "28 fighters with anti-radiation missiles on 40 targets."
+   "反辐射导弹在停战线后方巡逻（进行中）",
+   "Anti-radiation patrol behind the armistice line (under way)",
+   "雷达一开机就打，不往里闯。",
+   "Shoot radars when they emit; do not push in."
   ],
   [
    "第二步",
    "Step 2",
-   "掩体和跑道",
-   "Shelters and runways",
-   "72 架对付 96 个加固火炮掩体，38 架对付 17 条跑道和滑行道。",
-   "72 aircraft on 96 hardened artillery shelters, 38 on 17 runways and taxiways."
+   "远距离弹药打火炮掩体和防空阵地",
+   "Stand-off weapons on artillery sites and SAMs",
+   "每摧毁一处 +100：这是得分的主要来源。",
+   "+100 for each site destroyed: the main source of points."
   ],
   [
    "第三步",
    "Step 3",
-   "装甲和机械化部队",
-   "Armour and mechanised forces",
-   "39 架攻击机、轰炸机打 16 个移动目标。",
-   "39 attack aircraft and bombers on 16 mobile contacts."
+   "防空压下去后再打跑道和装甲",
+   "Runways and armour once air defences are down",
+   "短程弹药的飞机最后出动。",
+   "Short-range weapons go last."
   ],
   [
    "第四步",
    "Step 4",
-   "应对反击",
-   "Meet the counter-attack",
-   "72 架阿帕奇待命。",
-   "72 Apaches held ready."
+   "应对反击和近距支援呼叫",
+   "Meet the counter-attack and support calls",
+   "阿帕奇待命。",
+   "Apaches held ready."
   ]
  ],
  "plan_note": [
