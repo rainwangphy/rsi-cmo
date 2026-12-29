@@ -1,16 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T00:55:44+08:00",
+ "updated": "2026-12-30T00:58:17+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
   "now": "27:57",
   "score": 0,
-  "scoreAt": "09:55",
+  "scoreAt": "26:16",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T00:55:44+08:00"
+  "at": "2026-12-30T00:55:44+08:00",
+  "zulu_day0": "2018-07-21"
  },
  "thresholds": [
   500
@@ -25,6 +26,26 @@
    "09:55",
    0,
    "2026-12-29T20:35:26+08:00"
+  ],
+  [
+   "11:28",
+   0,
+   "2026-12-29T21:05:59+08:00"
+  ],
+  [
+   "15:31",
+   0,
+   "2026-12-29T22:11:49+08:00"
+  ],
+  [
+   "23:16",
+   0,
+   "2026-12-29T23:41:06+08:00"
+  ],
+  [
+   "26:16",
+   0,
+   "2026-12-30T00:31:48+08:00"
   ]
  ],
  "shot": {
@@ -424,34 +445,34 @@
   [
    "第一步",
    "Step 1",
-   "找到航母（进行中）",
-   "Find the carrier (under way)",
-   "侦察无人机、电子侦察机和预警机前出。",
-   "Recon drones, a SIGINT aircraft and an AEW aircraft forward."
+   "找到航母（两次找到，又跟丢了）",
+   "Find the carrier (found twice, lost again)",
+   "第一次定位引来了齐射；第二次的位置很快过时。",
+   "The first fix drew the salvo; the second went stale."
   ],
   [
    "第二步",
    "Step 2",
-   "防区外一次齐射",
-   "One salvo from outside",
-   "轰炸机挂 24 枚远程反舰导弹，在对方防空够不到的地方发射。",
-   "A bomber with 24 long-range anti-ship missiles fires from beyond the air defences."
+   "远程齐射（两波都没成）",
+   "Salvos from range (both failed)",
+   "第一波 24 枚远程反舰导弹被拦下；第二波 7 架巡逻机没开火就被战斗机截住。",
+   "The first 24 long-range missiles were stopped; in the second wave fighters caught the 7 patrol aircraft before they fired."
   ],
   [
    "第三步",
    "Step 3",
-   "潜艇设伏（进行中）",
-   "Submarine ambush (under way)",
-   "两艘常规潜艇在黄海拦截，核潜艇向南机动。",
-   "Two diesel boats wait in the Yellow Sea; the nuclear boats move south."
+   "潜艇设伏（现在的主力）",
+   "Submarine ambush (now the main effort)",
+   "6 艘潜艇在对方南下的路线上分段等着。",
+   "6 submarines wait in a line along its route south."
   ],
   [
    "第四步",
    "Step 4",
-   "补刀",
-   "Finish it",
-   "没沉就用反潜巡逻机的反舰导弹和鱼雷补。",
-   "If it survives: patrol-aircraft missiles and torpedoes."
+   "确认位置后用鱼雷打",
+   "Torpedoes once it is found",
+   "预警机整备好后在后方盯着，给潜艇报位置。",
+   "The radar plane returns after turnaround and cues the submarines from a safe distance."
   ]
  ],
  "plan_note": null,
