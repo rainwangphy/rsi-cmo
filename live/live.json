@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T06:20:00+08:00",
+ "updated": "2026-12-30T06:25:14+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -252,19 +252,19 @@
   ],
   [
    "损失",
-   "2 艘潜艇、3 架 F-22、2 架预警机、2 架电子侦察机、3 架侦察无人机、9 架反潜巡逻机",
-   "49:11",
+   "4 艘潜艇、3 架 F-22、2 架预警机、2 架电子侦察机、3 架侦察无人机、9 架反潜巡逻机",
+   "55:18",
    "Losses",
-   "2 submarines, 3 F-22, 2 radar planes, 2 SIGINT aircraft, 3 recon drones, 9 patrol aircraft",
-   "2026-12-30T04:19:52+08:00"
+   "4 submarines, 3 F-22, 2 radar planes, 2 SIGINT aircraft, 3 recon drones, 9 patrol aircraft",
+   "2026-12-30T06:25:14+08:00"
   ],
   [
    "战果",
-   "对方 12 架战斗机；航母轻伤",
-   "41:15",
+   "对方 14 架战斗机、3 架直升机；航母早先观察到轻伤",
+   "56:09",
    "Results",
-   "12 enemy fighters; carrier lightly damaged",
-   "2026-12-30T03:15:33+08:00"
+   "14 enemy fighters, 3 helicopters; light damage to the carrier seen earlier",
+   "2026-12-30T06:25:14+08:00"
   ],
   [
    "得分",
@@ -276,6 +276,41 @@
   ]
  ],
  "feed": [
+  {
+   "t": "56:09",
+   "tag": "决策",
+   "text": "还剩 2 艘潜艇，放慢到 8 节和 5 节静静靠上去，大约 8 小时后到位；战斗机这次配好加油机再出动。离任务结束还有约 24 小时。",
+   "en": "Two submarines remain. They slow to 8 and 5 knots to creep in, arriving in about 8 hours; next time the fighters go with their refuelling arranged. About 24 hours remain.",
+   "at": "2026-12-30T06:25:14+08:00"
+  },
+  {
+   "t": "55:18",
+   "tag": "战况",
+   "text": "第二艘潜艇也被击沉，对方没有舰艇沉没的记录，很可能是因为开火时用的是 15 分钟前的位置。去投弹的战斗机也因为油量不够半路返航，加油是我没安排好。",
+   "en": "The second submarine is sunk too, and no enemy ship is recorded lost, most likely because we fired on a position 15 minutes old. The fighter-bombers also turned back short of fuel: I did not arrange their refuelling properly.",
+   "at": "2026-12-30T06:25:14+08:00"
+  },
+  {
+   "t": "54:53",
+   "tag": "决策",
+   "text": "编队重新出现在探测图上，第二艘潜艇在约 18 海里外一口气打出 12 枚重型鱼雷。",
+   "en": "The group shows up on the plot again, and a second submarine fires 12 heavy torpedoes from about 18 nautical miles.",
+   "at": "2026-12-30T06:25:14+08:00"
+  },
+  {
+   "t": "53:02",
+   "tag": "战况",
+   "text": "航母没有沉；开火的潜艇在撤离时被击沉。",
+   "en": "The carrier stays afloat; the submarine that fired is sunk while getting away.",
+   "at": "2026-12-30T06:25:14+08:00"
+  },
+  {
+   "t": "52:28",
+   "tag": "决策",
+   "text": "最近的潜艇发现航母就在约 3.5 海里外，立刻打出能发射的全部 6 枚鱼雷和 2 枚反舰导弹。",
+   "en": "The nearest submarine finds the carrier only about 3.5 nautical miles away and at once fires all it can: 6 torpedoes and 2 anti-ship missiles.",
+   "at": "2026-12-30T06:25:14+08:00"
+  },
   {
    "t": "49:11",
    "tag": "决策",
@@ -671,34 +706,34 @@
   [
    "第一步",
    "Step 1",
-   "盯住航母（重新锁定）",
-   "Keep hold of the carrier (re-acquired)",
-   "战斗机雷达又找到了编队：还在苏北浅水区原地打转。",
-   "Fighter radar found the group again, still circling in shallow water off northern Jiangsu."
+   "找到航母（几次丢失又找回）",
+   "Find the carrier (lost and found several times)",
+   "它一直在苏北近岸的浅水区打转，位置变化不大。",
+   "It keeps circling in the same shallow water off northern Jiangsu."
   ],
   [
    "第二步",
    "Step 2",
-   "远程齐射（两波都没成）",
-   "Salvos from range (both failed)",
-   "第一波 24 枚远程反舰导弹大多被拦下；第二波 7 架巡逻机没开火就被战斗机截住。",
-   "Most of the first 24 long-range missiles were stopped; in the second wave fighters caught the 7 patrol aircraft before they fired."
+   "远程导弹（两波都没成）",
+   "Long-range missiles (two waves failed)",
+   "第一波 24 枚大多被拦下；第二波 7 架巡逻机没开火就被战斗机截住。",
+   "Most of the first 24 were stopped; fighters caught the 7 patrol aircraft of the second wave before they fired."
   ],
   [
    "第三步",
    "Step 3",
-   "两路潜艇靠近（正在进行）",
-   "Two submarines close in (under way)",
-   "最近的一艘静悄悄靠到 5 海里内；射程约 21 海里的那艘从南面赶来，约 4 小时后到位。",
-   "The nearest creeps to within 5 nautical miles; the boat whose torpedoes reach about 21 comes up from the south, in about 4 hours."
+   "潜艇鱼雷（两次齐射都没击沉）",
+   "Submarine torpedoes (two salvos, no sinking)",
+   "一艘抵近到约 3.5 海里打，一艘在约 18 海里外打，共 18 枚鱼雷；两艘潜艇都没能回来。",
+   "One boat fired from about 3.5 nautical miles, one from about 18: 18 torpedoes in all. Neither boat came back."
   ],
   [
    "第四步",
    "Step 4",
-   "鱼雷加反舰导弹一起打",
-   "Torpedoes and missiles together",
-   "战斗机清理反潜飞机，给潜艇打掩护。",
-   "Fighters clear away the anti-submarine aircraft to cover the boats."
+   "最后两艘潜艇（正在靠近）",
+   "The last two submarines (closing in)",
+   "慢速静音靠上去，战斗机带着加油机掩护、报位置，拿到新的位置再开火。",
+   "They creep in quietly while fighters, with tankers, cover them and report positions; they fire only on a fresh fix."
   ]
  ],
  "plan_note": null,
