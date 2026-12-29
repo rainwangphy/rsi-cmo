@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T12:16:42+08:00",
+ "updated": "2026-12-29T12:28:42+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "07:50",
+  "now": "08:10",
   "score": -1000,
   "scoreAt": "07:49",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T12:16:42+08:00"
+  "at": "2026-12-29T12:28:42+08:00"
  },
  "thresholds": [
   1800,
@@ -34,11 +34,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m9_try3.jpg",
-  "t": "07:50",
-  "cap": "第 3 次尝试：蓝色是我方，红色和黄色是已知的敌方雷达、防空和目标，红色方块是巡逻区和打击区。",
-  "cap_en": "Third attempt: our side in blue; known enemy radars, air defences and targets in red and yellow; the red blocks are the patrol and strike zones.",
-  "at": "2026-12-29T12:16:42+08:00"
+  "src": "live/shots/auto_122842.jpg",
+  "t": "08:10",
+  "cap": "第 9 关第 3 次尝试：地面巡逻直飞投弹。",
+  "cap_en": "Mission 9, third attempt: a ground patrol flying straight in.",
+  "at": "2026-12-29T12:28:42+08:00"
  },
  "tally": [
   [
