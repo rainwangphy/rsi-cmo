@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T21:24:10+08:00",
+ "updated": "2026-12-29T21:34:20+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-29T21:24:10+08:00"
+  "at": "2026-12-29T21:34:20+08:00"
  },
  "thresholds": [
   500
@@ -28,11 +28,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_212410.jpg",
+  "src": "live/shots/auto_213420.jpg",
   "t": "12:11",
   "cap": "第 10 关进行中：青岛外海有水面目标，正在确认身份。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: surface contacts off Qingdao, being identified. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-29T21:24:10+08:00"
+  "at": "2026-12-29T21:34:20+08:00"
  },
  "tally": [
   [
