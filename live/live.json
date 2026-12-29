@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T18:09:09+08:00",
+ "updated": "2026-12-29T18:09:15+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -191,11 +191,11 @@
   ],
   [
    "得分",
-   "+1520（评分刻度 1800 / 2280 / 2760）",
-   "15:01",
+   "+1920（评分刻度 1800 / 2280 / 2760）",
+   "15:27",
    "Score",
-   "+1520 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T17:42:13+08:00"
+   "+1920 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T18:09:15+08:00"
   ],
   [
    "上次尝试",
@@ -207,6 +207,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:27",
+   "tag": "战况",
+   "text": "固定翼第二波开始见效：12 分钟 +300、零损失，得分升到 +1920，评级从“灾难”变为“重大失败”。又查出一批一直闲置的无人机和 A-10，全部派去打地面目标。",
+   "en": "The second wave of jets is paying off: +300 in 12 minutes without a loss, score up to +1920 and the rating from Disaster to Major Defeat. Idle drones and A-10s found on the ground were sent in too.",
+   "at": "2026-12-29T18:09:15+08:00"
+  },
   {
    "t": "15:01",
    "tag": "决定",
@@ -623,26 +630,34 @@
   [
    "第一步",
    "Step 1",
-   "直升机全部返航（已下令）",
-   "All helicopters ordered home (done)",
-   "西线损失大于战果，停止用直升机硬打。",
-   "In the west they were losing more than they gained."
+   "直升机已撤回",
+   "Helicopters pulled out (done)",
+   "改由固定翼打。",
+   "The jets took over."
   ],
   [
    "第二步",
    "Step 2",
-   "第二波战机装弹出动（进行中）",
-   "The second wave of jets is re-arming (under way)",
-   "大邱的 F-16 约 15:20、忠州和瑞山的 F-16 约 15:30 装好弹。",
-   "F-16s at Daegu are ready about 15:20, at Chungju and Seosan about 15:30."
+   "第二波战机打掩体（进行中）",
+   "The second wave of jets hits the shelters (under way)",
+   "12 分钟 +300，零损失。",
+   "+300 in 12 minutes with no losses."
   ],
   [
    "第三步",
    "Step 3",
-   "打到 17:00，记录成绩",
-   "Play to 17:00 and record the result",
-   "这一局大概率赢不了，教训记下来。",
-   "A win is unlikely this time; the lessons are kept."
+   "把闲置的飞机都派出去",
+   "Send in every idle aircraft",
+   "又派出 7 架无人机和 9 架 A-10（其中 6 架带打装甲的制导炸弹，约 16:10 装好）。",
+   "7 more drones and 9 A-10s ordered in (6 with guided anti-armour bombs, ready about 16:10)."
+  ],
+  [
+   "第四步",
+   "Step 4",
+   "打到 17:00",
+   "Play to 17:00",
+   "得分 1920，离 2280 还差 360。",
+   "Score 1920, 360 short of the 2280 mark."
   ]
  ],
  "plan_note": [
