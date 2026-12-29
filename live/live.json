@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-30T06:25:14+08:00",
+ "updated": "2026-12-30T06:33:35+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
-  "now": "56:05",
+  "now": "58:04",
   "score": 0,
-  "scoreAt": "56:02",
+  "scoreAt": "58:04",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T06:20:00+08:00",
+  "at": "2026-12-30T06:33:35+08:00",
   "zulu_day0": "2018-07-21"
  },
  "thresholds": [
@@ -216,14 +216,19 @@
    "56:02",
    0,
    "2026-12-30T06:17:26+08:00"
+  ],
+  [
+   "58:04",
+   0,
+   "2026-12-30T06:30:44+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_062000.jpg",
-  "t": "56:05",
-  "cap": "第 10 关进行中：潜艇正悄悄靠近对方编队。蓝色是己方，黄色和红色是探测到的对方。",
-  "cap_en": "Mission 10 in progress: submarines creep up on the opposing group. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T06:20:00+08:00"
+  "src": "live/shots/auto_063335.jpg",
+  "t": "58:04",
+  "cap": "第 10 关进行中：两次鱼雷齐射都没击沉航母，最后两艘潜艇正慢慢靠近。蓝色是己方，黄色和红色是探测到的对方。",
+  "cap_en": "Mission 10 in progress: two torpedo salvos have not sunk the carrier; the last two submarines creep closer. Ours in blue; the opposing side as detected in yellow and red.",
+  "at": "2026-12-30T06:33:35+08:00"
  },
  "tally": [
   [
@@ -269,10 +274,10 @@
   [
    "得分",
    "0（表盘满分 500）",
-   "56:02",
+   "58:04",
    "Score",
    "0 (dial maximum 500)",
-   "2026-12-30T06:17:26+08:00"
+   "2026-12-30T06:30:44+08:00"
   ]
  ],
  "feed": [
