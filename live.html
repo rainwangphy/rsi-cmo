@@ -94,11 +94,13 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 .record .r.ok{color:var(--good)}
 .record .lab{display:none}
 
-.know{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px 24px}
-.know>li{border-top:3px solid var(--ink);padding-top:10px}
-.know ul li{padding:7px 0;border-top:1px solid #c6cbc6;font-size:14px;line-height:1.6}
-.know ul li:first-child{border-top:0;padding-top:4px}
-.know small{color:var(--dim);font-size:12.5px;white-space:nowrap;margin-left:6px}
+.know>li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:0 24px;border-top:1px solid #9aa29a;padding:10px 0 4px}
+.know>li:first-child{border-top:3px solid var(--ink)}
+.know h3{margin:0;font-size:15px;line-height:1.5}
+.know h3 small{display:block;font-size:12.5px;font-weight:400;color:var(--dim)}
+.know ul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;align-content:start}
+.know ul li{padding-bottom:7px;font-size:14px;line-height:1.6}
+.know ul small{color:var(--dim);font-size:12.5px;white-space:nowrap;margin-left:6px}
 
 .cycle{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
 .cycle li{position:relative;border-top:3px solid var(--ink);padding:12px 24px 0 0}
@@ -127,7 +129,6 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 @media(max-width:980px){
 .hero .wrap,.report,.log{grid-template-columns:minmax(0,1fr)}
 .cycle{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
-.know{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 @media(max-width:700px){
 .hero{padding-top:0}
@@ -141,7 +142,8 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 .feed li{grid-template-columns:76px minmax(0,1fr) 82px;gap:4px 10px}
 .changes li{grid-template-columns:76px minmax(0,1fr)}
 .changes{margin-inline:-18px;padding-inline:18px}
-.cycle,.know{grid-template-columns:minmax(0,1fr)}
+.cycle,.know>li,.know ul{grid-template-columns:minmax(0,1fr)}
+.know h3 small{display:inline;margin-left:7px}
 .record,.record tbody,.record tr,.record td{display:block}
 .record thead{display:none}
 .record tr{border-top:1px solid #c6cbc6;padding-block:9px}
@@ -222,7 +224,7 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 
 <section class="band grey" id="past"><div class="wrap">
 <div class="top"><h2><t-zh>过往战绩与经验</t-zh><t-en>Past results and lessons</t-en></h2>
-<p><t-zh>战役各关是现场指挥，没有重复评测；历史复盘和教程由自动打法程序打。</t-zh><t-en>Campaign missions are commanded live and not repeated; the historical replays and tutorials are played by automatic programs.</t-en></p></div>
+<p><t-zh>按时间排列，新的在上。战役各关是现场指挥，没有重复评测；历史复盘和教程由自动打法程序打。</t-zh><t-en>Newest first. Campaign missions are commanded live and not repeated; the historical replays and tutorials are played by automatic programs.</t-en></p></div>
 <table class="record num" id="record"></table>
 <h3 class="h"><t-zh>记下的经验</t-zh><t-en>Lessons kept</t-en></h3>
 <ol class="know" id="know"></ol>
@@ -273,17 +275,16 @@ function clocks(){
   (run?`<span>${T("本局开打于","Broadcast began")} <b>${RL(g.began)}</b>${T("，已进行 "+run[0],", "+run[1]+" so far")}</span>`:"");
 }
 
-// earlier games: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
+// earlier games, newest first; the game under way joins when it ends: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
 const RECORD=[
- ["Blue Dawn","Chains of War 第 1 关","Chains of War 1","−100，再是 1100","−100, then 1100","1900，Major Victory，零损失","1900, Major Victory, no losses",1,"开局就机动规避；远程弹药先手动分给最硬的目标；火炮停车再开火。","Manoeuvre from the start, give long-range weapons to the hardest targets by hand first, stop the guns before firing."],
- ["God of War","Chains of War 第 2 关","Chains of War 2","−23，丢 7 架飞机","−23, seven aircraft lost","60，Minor Victory","60, Minor Victory",1,"绕开远程防空，后期只打孤立的目标捡分。","Stayed clear of the long-range air defences and picked up late points from isolated targets."],
- ["Push","Chains of War 第 3 关","Chains of War 3","打了 7 局","7 games","还没赢，先放下","Not won, set aside",0,"摸到了目标活动区，但没能在同一局里把两艘潜艇都找到击沉。","Found where the targets operate but never sank both submarines in one game."],
- ["Salvo","Chains of War 第 4 关","Chains of War 4","停在 1080，Major Defeat","stuck at 1080, Major Defeat","2290，Major Victory","2290, Major Victory",1,"每个营只给够得着的目标；后期框选新基地加进打击清单。","Each battalion got only targets within reach; a new base was box-selected into the strike list late on."],
- ["Nightmares","Chains of War 第 5 关","Chains of War 5","−600","−600","900，Average，还没赢","900, Average, not won",0,"巡航导弹一次齐射、护航走在轰炸机前面；大型指挥掩体和一座山体掩体还在。","One cruise-missile salvo and escorts ahead of the bombers; the large bunker and one mountain bunker remain."],
- ["The One Two Punch","Chains of War 第 6 关","Chains of War 6","首局即赢","won first time","200，Minor Victory","200, Minor Victory",1,"接触先等声呐归类再转向；雷区下潜、12 节安静通过。","Let sonar classify contacts before turning; past the mines deep and quiet at 12 knots."],
- ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","−1725，运输机出动太早","−1725, transports sent too early","2250，Minor Victory（第 3 次，中途读档 3 次）","2250, Minor Victory (3rd try, 3 reloads)",1,"先在防区外打掉空降场里的防空，再放运输机；落在框外的伞兵要走进框内才得分。","Cleared the air defences in the drop zone from a distance first; paratroops had to walk into the box to score."],
  ["Taiwan Blitz","Chains of War 第 8 关","Chains of War 8","首局即赢","won first time","3085，Major Victory","3085, Major Victory",1,"开局电磁脉冲和弹道导弹打掉雷达、防空和地面上的飞机；32 枚反辐射导弹一次击沉 3 艘护卫舰。","EMP and ballistic missiles first took out radars, air defences and parked aircraft; later 32 anti-radiation missiles sank three frigates at once."],
- ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","两次 −3200，重开","two tries at −3200, restarted","进行中","in progress",null,"地面巡逻区直飞打掩体和阵地，每处一次投 2 到 4 枚；不用会绕远的打击任务。","A ground patrol zone flies straight to shelters and sites, 2 to 4 weapons each per pass; no routed strike missions."],
+ ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","−1725，运输机出动太早","−1725, transports sent too early","2250，Minor Victory（第 3 次，中途读档 3 次）","2250, Minor Victory (3rd try, 3 reloads)",1,"先在防区外打掉空降场里的防空，再放运输机；落在框外的伞兵要走进框内才得分。","Cleared the air defences in the drop zone from a distance first; paratroops had to walk into the box to score."],
+ ["The One Two Punch","Chains of War 第 6 关","Chains of War 6","首局即赢","won first time","200，Minor Victory","200, Minor Victory",1,"接触先等声呐归类再转向；雷区下潜、12 节安静通过。","Let sonar classify contacts before turning; past the mines deep and quiet at 12 knots."],
+ ["Nightmares","Chains of War 第 5 关","Chains of War 5","−600","−600","900，Average，还没赢","900, Average, not won",0,"巡航导弹一次齐射、护航走在轰炸机前面；大型指挥掩体和一座山体掩体还在。","One cruise-missile salvo and escorts ahead of the bombers; the large bunker and one mountain bunker remain."],
+ ["Salvo","Chains of War 第 4 关","Chains of War 4","停在 1080，Major Defeat","stuck at 1080, Major Defeat","2290，Major Victory","2290, Major Victory",1,"每个营只给够得着的目标；后期框选新基地加进打击清单。","Each battalion got only targets within reach; a new base was box-selected into the strike list late on."],
+ ["Push","Chains of War 第 3 关","Chains of War 3","打了 7 局","7 games","还没赢，先放下","Not won, set aside",0,"摸到了目标活动区，但没能在同一局里把两艘潜艇都找到击沉。","Found where the targets operate but never sank both submarines in one game."],
+ ["God of War","Chains of War 第 2 关","Chains of War 2","−23，丢 7 架飞机","−23, seven aircraft lost","60，Minor Victory","60, Minor Victory",1,"绕开远程防空，后期只打孤立的目标捡分。","Stayed clear of the long-range air defences and picked up late points from isolated targets."],
+ ["Blue Dawn","Chains of War 第 1 关","Chains of War 1","−100，再是 1100","−100, then 1100","1900，Major Victory，零损失","1900, Major Victory, no losses",1,"开局就机动规避；远程弹药先手动分给最硬的目标；火炮停车再开火。","Manoeuvre from the start, give long-range weapons to the hardest targets by hand first, stop the guns before firing."],
  ["贝尔格拉诺号","历史复盘","Replay","5 局过 1 局","1 of 5","5 局全过","5 of 5",1,"反复改写同一段自动打法程序，对局中不调用大模型。","Rewriting one playing program again and again; no model calls during play."],
  ["洞海海战","历史复盘","Replay","6 座建筑打掉 4 座","4 of 6 buildings","Triumph（单局）","Triumph (one game)",1,"修掉在编制列表里选错船的程序错误。","Fixed a bug that picked the wrong ship in the order of battle."],
  ["水面战教程 1–5","自动打法程序","automatic programs","—","—","第 1、2、3、5 关 5/5 Triumph","1, 2, 3 and 5: Triumph in 5 of 5",1,"第 4 关能通但不稳定，不算打通。","No. 4 can be won but not reliably, so it does not count."],
@@ -297,9 +298,9 @@ function record(){
  }).join("")+"</tbody>";
 }
 
-// what was learned, by subject: [title zh, en, [[lesson zh, en, mission], ...]]
+// what was learned, by subject: [tag zh, en, [[lesson zh, en, mission], ...]]; shown by mission, newest first
 const KNOW=[
- ["空战与护航","Air combat and escorts",[
+ ["空战","Air",[
   ["护航贴着轰炸机直到它撤出来，轰炸机不走在护航前面。","Escorts stay beside the bombers until they are out; bombers never lead.","5"],
   ["发射完立刻召回，游戏的自动动作会盖过命令。","Recall right after firing: game automation overrides orders.","5"],
   ["护航先加满油再关掉自动找加油机，否则到时会自己掉头。","Tank the escorts, then turn automatic refuelling off, or they turn home on their own.","5"],
@@ -308,7 +309,7 @@ const KNOW=[
   ["不要为了硬冲关掉油料不足自动返航，大部分会把油烧光；给空中的飞机改一个更近的返航机场。","Never switch off the low-fuel return to force a strike through; most ran dry. Give airborne aircraft a nearer home base instead.","8"],
   ["运输机、运输直升机每被击落一架扣 200 分：防空和敌机压住前不出动。","Each transport shot down costs 200 points: hold them until air defences and fighters are down.","7"],
  ]],
- ["打击与弹药","Strikes and weapons",[
+ ["打击","Strikes",[
   ["每个单位只给够得着的目标，否则它开过去而不开火。","Give each unit only targets within reach, or it drives there instead of firing.","4"],
   ["巡航导弹一次齐射，防空更难逐个拦。","Cruise missiles as one salvo are harder to intercept.","5"],
   ["远程防空能把炸弹打下来，先打掉它或耗干它。","Air defences can shoot bombs down: kill or drain them first.","5"],
@@ -321,7 +322,7 @@ const KNOW=[
   ["开局先把全部兵力和每个机场的出动清单读一遍：有弹道导弹营和反辐射挂载的飞机闲置了很久。","Read the whole order of battle and every base's ready list at the start: missile battalions and anti-radiation aircraft sat idle for hours.","8"],
   ["弹道导弹打机库和停机坪，摧毁敌机最多；反辐射导弹能打开着雷达的军舰。","Ballistic missiles on hangars and parking destroy the most aircraft; anti-radiation missiles can hit a ship with its radar on.","8"],
  ]],
- ["海战与反潜","Sea and undersea",[
+ ["海战","Sea",[
   ["声呐接触先等归类再转向，早期接触常常是鱼。","Wait for sonar to classify before turning; early contacts are often fish.","6"],
   ["过雷区潜到跃层下，12 节安静通过。","Pass minefields below the layer, quiet at 12 knots.","6"],
   ["靠近护航舰时不开主动声呐、不跑高速。","No active sonar or speed near escorts.","3"],
@@ -329,13 +330,13 @@ const KNOW=[
   ["算上导弹飞行时间：反舰导弹打 97 海里要飞约 10 分钟，想在终点前算分就得早开火。","Count flight time: an anti-ship missile takes about 10 minutes over 97 nm, so fire earlier if the hit must count before the end.","8"],
   ["没有任务的舰船不靠近敌区：沉一艘坦克登陆舰扣 500 分。","Ships without a job stay away from the enemy: a sunk tank landing ship costs 500 points.","7"],
  ]],
- ["登陆与空降","Landing and airdrop",[
+ ["登陆","Landing",[
   ["气垫登陆艇不会自己离舰，要在船坞里手动放下。","Landing hovercraft do not leave the dock on their own; launch them by hand.","7"],
   ["放下气垫艇就让舰队掉头，否则它沿原航线开到岸边挨炮。","Turn the fleet home once the hovercraft are away, or it sails on into shore artillery.","7"],
   ["空降兵落在框外不算分：放大看清位置，走进框内。","Paratroops outside the drop zone score nothing: zoom in and walk them inside.","7"],
   ["目标一达成就停掉任务，否则游戏会把运输机再派出去。","Stop a mission once its goal is met, or the game sends the transport out again.","7"],
  ]],
- ["隔着屏幕操作游戏","Working the game through the screen",[
+ ["屏幕操作","Screen",[
   ["读数要自检：km 的 k 曾被认成 1，航线画向了俄罗斯。","Check readings: the k of km once read as 1 and a course headed for Russia.","5"],
   ["没确认选中单位，就不下命令。","No order until the unit is confirmed selected.","5"],
   ["弹窗之后看一眼时间倍率，它可能掉回 1 倍。","After a pop-up, check time compression; it may drop to 1x.","4"],
@@ -345,8 +346,10 @@ const KNOW=[
   ["弹窗按钮的位置随消息长短变化：按图标认按钮，不按固定坐标。","Pop-up buttons move with the message length: find them by their icon, not by fixed position.","9"],
  ]],
 ];
+const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game"},UNDER_WAY=9;
 function know(){
- $("know").innerHTML=KNOW.map(([hz,he,list])=>`<li><h3>${T(hz,he)}</h3><ul>${list.map(([z,e,m])=>`<li>${T(z,e)}<small>${T("第 "+m+" 关","M"+m)}</small></li>`).join("")}</ul></li>`).join("");
+ const all=KNOW.flatMap(([sz,se,list])=>list.map(([z,e,m])=>({sz,se,z,e,m:+m})));
+ $("know").innerHTML=[...new Set(all.map(l=>l.m))].sort((a,b)=>b-a).map(m=>`<li><h3>${T("第 "+m+" 关","Mission "+m)}<small>${MISSION[m]||""}${m===UNDER_WAY?T("，进行中",", in progress"):""}</small></h3><ul>${all.filter(l=>l.m===m).map(l=>`<li>${T(l.z,l.e)}<small>${T(l.sz,l.se)}</small></li>`).join("")}</ul></li>`).join("");
 }
 
 const KIND={"战况":["","Situation"],"决策":["d","Decision"]};
