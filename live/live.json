@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T03:14:08+08:00",
+ "updated": "2026-12-30T03:15:33+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -147,19 +147,19 @@
   ],
   [
    "损失",
-   "3 架侦察无人机、1 架电子侦察机、9 架反潜巡逻机、1 架预警机",
-   "35:41",
+   "3 架侦察无人机、2 架电子侦察机、9 架反潜巡逻机、1 架预警机",
+   "41:15",
    "Losses",
-   "3 recon drones, 1 SIGINT aircraft, 9 patrol aircraft, 1 radar plane",
-   "2026-12-30T02:37:41+08:00"
+   "3 recon drones, 2 SIGINT aircraft, 9 patrol aircraft, 1 radar plane",
+   "2026-12-30T03:15:33+08:00"
   ],
   [
    "战果",
-   "对方 4 架战斗机",
-   "26:16",
+   "对方 12 架战斗机；航母轻伤",
+   "41:15",
    "Results",
-   "4 enemy fighters",
-   "2026-12-30T00:41:45+08:00"
+   "12 enemy fighters; carrier lightly damaged",
+   "2026-12-30T03:15:33+08:00"
   ],
   [
    "得分",
@@ -171,6 +171,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "41:15",
+   "tag": "决策",
+   "text": "不让单艘潜艇抢先开火。潜艇放慢、分方向靠近，大约 7 小时后 3 艘一起发射鱼雷和导弹。离任务结束还有 38 小时，时间够。",
+   "en": "No single boat fires early. The submarines slow down and close from different directions, and in about 7 hours three of them fire torpedoes and missiles together. 38 hours remain, which is enough.",
+   "at": "2026-12-30T03:15:33+08:00"
+  },
+  {
+   "t": "41:15",
+   "tag": "战况",
+   "text": "预警机到位后重新锁定对方编队：7 艘舰在苏北浅水区慢速打转，其中一艘带着舰载直升机、显示轻伤，就是航母（轻伤可能来自第一波齐射）。最近的潜艇离它约 35 海里。电子侦察机在途中被战斗机打掉。",
+   "en": "The radar plane reaches its station and picks the group up again: seven ships circling slowly in shallow water off northern Jiangsu. One carries shipborne helicopters and shows light damage; that is the carrier (the damage is probably from the first salvo). Our nearest submarine is about 35 nautical miles away. A fighter shot down the SIGINT aircraft on the way.",
+   "at": "2026-12-30T03:15:33+08:00"
+  },
   {
    "t": "35:41",
    "tag": "决策",
@@ -531,34 +545,34 @@
   [
    "第一步",
    "Step 1",
-   "找到航母（第三次，找到了）",
-   "Find the carrier (found, third time)",
-   "苏北近岸的浅水区，和上次定位几乎同一个地方。",
-   "In shallow water off northern Jiangsu, almost where it was last fixed."
+   "找到航母（完成）",
+   "Find the carrier (done)",
+   "预警机雷达持续跟着：编队在苏北浅水区慢速打转。",
+   "The radar plane holds it: the group circles slowly in shallow water off northern Jiangsu."
   ],
   [
    "第二步",
    "Step 2",
    "远程齐射（两波都没成）",
    "Salvos from range (both failed)",
-   "第一波 24 枚远程反舰导弹被拦下；第二波 7 架巡逻机没开火就被战斗机截住。",
-   "The first 24 long-range missiles were stopped; in the second wave fighters caught the 7 patrol aircraft before they fired."
+   "第一波 24 枚远程反舰导弹大多被拦下；第二波 7 架巡逻机没开火就被战斗机截住。",
+   "Most of the first 24 long-range missiles were stopped; in the second wave fighters caught the 7 patrol aircraft before they fired."
   ],
   [
    "第三步",
    "Step 3",
-   "潜艇北上集结（现在的主力）",
-   "Submarines converge (now the main effort)",
-   "5 艘往北赶，最近的一艘约 6 小时后进入鱼雷射程；1 艘留在南面守航线。",
-   "Five head north, the nearest within torpedo range in about 6 hours; one stays south to guard the route."
+   "潜艇就位（正在进行）",
+   "Submarines move into position (under way)",
+   "最近的一艘约 35 海里；另外几艘几小时内陆续赶到。",
+   "The nearest is about 35 nautical miles away; others arrive over the next hours."
   ],
   [
    "第四步",
    "Step 4",
-   "到位后用鱼雷打",
-   "Torpedoes once in range",
-   "预警机和电子侦察机整备好后接手盯位置。",
-   "The radar and SIGINT aircraft take over tracking once they are ready."
+   "多艘一起发射鱼雷和导弹",
+   "Fire torpedoes and missiles together",
+   "预计约 7 小时后，3 艘同时动手。",
+   "Expected in about 7 hours, with three boats at once."
   ]
  ],
  "plan_note": null,
