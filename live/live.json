@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T00:37:18+08:00",
+ "updated": "2026-12-30T00:41:45+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -61,19 +61,19 @@
   ],
   [
    "损失",
-   "3 架侦察无人机、1 架电子侦察机、2 架反潜巡逻机、1 架预警机",
-   "23:30",
+   "3 架侦察无人机、1 架电子侦察机、8 架反潜巡逻机、1 架预警机",
+   "26:16",
    "Losses",
-   "3 recon drones, 1 SIGINT aircraft, 2 patrol aircraft, 1 radar plane",
-   "2026-12-29T23:51:44+08:00"
+   "3 recon drones, 1 SIGINT aircraft, 8 patrol aircraft, 1 radar plane",
+   "2026-12-30T00:41:45+08:00"
   ],
   [
    "战果",
    "对方 4 架战斗机",
-   "23:30",
+   "26:16",
    "Results",
    "4 enemy fighters",
-   "2026-12-29T23:51:44+08:00"
+   "2026-12-30T00:41:45+08:00"
   ],
   [
    "得分",
@@ -85,6 +85,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "26:16",
+   "tag": "战况",
+   "text": "第二波失败：一枚导弹都没打出去。7 架反潜巡逻机接近时被对方战斗机截住，损失 6 架，1 架撤回。失误在我：预警机被打掉后目标位置已经过时，护航的 F-22 也因油量返航了，我仍然让巡逻机往里走。教训：没有当前目标、没有护航，就不进对方战斗机的活动范围。接下来靠潜艇，在对方南下的路线上设伏。",
+   "en": "The second wave failed without firing a missile. Enemy fighters caught the 7 patrol aircraft on approach: 6 were lost, 1 got away. My mistake: after the radar plane went down the target position was stale and the F-22 escort had gone home on low fuel, yet I still sent the patrol aircraft in. Lesson: with no current target and no escort, stay out of enemy fighter range. The submarines take over now, lying in wait along the route south.",
+   "at": "2026-12-30T00:41:45+08:00"
+  },
   {
    "t": "24:05",
    "tag": "决策",
