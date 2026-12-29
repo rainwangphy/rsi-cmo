@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T11:26:34+08:00",
+ "updated": "2026-12-29T11:26:57+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T11:26:34+08:00"
+  "at": "2026-12-29T11:26:57+08:00"
  },
  "thresholds": [
   1800,
@@ -37,6 +37,11 @@
    "08:03",
    -2300,
    "2026-12-29T11:15:22+08:00"
+  ],
+  [
+   "08:16",
+   -2400,
+   "2026-12-29T11:26:57+08:00"
   ],
   [
    "08:30",
@@ -78,35 +83,35 @@
   ],
   [
    "损失",
-   "4 部 FPS-117 雷达、1 个 I-HAWK 和 2 个 KM-SAM 防空阵地、3 座大型建筑、2 架无人机；战斗机 0",
-   "07:40",
+   "飞机 19 架（F-16CM 8、F-4E 6、F-15K 2、阿帕奇 1、无人机 2），雷达、防空阵地和建筑 13 处",
+   "08:30",
    "Losses",
-   "4 FPS-117 radars, 1 I-HAWK and 2 KM-SAM batteries, 3 large buildings, 2 drones; no fighters",
-   "2026-12-29T11:01:31+08:00"
+   "19 aircraft (8 F-16CM, 6 F-4E, 2 F-15K, 1 Apache, 2 drones) and 13 radar, air-defence and building sites",
+   "2026-12-29T11:26:57+08:00"
   ],
   [
    "消耗",
-   "敌方打出 KN-09 火箭弹 64 发、KN-06 导弹 6 枚、SA-2 12 枚、肩扛防空导弹 21 枚",
-   "07:40",
+   "反辐射导弹 16 枚、AMRAAM 27 枚、重型钻地弹 6 枚、JDAM 2 枚，防空导弹多发",
+   "08:30",
    "Expended",
-   "enemy fired 64 KN-09 rockets, 6 KN-06, 12 SA-2 and 21 shoulder-fired missiles",
-   "2026-12-29T11:01:31+08:00"
+   "16 HARM, 27 AMRAAM, 6 heavy penetrator bombs, 2 JDAM, and air-defence missiles",
+   "2026-12-29T11:26:57+08:00"
   ],
   [
    "战果",
-   "敌机 30 架、高炮 25 门、火控雷达车 7 辆、雷达 1 部、掩体内火箭炮 1 门",
-   "07:40",
+   "敌机 48 架、高炮 25 门、火控雷达车 7 辆、雷达 1 部、掩体内火炮 6 门",
+   "08:30",
    "Results",
-   "30 aircraft, 25 AA guns, 7 fire-control radar vehicles, 1 radar, 1 rocket launcher in a shelter",
-   "2026-12-29T11:01:31+08:00"
+   "48 aircraft, 25 AA guns, 7 fire-control vehicles, 1 radar, 6 artillery pieces in shelters",
+   "2026-12-29T11:26:57+08:00"
   ],
   [
    "得分",
-   "−1200（评分刻度 1800 / 2280 / 2760）",
-   "07:40",
+   "−3200（评分刻度 1800 / 2280 / 2760）",
+   "08:30",
    "Score",
-   "−1200 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T11:01:31+08:00"
+   "−3200 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T11:26:57+08:00"
   ],
   [
    "上次尝试",
@@ -118,6 +123,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "08:30",
+   "tag": "战况",
+   "text": "得分 −3200。飞机的油料是新问题：从日本起飞的 8 架 F-16CM 到了油量下限仍继续进场，油尽坠毁；之前 6 架挂防区外导弹的 F-4E 也一样。第一波远程打击（B-2、F-22、F-2 等，带两百多枚弹药）还在海上，快到投弹点。",
+   "en": "Score −3200. Fuel is the new problem: 8 F-16CM flying from Japan pressed on past bingo fuel and crashed, as 6 F-4E with stand-off missiles had before them. The first long-range wave (B-2, F-22, F-2 and others, with over two hundred weapons) is still over the sea, nearing its release points.",
+   "at": "2026-12-29T11:26:57+08:00"
+  },
   {
    "t": "07:40",
    "tag": "战况",
