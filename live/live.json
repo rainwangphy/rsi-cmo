@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T21:46:26+08:00",
+ "updated": "2026-12-29T21:47:09+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -61,11 +61,11 @@
   ],
   [
    "损失",
-   "2 架侦察无人机",
-   "10:30",
+   "3 架侦察无人机、1 架电子侦察机",
+   "12:00",
    "Losses",
-   "2 recon drones",
-   "2026-12-29T20:59:51+08:00"
+   "3 recon drones, 1 SIGINT aircraft",
+   "2026-12-29T21:47:09+08:00"
   ],
   [
    "战果",
@@ -85,6 +85,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "13:30",
+   "tag": "决策",
+   "text": "改打法：两架 P-1 巡逻机在约 200 海里外当雷达哨，两架加油机在九州以西待命，三艘核潜艇赶往浙江外海截航母，两艘常规潜艇在黄海南部设伏。轰炸机在九州西南盘旋，等目标位置。",
+   "en": "A new plan: two P-1 patrol aircraft stand off about 200 nm as radar pickets, two tankers wait west of Kyushu, three nuclear submarines head for the waters off Zhejiang to cut the carrier off, two diesel boats lie in wait in the southern Yellow Sea. The bomber circles southwest of Kyushu until there is a fix.",
+   "at": "2026-12-29T21:47:09+08:00"
+  },
+  {
+   "t": "12:00",
+   "tag": "战况",
+   "text": "电子侦察机和最后一架侦察无人机也被击落。两批 F-35B 从日本起飞够不到黄海，油量到线就返航，一弹未发。教训：没有战斗机在身边，不能把传感器往黄海深处送。",
+   "en": "The SIGINT aircraft and the last recon drone are shot down too. Both F-35B flights from Japan could not reach the Yellow Sea: they turned back at bingo fuel without firing. Lesson: no sensors deep into the Yellow Sea without fighters beside them.",
+   "at": "2026-12-29T21:47:09+08:00"
+  },
   {
    "t": "11:13",
    "tag": "决策",
