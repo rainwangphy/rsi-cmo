@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T22:50:44+08:00",
+ "updated": "2026-12-29T22:56:20+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
-  "now": "18:59",
+  "now": "19:02",
   "score": 0,
   "scoreAt": "09:55",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-29T22:50:44+08:00"
+  "at": "2026-12-29T22:56:20+08:00"
  },
  "thresholds": [
   500
@@ -28,11 +28,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_225043.jpg",
-  "t": "18:59",
+  "src": "live/shots/auto_225620.jpg",
+  "t": "19:02",
   "cap": "第 10 关进行中：第一波 24 枚反舰导弹没能击沉航母，潜艇正在它南下的路上设伏。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: the first 24 missiles did not sink the carrier; submarines lie in wait along its route. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-29T22:50:44+08:00"
+  "at": "2026-12-29T22:56:20+08:00"
  },
  "tally": [
   [
