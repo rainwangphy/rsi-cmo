@@ -277,6 +277,7 @@ function clocks(){
 
 // earlier games, newest first; the game under way joins when it ends: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
 const RECORD=[
+ ["Showpieces", "Chains of War 第 10 关", "Chains of War 10", "首局即赢", "won first time", "500，Triumph（满分）", "500, Triumph (maximum)", 1, "两波远程导弹、两次鱼雷齐射都没成；最后一艘潜艇静音摸到约 5 海里，16 条重型鱼雷击沉航母。", "Two missile waves and two torpedo salvos failed; then a quiet submarine crept to about 5 nm and sank the carrier with 16 heavy torpedoes."],
  ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","−3200，90 分钟丢 25 架","−3200, 25 aircraft lost in 90 minutes","2820，Major Victory（第 3 次）","2820, Major Victory (3rd try)",1,"地面巡逻区直飞打掩体；阿帕奇从 13:57 起半小时把分数从 380 打到 1780；最后全部返航保分。","A ground patrol flew straight to the shelters; from 13:57 the Apaches took the score from 380 to 1780 in half an hour; at the end everything was recalled to keep it."],
  ["Taiwan Blitz","Chains of War 第 8 关","Chains of War 8","首局即赢","won first time","3085，Major Victory","3085, Major Victory",1,"开局电磁脉冲和弹道导弹打掉雷达、防空和地面上的飞机；32 枚反辐射导弹一次击沉 3 艘护卫舰。","EMP and ballistic missiles first took out radars, air defences and parked aircraft; later 32 anti-radiation missiles sank three frigates at once."],
  ["Okinawa Bound","Chains of War 第 7 关","Chains of War 7","−1725，运输机出动太早","−1725, transports sent too early","2250，Minor Victory（第 3 次，中途读档 3 次）","2250, Minor Victory (3rd try, 3 reloads)",1,"先在防区外打掉空降场里的防空，再放运输机；落在框外的伞兵要走进框内才得分。","Cleared the air defences in the drop zone from a distance first; paratroops had to walk into the box to score."],
@@ -302,6 +303,9 @@ function record(){
 // what was learned, by subject: [tag zh, en, [[lesson zh, en, mission], ...]]; shown by mission, newest first
 const KNOW=[
  ["空战","Air",[
+  ["长途出击先把加油机安排好：带炸弹的战机半路油量不够返航，没有打成。", "Arrange tankers before a long sortie: the bomb-carrying fighters turned back short of fuel and never attacked.", "10"],
+  ["起飞的编队要记得召回：3 架 F-22 派出去后没人管，油尽坠毁。", "Call flights home: three F-22s were sent up, forgotten and ran dry.", "10"],
+  ["没有当前目标位置、没有护航，就不进对方战斗机的活动范围：第二波 7 架巡逻机损失 6 架。", "No current fix and no escort means no entry into enemy fighter range: 6 of 7 patrol aircraft were lost.", "10"],
   ["护航贴着轰炸机直到它撤出来，轰炸机不走在护航前面。","Escorts stay beside the bombers until they are out; bombers never lead.","5"],
   ["发射完立刻召回，游戏的自动动作会盖过命令。","Recall right after firing: game automation overrides orders.","5"],
   ["护航先加满油再关掉自动找加油机，否则到时会自己掉头。","Tank the escorts, then turn automatic refuelling off, or they turn home on their own.","5"],
@@ -312,6 +316,7 @@ const KNOW=[
   ["运输机、运输直升机每被击落一架扣 200 分：防空和敌机压住前不出动。","Each transport shot down costs 200 points: hold them until air defences and fighters are down.","7"],
  ]],
  ["打击","Strikes",[
+  ["反舰导弹分批到达会被护航舰一批批拦下：要让它们同时到。", "Anti-ship missiles that arrive in batches are shot down batch by batch: make them arrive together.", "10"],
   ["每个单位只给够得着的目标，否则它开过去而不开火。","Give each unit only targets within reach, or it drives there instead of firing.","4"],
   ["巡航导弹一次齐射，防空更难逐个拦。","Cruise missiles as one salvo are harder to intercept.","5"],
   ["远程防空能把炸弹打下来，先打掉它或耗干它。","Air defences can shoot bombs down: kill or drain them first.","5"],
@@ -329,6 +334,10 @@ const KNOW=[
   ["弹道导弹打机库和停机坪，摧毁敌机最多；反辐射导弹能打开着雷达的军舰。","Ballistic missiles on hangars and parking destroy the most aircraft; anti-radiation missiles can hit a ship with its radar on.","8"],
  ]],
  ["海战","Sea",[
+  ["鱼雷要抵近打、打得多：18 海里外的 12 条没成，约 5 海里的 16 条击沉了航母。", "Fire torpedoes from close in and in numbers: 12 from 18 nm missed, 16 from about 5 sank the carrier.", "10"],
+  ["靠近时把潜艇设为“保持火力”，免得它提前开火暴露自己。", "While closing, set a submarine to hold fire so it does not give itself away early.", "10"],
+  ["附近有反潜飞机时，开火的潜艇两次都在半小时内被击沉：打完立刻撤。", "With anti-submarine aircraft about, a submarine that had fired was twice sunk within half an hour: leave at once.", "10"],
+  ["先查数据库里的射程：有的鱼雷打舰艇只有约 5 海里。", "Check ranges in the database first: some torpedoes reach ships only at about 5 nm.", "10"],
   ["声呐接触先等归类再转向，早期接触常常是鱼。","Wait for sonar to classify before turning; early contacts are often fish.","6"],
   ["过雷区潜到跃层下，12 节安静通过。","Pass minefields below the layer, quiet at 12 knots.","6"],
   ["靠近护航舰时不开主动声呐、不跑高速。","No active sonar or speed near escorts.","3"],
@@ -352,7 +361,7 @@ const KNOW=[
   ["弹窗按钮的位置随消息长短变化：按图标认按钮，不按固定坐标。","Pop-up buttons move with the message length: find them by their icon, not by fixed position.","9"],
  ]],
 ];
-const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces"},UNDER_WAY=10;
+const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces",11:"Air Sea Battle"},UNDER_WAY=11;
 function know(){
  const all=KNOW.flatMap(([sz,se,list])=>list.map(([z,e,m])=>({sz,se,z,e,m:+m})));
  $("know").innerHTML=[...new Set(all.map(l=>l.m))].sort((a,b)=>b-a).map(m=>`<li><h3>${T("第 "+m+" 关","Mission "+m)}<small>${MISSION[m]||""}${m===UNDER_WAY?T("，进行中",", in progress"):""}</small></h3><ul>${all.filter(l=>l.m===m).map(l=>`<li>${T(l.z,l.e)}<small>${T(l.sz,l.se)}</small></li>`).join("")}</ul></li>`).join("");

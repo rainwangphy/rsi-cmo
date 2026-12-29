@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T06:57:36+08:00",
+ "updated": "2026-12-30T07:02:45+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -785,9 +785,9 @@
  ],
  "plan_note": null,
  "clip": {
-  "src": "live/clips/m9.mp4?v=1",
-  "poster": "live/clips/m9.jpg?v=1",
-  "cap": "回顾视频：第 9 关从开局到结束（最近的里程碑）",
-  "cap_en": "Recap: mission 9 from start to finish (the latest milestone)"
+  "src": "live/clips/m10.mp4?v=1",
+  "poster": "live/clips/m10.jpg?v=1",
+  "cap": "回顾视频：第 10 关从开局到击沉航母（最近的里程碑）",
+  "cap_en": "Recap: mission 10 from the start to the sinking (the latest milestone)"
  }
 }
