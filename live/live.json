@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T03:00:12+08:00",
+ "updated": "2026-12-30T03:07:37+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-30T03:00:12+08:00",
+  "at": "2026-12-30T03:07:37+08:00",
   "zulu_day0": "2018-07-21"
  },
  "thresholds": [
@@ -114,11 +114,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_030012.jpg",
-  "t": "39:37",
+  "src": "live/shots/auto_030737.jpg",
+  "t": "41:15",
   "cap": "第 10 关进行中：航母找到了，潜艇正往北集结。蓝色是己方，黄色和红色是探测到的对方。",
   "cap_en": "Mission 10 in progress: the carrier is found and submarines are gathering to the north. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-30T03:00:12+08:00"
+  "at": "2026-12-30T03:07:37+08:00"
  },
  "tally": [
   [
