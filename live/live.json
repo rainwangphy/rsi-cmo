@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T14:03:12+08:00",
+ "updated": "2026-12-29T14:06:22+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "09:53",
-  "score": -240,
-  "scoreAt": "09:32",
+  "now": "09:57",
+  "score": 260,
+  "scoreAt": "09:57",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T14:03:12+08:00"
+  "at": "2026-12-29T14:06:22+08:00"
  },
  "thresholds": [
   1800,
@@ -87,11 +87,11 @@
   ],
   [
    "损失",
-   "飞机 1 架、直升机 1 架，雷达、防空阵地和建筑多处",
-   "09:32",
+   "飞机 1 架、直升机 1 架，雷达、防空阵地和建筑多处（25 分钟内没有新增）",
+   "09:57",
    "Losses",
-   "1 aircraft and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T13:57:29+08:00"
+   "1 aircraft and 1 helicopter, plus radar, air-defence and building sites (none new in 25 minutes)",
+   "2026-12-29T14:06:22+08:00"
   ],
   [
    "消耗",
@@ -103,19 +103,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 10 处、机械化单位 6 个；掩体内火炮 53 门、火箭炮 17 门、高炮 81 门、敌机和直升机 47 架",
-   "09:32",
+   "整处打光的掩体阵地 15 处、机械化单位 6 个；掩体内火炮 66 门、火箭炮 17 门、高炮 102 门",
+   "09:57",
    "Results",
-   "10 shelter sites destroyed outright, 6 mechanised units; 53 guns and 17 rocket launchers in shelters, 81 AA guns, 47 aircraft and helicopters",
-   "2026-12-29T13:57:29+08:00"
+   "15 shelter sites destroyed outright, 6 mechanised units; 66 guns and 17 rocket launchers in shelters, 102 AA guns",
+   "2026-12-29T14:06:22+08:00"
   ],
   [
    "得分",
-   "−240（评分刻度 1800 / 2280 / 2760）",
-   "09:32",
+   "+260（评分刻度 1800 / 2280 / 2760）",
+   "09:57",
    "Score",
-   "−240 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T13:57:29+08:00"
+   "+260 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T14:06:22+08:00"
   ],
   [
    "上次尝试",
@@ -127,6 +127,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "09:57",
+   "tag": "战况",
+   "text": "得分转正：+260。刚编进来的待命飞机起了作用，9:47 到 9:57 十分钟里又整处打掉 5 个加固掩体阵地，目前共 15 处，没有新的损失。照这个速度，离第一档 1800 分还差约 15 处。",
+   "en": "The score is positive: +260. The aircraft that just joined are paying off: five more shelter sites destroyed outright between 09:47 and 09:57, 15 in all, with no new losses. About 15 more are needed for the first mark at 1800.",
+   "at": "2026-12-29T14:06:22+08:00"
+  },
   {
    "t": "09:32",
    "tag": "战况",
@@ -447,16 +454,16 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，已打掉 10 处。",
-   "+100 once a whole site is destroyed; 10 so far."
+   "整处打光 +100，已打掉 15 处。",
+   "+100 once a whole site is destroyed; 15 so far."
   ],
   [
    "第二步",
    "Step 2",
-   "把基地里待命的飞机都编进来（已完成）",
-   "Put the aircraft waiting at base on the patrol too (done)",
-   "约 40 架能马上出动，另有 12 架挂钻地弹。",
-   "About 40 can go at once; 12 more are loading penetrating bombs."
+   "把基地里待命的飞机都编进来（已见效）",
+   "Put the aircraft waiting at base on the patrol too (working)",
+   "25 分钟里又打掉 5 处。",
+   "Five more sites in 25 minutes."
   ],
   [
    "第三步",
@@ -469,10 +476,10 @@
   [
    "第四步",
    "Step 4",
-   "再打防空阵地",
-   "Then the air-defence sites",
-   "每处 +100。",
-   "+100 each."
+   "冲到第一档 1800 分",
+   "Push on to the first mark, 1800",
+   "还差约 15 处掩体阵地。",
+   "About 15 more shelter sites to go."
   ]
  ],
  "plan_note": [
