@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T22:03:59+08:00",
+ "updated": "2026-12-29T22:09:25+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -61,11 +61,11 @@
   ],
   [
    "损失",
-   "3 架侦察无人机、1 架电子侦察机",
-   "12:00",
+   "3 架侦察无人机、1 架电子侦察机、2 架反潜巡逻机",
+   "14:40",
    "Losses",
-   "3 recon drones, 1 SIGINT aircraft",
-   "2026-12-29T21:47:09+08:00"
+   "3 recon drones, 1 SIGINT aircraft, 2 patrol aircraft",
+   "2026-12-29T22:09:25+08:00"
   ],
   [
    "战果",
@@ -85,6 +85,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:56",
+   "tag": "决策",
+   "text": "轰炸机进到约 200 海里处，把 24 枚远程反舰导弹全部打向航母，然后掉头返航。巡航约 25 分钟后见分晓。",
+   "en": "The bomber closes to about 200 nm, fires all 24 long-range anti-ship missiles at the carrier and turns for home. About 25 minutes of flight to the answer.",
+   "at": "2026-12-29T22:09:25+08:00"
+  },
+  {
+   "t": "14:40",
+   "tag": "战况",
+   "text": "两架 P-1 巡逻机先后被击落，但被击落前认出了目标：一艘航母和一艘补给舰，在苏北外海，正以 15 节南下。",
+   "en": "Both P-1 patrol aircraft are shot down, but not before naming the target: a carrier and a replenishment ship off northern Jiangsu, heading south at 15 knots.",
+   "at": "2026-12-29T22:09:25+08:00"
+  },
   {
    "t": "13:30",
    "tag": "决策",
