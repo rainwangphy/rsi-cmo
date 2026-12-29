@@ -1,530 +1,114 @@
 {
- "status": "ended",
- "updated": "2026-12-29T07:07:52+08:00",
+ "status": "live",
+ "updated": "2026-12-29T09:18:55+08:00",
  "game": {
-  "start": "12:00",
-  "end": "36:00",
-  "now": "36:00",
-  "score": 3085,
-  "scoreAt": "36:00",
-  "rating": "Major Victory",
-  "zulu_offset": 8,
-  "began": "2026-12-28T16:32:00+08:00",
-  "at": "2026-12-29T07:05:16+08:00"
+  "start": "07:00",
+  "end": "17:00",
+  "now": "07:02",
+  "score": 0,
+  "scoreAt": "07:01",
+  "rating": "Disaster",
+  "zulu_offset": 9,
+  "began": "2026-12-29T09:18:55+08:00"
  },
  "thresholds": [
-  700,
-  1400,
-  2100,
-  2800,
-  3500
+  1800,
+  2280,
+  2760
  ],
  "series": [
   [
-   "12:00",
+   "07:00",
    0,
-   "2026-12-28T17:22:40+08:00"
-  ],
-  [
-   "12:03",
-   100,
-   "2026-12-28T17:22:40+08:00"
-  ],
-  [
-   "13:02",
-   170,
-   "2026-12-28T17:22:40+08:00"
-  ],
-  [
-   "13:12",
-   470,
-   "2026-12-28T17:57:48+08:00"
-  ],
-  [
-   "13:21",
-   970,
-   "2026-12-28T17:57:48+08:00"
-  ],
-  [
-   "13:41",
-   1570,
-   "2026-12-28T18:13:40+08:00"
-  ],
-  [
-   "14:03",
-   1670,
-   "2026-12-28T19:03:26+08:00"
-  ],
-  [
-   "14:17",
-   1645,
-   "2026-12-28T19:56:55+08:00"
-  ],
-  [
-   "14:33",
-   1665,
-   "2026-12-28T20:02:31+08:00"
-  ],
-  [
-   "14:54",
-   1700,
-   "2026-12-28T20:08:06+08:00"
-  ],
-  [
-   "15:16",
-   1735,
-   "2026-12-28T20:20:07+08:00"
-  ],
-  [
-   "18:02",
-   1765,
-   "2026-12-28T20:52:46+08:00"
-  ],
-  [
-   "21:21",
-   1885,
-   "2026-12-28T21:16:05+08:00"
-  ],
-  [
-   "23:01",
-   1895,
-   "2026-12-28T22:06:32+08:00"
-  ],
-  [
-   "23:26",
-   2065,
-   "2026-12-28T23:01:08+08:00"
-  ],
-  [
-   "24:13",
-   2215,
-   "2026-12-28T23:07:57+08:00"
-  ],
-  [
-   "25:06",
-   2755,
-   "2026-12-29T00:21:37+08:00"
-  ],
-  [
-   "26:29",
-   2885,
-   "2026-12-29T00:44:03+08:00"
-  ],
-  [
-   "26:41",
-   2885,
-   "2026-12-29T00:54:13+08:00"
-  ],
-  [
-   "27:34",
-   3225,
-   "2026-12-29T01:10:07+08:00"
-  ],
-  [
-   "28:17",
-   3345,
-   "2026-12-29T01:41:49+08:00"
-  ],
-  [
-   "29:10",
-   3315,
-   "2026-12-29T02:36:08+08:00"
-  ],
-  [
-   "29:18",
-   3145,
-   "2026-12-29T02:47:15+08:00"
-  ],
-  [
-   "29:28",
-   3045,
-   "2026-12-29T03:39:13+08:00"
-  ],
-  [
-   "29:36",
-   3020,
-   "2026-12-29T03:46:49+08:00"
-  ],
-  [
-   "29:40",
-   3020,
-   "2026-12-29T04:10:06+08:00"
-  ],
-  [
-   "30:01",
-   2995,
-   "2026-12-29T04:15:42+08:00"
-  ],
-  [
-   "30:14",
-   3035,
-   "2026-12-29T04:23:08+08:00"
-  ],
-  [
-   "30:45",
-   3000,
-   "2026-12-29T04:33:22+08:00"
-  ],
-  [
-   "35:04",
-   3010,
-   "2026-12-29T05:02:46+08:00"
-  ],
-  [
-   "35:16",
-   3110,
-   "2026-12-29T05:23:14+08:00"
-  ],
-  [
-   "35:50",
-   3085,
-   "2026-12-29T06:52:53+08:00"
-  ],
-  [
-   "36:00",
-   3085,
-   "2026-12-29T06:59:24+08:00"
+   "2026-12-29T09:18:55+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/m8_final.jpg",
-  "t": "36:00",
-  "cap": "第 8 关结束，游戏评级：大胜（Major Victory），3085 分。",
-  "cap_en": "Mission 8 is over. The game rates it a Major Victory with 3085 points.",
-  "at": "2026-12-29T07:05:16+08:00"
+  "src": "live/shots/m9_open.jpg",
+  "t": "07:02",
+  "cap": "开局两分钟：蓝色是韩美一方的机场、防空和空中编队，红色和黄色是已知的敌方雷达、防空和目标。",
+  "cap_en": "Two minutes in: ROK-US bases, air defences and airborne flights in blue; known enemy radars, air defences and targets in red and yellow.",
+  "at": "2026-12-29T09:18:55+08:00"
  },
  "tally": [
   [
    "任务目标",
-   "24 小时内打掉指定的地下指挥中心等目标、预警雷达、远程防空和海上舰艇，击毁敌机 80 架",
-   "12:00",
+   "10 小时内压制前线机场，打掉固定防空和大量加固火炮掩体，打击前线和开往前线的装甲机械化部队，再顶住反击",
+   "07:00",
    "Objective",
-   "Within 24 hours: the listed underground command centres and other targets, early-warning radars, long-range air defences, any warships, and 80 aircraft",
-   "2026-12-28T17:22:40+08:00"
+   "Within 10 hours: close the forward airfields, destroy the fixed air defences and many hardened artillery shelters, hit the armour at and moving to the front, then meet the counter-attack",
+   "2026-12-29T09:18:55+08:00"
   ],
   [
    "我方兵力",
-   "本局结束。最后两架歼轰-7A 在终点前 10 分钟打出 8 枚反舰导弹",
-   "36:00",
+   "约 430 架飞机（其中阿帕奇 72 架），已编入任务约 210 架：掩体 72、装甲 39、跑道 38、压制防空 28、巡逻 22、预警和加油 13",
+   "07:02",
    "Own forces",
-   "The game is over; the last two JH-7A fired 8 anti-ship missiles ten minutes before the end",
-   "2026-12-29T07:05:16+08:00"
+   "About 430 aircraft (72 of them Apaches), about 210 tasked: shelters 72, armour 39, runways 38, air-defence suppression 28, patrols 22, AEW and tankers 13",
+   "2026-12-29T09:18:55+08:00"
   ],
   [
    "敌情",
-   "5 个地下指挥掩体没有打掉；西南外海和台北外海仍有军舰",
-   "36:00",
+   "SA-2、SA-3 防空导弹和米格-21、米格-23 等战机；停战线附近高炮和肩扛防空导弹密集；可能有弹道导弹和苏-25 反扑",
+   "07:00",
    "Threat",
-   "The 5 underground bunkers survived, and warships remain off the south-west and off Taipei",
-   "2026-12-29T07:05:16+08:00"
+   "SA-2 and SA-3 SAMs, MiG-21, MiG-23 and older fighters; dense guns and shoulder-fired missiles near the armistice line; ballistic missiles and Su-25 counter-strikes possible",
+   "2026-12-29T09:18:55+08:00"
   ],
   [
    "损失",
-   "苏-30 19 架、歼-11B 3 架、歼-10A 2 架、歼轰-7A 1 架、导弹艇 12 艘，另有防空阵地装备若干",
-   "36:00",
+   "无",
+   "07:02",
    "Losses",
-   "19 Su-30, 3 J-11B, 2 J-10A, 1 JH-7A and 12 missile boats, plus some air-defence site equipment",
-   "2026-12-29T07:05:16+08:00"
+   "none",
+   "2026-12-29T09:18:55+08:00"
   ],
   [
    "消耗",
-   "弹道导弹 315 枚 · 高空电磁脉冲弹头 2 个 · 巡航导弹 52 枚 · 火箭弹 164 发 · 空空导弹 411 枚 · 防空导弹 175 枚 · 反舰导弹 38 枚 · 反辐射导弹 44 枚",
-   "36:00",
+   "无",
+   "07:02",
    "Expended",
-   "315 ballistic missiles, 2 high-altitude EMP warheads, 52 cruise missiles, 164 rockets, 411 air-to-air, 175 surface-to-air, 38 anti-ship and 44 anti-radiation missiles",
-   "2026-12-29T07:05:16+08:00"
+   "none",
+   "2026-12-29T09:18:55+08:00"
   ],
   [
    "战果",
-   "护卫舰 5 艘 · 导弹护卫艇和导弹艇 5 艘 · 预警雷达 9 部 · 天弓防空发射单元 35 个 · 指定建筑 2 座 · 机库 48 座 · 敌机 105 架（目标 80，已超过）和直升机 6 架",
-   "36:00",
+   "无",
+   "07:02",
    "Results",
-   "5 frigates · 5 corvettes and missile boats · 9 early-warning radars · 35 Sky Bow air-defence launch units · 2 listed buildings · 48 hangars · 105 aircraft (goal of 80 passed) and 6 helicopters",
-   "2026-12-29T07:05:16+08:00"
+   "none",
+   "2026-12-29T09:18:55+08:00"
   ],
   [
    "得分",
-   "3085，评级「大胜」（最高时 3345；重要目标和军舰每个 +100 · 敌机 +10 · 我机 −25）",
-   "36:00",
+   "0（评分刻度 1800 / 2280 / 2760）",
+   "07:01",
    "Score",
-   "3085, rated Major Victory (peak 3345; +100 per listed target or warship, +10 per enemy aircraft, −25 per own aircraft)",
-   "2026-12-29T07:05:16+08:00"
+   "0 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T09:18:55+08:00"
   ]
  ],
  "feed": [
   {
-   "t": "36:00",
-   "tag": "结果",
-   "text": "第 8 关结束：大胜（Major Victory），3085 分。最后阶段：11:48 一架歼轰-7A 在接近时被击落（−25）；11:50 前后剩下两架从约 97 海里外打出 8 枚反舰导弹。时间到的时候导弹刚飞到军舰上空，没来得及算分。",
-   "en": "Mission 8 is over: Major Victory, 3085 points. At 11:48 one JH-7A was shot down on the run-in (−25); at about 11:50 the other two fired 8 anti-ship missiles from about 97 nm. When time ran out the missiles were just reaching the ships, too late to score.",
-   "img": "live/shots/m8_final_map.jpg",
-   "at": "2026-12-29T07:05:16+08:00"
+   "t": "07:02",
+   "tag": "决策",
+   "text": "推演开始。带反辐射导弹的机群先打雷达和防空导弹阵地；掩体、跑道、装甲三个打击先挂起，等防空压下去再放。两处战斗机巡逻在停战线以南，预警机和 11 架加油机在后方。",
+   "en": "Time starts. The anti-radiation aircraft go first against radar and SAM sites; the shelter, runway and armour strikes stay on hold until the air defences are thinned. Two fighter patrols south of the armistice line; AEW aircraft and 11 tankers behind.",
+   "at": "2026-12-29T09:18:55+08:00"
   },
   {
-   "t": "35:51",
+   "t": "07:00",
    "tag": "RSI",
-   "text": "最后半小时新写了几个脚本：按名字在编制里找单位；撤销分配，把导弹改给更可能被击沉的目标；用 1 分钟和 15 秒的步进按钮走时间。",
-   "en": "New scripts in the last half hour: find a unit by name in the order of battle; take back an allocation and move its missiles to a ship more likely to sink; step the clock in 1-minute and 15-second steps.",
-   "at": "2026-12-29T07:05:16+08:00"
-  },
-  {
-   "t": "35:39",
-   "tag": "决策",
-   "text": "最后 20 分钟：唯一幸存的导弹艇在 11:15 用 8 枚反舰导弹击沉 1 艘导弹护卫艇（+100，分数 3110）。预警机重新找到两支水面编队：西南 4 艘军舰，台北外海 2 艘。4 架挂反舰导弹的歼轰-7A（共 16 枚）正扑向西南编队，但导弹射程只有 97 海里：1 架约 11:44 开火，另外 3 架要到约 11:50，它们的导弹会卡着 12:00 的终点到达。赶不及的 8 架已经返航。",
-   "en": "Last 20 minutes: at 11:15 the one surviving missile boat sank a missile corvette with 8 anti-ship missiles (+100, score 3110). The AEW aircraft found two surface groups again: 4 warships to the south-west and 2 off Taipei. Four JH-7A carrying 16 anti-ship missiles are closing on the south-western group, but the missiles reach only 97 nm: one fires at about 11:44, the other three not until about 11:50, so their missiles arrive right at the 12:00 finish. Eight aircraft that could not get there in time have turned back.",
-   "at": "2026-12-29T06:32:21+08:00"
-  },
-  {
-   "t": "30:45",
-   "tag": "复盘",
-   "text": "第二波钻地弹仍然一枚没投下：一个编队飞到掩体正上方也没有投弹，原因还没查明。停止攻击掩体，剩下的挂弹机返航。掩护的歼-11B 和电子战机击落 8 架敌机（+80），歼-11B 无一损失。分数 3000。下一步：上午 11 点后反舰机群装弹完毕，从约 100 海里外打军舰（每艘 +100）。",
-   "en": "The second bomb wave released nothing either: one flight passed right over a bunker without dropping, cause not yet known. The bunker attacks stop and the remaining bombers head home. The covering J-11B and jammers shot down 8 aircraft (+80) with no J-11B lost. Score 3000. Next: the anti-ship flights are ready from 11:00, to fire on the ships from about 100 nm (+100 each).",
-   "at": "2026-12-29T04:33:22+08:00"
-  },
-  {
-   "t": "29:30",
-   "tag": "复盘",
-   "text": "第一波钻地弹一枚没投：挂弹机躲战机和防空导弹时把油耗光，而我们刚关掉了“低油返航”，一批油尽坠毁、几架被击落，分数 3345 → 3045。改法：长沙再起飞 9 架挂弹苏-30，改在近岸机场降落，让油量判断按近处算；派 10 架歼-11B 和 3 架电子战机掩护。",
-   "en": "The first bomb wave released nothing: the carriers burned their fuel dodging fighters and SAMs, and we had just switched off return-on-low-fuel; several ran dry, a few were shot down, score 3345 to 3045. The fix: 9 more bomb-carrying Su-30s from Changsha, re-based to a coastal field so fuel is judged against a near runway, covered by 10 J-11B and 3 jamming aircraft.",
-   "at": "2026-12-29T03:41:03+08:00"
-  },
-  {
-   "t": "28:22",
-   "tag": "决策",
-   "text": "清点机场发现还有存货：6 架苏-30 挂着 24 枚反辐射导弹、6 架歼-10B 挂着 12 枚，马上起飞去打西南外海的编队和受损的护卫舰；另外 14 架苏-30 分 5 队带 28 枚钻地弹出发，天亮时到 5 个地下掩体上空。",
-   "en": "A check of the airfields turned up more: 6 Su-30 with 24 anti-radiation missiles and 6 J-10B with 12 take off at once for the surface group to the south-west and the damaged frigate; 14 more Su-30 in 5 flights carry 28 penetrating bombs to the 5 underground bunkers, to arrive at daybreak.",
-   "at": "2026-12-29T01:51:23+08:00"
-  },
-  {
-   "t": "28:14",
-   "tag": "战果",
-   "text": "台北外海编队：12 枚反辐射导弹分打两艘护卫舰，击沉 1 艘（+100，连带舰上 2 架直升机 +20），另 1 艘中度受损，没有损失飞机。分数 3345。",
-   "en": "Off Taipei: 12 anti-radiation missiles split over two frigates sank one (+100, plus its two helicopters +20) and left the other with medium damage, with no aircraft lost. Score 3345.",
-   "at": "2026-12-29T01:51:23+08:00"
-  },
-  {
-   "t": "27:40",
-   "tag": "决策",
-   "text": "重读任务简报：海上还有三支敌方水面编队（共约 10 艘军舰），每艘 +100。先派 6 架歼轰-7A 从东海绕到台北西北方向打最近的一支。",
-   "en": "Re-reading the briefing: three more enemy surface groups (about 10 warships) are at sea, +100 each. 6 JH-7A go round over the East China Sea to strike the nearest one, off Taipei.",
-   "at": "2026-12-29T01:26:53+08:00"
-  },
-  {
-   "t": "27:29",
-   "tag": "战果",
-   "text": "大胜！8 架歼-11B 的 32 枚反辐射导弹分给剩下的 3 艘护卫舰（11/11/10），全部击沉，无一战机损失。分数 2915 → 3225，评级「大胜」。",
-   "en": "Major Victory! The 32 anti-radiation missiles from 8 J-11B, split 11/11/10 over the three remaining frigates, sank all three without losing an aircraft. Score 2915 → 3225.",
-   "at": "2026-12-29T01:10:07+08:00"
-  },
-  {
-   "t": "27:30",
-   "tag": "经验",
-   "text": "反辐射导弹打的是开着雷达的目标，军舰也算。开局就该按机型把每架飞机的挂载读一遍，这批飞机整整闲置了一天。",
-   "en": "Anti-radiation missiles home on anything emitting, warships included. Reading every aircraft's loadout at the start would have found these, which sat idle for a whole day.",
-   "at": "2026-12-29T01:10:07+08:00"
-  },
-  {
-   "t": "26:45",
-   "tag": "决策",
-   "text": "查编成时发现还有能打军舰的飞机：8 架歼-11B 挂着反辐射导弹在基地待命（每架 4 枚，沿雷达信号找目标），半径够得着。起飞打剩下的护卫舰。",
-   "en": "A look through the order of battle turned up aircraft that can hit ships after all: 8 J-11B sitting ready with anti-radiation missiles (4 each, homing on radar emissions), well within range. Launched at the remaining frigates.",
-   "at": "2026-12-29T00:54:35+08:00"
-  },
-  {
-   "t": "26:25",
-   "tag": "战果",
-   "text": "导弹艇贴近到射程内齐射 10 枚反舰导弹，击沉 1 艘护卫舰（+100），顺带 2 架直升机（+20）。两艘发射艇随后被击沉，不扣分。第三艘艇又打出 8 枚，没再击沉。",
-   "en": "The missile boats closed to firing range and salvoed 10 anti-ship missiles: 1 frigate sunk (+100), plus 2 helicopters (+20). Both launching boats were then lost, which costs no points. The third boat fired its 8 missiles without a further sinking.",
-   "at": "2026-12-29T00:54:35+08:00"
-  },
-  {
-   "t": "25:06",
-   "tag": "战果",
-   "text": "评级升到「小胜」，2755 分。我方导弹艇贴身击沉 4 艘敌方导弹艇（每艘 +100）；刚打出的导弹又毁掉十几架停在机库里的战斗机，敌机累计 88 架，超过 80 架的目标。代价是 2 艘导弹艇，不扣分。",
-   "en": "Minor Victory, 2755. Our missile boats sank 4 Taiwanese missile boats at close range (+100 each), and the latest missiles destroyed a dozen more fighters in their hangars: 88 enemy aircraft, past the goal of 80. The price was 2 boats, which cost no points.",
-   "at": "2026-12-29T00:26:22+08:00"
-  },
-  {
-   "t": "25:00",
-   "tag": "决策",
-   "text": "12 架反舰轰炸机还没飞到发射阵位就油料告急返航：距离超出了它们的作战半径，是我事先没核对。改派剩下的导弹艇打护卫舰。",
-   "en": "The 12 anti-ship strike aircraft ran low on fuel short of their firing position and turned back: the range was beyond their combat radius, which I had not checked. The remaining missile boats go after the frigates instead.",
-   "at": "2026-12-29T00:26:22+08:00"
-  },
-  {
-   "t": "24:19",
-   "tag": "更正",
-   "text": "刚才说还有约 80 枚弹道导弹能用，说错了：其中大部分（东风-15B）这批发射车装不上，一直在弹药库里。实际只打出 8 枚：2 枚打一处防空阵地，6 枚打机库。",
-   "en": "An earlier note was wrong: most of the roughly 80 remaining ballistic missiles (DF-15B) cannot be loaded on these launchers and stay in the magazines. Only 8 were fired: 2 at an air-defence site, 6 at hangars.",
-   "at": "2026-12-29T00:04:51+08:00"
-  },
-  {
-   "t": "24:19",
-   "tag": "命令",
-   "text": "12 架歼轰-7A（48 枚反舰导弹）起飞，飞向澎湖方向打护卫舰；剩下约 80 枚弹道导弹准备继续打机库。",
-   "en": "12 JH-7A strike aircraft with 48 anti-ship missiles take off for the frigates off Penghu; about 80 remaining ballistic missiles are being lined up on more hangars.",
-   "at": "2026-12-28T23:33:14+08:00"
-  },
-  {
-   "t": "24:13",
-   "tag": "更正",
-   "text": "前面写的“2100 分是小胜线”不对：那只是仪表盘的刻度。现在 2215 分，游戏评级仍是“一般”（Average），下一档要多少分还不知道。",
-   "en": "An earlier note was wrong: 2100 is only a mark on the gauge, not the Minor Victory line. At 2215 the game still rates this Average, and the score needed for the next rating is not known.",
-   "at": "2026-12-28T23:07:57+08:00"
-  },
-  {
-   "t": "24:13",
-   "tag": "战果",
-   "text": "装填后的第二批弹道导弹又打中一批机库：敌机累计 74 架（目标 80 架），机库 37 座，得分 2215。",
-   "en": "The second round of ballistic missiles, fired after reloading, hits more hangars: 74 enemy aircraft lost so far (goal 80), 37 hangars, 2215 points.",
-   "at": "2026-12-28T23:07:57+08:00"
-  },
-  {
-   "t": "23:26",
-   "tag": "战果",
-   "text": "这一轮打对了地方：25 座机库被毁，停在里面的敌机跟着报废，敌机总数到 59 架，得分 2065。",
-   "en": "This round hit the right places: 25 hangars are destroyed, the aircraft inside go with them, enemy aircraft lost reaches 59 and the score 2065.",
-   "at": "2026-12-28T23:01:08+08:00"
-  },
-  {
-   "t": "23:01",
-   "tag": "RSI",
-   "text": "复盘发现还有 4 个导弹营开局以来一枚没打。同时学会了在地图上框选整座机场，一次把几十个设施加进目标列表，比一个个点快得多。约 130 枚弹道导弹分给机库、停机位和移动单元。",
-   "en": "A review found that 4 missile battalions had not fired at all. The script also learnt to box-select a whole air base on the map, adding dozens of facilities at once instead of one by one. About 130 ballistic missiles go to hangars, parking spots and mobile units.",
-   "at": "2026-12-28T23:01:08+08:00"
-  },
-  {
-   "t": "21:40",
-   "tag": "决策",
-   "text": "天黑了，敌机多半停在机场。14 架轰-6 从内陆上空发射 52 枚巡航导弹，打 5 个机场的机库、掩体和停机位，基本一个位置一枚。停着的敌机每架同样 10 分，但传感器看不到机库里有没有飞机，这一轮带点赌的成分。",
-   "en": "After dark most enemy aircraft are probably on the ground. 14 H-6 bombers fire 52 cruise missiles from inland airspace at hangars, shelters and parking spots on 5 air bases, mostly one per spot. A parked aircraft is worth the same 10 points, but the sensors cannot see inside the hangars, so this round is partly a bet.",
-   "at": "2026-12-28T21:55:12+08:00"
-  },
-  {
-   "t": "21:40",
-   "tag": "RSI",
-   "text": "脚本改进：分配完武器后逐个目标核对数量。核对发现按键太快时列表会多走几格，好几枚导弹叠到了同一个目标上；撤回重分后，只剩一个位置还是两枚。",
-   "en": "Script improvement: after allocating weapons it now counts the missiles on every target. The count showed that fast key presses overshot the list and stacked several missiles on one spot; most were taken back and re-allocated, leaving one spot with two.",
-   "at": "2026-12-28T21:55:12+08:00"
-  },
-  {
-   "t": "15:16",
-   "tag": "决策",
-   "text": "掩体打击改在天亮时。浙江衢州基地离台北约 270 海里（长沙基地要 470 多），那里的 8 架苏-30 换挂钻地弹，这样共有 25 架苏-30、50 枚钻地弹。这种电视制导炸弹只能白天用，所以先停用打击任务，免得它们半夜自己起飞。",
-   "en": "The bunker strike moves to dawn. Quzhou air base in Zhejiang is about 270 nm from Taipei (the Changsha base is over 470), so its 8 other Su-30s re-arm with penetrating bombs: 25 Su-30s with 50 bombs in all. The TV-guided bomb works only in daylight, so the strike mission is switched off to keep them from leaving in the night.",
-   "at": "2026-12-28T20:30:25+08:00"
-  },
-  {
-   "t": "15:16",
-   "tag": "RSI",
-   "text": "脚本新增：把我方单位清单（300 多行）和敌情清单整页读完再按类型汇总。一读就发现 6 架轰-6K 带着 36 枚巡航导弹，从开局就待命，一直没用上。教训：开局先把兵力清单读全。",
-   "en": "New script: read the whole own-unit list (over 300 lines) and the contact list, then summarise them by type. It showed at once that 6 H-6K bombers with 36 cruise missiles had been standing ready since the start, unused. Lesson: read the full order of battle before planning.",
-   "at": "2026-12-28T20:30:25+08:00"
-  },
-  {
-   "t": "15:16",
-   "tag": "战况",
-   "text": "打跑道的 98 枚导弹一条跑道也没打掉（对方发射了 64 枚爱国者拦截弹，跑道又是重装甲目标，具体原因没查清）。长沙起飞的第一批苏-30 没投弹就返航了，原因也还不确定，推测是航程太紧。这段时间空中巡逻打下多架敌机，得分 1735。",
-   "en": "The 98 missiles aimed at runways destroyed none (64 Patriot interceptors were fired and runways are heavily armoured; the exact cause is not established). The first Su-30 wave from Changsha came home without releasing its bombs, probably short of range margin, though that is not confirmed. Meanwhile the fighter patrol shot down several more aircraft: 1735 points.",
-   "at": "2026-12-28T20:30:25+08:00"
-  },
-  {
-   "t": "14:18",
-   "tag": "决策",
-   "text": "敌机大多在空中，改打跑道：98 枚导弹分给 28 条跑道和滑行道，想让它们没地方降落。",
-   "en": "Most enemy aircraft are airborne, so the runways become the target: 98 missiles spread over 28 runways and taxiways, to leave them nowhere to land.",
-   "at": "2026-12-28T20:30:25+08:00"
-  },
-  {
-   "t": "13:55",
-   "tag": "战况",
-   "text": "8 枚弹道导弹打掉了另一座指定建筑，加 100 分。",
-   "en": "Eight ballistic missiles destroy the other listed building: 100 more points.",
-   "at": "2026-12-28T20:30:25+08:00"
-  },
-  {
-   "t": "13:44",
-   "tag": "决策",
-   "text": "地下掩体要钻地弹头才打得动。弹道导弹装的是普通高爆弹头（之前两条把它写成“钻地弹”“子母弹”，说错了，已改正），能钻地的是苏-30 挂的 1500 公斤钻地炸弹。派 6 架苏-30 带 12 枚炸两处掩体，另 6 架带反辐射导弹护航；再给 11 架苏-30 换装钻地弹，准备打第二波。空中巡逻加派 33 架歼-10A，另用 8 枚弹道导弹打剩下的那座指定建筑。",
-   "en": "The underground bunkers only yield to penetrating warheads. The ballistic missiles carry ordinary high explosive (two earlier entries called them penetrators and submunitions; that was wrong and is corrected), so the weapon is the Su-30's 1,500 kg penetrating bomb. Six Su-30s take 12 of them to two bunkers, escorted by six more with anti-radar missiles; another 11 are re-arming for a second wave. 33 J-10As join the fighter patrol, and 8 ballistic missiles go to the remaining listed building.",
-   "at": "2026-12-28T18:42:58+08:00"
-  },
-  {
-   "t": "13:44",
-   "tag": "RSI",
-   "text": "改了脚本：展开任务编辑器里的机型分组，按行的位置选整个中队（文字识别常把编号漏掉）；打击任务的目标从联系人列表逐个添加。",
-   "en": "Script changes: open an aircraft group in the mission editor and pick a whole squadron by row position (text recognition often drops the aircraft numbers), and add strike targets one by one from the contact list.",
-   "at": "2026-12-28T18:42:58+08:00"
-  },
-  {
-   "t": "13:41",
-   "tag": "战况",
-   "text": "排队的导弹装填后陆续发射：又摧毁 3 部预警雷达和 3 处天弓三防空阵地，得分 1570，评级到“一般”。我方无损失。",
-   "en": "The queued missiles fire after reloading: 3 more early-warning radars and 3 more Sky Bow III air-defence sites are destroyed. 1570 points, an average rating, with no losses.",
-   "at": "2026-12-28T18:42:58+08:00"
-  },
-  {
-   "t": "13:21",
-   "tag": "战况",
-   "text": "弹道导弹第一波到达：6 部预警雷达（含远程预警雷达）、2 处天弓三防空阵地和 1 座指定建筑被摧毁，得分 970，评级从大败升到小败。爱国者打下了一部分来袭导弹，5 个地下指挥掩体还在。",
-   "en": "The first ballistic salvo arrives: 6 early-warning radars (one of them long-range), 2 Sky Bow III air-defence sites and 1 listed building are destroyed. 970 points, and the rating rises from major to minor defeat. Patriots shot down part of the salvo, and the 5 underground command bunkers still stand.",
-   "at": "2026-12-28T17:57:48+08:00"
-  },
-  {
-   "t": "13:06",
-   "tag": "RSI",
-   "text": "分配导弹的脚本改成一次处理一个导弹营组：从联系人列表把目标批量加进分配窗口，比在地图上点更准。文字识别把番号里的 D 认成 O，改了匹配规则。",
-   "en": "The allocation script now handles one missile group at a time and adds targets from the contact list, which is more accurate than clicking the map. Text recognition read the D in unit names as O, so the matching was fixed.",
-   "at": "2026-12-28T17:57:48+08:00"
-  },
-  {
-   "t": "13:02",
-   "tag": "决策",
-   "text": "电磁脉冲过后打开中方雷达。第一波只用发射架上装好的导弹：地下掩体先各打 2 到 4 枚弹道导弹试一试，看战果再决定剩下的 24 枚给谁。",
-   "en": "With the pulses over, China's radars go back on. The first salvo uses only the missiles already on launchers: 2 to 4 missiles on each bunker as a test, keeping the other 24 until the damage is known.",
-   "at": "2026-12-28T17:57:48+08:00"
-  },
-  {
-   "t": "13:02",
-   "tag": "决策",
-   "text": "下一步分配弹道导弹：地下指挥中心用 DF-16A，防空阵地用 DF-16B，雷达和建筑用 DF-11A、DF-15。",
-   "en": "Next, the ballistic missiles: DF-16A on the underground command centres, DF-16B on the air-defence sites, DF-11A and DF-15 on radars and buildings.",
-   "at": "2026-12-28T17:22:40+08:00"
-  },
-  {
-   "t": "13:00",
-   "tag": "战况",
-   "text": "两枚高空电磁脉冲弹起爆（飞行约 1 小时）：空中 7 架敌机坠落，每架 +10，得分 170。地面防空被打瘫了多少，从画面上看不出来。",
-   "en": "The two high-altitude EMP bursts go off after about an hour of flight: 7 enemy aircraft fall, +10 each, 170 points. How much of the ground air defence went down cannot be seen from the screen.",
-   "at": "2026-12-28T17:22:40+08:00"
-  },
-  {
-   "t": "12:03",
-   "tag": "战况",
-   "text": "远程火箭炮在射程内自动开火，144 发打掉一部预警雷达：+100。",
-   "en": "A long-range rocket battery in range opens fire on its own: 144 rockets destroy an early-warning radar, +100.",
-   "at": "2026-12-28T17:22:40+08:00"
-  },
-  {
-   "t": "12:01",
-   "tag": "决策",
-   "text": "按任务简报：己方雷达全部保持关闭，两个导弹营各射一枚高空起爆的电磁脉冲弹，落点在台湾北部和南部上空。",
-   "en": "Following the briefing: all own radars stay off, and two missile battalions each fire one high-altitude EMP warhead, over the north and the south of Taiwan.",
-   "at": "2026-12-28T17:22:40+08:00"
-  },
-  {
-   "t": "12:00",
-   "tag": "RSI",
-   "text": "第 8 关开局先把数字读清：刻度 0 到 3500，开局 0 分；先拿到计分规则（雷达 +100、飞机 +10）再分配导弹。这关起，每道命令和结果都记成日志。",
-   "en": "Mission 8 starts by reading the numbers: the dial runs from 0 to 3500 and opens at 0. Learn the scoring rules first (radar +100, aircraft +10), then allocate missiles. From this mission on, every order and outcome is logged.",
-   "at": "2026-12-28T17:22:40+08:00"
+   "text": "第 9 关开局：已知目标约 675 个，各类值多少分还不知道。先打第一批，从计分记录里学出分值，再调整兵力。分派飞机用了新写的脚本：翻页勾选、按颜色跳过维修中的飞机，分完逐个任务核对清单，发现两个巡逻编队派错了区域，当场改回。",
+   "en": "Mission 9 begins with about 675 known targets and no point values. Strike a first wave, learn the values from the scoring log, then shift forces. Aircraft were tasked with a new script that pages the unit list and skips those in maintenance by colour; checking the lists afterwards caught two patrol flights sent to the wrong area, moved back on the spot.",
+   "at": "2026-12-29T09:18:55+08:00"
   }
  ],
  "head": {
-  "h1": "Taiwan Blitz：导弹与空中打击（虚构想定）",
-  "h1_en": "Taiwan Blitz: missile and air strikes (fiction)",
-  "lede": "扩展包 Chains of War 第 8 关。这一关 RSI Agent 指挥中方，24 小时内打掉剧本指定的指挥掩体、雷达和远程防空，并击毁 80 架敌机。只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 8 of the Chains of War expansion. The RSI Agent commands China's side: within 24 hours destroy the listed command bunkers, radars and long-range air defences, and 80 aircraft. It sees only the screen and uses only the keyboard and mouse."
+  "h1": "Korean Ground Game：朝鲜半岛空地战（虚构想定）",
+  "h1_en": "Korean Ground Game: air and ground war in Korea (fiction)",
+  "lede": "扩展包 Chains of War 第 9 关。这一关 RSI Agent 指挥韩美一方，10 小时内压制前线机场和固定防空，打掉加固火炮掩体和前线装甲部队，再应对反击。只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 9 of the Chains of War expansion. The RSI Agent commands the ROK-US side: in 10 hours close the forward airfields, destroy the fixed air defences, the hardened artillery shelters and the armour at the front, then meet the counter-attack. It sees only the screen and uses only the keyboard and mouse."
  },
  "review": {
   "title": [
@@ -767,34 +351,34 @@
   [
    "第一步",
    "Step 1",
-   "高空核电磁脉冲（已起爆）",
-   "High-altitude EMP (done)",
-   "按任务简报，先瘫痪防空电子设备；己方雷达保持关闭。",
-   "As the briefing orders, to knock out air-defence electronics; own radars stay off."
+   "压制雷达和防空导弹（进行中）",
+   "Suppress radars and SAMs (under way)",
+   "28 架带反辐射导弹的战斗机打 40 个目标。",
+   "28 fighters with anti-radiation missiles on 40 targets."
   ],
   [
    "第二步",
    "Step 2",
-   "弹道导弹齐射（已打完）",
-   "Ballistic missile salvos (done)",
-   "打雷达、防空阵地、机库和建筑，用的都是普通高爆弹头。打跑道的一轮没打掉任何跑道。",
-   "Radars, air-defence sites, hangars and buildings, all with ordinary high-explosive warheads. The one salvo at the runways destroyed none."
+   "掩体和跑道",
+   "Shelters and runways",
+   "72 架对付 96 个加固火炮掩体，38 架对付 17 条跑道和滑行道。",
+   "72 aircraft on 96 hardened artillery shelters, 38 on 17 runways and taxiways."
   ],
   [
    "第三步",
    "Step 3",
-   "开雷达，战斗机出击（已完成）",
-   "Radars on, fighters up (done)",
-   "击毁敌机 105 架（目标 80），多数是导弹打在机库和停机位上。",
-   "105 aircraft destroyed (goal 80), most of them by missiles on hangars and parking."
+   "装甲和机械化部队",
+   "Armour and mechanised forces",
+   "39 架攻击机、轰炸机打 16 个移动目标。",
+   "39 attack aircraft and bombers on 16 mobile contacts."
   ],
   [
    "第四步",
    "Step 4",
-   "天亮炸地下掩体，夜里打军舰（掩体没打掉）",
-   "Bunkers at dawn, ships at night (bunkers held)",
-   "两波钻地炸弹一枚都没投下，5 个掩体全在；军舰击沉 5 艘护卫舰和 5 艘导弹艇。",
-   "Neither bomb wave released a single penetrator, so all 5 bunkers stand; 5 frigates and 5 missile craft were sunk."
+   "应对反击",
+   "Meet the counter-attack",
+   "72 架阿帕奇待命。",
+   "72 Apaches held ready."
   ]
  ],
  "plan_note": [
@@ -804,7 +388,7 @@
  "clip": {
   "src": "live/clips/m8.mp4?v=3",
   "poster": "live/clips/m8.jpg?v=3",
-  "cap": "回顾视频：第 8 关从开局到 24 小时结束（放完后显示结算画面）",
-  "cap_en": "Recap of mission 8 from the start to the end of its 24 hours; the final score screen follows"
+  "cap": "回顾视频：第 8 关从开局到 24 小时结束（最近的里程碑）",
+  "cap_en": "Recap: mission 8 from the start to the end of its 24 hours (the latest milestone)"
  }
 }
