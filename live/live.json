@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T22:39:48+08:00",
+ "updated": "2026-12-29T22:43:21+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -85,6 +85,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "17:35",
+   "tag": "决策",
+   "text": "教训：24 枚导弹分批到达，挡不过 4 艘护卫舰艇的防空。下一步改为两路：潜艇在航母南下路线上设伏（鱼雷最难拦）；反潜巡逻机换挂反舰导弹，几小时后集中到达。预警机和电子侦察机先出去重新找到它。",
+   "en": "Lesson: 24 missiles arriving in a stream do not get through four escorts' air defences. New plan on two tracks: submarines lie in wait on the carrier's southward route (torpedoes are hardest to stop), and patrol aircraft rearm with anti-ship missiles to arrive together in a few hours. The radar and SIGINT aircraft go out first to find it again.",
+   "at": "2026-12-29T22:43:21+08:00"
+  },
   {
    "t": "15:20",
    "tag": "战况",
