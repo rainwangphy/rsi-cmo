@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T03:31:23+08:00",
+ "updated": "2026-12-30T03:35:08+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -176,6 +176,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "43:05",
+   "tag": "决策",
+   "text": "查了游戏数据库：最近那艘潜艇的鱼雷打水面舰艇只有约 5 海里，而另两艘的重型鱼雷约 21 海里。主攻改由这两艘担任，大约 8 小时后到位，第一轮 8 条鱼雷齐射；不让射程短的潜艇冒险抵近。",
+   "en": "Checked the in-game database: the nearest boat's torpedoes reach only about 5 nautical miles against ships, the heavy torpedoes on two others about 21. Those two will lead, arriving in about 8 hours with a first salvo of 8; the short-ranged boat does not risk closing in.",
+   "at": "2026-12-30T03:35:08+08:00"
+  },
   {
    "t": "41:15",
    "tag": "决策",
@@ -552,8 +559,8 @@
    "Step 1",
    "找到航母（完成）",
    "Find the carrier (done)",
-   "预警机雷达持续跟着：编队在苏北浅水区慢速打转。",
-   "The radar plane holds it: the group circles slowly in shallow water off northern Jiangsu."
+   "编队在苏北浅水区慢速打转，预警机被打掉前跟了两个多小时。",
+   "The group circled slowly in shallow water off northern Jiangsu; the radar plane held it until it was shot down."
   ],
   [
    "第二步",
@@ -566,18 +573,18 @@
   [
    "第三步",
    "Step 3",
-   "潜艇就位（正在进行）",
-   "Submarines move into position (under way)",
-   "最近的一艘约 35 海里；另外几艘几小时内陆续赶到。",
-   "The nearest is about 35 nautical miles away; others arrive over the next hours."
+   "远射程潜艇靠上去（正在进行）",
+   "Long-range boats close in (under way)",
+   "两艘鱼雷射程约 21 海里的潜艇担任主攻，约 8 小时后到位；另外几艘跟进。",
+   "Two boats whose torpedoes reach about 21 nautical miles lead the strike, arriving in about 8 hours; the others follow."
   ],
   [
    "第四步",
    "Step 4",
-   "多艘一起发射鱼雷和导弹",
+   "一起发射鱼雷和导弹",
    "Fire torpedoes and missiles together",
-   "预计约 7 小时后，3 艘同时动手。",
-   "Expected in about 7 hours, with three boats at once."
+   "第一轮 8 条重型鱼雷，潜射反舰导弹同时配合。",
+   "A first salvo of 8 heavy torpedoes, with submarine-launched missiles alongside."
   ]
  ],
  "plan_note": null,
