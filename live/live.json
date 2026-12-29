@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T13:57:20+08:00",
+ "updated": "2026-12-29T13:57:29+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T13:57:20+08:00"
+  "at": "2026-12-29T13:57:29+08:00"
  },
  "thresholds": [
   1800,
@@ -88,10 +88,10 @@
   [
    "损失",
    "飞机 1 架、直升机 1 架，雷达、防空阵地和建筑多处",
-   "08:47",
+   "09:32",
    "Losses",
    "1 aircraft and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T13:01:42+08:00"
+   "2026-12-29T13:57:29+08:00"
   ],
   [
    "消耗",
@@ -103,19 +103,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 7 处、机械化单位 6 个；掩体内火炮 41 门、火箭炮 17 门、高炮 59 门、敌机和直升机 47 架",
-   "08:47",
+   "整处打光的掩体阵地 10 处、机械化单位 6 个；掩体内火炮 53 门、火箭炮 17 门、高炮 81 门、敌机和直升机 47 架",
+   "09:32",
    "Results",
-   "7 shelter sites destroyed outright, 6 mechanised units; 41 guns and 17 rocket launchers in shelters, 59 AA guns, 47 aircraft and helicopters",
-   "2026-12-29T13:01:42+08:00"
+   "10 shelter sites destroyed outright, 6 mechanised units; 53 guns and 17 rocket launchers in shelters, 81 AA guns, 47 aircraft and helicopters",
+   "2026-12-29T13:57:29+08:00"
   ],
   [
    "得分",
-   "−540（评分刻度 1800 / 2280 / 2760）",
-   "08:47",
+   "−240（评分刻度 1800 / 2280 / 2760）",
+   "09:32",
    "Score",
-   "−540 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T13:01:42+08:00"
+   "−240 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T13:57:29+08:00"
   ],
   [
    "上次尝试",
@@ -127,6 +127,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "09:32",
+   "tag": "战况",
+   "text": "得分回升到 −240：整处打掉的掩体阵地增加到 10 处，没有新的损失。然后把基地里待命的飞机也编进地面巡逻：A-10 攻击机、挂反装甲炸弹的轰炸机、挂“小牛”导弹的战机等约 40 架，另有 12 架正在换挂钻地炸弹。为了避免低空冒险，这次把无制导炸弹和 A-10 机炮对地攻击都关掉了。",
+   "en": "Score back up to −240: ten shelter sites destroyed outright, with no new losses. Then the aircraft waiting at base joined the ground patrol too: about 40, including A-10 attack aircraft, bombers with anti-armour bombs and jets with Maverick missiles, with 12 more switching to penetrating bombs. To avoid low-level risk, unguided bombs and A-10 gun runs are switched off.",
+   "at": "2026-12-29T13:57:29+08:00"
+  },
   {
    "t": "08:47",
    "tag": "战况",
@@ -440,30 +447,30 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，已打掉 7 处。",
-   "+100 once a whole site is destroyed; 7 so far."
+   "整处打光 +100，已打掉 10 处。",
+   "+100 once a whole site is destroyed; 10 so far."
   ],
   [
    "第二步",
    "Step 2",
-   "返场飞机装弹后再出动",
-   "Rearm returning aircraft and send them again",
-   "第一批换装约 14:30 可出动。",
-   "The first re-armed flights can go at about 14:30."
+   "把基地里待命的飞机都编进来（已完成）",
+   "Put the aircraft waiting at base on the patrol too (done)",
+   "约 40 架能马上出动，另有 12 架挂钻地弹。",
+   "About 40 can go at once; 12 more are loading penetrating bombs."
   ],
   [
    "第三步",
    "Step 3",
-   "近距支援停战线附近的地面部队",
-   "Support the ground forces near the armistice line",
-   "敌军正在几个方向进攻。",
-   "The other side is attacking in several places."
+   "反装甲炸弹打机械化单位",
+   "Anti-armour bombs against the mechanised units",
+   "每个 +10，正在路上。",
+   "+10 each; on the way."
   ],
   [
    "第四步",
    "Step 4",
    "再打防空阵地",
-   "Then the SAM sites",
+   "Then the air-defence sites",
    "每处 +100。",
    "+100 each."
   ]
