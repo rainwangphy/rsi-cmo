@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T16:58:14+08:00",
+ "updated": "2026-12-29T17:06:57+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -142,11 +142,11 @@
   ],
   [
    "损失",
-   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "14:39",
+   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 3 架，雷达、防空阵地和建筑多处",
+   "14:44",
    "Losses",
-   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T16:52:31+08:00"
+   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 3 helicopters, plus radar, air-defence and building sites",
+   "2026-12-29T17:06:57+08:00"
   ],
   [
    "消耗",
@@ -158,19 +158,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 35 处、装甲/机械化单位 11 个；掩体内火炮 126 门、火箭炮 35 门、高炮 177 门、坦克 19 辆",
-   "14:39",
+   "整处打光的掩体阵地 36 处、装甲/机械化单位 12 个；掩体内火炮 132 门、火箭炮 35 门、高炮 177 门、坦克 22 辆",
+   "14:44",
    "Results",
-   "35 shelter sites destroyed outright, 11 armoured or mechanised units; 126 guns and 35 rocket launchers in shelters, 177 AA guns, 19 tanks",
-   "2026-12-29T16:52:31+08:00"
+   "36 shelter sites destroyed outright, 12 armoured or mechanised units; 132 guns and 35 rocket launchers in shelters, 177 AA guns, 22 tanks",
+   "2026-12-29T17:06:57+08:00"
   ],
   [
    "得分",
-   "+1810（评分刻度 1800 / 2280 / 2760）",
-   "14:39",
+   "+1720（评分刻度 1800 / 2280 / 2760）",
+   "14:44",
    "Score",
-   "+1810 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T16:52:31+08:00"
+   "+1720 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T17:06:57+08:00"
   ],
   [
    "上次尝试",
@@ -182,6 +182,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "14:44",
+   "tag": "应对",
+   "text": "直升机西进后两架被击落（各扣 100 分），得分回落到 +1720。检查发现空中掩护的战斗机一直停在机场没起飞，手动派出 7 架 F-16 掩护。",
+   "en": "After moving west, two helicopters were shot down (100 points each), taking the score back to +1720. The fighter patrol turned out to be sitting on the ground, so 7 F-16s were launched by hand as cover.",
+   "at": "2026-12-29T17:06:57+08:00"
+  },
   {
    "t": "14:39",
    "tag": "突破",
@@ -579,8 +586,8 @@
    "Step 1",
    "地面巡逻直飞打加固掩体（进行中）",
    "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100，累计 35 处。",
-   "+100 once a whole site is destroyed; 35 so far."
+   "整处打光 +100，累计 36 处。",
+   "+100 once a whole site is destroyed; 36 so far."
   ],
   [
    "第二步",
@@ -593,18 +600,18 @@
   [
    "第三步",
    "Step 3",
-   "直升机扩大打击范围（刚改）",
-   "The helicopters get a wider area (just changed)",
-   "接敌区向西扩到整条掩体线，并让直升机优先打加固掩体。",
-   "Their engagement area now runs west along the whole line of shelters, and shelters come first."
+   "直升机打整条掩体线，战斗机掩护",
+   "Helicopters work the whole shelter line under fighter cover",
+   "西扩后直升机遭敌机攻击，已手动派出 7 架停在机场的空战战斗机。",
+   "Enemy fighters hit the helicopters after the move west; 7 fighters that sat ready on the ground were launched by hand."
   ],
   [
    "第四步",
    "Step 4",
-   "第一档已过，向 2280 前进",
-   "First mark passed, on to 2280",
-   "得分 1810，评级升为“重大失败”，还差 470 到第二档。",
-   "Score 1810, the rating moved up to Major Defeat; 470 to the second mark."
+   "向第二档 2280 前进",
+   "On to the second mark, 2280",
+   "得分 1720，还差 560。",
+   "Score 1720, 560 to go."
   ]
  ],
  "plan_note": [
