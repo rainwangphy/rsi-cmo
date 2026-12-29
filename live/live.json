@@ -1,15 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T20:06:31+08:00",
+ "updated": "2026-12-29T20:17:44+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
-  "now": "08:15",
+  "now": "08:59",
   "score": 0,
   "scoreAt": "08:00",
   "rating": "Disaster",
   "zulu_offset": 9,
-  "began": "2026-12-29T20:06:31+08:00"
+  "began": "2026-12-29T20:06:31+08:00",
+  "at": "2026-12-29T20:17:44+08:00"
  },
  "thresholds": [
   500
@@ -22,11 +23,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m10_open.jpg",
-  "t": "08:15",
-  "cap": "开局一刻钟：蓝色是己方基地和潜艇，红色和黄色是探测到的对方基地、雷达和飞机。航母还没找到。",
-  "cap_en": "A quarter of an hour in: our bases and submarines in blue; detected bases, radars and aircraft in red and yellow. The carrier is not found yet.",
-  "at": "2026-12-29T20:06:31+08:00"
+  "src": "live/shots/auto_201744.jpg",
+  "t": "08:59",
+  "cap": "第 10 关进行中：正在找航母。",
+  "cap_en": "Mission 10 in progress: looking for the carrier.",
+  "at": "2026-12-29T20:17:44+08:00"
  },
  "tally": [
   [
