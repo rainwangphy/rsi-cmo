@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T18:35:09+08:00",
+ "updated": "2026-12-29T18:40:44+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "15:38",
-  "score": 1920,
-  "scoreAt": "15:27",
-  "rating": "Major Defeat",
+  "now": "15:56",
+  "score": 2820,
+  "scoreAt": "15:56",
+  "rating": "Major Victory",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T18:15:00+08:00"
+  "at": "2026-12-29T18:40:44+08:00"
  },
  "thresholds": [
   1800,
@@ -131,14 +131,19 @@
    "15:27",
    1920,
    "2026-12-29T18:09:09+08:00"
+  ],
+  [
+   "15:56",
+   2820,
+   "2026-12-29T18:40:44+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_181459.jpg",
-  "t": "15:38",
-  "cap": "第 9 关第 3 次尝试：阿帕奇直升机打掩体，范围扩到整条西线。",
-  "cap_en": "Mission 9, third attempt: Apaches hit the shelters, now along the whole western front.",
-  "at": "2026-12-29T18:15:00+08:00"
+  "src": "live/shots/auto_184044.jpg",
+  "t": "15:56",
+  "cap": "第 9 关第 3 次尝试：第二波战机打掩体，直升机已撤回。",
+  "cap_en": "Mission 9, third attempt: a second wave of jets hits the shelters; the helicopters are pulled out.",
+  "at": "2026-12-29T18:40:44+08:00"
  },
  "tally": [
   [
