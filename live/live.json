@@ -1,16 +1,16 @@
 {
  "status": "live",
- "updated": "2026-12-29T15:28:00+08:00",
+ "updated": "2026-12-29T15:33:36+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
-  "now": "12:50",
+  "now": "12:59",
   "score": 380,
   "scoreAt": "12:50",
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T09:18:55+08:00",
-  "at": "2026-12-29T15:28:00+08:00"
+  "at": "2026-12-29T15:33:36+08:00"
  },
  "thresholds": [
   1800,
@@ -84,11 +84,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_152759.jpg",
-  "t": "12:50",
+  "src": "live/shots/auto_153335.jpg",
+  "t": "12:59",
   "cap": "第 9 关第 3 次尝试：地面巡逻直飞投弹。",
   "cap_en": "Mission 9, third attempt: a ground patrol flying straight in.",
-  "at": "2026-12-29T15:28:00+08:00"
+  "at": "2026-12-29T15:33:36+08:00"
  },
  "tally": [
   [
