@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T17:41:11+08:00",
+ "updated": "2026-12-29T17:42:13+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -157,11 +157,11 @@
   ],
   [
    "损失",
-   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 4 架，雷达、防空阵地和建筑多处",
-   "14:50",
+   "飞机 6 架（含 3 架 A-10、1 架 B-1B、1 架 F-15K）、直升机 8 架，雷达、防空阵地和建筑多处",
+   "15:01",
    "Losses",
-   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 4 helicopters, plus radar, air-defence and building sites",
-   "2026-12-29T17:17:01+08:00"
+   "6 aircraft (3 A-10s, 1 B-1B and 1 F-15K among them) and 8 helicopters, plus radar, air-defence and building sites",
+   "2026-12-29T17:42:13+08:00"
   ],
   [
    "消耗",
@@ -173,19 +173,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地约 37 处、装甲/机械化单位 12 个；掩体内火炮 137 门、火箭炮 37 门、高炮 177 门、坦克 22 辆",
-   "14:50",
+   "掩体内火炮 153 门、火箭炮 57 门，高炮 177 门、坦克 22 辆（游戏战损表）",
+   "15:00",
    "Results",
-   "About 37 shelter sites destroyed outright, 12 armoured or mechanised units; 137 guns and 37 rocket launchers in shelters, 177 AA guns, 22 tanks",
-   "2026-12-29T17:17:01+08:00"
+   "153 guns and 57 rocket launchers in shelters, 177 AA guns and 22 tanks (the game's loss report)",
+   "2026-12-29T17:42:13+08:00"
   ],
   [
    "得分",
-   "+1720（评分刻度 1800 / 2280 / 2760）",
-   "14:50",
+   "+1520（评分刻度 1800 / 2280 / 2760）",
+   "15:01",
    "Score",
-   "+1720 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T17:17:01+08:00"
+   "+1520 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T17:42:13+08:00"
   ],
   [
    "上次尝试",
@@ -197,6 +197,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "15:01",
+   "tag": "决定",
+   "text": "直升机 10 分钟丢了 4 架、只打掉 2 处阵地，得分降到 +1520。已下令全部返航，改由固定翼第二波和战斗机掩护打到 17:00。教训：直升机第一波从近处打掩体很划算（半小时 +1400），深入西线后被肩射导弹和高炮打得不偿失。",
+   "en": "The helicopters lost 4 aircraft for only 2 sites in 10 minutes, taking the score down to +1520. All are ordered home; jets in the second wave, with fighter cover, play on to 17:00. Lesson: the first helicopter wave against the nearest shelters paid off (+1400 in half an hour); pushing deep into the west cost more than it won.",
+   "at": "2026-12-29T17:42:13+08:00"
+  },
   {
    "t": "14:50",
    "tag": "应对",
@@ -606,34 +613,26 @@
   [
    "第一步",
    "Step 1",
-   "地面巡逻直飞打加固掩体（进行中）",
-   "A ground patrol flies straight to the shelters (under way)",
-   "整处打光 +100。",
-   "+100 once a whole site is destroyed."
+   "直升机全部返航（已下令）",
+   "All helicopters ordered home (done)",
+   "西线损失大于战果，停止用直升机硬打。",
+   "In the west they were losing more than they gained."
   ],
   [
    "第二步",
    "Step 2",
-   "第二波战机装弹出动",
-   "The second wave as it re-arms",
-   "忠州的 F-16 约 15:30 装好弹。",
-   "The Chungju F-16s are armed again at about 15:30."
+   "第二波战机装弹出动（进行中）",
+   "The second wave of jets is re-arming (under way)",
+   "大邱的 F-16 约 15:20、忠州和瑞山的 F-16 约 15:30 装好弹。",
+   "F-16s at Daegu are ready about 15:20, at Chungju and Seosan about 15:30."
   ],
   [
    "第三步",
    "Step 3",
-   "直升机改为贴地飞行",
-   "The helicopters now fly at treetop height",
-   "发现有直升机爬到 1.5 万英尺，容易挨雷达防空导弹；全部改为最低高度。打完导弹的返场装弹再出动。",
-   "Some had climbed to 15,000 ft into radar missile range; all are now set to minimum altitude. Those out of missiles go home, re-arm and fly again."
-  ],
-  [
-   "第四步",
-   "Step 4",
-   "向第二档 2280 前进",
-   "On to the second mark, 2280",
-   "得分 1720，还差 560。",
-   "Score 1720, 560 to go."
+   "打到 17:00，记录成绩",
+   "Play to 17:00 and record the result",
+   "这一局大概率赢不了，教训记下来。",
+   "A win is unlikely this time; the lessons are kept."
   ]
  ],
  "plan_note": [
