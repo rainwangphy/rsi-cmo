@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T23:51:44+08:00",
+ "updated": "2026-12-29T23:57:15+08:00",
  "game": {
   "start": "08:00",
   "end": "80:00",
@@ -10,7 +10,7 @@
   "rating": "Disaster",
   "zulu_offset": 9,
   "began": "2026-12-29T20:06:31+08:00",
-  "at": "2026-12-29T23:51:24+08:00"
+  "at": "2026-12-29T23:57:15+08:00"
  },
  "thresholds": [
   500
@@ -28,11 +28,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_235124.jpg",
+  "src": "live/shots/auto_235714.jpg",
   "t": "24:03",
-  "cap": "第 10 关进行中：夜里重新寻找航母，预警机北上，潜艇在南下路线上设伏。蓝色是己方，黄色和红色是探测到的对方。",
-  "cap_en": "Mission 10 in progress: searching for the carrier again through the night; radar plane heading north, submarines in ambush to the south. Ours in blue; the opposing side as detected in yellow and red.",
-  "at": "2026-12-29T23:51:24+08:00"
+  "cap": "第 10 关进行中：第二波合击出发，7 架反潜巡逻机带着反舰导弹飞向苏北外海的舰队。蓝色是己方，黄色和红色是探测到的对方。",
+  "cap_en": "Mission 10 in progress: the second strike is on its way, 7 patrol aircraft carrying anti-ship missiles to the ships off northern Jiangsu. Ours in blue; the opposing side as detected in yellow and red.",
+  "at": "2026-12-29T23:57:15+08:00"
  },
  "tally": [
   [
