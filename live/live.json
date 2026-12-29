@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-29T15:10:03+08:00",
+ "updated": "2026-12-29T15:10:35+08:00",
  "game": {
   "start": "07:00",
   "end": "17:00",
@@ -113,10 +113,10 @@
   [
    "损失",
    "飞机 5 架（含 3 架 A-10、1 架 F-15K）、直升机 1 架，雷达、防空阵地和建筑多处",
-   "11:19",
+   "11:50",
    "Losses",
    "5 aircraft (3 A-10s and 1 F-15K among them) and 1 helicopter, plus radar, air-defence and building sites",
-   "2026-12-29T14:55:16+08:00"
+   "2026-12-29T15:10:35+08:00"
   ],
   [
    "消耗",
@@ -128,19 +128,19 @@
   ],
   [
    "战果",
-   "整处打光的掩体阵地 19 处、机械化单位 6 个；掩体内火炮 85 门、火箭炮 18 门、高炮 102 门",
-   "11:19",
+   "整处打光的掩体阵地 19 处、机械化单位 8 个；掩体内火炮 85 门、火箭炮 18 门、高炮 118 门",
+   "11:50",
    "Results",
-   "19 shelter sites destroyed outright, 6 mechanised units; 85 guns and 18 rocket launchers in shelters, 102 AA guns",
-   "2026-12-29T14:55:16+08:00"
+   "19 shelter sites destroyed outright, 8 mechanised units; 85 guns and 18 rocket launchers in shelters, 118 AA guns",
+   "2026-12-29T15:10:35+08:00"
   ],
   [
    "得分",
-   "+260（评分刻度 1800 / 2280 / 2760）",
-   "11:19",
+   "+280（评分刻度 1800 / 2280 / 2760）",
+   "11:50",
    "Score",
-   "+260 (dial marks 1800 / 2280 / 2760)",
-   "2026-12-29T14:55:16+08:00"
+   "+280 (dial marks 1800 / 2280 / 2760)",
+   "2026-12-29T15:10:35+08:00"
   ],
   [
    "上次尝试",
@@ -152,6 +152,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "11:50",
+   "tag": "发现",
+   "text": "情报发现一处敌军团级指挥部，列为重点目标。得分 +280（又打掉 2 个机械化单位）。同时改了投弹规则：对加固掩体每次投 4 枚，尽量一次打光整处（只有整处打光才给分），大炸弹不再用来打步兵。眼下空中战机很少，第二波要到 13:20 之后才装好弹。",
+   "en": "Intelligence found a DPRK regimental headquarters, marked as a priority target. Score +280 after two more mechanised units. Release rules changed too: four bombs per pass on reinforced shelters, to finish a whole site at once (only a finished site scores), and no more heavy bombs on infantry. Few aircraft are airborne now; the second wave is re-armed only from 13:20.",
+   "at": "2026-12-29T15:10:35+08:00"
+  },
   {
    "t": "11:19",
    "tag": "发现",
@@ -499,10 +506,10 @@
   [
    "第二步",
    "Step 2",
-   "把闲置的力量派上（刚做）",
-   "Put idle forces to work (just done)",
-   "9 架带钻地弹的 F-15K 一直停在停用的任务里；另启用反雷达巡逻、加派护航战斗机和电子战飞机。",
-   "Nine F-15Ks with bunker-buster bombs had been parked on a switched-off mission; also turned on the anti-radar patrol and added escort fighters and jamming aircraft."
+   "加大每次投弹量（刚改）",
+   "Heavier releases (just changed)",
+   "对加固掩体每次投 4 枚，尽量一次打光整处；大炸弹不再用来打步兵。",
+   "Four bombs per pass on reinforced shelters, to finish a site in one go; no more heavy bombs on infantry."
   ],
   [
    "第三步",
@@ -517,8 +524,8 @@
    "Step 4",
    "冲到第一档 1800 分",
    "Push on to the first mark, 1800",
-   "还差约 16 处掩体阵地。",
-   "About 16 more shelter sites to go."
+   "还差约 15 处掩体阵地。",
+   "About 15 more shelter sites to go."
   ]
  ],
  "plan_note": [
