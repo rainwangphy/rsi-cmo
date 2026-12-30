@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T21:47:07+08:00",
+ "updated": "2026-12-30T21:52:42+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T21:47:07+08:00"
+  "at": "2026-12-30T21:52:42+08:00"
  },
  "thresholds": [
   4500
@@ -284,11 +284,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_214707.jpg",
+  "src": "live/shots/auto_215242.jpg",
   "t": "149:25",
   "cap": "第 11 关最后一天：驱逐舰带着 880 发远程炮弹全速西进；轰炸机强攻失败后读档；当前 1950。",
   "cap_en": "Mission 11, last day: a destroyer with 880 long-range shells sprints west; after a failed bomber raid and a reload, score 1950.",
-  "at": "2026-12-30T21:47:07+08:00"
+  "at": "2026-12-30T21:52:42+08:00"
  },
  "tally": [
   [
