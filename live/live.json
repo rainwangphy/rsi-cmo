@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T12:55:04+08:00",
+ "updated": "2026-12-30T12:58:39+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "45:09",
-  "score": -700,
-  "scoreAt": "44:16",
+  "now": "47:16",
+  "score": -400,
+  "scoreAt": "46:49",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T12:55:04+08:00"
+  "at": "2026-12-30T12:58:39+08:00"
  },
  "thresholds": [
   4500
@@ -126,6 +126,26 @@
    "45:09",
    -700,
    "2026-12-30T12:42:11+08:00"
+  ],
+  [
+   "46:44",
+   -700,
+   "2026-12-30T12:58:39+08:00"
+  ],
+  [
+   "46:46",
+   -900,
+   "2026-12-30T12:58:39+08:00"
+  ],
+  [
+   "46:49",
+   -400,
+   "2026-12-30T12:58:39+08:00"
+  ],
+  [
+   "47:16",
+   -400,
+   "2026-12-30T12:55:44+08:00"
   ]
  ],
  "shot": {
@@ -162,11 +182,11 @@
   ],
   [
    "损失",
-   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、5 架反潜直升机、2 架无人直升机",
-   "38:08",
+   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、2 架轰炸机、5 架反潜直升机、2 架无人直升机",
+   "46:46",
    "Losses",
-   "2 destroyers, 1 frigate, 1 littoral combat ship, 5 anti-submarine helicopters, 2 drone helicopters",
-   "2026-12-30T11:38:40+08:00"
+   "2 destroyers, 1 frigate, 1 littoral combat ship, 2 bombers, 5 anti-submarine helicopters, 2 drone helicopters",
+   "2026-12-30T12:58:39+08:00"
   ],
   [
    "战果",
@@ -178,11 +198,11 @@
   ],
   [
    "得分",
-   "-700（表盘满分 4500）",
-   "45:09",
+   "-400（表盘满分 4500）",
+   "47:16",
    "Score",
-   "-700 (dial maximum 4500)",
-   "2026-12-30T12:42:11+08:00"
+   "-400 (dial maximum 4500)",
+   "2026-12-30T12:55:44+08:00"
   ],
   [
    "读档重打",
@@ -194,14 +214,35 @@
   ],
   [
    "摧毁",
-   "10 个设施：最近基地的 4 部雷达、一个小礁的全部 6 个设施（+1000）",
-   "44:16",
+   "15 个设施：最近基地的 4 部雷达、一个小礁的全部 6 个、最大基地的 5 个（+1500）",
+   "46:49",
    "Destroyed",
-   "10 facilities: 4 radars at the nearest base and all 6 on one small reef (+1000)",
-   "2026-12-30T12:42:52+08:00"
+   "15 facilities: 4 radars at the nearest base, all 6 on a small reef, 5 on the largest base (+1500)",
+   "2026-12-30T12:58:39+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "47:16",
+   "tag": "决策",
+   "text": "4 个大型舰艇编队北上，经望加锡海峡去指定海域，顺路进入战斧射程；下一步先打两个防御弱的小礁（12 个设施）。",
+   "en": "The four capital-ship groups head north through the Makassar Strait toward their target area, coming into Tomahawk range on the way; next come the two lightly defended small reefs (12 facilities).",
+   "at": "2026-12-30T12:58:39+08:00"
+  },
+  {
+   "t": "46:49",
+   "tag": "战况",
+   "text": "隐身巡航导弹打掉最大基地的 5 个设施（3 部雷达、塔台、1 座机库）；两架轰炸机在掉头返航时被击落（-200），得分 -400。",
+   "en": "The stealth missiles destroy 5 facilities on the largest base (3 radars, the tower, a hangar); both bombers are shot down as they turn home (-200): score -400.",
+   "at": "2026-12-30T12:58:39+08:00"
+  },
+  {
+   "t": "46:46",
+   "tag": "RSI",
+   "text": "教训：轰炸机发射后不能停在航线终点等命令，应当在发射瞬间就召回。",
+   "en": "Lesson: bombers must not wait at the end of their route after firing; recall them the moment the missiles leave.",
+   "at": "2026-12-30T12:58:39+08:00"
+  },
   {
    "t": "45:09",
    "tag": "RSI",
