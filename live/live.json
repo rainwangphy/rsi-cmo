@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T11:00:52+08:00",
+ "updated": "2026-12-30T11:28:48+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "32:59",
-  "score": -900,
-  "scoreAt": "30:10",
+  "now": "37:26",
+  "score": -1350,
+  "scoreAt": "37:21",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T11:00:52+08:00"
+  "at": "2026-12-30T11:28:48+08:00"
  },
  "thresholds": [
   4500
@@ -56,6 +56,21 @@
    "32:59",
    -900,
    "2026-12-30T09:53:59+08:00"
+  ],
+  [
+   "37:20",
+   -900,
+   "2026-12-30T11:28:48+08:00"
+  ],
+  [
+   "37:21",
+   -1350,
+   "2026-12-30T11:28:48+08:00"
+  ],
+  [
+   "37:26",
+   -1350,
+   "2026-12-30T11:24:07+08:00"
   ]
  ],
  "shot": {
@@ -92,11 +107,11 @@
   ],
   [
    "损失",
-   "1 艘驱逐舰、1 艘濒海战斗舰、2 架反潜直升机、2 架无人直升机",
-   "30:10",
+   "2 艘驱逐舰、1 艘濒海战斗舰、4 架反潜直升机、2 架无人直升机",
+   "37:21",
    "Losses",
-   "1 destroyer, 1 littoral combat ship, 2 anti-submarine helicopters, 2 drone helicopters",
-   "2026-12-30T11:00:52+08:00"
+   "2 destroyers, 1 littoral combat ship, 4 anti-submarine helicopters, 2 drone helicopters",
+   "2026-12-30T11:28:48+08:00"
   ],
   [
    "战果",
@@ -108,11 +123,11 @@
   ],
   [
    "得分",
-   "-900（表盘满分 4500）",
-   "32:59",
+   "-1350（表盘满分 4500）",
+   "37:26",
    "Score",
-   "-900 (dial maximum 4500)",
-   "2026-12-30T09:53:59+08:00"
+   "-1350 (dial maximum 4500)",
+   "2026-12-30T11:24:07+08:00"
   ],
   [
    "读档重打",
@@ -124,6 +139,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "37:26",
+   "tag": "决策",
+   "text": "怀疑军舰雷达一直开着让对方好定位：改为静默（挨打时自动开机），只让预警机、战斗机和反潜机开雷达。不为这一波读档。",
+   "en": "Suspecting that the ships' radars help the enemy find the fleet, they go silent (switching on automatically when attacked); only the radar planes, fighters and submarine hunters keep theirs on. No reload for this wave.",
+   "at": "2026-12-30T11:28:48+08:00"
+  },
+  {
+   "t": "37:21",
+   "tag": "战况",
+   "text": "又一波弹道导弹：击沉 1 艘驱逐舰，连同舰上 2 架直升机，得分 -1350。",
+   "en": "Another ballistic-missile wave: a destroyer is sunk with its 2 helicopters, score -1350.",
+   "at": "2026-12-30T11:28:48+08:00"
+  },
   {
    "t": "32:59",
    "tag": "决策",
