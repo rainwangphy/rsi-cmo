@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T21:11:24+08:00",
+ "updated": "2026-12-30T21:17:55+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T21:11:24+08:00"
+  "at": "2026-12-30T21:17:55+08:00"
  },
  "thresholds": [
   4500
@@ -279,11 +279,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_211124.jpg",
+  "src": "live/shots/auto_211755.jpg",
   "t": "144:53",
   "cap": "第 11 关最后一天：两架轰炸机带 48 枚炸弹出发，目标三座岛礁的 30 多处设施；当前 1950。",
   "cap_en": "Mission 11, last day: two bombers with 48 bombs head for 30+ facilities on three outposts; score 1950.",
-  "at": "2026-12-30T21:11:24+08:00"
+  "at": "2026-12-30T21:17:55+08:00"
  },
  "tally": [
   [
