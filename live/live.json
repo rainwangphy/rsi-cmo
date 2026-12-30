@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T15:35:09+08:00",
+ "updated": "2026-12-30T15:40:44+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T15:35:09+08:00"
+  "at": "2026-12-30T15:40:44+08:00"
  },
  "thresholds": [
   4500
@@ -179,11 +179,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_153508.jpg",
+  "src": "live/shots/auto_154044.jpg",
   "t": "68:56",
   "cap": "第 11 关第 3 天晚上：舰队北上经望加锡海峡，绕开潜艇；得分 200。",
   "cap_en": "Mission 11, day 3, night: the fleet heads north through the Makassar Strait, steering round a submarine; score 200.",
-  "at": "2026-12-30T15:35:09+08:00"
+  "at": "2026-12-30T15:40:44+08:00"
  },
  "tally": [
   [
