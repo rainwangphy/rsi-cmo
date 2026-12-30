@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T22:12:55+08:00",
+ "updated": "2026-12-30T22:15:50+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T22:12:55+08:00"
+  "at": "2026-12-30T22:15:50+08:00"
  },
  "thresholds": [
   4500
@@ -370,6 +370,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "159:43",
+   "tag": "战况",
+   "text": "驱逐舰逼近岛礁时遭约 40 枚反舰导弹齐射，被击沉。读档回到 2 小时前（本关第 20 次读档）。复盘：航线离岛礁只有几海里，又一路 35 节高速，水下噪声很大。新打法：不开雷达、降到 12 节（不产生空泡噪声），停在约 65 海里的射程边缘开炮，不再靠近。",
+   "en": "Closing on an outpost, the destroyer was hit by a salvo of about 40 anti-ship missiles and sunk. Reloaded two hours back (reload 20 of this mission). Cause: the course passed within a few miles of the outpost, at a very noisy 35 knots. New approach: radar off, 12 knots (no cavitation noise), and open fire from the edge of gun range, about 65 miles out.",
+   "at": "2026-12-30T22:15:50+08:00"
+  },
   {
    "t": "157:43",
    "tag": "决策",
