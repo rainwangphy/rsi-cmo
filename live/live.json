@@ -1,17 +1,17 @@
 {
- "status": "paused",
- "updated": "2026-12-30T10:08:14+08:00",
+ "status": "live",
+ "updated": "2026-12-30T11:00:52+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "24:54",
-  "score": 0,
-  "scoreAt": "24:54",
+  "now": "32:59",
+  "score": -900,
+  "scoreAt": "30:10",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T10:03:38+08:00"
+  "at": "2026-12-30T11:00:52+08:00"
  },
  "thresholds": [
   4500
@@ -31,6 +31,31 @@
    "24:54",
    0,
    "2026-12-30T08:07:48+08:00"
+  ],
+  [
+   "29:46",
+   0,
+   "2026-12-30T11:00:52+08:00"
+  ],
+  [
+   "29:47",
+   -450,
+   "2026-12-30T11:00:52+08:00"
+  ],
+  [
+   "30:09",
+   -450,
+   "2026-12-30T11:00:52+08:00"
+  ],
+  [
+   "30:10",
+   -900,
+   "2026-12-30T11:00:52+08:00"
+  ],
+  [
+   "32:59",
+   -900,
+   "2026-12-30T09:53:59+08:00"
   ]
  ],
  "shot": {
@@ -67,11 +92,11 @@
   ],
   [
    "损失",
-   "当前存档无；重打前几次的损失见下方记录",
-   "24:54",
+   "1 艘驱逐舰、1 艘濒海战斗舰、2 架反潜直升机、2 架无人直升机",
+   "30:10",
    "Losses",
-   "none at the current save; earlier tries are in the record below",
-   "2026-12-30T09:35:13+08:00"
+   "1 destroyer, 1 littoral combat ship, 2 anti-submarine helicopters, 2 drone helicopters",
+   "2026-12-30T11:00:52+08:00"
   ],
   [
    "战果",
@@ -83,22 +108,36 @@
   ],
   [
    "得分",
-   "0（表盘满分 4500）",
-   "24:54",
+   "-900（表盘满分 4500）",
+   "32:59",
    "Score",
-   "0 (dial maximum 4500)",
-   "2026-12-30T08:07:48+08:00"
+   "-900 (dial maximum 4500)",
+   "2026-12-30T09:53:59+08:00"
   ],
   [
    "读档重打",
-   "本关已读档 5 次",
-   "24:54",
+   "本关读档 5 次；这一夜的结果不再重打",
+   "32:59",
    "Reloads",
-   "5 so far in this mission",
-   "2026-12-30T09:35:13+08:00"
+   "5 in this mission; this night's result now stands",
+   "2026-12-30T11:00:52+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "32:59",
+   "tag": "决策",
+   "text": "这一夜的结果接受下来，不再读档。下一步攒一次大的：带隐身巡航导弹的轰炸机和几艘驱逐舰的战斧，同时打向岛礁基地；驱逐舰先北上进射程。",
+   "en": "This night's result stands, with no more reloading. Next comes one big blow: bombers with stealthy cruise missiles and the destroyers' Tomahawks arriving together on the island bases. The destroyers first move north into range.",
+   "at": "2026-12-30T11:00:52+08:00"
+  },
+  {
+   "t": "30:10",
+   "tag": "战况",
+   "text": "清晨的弹道导弹过后：损失 1 艘驱逐舰、1 艘濒海战斗舰、4 架舰载直升机和无人机，得分 -900。航母和两栖舰完好。",
+   "en": "After the early-morning ballistic missiles: 1 destroyer, 1 littoral combat ship and 4 ship-borne helicopters and drones lost, score -900. The carriers and assault ships are intact.",
+   "at": "2026-12-30T11:00:52+08:00"
+  },
   {
    "t": "24:54",
    "tag": "决策",
@@ -616,10 +655,10 @@
   [
    "第三步",
    "Step 3",
-   "远程打击岛礁基地（试探过一次）",
-   "Long-range strikes on the island bases (one probe so far)",
-   "下一波要攒得够大：等轰炸机装好隐身巡航导弹，和舰艇的导弹一起到。",
-   "The next wave must be big enough: wait for the bombers to load stealthy cruise missiles and have them arrive with the ships' missiles."
+   "远程打击岛礁基地（准备中）",
+   "Long-range strikes on the island bases (preparing)",
+   "驱逐舰北上进射程；轰炸机装好隐身巡航导弹后出动，两批导弹同时到达。",
+   "The destroyers move north into range; the bombers take off once loaded with stealthy cruise missiles, and both waves arrive together."
   ],
   [
    "第四步",
