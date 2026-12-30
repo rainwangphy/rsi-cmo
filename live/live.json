@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T18:46:48+08:00",
+ "updated": "2026-12-30T18:52:23+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T18:46:48+08:00"
+  "at": "2026-12-30T18:52:23+08:00"
  },
  "thresholds": [
   4500
@@ -214,11 +214,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_184647.jpg",
+  "src": "live/shots/auto_185223.jpg",
   "t": "96:16",
   "cap": "第 11 关第 5 天凌晨：两路编队驶向指定海域；得分 100。",
   "cap_en": "Mission 11, day 5, small hours: two routes to the target area; score 100.",
-  "at": "2026-12-30T18:46:48+08:00"
+  "at": "2026-12-30T18:52:23+08:00"
  },
  "tally": [
   [
