@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T13:28:17+08:00",
+ "updated": "2026-12-30T13:29:32+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "47:16",
-  "score": -400,
-  "scoreAt": "46:49",
+  "now": "54:23",
+  "score": 0,
+  "scoreAt": "53:19",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T13:28:17+08:00"
+  "at": "2026-12-30T13:29:32+08:00"
  },
  "thresholds": [
   4500
@@ -146,6 +146,21 @@
    "47:16",
    -400,
    "2026-12-30T12:55:44+08:00"
+  ],
+  [
+   "51:36",
+   -400,
+   "2026-12-30T13:29:32+08:00"
+  ],
+  [
+   "53:19",
+   0,
+   "2026-12-30T13:29:32+08:00"
+  ],
+  [
+   "54:23",
+   0,
+   "2026-12-30T13:22:14+08:00"
   ]
  ],
  "shot": {
@@ -198,11 +213,11 @@
   ],
   [
    "得分",
-   "-400（表盘满分 4500）",
-   "47:16",
+   "0（表盘满分 4500）",
+   "54:23",
    "Score",
-   "-400 (dial maximum 4500)",
-   "2026-12-30T12:55:44+08:00"
+   "0 (dial maximum 4500)",
+   "2026-12-30T13:22:14+08:00"
   ],
   [
    "读档重打",
@@ -214,14 +229,42 @@
   ],
   [
    "摧毁",
-   "15 个设施：最近基地的 4 部雷达、一个小礁的全部 6 个、最大基地的 5 个（+1500）",
-   "46:49",
+   "19 个设施（+1900）：雷达为主，另有塔台、机库、油库等",
+   "53:19",
    "Destroyed",
-   "15 facilities: 4 radars at the nearest base, all 6 on a small reef, 5 on the largest base (+1500)",
-   "2026-12-30T12:58:39+08:00"
+   "19 facilities (+1900): mostly radars, plus a control tower, a hangar, a fuel tank and more",
+   "2026-12-30T13:29:32+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "54:23",
+   "tag": "决策",
+   "text": "对方远程防空弹已打出 87 发。下一轮改由第二支航母编队的护卫舰出手，只打命中一发就能摧毁的软目标。",
+   "en": "The other side has spent 87 long-range SAMs. The next salvo comes from the second carrier group's escorts and goes only at soft targets that a single hit destroys.",
+   "at": "2026-12-30T13:29:32+08:00"
+  },
+  {
+   "t": "53:19",
+   "tag": "RSI",
+   "text": "经验：两个小礁看似没有防空，其实罩在大基地远程导弹的掩护圈里；112 枚只换来 4 个设施，要么一直打到对方弹药见底，要么专挑软目标。",
+   "en": "Lesson: the two small reefs look undefended but sit under the big bases' long-range missiles. 112 missiles bought only 4 facilities: keep piling on until their magazines run dry, or pick soft targets.",
+   "at": "2026-12-30T13:29:32+08:00"
+  },
+  {
+   "t": "53:19",
+   "tag": "战况",
+   "text": "齐射到达，摧毁 4 个设施（+400），得分回到 0。",
+   "en": "The salvo arrives: 4 facilities destroyed (+400), score back to 0.",
+   "at": "2026-12-30T13:29:32+08:00"
+  },
+  {
+   "t": "51:36",
+   "tag": "决策",
+   "text": "北上途中进入战斧射程，一次发射 112 枚：19 枚打两个小礁，93 枚集中打第三个基地。",
+   "en": "Within range on the way north, 112 Tomahawks go out at once: 19 at two small reefs, 93 massed on a third base.",
+   "at": "2026-12-30T13:29:32+08:00"
+  },
   {
    "t": "47:16",
    "tag": "决策",
