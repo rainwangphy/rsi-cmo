@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T16:23:34+08:00",
+ "updated": "2026-12-30T16:26:28+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "68:56",
+  "now": "80:02",
   "score": 200,
   "scoreAt": "57:50",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T16:23:34+08:00"
+  "at": "2026-12-30T16:26:28+08:00"
  },
  "thresholds": [
   4500
@@ -176,6 +176,11 @@
    "68:56",
    200,
    "2026-12-30T14:43:51+08:00"
+  ],
+  [
+   "80:02",
+   200,
+   "2026-12-30T16:25:24+08:00"
   ]
  ],
  "shot": {
@@ -229,18 +234,18 @@
   [
    "得分",
    "200（表盘满分 4500）",
-   "68:56",
+   "80:02",
    "Score",
    "200 (dial maximum 4500)",
-   "2026-12-30T14:43:51+08:00"
+   "2026-12-30T16:25:24+08:00"
   ],
   [
    "读档重打",
-   "本关读档 5 次；这一夜的结果不再重打",
-   "32:59",
+   "本关读档 11 次（最近 5 次都是因为潜艇伏击）",
+   "80:02",
    "Reloads",
-   "5 in this mission; this night's result now stands",
-   "2026-12-30T11:00:52+08:00"
+   "11 in this mission (the last 5 after submarine ambushes)",
+   "2026-12-30T16:26:28+08:00"
   ],
   [
    "摧毁",
@@ -252,6 +257,27 @@
   ]
  ],
  "feed": [
+  {
+   "t": "80:02",
+   "tag": "战况",
+   "text": "掉队的油船停车后没有尾流可追，这一段没有再损失，得分仍是 200。下一步等反潜机清场，再让带着 152 枚战斧的编队进入射程。",
+   "en": "With the straggling oilers stopped there is no wake to follow, and nothing was lost this stretch; score still 200. Next: let the sub hunters work, then bring the ships holding 152 Tomahawks into range.",
+   "at": "2026-12-30T16:26:28+08:00"
+  },
+  {
+   "t": "79:24",
+   "tag": "战况",
+   "text": "连续遭潜艇伏击：补给舰两次、驱逐舰一次、油船两次被击沉，每次都读回更早的存档重走，这些读档记录在案。原因是掉队的补给舰慢吞吞从潜艇旁边经过，以及一个编队全速冲进前方水道。",
+   "en": "Repeated submarine ambushes: a supply ship twice, a destroyer once and an oiler twice. Each time I reloaded an earlier save and played the stretch again; the reloads are on the record. The causes: slow supply ships trailing past a submarine, and one group racing into the strait ahead at full speed.",
+   "at": "2026-12-30T16:26:28+08:00"
+  },
+  {
+   "t": "77:00",
+   "tag": "RSI",
+   "text": "查出自己的一个疏漏：反潜巡逻区一直留在舰队后方约 300 海里，反潜机在身后空找。已把它挪到两艘潜艇和前方水道上方，并加派反潜直升机。",
+   "en": "Found a mistake of mine: the anti-submarine patrol area had stayed about 300 miles behind the fleet, so the aircraft were searching empty water. Moved it over both submarines and the strait ahead, and added the helicopters.",
+   "at": "2026-12-30T16:26:28+08:00"
+  },
   {
    "t": "68:56",
    "tag": "决策",
