@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T16:49:25+08:00",
+ "updated": "2026-12-30T16:55:03+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T16:49:25+08:00"
+  "at": "2026-12-30T16:55:03+08:00"
  },
  "thresholds": [
   4500
@@ -189,11 +189,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_163841.jpg",
-  "t": "80:02",
-  "cap": "第 11 关第 4 天早上：舰队在水道南侧等反潜机清场；得分 200。",
-  "cap_en": "Mission 11, day 4, morning: the fleet waits south of the strait while the sub hunters clear it; score 200.",
-  "at": "2026-12-30T16:38:42+08:00"
+  "src": "live/shots/auto_165502.jpg",
+  "t": "84:28",
+  "cap": "第 11 关第 4 天中午：最后一波 152 枚巡航导弹在飞行途中；得分 200。",
+  "cap_en": "Mission 11, day 4, midday: the last salvo of 152 cruise missiles is in flight; score 200.",
+  "at": "2026-12-30T16:55:03+08:00"
  },
  "tally": [
   [
