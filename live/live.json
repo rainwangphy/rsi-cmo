@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T20:58:59+08:00",
+ "updated": "2026-12-30T21:00:14+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "141:09",
-  "score": 1850,
-  "scoreAt": "141:09",
+  "now": "144:53",
+  "score": 1950,
+  "scoreAt": "144:53",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T20:58:59+08:00"
+  "at": "2026-12-30T21:00:14+08:00"
  },
  "thresholds": [
   4500
@@ -271,6 +271,11 @@
    "141:09",
    1850,
    "2026-12-30T20:20:54+08:00"
+  ],
+  [
+   "144:18",
+   1950,
+   "2026-12-30T21:00:14+08:00"
   ]
  ],
  "shot": {
@@ -323,11 +328,11 @@
   ],
   [
    "得分",
-   "1850（表盘满分 4500），评级 Average",
-   "141:09",
+   "1950（表盘满分 4500），评级 Average",
+   "144:18",
    "Score",
-   "1850 (dial maximum 4500), rated Average",
-   "2026-12-30T20:20:54+08:00"
+   "1950 (dial maximum 4500), rated Average",
+   "2026-12-30T21:00:14+08:00"
   ],
   [
    "读档重打",
@@ -355,6 +360,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "144:53",
+   "tag": "决策",
+   "text": "盘点出两张一直没用的牌：后方机场两架远程轰炸机（各带 24 枚卫星制导炸弹），以及一艘带 880 发远程炮弹的隐身驱逐舰。给轰炸机建了打击任务：三座大岛礁上 30 多处停机坪、掩体、跑道入口；打不动的地下油库和跑道主动放弃。两架已起飞。驱逐舰同时全速西进。",
+   "en": "Two unused assets found: two long-range bombers at a rear base (24 satellite-guided bombs each) and a stealth destroyer carrying 880 long-range shells. The bombers got a strike mission against 30+ aprons, shelters and taxiway points on three large outposts, skipping targets too hard to kill; both are airborne. The destroyer is sprinting west.",
+   "at": "2026-12-30T21:00:14+08:00"
+  },
   {
    "t": "141:10",
    "tag": "决策",
