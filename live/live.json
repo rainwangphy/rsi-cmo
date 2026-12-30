@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T13:09:46+08:00",
+ "updated": "2026-12-30T13:19:56+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T13:09:46+08:00"
+  "at": "2026-12-30T13:19:56+08:00"
  },
  "thresholds": [
   4500
@@ -149,11 +149,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_130945.jpg",
+  "src": "live/shots/auto_131956.jpg",
   "t": "47:16",
   "cap": "第 11 关第 2 天深夜：隐身导弹打掉最大基地的 5 个设施，但两架轰炸机在返航时被击落；航母群北上。",
   "cap_en": "Mission 11, day 2, night: the stealth missiles take 5 facilities on the largest base, but both bombers are shot down turning home; the carrier groups head north.",
-  "at": "2026-12-30T13:09:46+08:00"
+  "at": "2026-12-30T13:19:56+08:00"
  },
  "tally": [
   [
