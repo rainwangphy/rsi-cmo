@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-31T04:52:08+08:00",
+ "updated": "2026-12-31T04:57:43+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "148:23",
+  "now": "148:53",
   "score": 2250,
   "scoreAt": "148:23",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T04:52:08+08:00"
+  "at": "2026-12-31T04:57:43+08:00"
  },
  "thresholds": [
   4500
@@ -294,11 +294,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_045208.jpg",
-  "t": "148:23",
+  "src": "live/shots/auto_045743.jpg",
+  "t": "148:53",
   "cap": "第 11 关：轰炸机补了一轮（+300，现 2250）；下一步是两艘航母的防区外导弹齐射。",
   "cap_en": "Mission 11: a bomber run added 300 (now 2250); next, a stand-off missile salvo from both carriers.",
-  "at": "2026-12-31T04:52:08+08:00"
+  "at": "2026-12-31T04:57:43+08:00"
  },
  "tally": [
   [
