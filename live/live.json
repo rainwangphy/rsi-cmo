@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T12:49:29+08:00",
+ "updated": "2026-12-30T12:55:04+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T12:49:29+08:00"
+  "at": "2026-12-30T12:55:04+08:00"
  },
  "thresholds": [
   4500
@@ -129,11 +129,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_124929.jpg",
+  "src": "live/shots/auto_125504.jpg",
   "t": "45:09",
   "cap": "第 11 关第 2 天：一个小礁上的 6 个设施全部摧毁，得分回到 -700。",
   "cap_en": "Mission 11, day 2: all 6 facilities on one small reef destroyed; the score is back to -700.",
-  "at": "2026-12-30T12:49:29+08:00"
+  "at": "2026-12-30T12:55:04+08:00"
  },
  "tally": [
   [
