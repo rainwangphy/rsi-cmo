@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T20:03:15+08:00",
+ "updated": "2026-12-30T20:03:52+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T20:03:15+08:00"
+  "at": "2026-12-30T20:03:52+08:00"
  },
  "thresholds": [
   4500
@@ -350,6 +350,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "135:47",
+   "tag": "决策",
+   "text": "盘点发现：南面海域一艘潜艇还带着 20 枚潜射战斧（驱逐舰的已经打光）；两个小岛礁还剩 5 处软目标，防空似乎已被打掉。先让潜艇靠近到射程内再齐射。",
+   "en": "Inventory: a submarine far to the south still carries 20 sub-launched cruise missiles (the destroyers have none left); two small reef outposts still have 5 soft targets and seemingly no air defences. The submarine moves into range first.",
+   "at": "2026-12-30T20:03:52+08:00"
+  },
   {
    "t": "135:46",
    "tag": "RSI",
