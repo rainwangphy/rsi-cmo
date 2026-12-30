@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T19:43:19+08:00",
+ "updated": "2026-12-30T19:45:36+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "126:06",
-  "score": 350,
-  "scoreAt": "126:06",
-  "rating": "Major Defeat",
+  "now": "135:46",
+  "score": 1850,
+  "scoreAt": "135:46",
+  "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T19:43:19+08:00"
+  "at": "2026-12-30T19:45:36+08:00"
  },
  "thresholds": [
   4500
@@ -246,6 +246,26 @@
    "126:06",
    350,
    "2026-12-30T19:37:47+08:00"
+  ],
+  [
+   "131:41",
+   850,
+   "2026-12-30T19:45:36+08:00"
+  ],
+  [
+   "132:21",
+   1350,
+   "2026-12-30T19:45:36+08:00"
+  ],
+  [
+   "132:38",
+   1850,
+   "2026-12-30T19:45:36+08:00"
+  ],
+  [
+   "135:46",
+   1850,
+   "2026-12-30T19:43:00+08:00"
   ]
  ],
  "shot": {
@@ -298,11 +318,11 @@
   ],
   [
    "得分",
-   "350（表盘满分 4500）",
-   "126:06",
+   "1850（表盘满分 4500），评级 Average",
+   "135:46",
    "Score",
-   "350 (dial maximum 4500)",
-   "2026-12-30T19:37:47+08:00"
+   "1850 (dial maximum 4500), rated Average",
+   "2026-12-30T19:45:36+08:00"
   ],
   [
    "读档重打",
@@ -322,14 +342,28 @@
   ],
   [
    "进入指定海域",
-   "第 1 艘主力舰到达（+500）",
-   "108:32",
+   "4 艘主力舰全部到达（+2000）",
+   "132:38",
    "In the target area",
-   "first capital ship arrived (+500)",
-   "2026-12-30T19:12:50+08:00"
+   "all four capital ships arrived (+2000)",
+   "2026-12-30T19:45:36+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "135:46",
+   "tag": "RSI",
+   "text": "评分记录显示：主力舰进海域每艘 +500，摧毁设施每个 +100，军舰（含油船）-250，飞机 -100。要到胜利还差几百分，接下来盘点还能打到岛礁的远程武器。",
+   "en": "The scoring log shows: +500 per capital ship in the area, +100 per facility destroyed, -250 per ship (oilers too), -100 per aircraft. A few hundred points short of a win; next: see which long-range weapons can still reach the island bases.",
+   "at": "2026-12-30T19:45:36+08:00"
+  },
+  {
+   "t": "132:38",
+   "tag": "战况",
+   "text": "第 2、3、4 艘主力舰先后进入指定海域（各 +500）：得分 1850，评级从 Minor Defeat 升到 Average。",
+   "en": "The second, third and fourth capital ships enter the target area (+500 each): score 1850, rating up from Minor Defeat to Average.",
+   "at": "2026-12-30T19:45:36+08:00"
+  },
   {
    "t": "121:38",
    "tag": "战况",
