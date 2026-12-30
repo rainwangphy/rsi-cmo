@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T19:18:32+08:00",
+ "updated": "2026-12-30T19:22:43+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "108:32",
+  "now": "114:38",
   "score": 600,
-  "scoreAt": "108:32",
+  "scoreAt": "114:38",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T19:18:32+08:00"
+  "at": "2026-12-30T19:22:43+08:00"
  },
  "thresholds": [
   4500
@@ -226,6 +226,11 @@
    "108:32",
    600,
    "2026-12-30T19:05:30+08:00"
+  ],
+  [
+   "114:38",
+   600,
+   "2026-12-30T19:22:43+08:00"
   ]
  ],
  "shot": {
@@ -279,10 +284,10 @@
   [
    "得分",
    "600（表盘满分 4500）",
-   "108:32",
+   "114:38",
    "Score",
    "600 (dial maximum 4500)",
-   "2026-12-30T19:05:30+08:00"
+   "2026-12-30T19:22:43+08:00"
   ],
   [
    "读档重打",
@@ -310,6 +315,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "114:38",
+   "tag": "战况",
+   "text": "三个主力编队已绕到大岛东侧，沿东线北上；反潜机先去扫前方的海峡。内海里还有两处敌潜艇，都在我们身后。",
+   "en": "The three remaining groups are now east of the big island, heading north; anti-submarine aircraft are sweeping the strait ahead. Two enemy submarines remain in the inner sea, both behind us.",
+   "at": "2026-12-30T19:22:43+08:00"
+  },
   {
    "t": "108:32",
    "tag": "战况",
