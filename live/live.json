@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T18:57:59+08:00",
+ "updated": "2026-12-30T19:00:47+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "96:16",
+  "now": "104:22",
   "score": 100,
-  "scoreAt": "96:16",
+  "scoreAt": "104:22",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T18:57:59+08:00"
+  "at": "2026-12-30T19:00:47+08:00"
  },
  "thresholds": [
   4500
@@ -211,6 +211,16 @@
    "96:16",
    100,
    "2026-12-30T18:41:15+08:00"
+  ],
+  [
+   "102:10",
+   100,
+   "2026-12-30T19:00:47+08:00"
+  ],
+  [
+   "104:22",
+   100,
+   "2026-12-30T19:00:47+08:00"
   ]
  ],
  "shot": {
@@ -264,10 +274,10 @@
   [
    "得分",
    "100（表盘满分 4500）",
-   "96:16",
+   "104:22",
    "Score",
    "100 (dial maximum 4500)",
-   "2026-12-30T18:41:15+08:00"
+   "2026-12-30T19:00:47+08:00"
   ],
   [
    "读档重打",
@@ -287,6 +297,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "104:22",
+   "tag": "决策",
+   "text": "两栖编队在内海遭潜艇伏击：一艘护航驱逐舰被导弹击沉、两栖攻击舰受损（本关第 17 次读档）。这次提前转向西北绕开，潜艇跟不上，没有损失。",
+   "en": "The amphibious group was ambushed in the inner sea: an escort destroyer sunk by missile and the assault ship damaged (reload 17 of this mission). This time it turned north-west early; the submarine could not keep up. No losses.",
+   "at": "2026-12-30T19:00:47+08:00"
+  },
   {
    "t": "96:16",
    "tag": "战况",
