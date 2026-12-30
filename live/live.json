@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T09:32:51+08:00",
+ "updated": "2026-12-30T09:35:13+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T09:32:51+08:00"
+  "at": "2026-12-30T09:35:13+08:00"
  },
  "thresholds": [
   4500
@@ -67,11 +67,11 @@
   ],
   [
    "损失",
-   "无",
+   "当前存档无；重打前几次的损失见下方记录",
    "24:54",
    "Losses",
-   "none",
-   "2026-12-30T08:19:26+08:00"
+   "none at the current save; earlier tries are in the record below",
+   "2026-12-30T09:35:13+08:00"
   ],
   [
    "战果",
@@ -88,9 +88,38 @@
    "Score",
    "0 (dial maximum 4500)",
    "2026-12-30T08:07:48+08:00"
+  ],
+  [
+   "读档重打",
+   "本关已读档 5 次",
+   "24:54",
+   "Reloads",
+   "5 so far in this mission",
+   "2026-12-30T09:35:13+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "24:54",
+   "tag": "决策",
+   "text": "回到 00:54 的存档再打这一夜：3 艘小型舰艇往南撤回舰队的反导范围，潜艇绕开中伏的海域，每枚来袭弹道导弹安排多艘舰拦截。",
+   "en": "Back to the 00:54 save to fight this night again: the three small ships run south into the fleet's missile-defence cover, the submarine keeps clear of the ambush area, and several ships are told to engage each incoming ballistic missile.",
+   "at": "2026-12-30T09:35:13+08:00"
+  },
+  {
+   "t": "24:54",
+   "tag": "战况",
+   "text": "这一夜打了几次都有损失：无人侦察机 01:43 飞进对方防区被击落（我派错了方向）；05:30 左右潜艇两次在同一海域被击沉；05:47 起弹道导弹分几波打来，每次损失 1～3 艘舰和几架直升机，得分在 -550 到 -1350 之间。",
+   "en": "This night cost us every time: at 01:43 the reconnaissance drone flew into defended airspace and was shot down (my routing mistake); around 05:30 a submarine was sunk in the same waters on two tries; from 05:47 ballistic missiles came in waves, taking 1 to 3 ships and some helicopters each time, for scores between -550 and -1350.",
+   "at": "2026-12-30T09:35:13+08:00"
+  },
+  {
+   "t": "24:54",
+   "tag": "RSI",
+   "text": "教训：舰上雷达一直开着也不保证拦得住；离舰队很远的小舰容易被弹道导弹点名，要收进保护圈。",
+   "en": "Lesson: keeping the ships' radars on does not guarantee interception; small ships far from the fleet are easy picks for ballistic missiles and belong inside its cover.",
+   "at": "2026-12-30T09:35:13+08:00"
+  },
   {
    "t": "24:54",
    "tag": "决策",
