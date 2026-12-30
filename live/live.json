@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T12:42:52+08:00",
+ "updated": "2026-12-30T12:49:29+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T12:42:52+08:00"
+  "at": "2026-12-30T12:49:29+08:00"
  },
  "thresholds": [
   4500
@@ -129,11 +129,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_123843.jpg",
-  "t": "42:03",
-  "cap": "第 11 关第 2 天：第一波巡航导弹摧毁 4 部雷达，得分开始回升。",
-  "cap_en": "Mission 11, day 2: the first cruise-missile wave takes out 4 radars; the score starts to recover.",
-  "at": "2026-12-30T12:38:44+08:00"
+  "src": "live/shots/auto_124929.jpg",
+  "t": "45:09",
+  "cap": "第 11 关第 2 天：一个小礁上的 6 个设施全部摧毁，得分回到 -700。",
+  "cap_en": "Mission 11, day 2: all 6 facilities on one small reef destroyed; the score is back to -700.",
+  "at": "2026-12-30T12:49:29+08:00"
  },
  "tally": [
   [
