@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T20:03:52+08:00",
+ "updated": "2026-12-30T20:09:35+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T20:03:52+08:00"
+  "at": "2026-12-30T20:09:35+08:00"
  },
  "thresholds": [
   4500
@@ -269,11 +269,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_200314.jpg",
+  "src": "live/shots/auto_200935.jpg",
   "t": "135:46",
   "cap": "第 11 关第 6 天下午：四艘主力舰全部到达指定海域；得分 1850。",
   "cap_en": "Mission 11, day 6, afternoon: all four capital ships in the target area; score 1850.",
-  "at": "2026-12-30T20:03:15+08:00"
+  "at": "2026-12-30T20:09:35+08:00"
  },
  "tally": [
   [
