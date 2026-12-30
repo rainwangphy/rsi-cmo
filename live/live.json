@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T22:21:31+08:00",
+ "updated": "2026-12-30T22:27:06+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T22:21:31+08:00"
+  "at": "2026-12-30T22:27:06+08:00"
  },
  "thresholds": [
   4500
@@ -289,11 +289,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_222131.jpg",
+  "src": "live/shots/auto_222706.jpg",
   "t": "157:43",
   "cap": "第 11 关最后一天：驱逐舰改为静默低速驶向射击阵位（约 65 海里外开炮）；当前 1950。",
   "cap_en": "Mission 11, last day: the destroyer now creeps quietly to a firing point about 65 miles out; score 1950.",
-  "at": "2026-12-30T22:21:31+08:00"
+  "at": "2026-12-30T22:27:06+08:00"
  },
  "tally": [
   [
