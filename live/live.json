@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T23:47:30+08:00",
+ "updated": "2026-12-30T23:56:45+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T23:47:30+08:00"
+  "at": "2026-12-30T23:56:45+08:00"
  },
  "thresholds": [
   4500
@@ -279,11 +279,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_234730.jpg",
+  "src": "live/shots/auto_235645.jpg",
   "t": "144:18",
   "cap": "第 11 关：读档后组织首次大规模舰载机空袭；当前 1950。",
   "cap_en": "Mission 11: after a reload, the first large carrier air strike is launching; score 1950.",
-  "at": "2026-12-30T23:47:30+08:00"
+  "at": "2026-12-30T23:56:45+08:00"
  },
  "tally": [
   [
