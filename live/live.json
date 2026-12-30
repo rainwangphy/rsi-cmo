@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T08:56:34+08:00",
+ "updated": "2026-12-30T09:02:10+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T08:56:34+08:00"
+  "at": "2026-12-30T09:02:10+08:00"
  },
  "thresholds": [
   4500
@@ -34,11 +34,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_085634.jpg",
+  "src": "live/shots/auto_090209.jpg",
   "t": "24:54",
   "cap": "第 11 关进行中：舰队沿爪哇海东进，预警机、反潜机和战斗机已经排好班。",
   "cap_en": "Mission 11 in progress: the fleet heads east through the Java Sea; radar planes, submarine hunters and fighters now fly on schedule.",
-  "at": "2026-12-30T08:56:34+08:00"
+  "at": "2026-12-30T09:02:10+08:00"
  },
  "tally": [
   [
