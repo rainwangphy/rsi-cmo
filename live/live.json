@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T14:01:12+08:00",
+ "updated": "2026-12-30T14:07:43+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T14:01:12+08:00"
+  "at": "2026-12-30T14:07:43+08:00"
  },
  "thresholds": [
   4500
@@ -164,11 +164,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_140112.jpg",
+  "src": "live/shots/auto_140743.jpg",
   "t": "54:23",
   "cap": "第 11 关第 3 天清晨：航母编队北上进入射程，112 枚战斧齐射，得分回到 0。",
   "cap_en": "Mission 11, day 3, dawn: the carrier groups come into range on the way north; a 112-Tomahawk salvo brings the score back to 0.",
-  "at": "2026-12-30T14:01:12+08:00"
+  "at": "2026-12-30T14:07:43+08:00"
  },
  "tally": [
   [
