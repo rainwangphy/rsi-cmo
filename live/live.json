@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T18:24:00+08:00",
+ "updated": "2026-12-30T18:29:31+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T18:24:00+08:00"
+  "at": "2026-12-30T18:29:31+08:00"
  },
  "thresholds": [
   4500
@@ -204,11 +204,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_182309.jpg",
-  "t": "87:48",
-  "cap": "第 11 关第 4 天下午：最后一波齐射完成，敌潜艇被击沉；得分 600。",
-  "cap_en": "Mission 11, day 4, afternoon: the last salvo is in and the enemy submarine is sunk; score 600.",
-  "at": "2026-12-30T18:23:10+08:00"
+  "src": "live/shots/auto_182931.jpg",
+  "t": "89:31",
+  "cap": "第 11 关第 4 天傍晚：三个编队改走东线，避开水道里的潜艇；得分 350。",
+  "cap_en": "Mission 11, day 4, evening: three groups take the eastern route around the submarines; score 350.",
+  "at": "2026-12-30T18:29:31+08:00"
  },
  "tally": [
   [
