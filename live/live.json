@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T09:57:07+08:00",
+ "updated": "2026-12-30T10:03:38+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T09:57:07+08:00"
+  "at": "2026-12-30T10:03:38+08:00"
  },
  "thresholds": [
   4500
@@ -34,11 +34,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_095707.jpg",
+  "src": "live/shots/auto_100338.jpg",
   "t": "24:54",
   "cap": "第 11 关：读档回到凌晨 00:54，重新应对这一夜的弹道导弹袭击。",
   "cap_en": "Mission 11: back at the 00:54 save to face the night's ballistic-missile attack again.",
-  "at": "2026-12-30T09:57:07+08:00"
+  "at": "2026-12-30T10:03:38+08:00"
  },
  "tally": [
   [
