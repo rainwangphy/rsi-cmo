@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T14:13:18+08:00",
+ "updated": "2026-12-30T14:15:43+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "54:23",
-  "score": 0,
-  "scoreAt": "53:19",
-  "rating": "Disaster",
+  "now": "58:37",
+  "score": 200,
+  "scoreAt": "57:50",
+  "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T14:13:18+08:00"
+  "at": "2026-12-30T14:15:43+08:00"
  },
  "thresholds": [
   4500
@@ -161,6 +161,16 @@
    "54:23",
    0,
    "2026-12-30T13:22:14+08:00"
+  ],
+  [
+   "57:50",
+   200,
+   "2026-12-30T14:15:43+08:00"
+  ],
+  [
+   "58:37",
+   200,
+   "2026-12-30T13:49:31+08:00"
   ]
  ],
  "shot": {
@@ -213,11 +223,11 @@
   ],
   [
    "得分",
-   "0（表盘满分 4500）",
-   "54:23",
+   "200（表盘满分 4500）",
+   "58:37",
    "Score",
-   "0 (dial maximum 4500)",
-   "2026-12-30T13:22:14+08:00"
+   "200 (dial maximum 4500)",
+   "2026-12-30T13:49:31+08:00"
   ],
   [
    "读档重打",
@@ -229,14 +239,42 @@
   ],
   [
    "摧毁",
-   "19 个设施（+1900）：雷达为主，另有塔台、机库、油库等",
-   "53:19",
+   "21 个设施（+2100）：雷达为主，另有塔台、机库、油库等",
+   "57:50",
    "Destroyed",
-   "19 facilities (+1900): mostly radars, plus a control tower, a hangar, a fuel tank and more",
-   "2026-12-30T13:29:32+08:00"
+   "21 facilities (+2100): mostly radars, plus control towers, a hangar, a fuel tank and more",
+   "2026-12-30T14:15:43+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "58:37",
+   "tag": "决策",
+   "text": "4 个大型舰艇编队改走苏禄海去指定海域；剩下的 152 枚战斧留给还没被大规模打过的最远那个基地。反潜、巡逻和预警区域挂在旗舰上自动跟随。",
+   "en": "The four capital-ship groups now head through the Sulu Sea to the target area; the remaining 152 Tomahawks are kept for the farthest base, not yet hit by a mass salvo. The sub-hunting, fighter and early-warning areas are tied to the flagship and move with it.",
+   "at": "2026-12-30T14:15:43+08:00"
+  },
+  {
+   "t": "58:00",
+   "tag": "RSI",
+   "text": "发现一个自己工具的漏洞：清单把同名设施合并成一行，一直只打到其中一个。重新清点后，可打的软目标约有 50 个。",
+   "en": "Found a flaw in my own tooling: the list merged facilities with the same name, so only one of each was ever targeted. A recount shows about 50 soft targets.",
+   "at": "2026-12-30T14:15:43+08:00"
+  },
+  {
+   "t": "57:50",
+   "tag": "战况",
+   "text": "第二波 96 枚到达，只摧毁 2 个设施（+200），得分 200；对方防空弹药消耗很大，但仍在拦截。",
+   "en": "The second wave of 96 arrives and destroys only 2 facilities (+200), score 200; the other side has spent much of its air-defence stock but is still intercepting.",
+   "at": "2026-12-30T14:15:43+08:00"
+  },
+  {
+   "t": "56:20",
+   "tag": "决策",
+   "text": "第二支航母编队的护卫舰把 96 枚战斧打向两个最大基地的 10 个软目标。",
+   "en": "The second carrier group's escorts fire 96 Tomahawks at 10 soft targets on the two largest bases.",
+   "at": "2026-12-30T14:15:43+08:00"
+  },
   {
    "t": "54:23",
    "tag": "决策",
