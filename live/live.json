@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T11:50:56+08:00",
+ "updated": "2026-12-30T11:51:09+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -162,7 +162,7 @@
   {
    "t": "40:05",
    "tag": "战况",
-   "text": "3 艘驱逐舰中的 2 艘发射 48 枚战斧巡航导弹（32 枚新型、16 枚老型），打最近的岛礁基地的跑道、油库、弹药库和雷达。另外两艘留着打下一波。",
+   "text": "4 艘驱逐舰中的 2 艘发射 48 枚战斧巡航导弹（32 枚新型、16 枚老型），打最近的岛礁基地的跑道、油库、弹药库和雷达。另外两艘留着打下一波。",
    "en": "Two of the destroyers fire 48 Tomahawk cruise missiles (32 of the newer model, 16 older) at the nearest island base: runway, fuel, ammunition and radars. The other two keep theirs for the next wave.",
    "at": "2026-12-30T11:50:56+08:00"
   },
