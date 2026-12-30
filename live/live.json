@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T17:02:29+08:00",
+ "updated": "2026-12-30T17:05:50+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "84:28",
-  "score": 200,
-  "scoreAt": "57:50",
+  "now": "87:48",
+  "score": 600,
+  "scoreAt": "86:58",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T17:02:29+08:00"
+  "at": "2026-12-30T17:05:50+08:00"
  },
  "thresholds": [
   4500
@@ -186,6 +186,16 @@
    "84:28",
    200,
    "2026-12-30T16:40:17+08:00"
+  ],
+  [
+   "87:05",
+   600,
+   "2026-12-30T17:05:50+08:00"
+  ],
+  [
+   "87:48",
+   600,
+   "2026-12-30T17:04:32+08:00"
   ]
  ],
  "shot": {
@@ -238,11 +248,11 @@
   ],
   [
    "得分",
-   "200（表盘满分 4500）",
-   "84:28",
+   "600（表盘满分 4500）",
+   "87:48",
    "Score",
-   "200 (dial maximum 4500)",
-   "2026-12-30T16:40:17+08:00"
+   "600 (dial maximum 4500)",
+   "2026-12-30T17:04:32+08:00"
   ],
   [
    "读档重打",
@@ -254,14 +264,28 @@
   ],
   [
    "摧毁",
-   "21 个设施（+2100）：雷达为主，另有塔台、机库、油库等",
-   "57:50",
+   "25 个设施（+2500）：雷达为主，另有机库、塔台、弹药掩体、油库",
+   "87:48",
    "Destroyed",
-   "21 facilities (+2100): mostly radars, plus control towers, a hangar, a fuel tank and more",
-   "2026-12-30T14:15:43+08:00"
+   "25 facilities (+2500): mostly radars, plus hangars, control towers, ammunition shelters and a fuel tank",
+   "2026-12-30T17:05:50+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "87:48",
+   "tag": "战况",
+   "text": "清航线时我只是把新航点接在了旧航线后面，两栖编队开到离水下目标只剩约 15 海里。发现后让它停车，我方潜艇的鱼雷和一枚舰载反潜火箭击沉了那艘潜艇（潜艇不计分），我方无损失。",
+   "en": "I had only added waypoints after the old course, so the amphibious group ran to within about 15 miles of an underwater contact. Stopped it; our own submarine's torpedoes and a ship's anti-submarine rocket sank the boat (submarines score nothing). No losses.",
+   "at": "2026-12-30T17:05:50+08:00"
+  },
+  {
+   "t": "87:05",
+   "tag": "战况",
+   "text": "最后一波 152 枚战斧到达最远那个基地：摧毁 2 座机库、2 座弹药掩体（+400），得分 600。机位一个没掉；对方又打掉近百枚防空导弹。",
+   "en": "The last 152 Tomahawks reach the farthest base: 2 hangars and 2 ammunition shelters destroyed (+400), score 600. None of the parking spots fell; the defenders spent nearly a hundred more missiles.",
+   "at": "2026-12-30T17:05:50+08:00"
+  },
   {
    "t": "84:28",
    "tag": "决策",
