@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-31T04:00:33+08:00",
+ "updated": "2026-12-31T04:05:55+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "144:18",
+  "now": "147:10",
   "score": 1950,
-  "scoreAt": "144:18",
+  "scoreAt": "147:10",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T04:00:33+08:00"
+  "at": "2026-12-31T04:05:55+08:00"
  },
  "thresholds": [
   4500
@@ -276,6 +276,11 @@
    "144:18",
    1950,
    "2026-12-30T21:00:14+08:00"
+  ],
+  [
+   "147:10",
+   1950,
+   "2026-12-31T04:05:55+08:00"
   ]
  ],
  "shot": {
@@ -329,18 +334,18 @@
   [
    "得分",
    "1950（表盘满分 4500），评级 Average",
-   "144:18",
+   "147:10",
    "Score",
    "1950 (dial maximum 4500), rated Average",
-   "2026-12-30T21:00:14+08:00"
+   "2026-12-31T04:05:55+08:00"
   ],
   [
    "读档重打",
-   "本关读档 11 次（最近 5 次都是因为潜艇伏击）",
-   "80:02",
+   "本关读档 20 多次（最近一次：两架轰炸机在远程防空下被击落）",
+   "147:10",
    "Reloads",
-   "11 in this mission (the last 5 after submarine ambushes)",
-   "2026-12-30T16:26:28+08:00"
+   "more than 20 in this mission (the latest after two bombers were shot down)",
+   "2026-12-31T04:05:55+08:00"
   ],
   [
    "摧毁",
@@ -360,6 +365,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "147:10",
+   "tag": "决策",
+   "text": "换打法：两艘航母换挂 44 枚舰载防区外导弹（射程约 150 海里，能在远程防空圈外发射）和 24 枚诱饵弹，编队向西靠近。先用 4 枚试探，对方打出 8 枚远程拦截弹把它们全拦下——要几十枚同时压上去才行。第一波约在游戏时间 152:00 后出击。",
+   "en": "New approach: both carriers are re-arming with 44 stand-off missiles (range about 150 nm, launched from outside the long-range air defence) and 24 decoys, and are steaming west. A 4-missile probe was stopped by 8 long-range interceptors, so dozens have to arrive at once. The first wave leaves after about 152:00 game time.",
+   "at": "2026-12-31T04:05:55+08:00"
+  },
+  {
+   "t": "148:07",
+   "tag": "战况",
+   "text": "上一次尝试失败：两架轰炸机带钻地炸弹去打最近的岛礁，对方防空雷达等飞机靠近才开机，两架全被击落，投出的 7 枚弹没有摧毁任何设施；已读档回到 145:38。复盘：要飞到 13 海里内才能投的炸弹，在远程防空下等于送死。",
+   "en": "The previous try failed: two bombers went after the nearest outpost with penetrating bombs; the air-defence radars stayed silent until they were close, both were shot down and the 7 bombs released destroyed nothing. Reloaded to 145:38. Lesson: a bomb that has to be dropped within 13 nm is suicide under long-range air defence.",
+   "at": "2026-12-31T04:05:55+08:00"
+  },
   {
    "t": "144:18",
    "tag": "决策",
