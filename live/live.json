@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T18:40:42+08:00",
+ "updated": "2026-12-30T18:41:15+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "89:31",
-  "score": 350,
-  "scoreAt": "89:31",
+  "now": "96:16",
+  "score": 100,
+  "scoreAt": "96:16",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T18:40:42+08:00"
+  "at": "2026-12-30T18:41:15+08:00"
  },
  "thresholds": [
   4500
@@ -201,6 +201,16 @@
    "89:31",
    350,
    "2026-12-30T18:24:00+08:00"
+  ],
+  [
+   "90:10",
+   100,
+   "2026-12-30T18:41:15+08:00"
+  ],
+  [
+   "96:16",
+   100,
+   "2026-12-30T18:41:15+08:00"
   ]
  ],
  "shot": {
@@ -253,11 +263,11 @@
   ],
   [
    "得分",
-   "350（表盘满分 4500）",
-   "89:31",
+   "100（表盘满分 4500）",
+   "96:16",
    "Score",
-   "350 (dial maximum 4500)",
-   "2026-12-30T18:24:00+08:00"
+   "100 (dial maximum 4500)",
+   "2026-12-30T18:41:15+08:00"
   ],
   [
    "读档重打",
@@ -277,6 +287,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "96:16",
+   "tag": "战况",
+   "text": "两条航线都顺利：6 个小时没有任何损失。两栖编队正穿过内海，另外三个编队在大岛以南向东走。距任务结束还有 2 天 20 小时。",
+   "en": "Both routes are clear: six hours without a loss. The amphibious group is crossing the inner sea; the other three head east, south of the big island. 2 days 20 hours left.",
+   "at": "2026-12-30T18:41:15+08:00"
+  },
+  {
+   "t": "90:10",
+   "tag": "战况",
+   "text": "又一艘掉队油船被弹道导弹击中（-250）：附近没有能拦截的防空舰。得分 100。",
+   "en": "A second straggling oiler is hit by a ballistic missile (-250): no air-defence ship within reach to intercept it. Score 100.",
+   "at": "2026-12-30T18:41:15+08:00"
+  },
   {
    "t": "89:31",
    "tag": "战况",
