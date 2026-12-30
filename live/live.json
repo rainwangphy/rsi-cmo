@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T08:19:21+08:00",
+ "updated": "2026-12-30T08:19:26+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "22:47",
+  "now": "24:54",
   "score": 0,
-  "scoreAt": "22:47",
+  "scoreAt": "24:54",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T08:19:21+08:00"
+  "at": "2026-12-30T08:19:26+08:00"
  },
  "thresholds": [
   4500
@@ -26,6 +26,11 @@
    "22:47",
    0,
    "2026-12-30T07:23:32+08:00"
+  ],
+  [
+   "24:54",
+   0,
+   "2026-12-30T08:07:48+08:00"
   ]
  ],
  "shot": {
@@ -63,29 +68,50 @@
   [
    "损失",
    "无",
-   "22:47",
+   "24:54",
    "Losses",
    "none",
-   "2026-12-30T07:23:32+08:00"
+   "2026-12-30T08:19:26+08:00"
   ],
   [
    "战果",
    "无",
-   "22:47",
+   "24:54",
    "Results",
    "none",
-   "2026-12-30T07:23:32+08:00"
+   "2026-12-30T08:19:26+08:00"
   ],
   [
    "得分",
    "0（表盘满分 4500）",
-   "22:47",
+   "24:54",
    "Score",
    "0 (dial maximum 4500)",
-   "2026-12-30T07:23:32+08:00"
+   "2026-12-30T08:07:48+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "24:54",
+   "tag": "决策",
+   "text": "给舰队排好三套自动任务：预警机、反潜巡逻机和战斗机巡逻，轮班起飞，不用一架架手动派。",
+   "en": "Three standing tasks for the fleet: radar planes, submarine hunters and a fighter patrol, flying in shifts, so they do not have to be launched one by one.",
+   "at": "2026-12-30T08:19:26+08:00"
+  },
+  {
+   "t": "24:54",
+   "tag": "战况",
+   "text": "第一波巡航导弹没有摧毁任何目标：对方战斗机和远程防空导弹打了 50 多次拦截。教训：零星齐射过不去，要攒成大波次，或先清掉空中的战斗机。",
+   "en": "The first cruise missiles destroyed nothing: opposing fighters and long-range SAMs fired more than 50 shots at them. Lesson: small salvos do not get through; mass them, or clear the fighters first.",
+   "at": "2026-12-30T08:19:26+08:00"
+  },
+  {
+   "t": "22:47",
+   "tag": "决策",
+   "text": "试探性打击：两艘潜艇向两座岛礁机场各发射 12 枚巡航导弹（跑道、弹药、油料、雷达），看防空有多强、打中了怎么计分。",
+   "en": "A probing strike: two submarines fire 12 cruise missiles each at two island airfields (runway, ammunition, fuel, radars), to see how strong the defences are and how hits score.",
+   "at": "2026-12-30T08:19:26+08:00"
+  },
   {
    "t": "22:47",
    "tag": "决策",
@@ -553,26 +579,26 @@
   [
    "第二步",
    "Step 2",
-   "防空和反潜警戒",
-   "Air and submarine screen",
-   "预警机和战斗机护住舰队，潜艇和反潜机在前面清路。",
-   "Radar planes and fighters cover the fleet; submarines and patrol aircraft clear the way."
+   "防空和反潜警戒（已排班）",
+   "Air and submarine screen (scheduled)",
+   "预警机、反潜巡逻机和舰载战斗机轮班起飞，潜艇在前面。",
+   "Radar planes, patrol aircraft and carrier fighters fly in shifts, with submarines out ahead."
   ],
   [
    "第三步",
    "Step 3",
-   "远程打击岛礁基地",
-   "Long-range strikes on the island bases",
-   "轰炸机和舰载机在防空圈外发射巡航导弹，先打雷达和防空。",
-   "Bombers and carrier aircraft fire cruise missiles from outside the air defences, radars and SAMs first."
+   "远程打击岛礁基地（试探过一次）",
+   "Long-range strikes on the island bases (one probe so far)",
+   "下一波要攒得够大：等轰炸机装好隐身巡航导弹，和舰艇的导弹一起到。",
+   "The next wave must be big enough: wait for the bombers to load stealthy cruise missiles and have them arrive with the ships' missiles."
   ],
   [
    "第四步",
    "Step 4",
    "清扫并抵达",
    "Mop up and arrive",
-   "清掉剩下的舰机，四艘大舰开进指定海域。",
-   "Clear what is left and bring the four capital ships into the set area."
+   "清掉剩下的舰艇、飞机和基地，4 艘大型舰艇驶进指定海域。",
+   "Clear the remaining ships, aircraft and bases; bring the four capital ships into the area."
   ]
  ],
  "plan_note": null,
