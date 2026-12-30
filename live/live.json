@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T14:33:31+08:00",
+ "updated": "2026-12-30T14:39:07+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T14:33:31+08:00"
+  "at": "2026-12-30T14:39:07+08:00"
  },
  "thresholds": [
   4500
@@ -174,11 +174,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_143331.jpg",
+  "src": "live/shots/auto_143906.jpg",
   "t": "58:37",
   "cap": "第 11 关第 3 天上午：两波齐射后得分 200；舰队经苏禄海前往指定海域，剩下的战斧留给最远的基地。",
   "cap_en": "Mission 11, day 3, morning: score 200 after two salvos; the fleet heads for the target area through the Sulu Sea, keeping its remaining Tomahawks for the farthest base.",
-  "at": "2026-12-30T14:33:31+08:00"
+  "at": "2026-12-30T14:39:07+08:00"
  },
  "tally": [
   [
