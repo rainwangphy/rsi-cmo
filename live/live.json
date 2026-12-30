@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T20:33:57+08:00",
+ "updated": "2026-12-30T20:40:28+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T20:33:57+08:00"
+  "at": "2026-12-30T20:40:28+08:00"
  },
  "thresholds": [
   4500
@@ -274,11 +274,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_203357.jpg",
+  "src": "live/shots/auto_204027.jpg",
   "t": "141:09",
   "cap": "第 11 关最后一天：潜艇齐射 12 枚巡航导弹打两个小岛礁；当前 1850。",
   "cap_en": "Mission 11, last day: the submarine fires 12 cruise missiles at two outposts; score 1850.",
-  "at": "2026-12-30T20:33:57+08:00"
+  "at": "2026-12-30T20:40:28+08:00"
  },
  "tally": [
   [
