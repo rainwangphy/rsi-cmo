@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-31T04:11:36+08:00",
+ "updated": "2026-12-31T04:18:07+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "147:55",
+  "now": "148:16",
   "score": 1950,
   "scoreAt": "147:10",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T04:11:36+08:00"
+  "at": "2026-12-31T04:18:07+08:00"
  },
  "thresholds": [
   4500
@@ -284,11 +284,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_041136.jpg",
-  "t": "147:55",
+  "src": "live/shots/auto_041807.jpg",
+  "t": "148:16",
   "cap": "第 11 关：两艘航母换挂防区外导弹，准备第一波大齐射；当前 1950。",
   "cap_en": "Mission 11: both carriers are re-arming with stand-off missiles for the first massed salvo; score 1950.",
-  "at": "2026-12-31T04:11:36+08:00"
+  "at": "2026-12-31T04:18:07+08:00"
  },
  "tally": [
   [
