@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T23:35:19+08:00",
+ "updated": "2026-12-30T23:37:20+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "157:43",
+  "now": "144:18",
   "score": 1950,
-  "scoreAt": "157:43",
+  "scoreAt": "144:18",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T23:35:19+08:00"
+  "at": "2026-12-30T23:37:20+08:00"
  },
  "thresholds": [
   4500
@@ -276,16 +276,6 @@
    "144:18",
    1950,
    "2026-12-30T21:00:14+08:00"
-  ],
-  [
-   "149:25",
-   1950,
-   "2026-12-30T21:33:38+08:00"
-  ],
-  [
-   "157:43",
-   1950,
-   "2026-12-30T21:59:27+08:00"
   ]
  ],
  "shot": {
@@ -339,10 +329,10 @@
   [
    "得分",
    "1950（表盘满分 4500），评级 Average",
-   "157:43",
+   "144:18",
    "Score",
    "1950 (dial maximum 4500), rated Average",
-   "2026-12-30T21:59:27+08:00"
+   "2026-12-30T21:00:14+08:00"
   ],
   [
    "读档重打",
@@ -370,6 +360,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "144:18",
+   "tag": "决策",
+   "text": "重大发现：两艘航母上几十架攻击机一直待命、从没出动（钻地炸弹、防区外滑翔弹、反雷达导弹、电子干扰机）。读档回到任务结束前约 20 小时（本关第 21 次读档），组织第一次大规模空袭：18 架战机带钻地炸弹打最近的岛礁，干扰机和反雷达导弹开路；轰炸机和隐身机打更远的两个岛礁。复盘：开局应该先把全部兵力和弹药盘一遍。",
+   "en": "A big miss found: dozens of strike aircraft on two carriers had been sitting ready and never flown (penetrating bombs, stand-off glide weapons, anti-radar missiles, jammers). Reloaded to about 20 hours before the end (reload 21) for the first large air strike: 18 jets with penetrators on the nearest outpost, jammers and anti-radar missiles leading; bombers and stealth jets on the two farther ones. Lesson: inventory every unit and weapon at the start.",
+   "at": "2026-12-30T23:37:20+08:00"
+  },
+  {
+   "t": "164:46",
+   "tag": "战况",
+   "text": "第一次收官：驱逐舰在射程边缘打光炮弹，只摧毁 1 处设施，2050 分（评级“一般”）。复盘：普通高爆弹几乎打不动停机坪和滑行道。",
+   "en": "First finish: the destroyer fired all its shells from the edge of range but destroyed only one facility, 2050 points (rated Average). Lesson: high-explosive shells barely scratch paved aircraft surfaces.",
+   "at": "2026-12-30T23:37:20+08:00"
+  },
   {
    "t": "159:43",
    "tag": "战况",
