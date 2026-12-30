@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T12:38:55+08:00",
+ "updated": "2026-12-30T12:42:52+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "42:52",
-  "score": -1300,
-  "scoreAt": "41:42",
+  "now": "45:09",
+  "score": -700,
+  "scoreAt": "44:16",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T12:38:55+08:00"
+  "at": "2026-12-30T12:42:52+08:00"
  },
  "thresholds": [
   4500
@@ -111,6 +111,21 @@
    "42:52",
    -1300,
    "2026-12-30T12:38:55+08:00"
+  ],
+  [
+   "44:15",
+   -1300,
+   "2026-12-30T12:42:52+08:00"
+  ],
+  [
+   "44:16",
+   -700,
+   "2026-12-30T12:42:52+08:00"
+  ],
+  [
+   "45:09",
+   -700,
+   "2026-12-30T12:42:11+08:00"
   ]
  ],
  "shot": {
@@ -163,11 +178,11 @@
   ],
   [
    "得分",
-   "-1300（表盘满分 4500）",
-   "42:52",
+   "-700（表盘满分 4500）",
+   "45:09",
    "Score",
-   "-1300 (dial maximum 4500)",
-   "2026-12-30T12:38:55+08:00"
+   "-700 (dial maximum 4500)",
+   "2026-12-30T12:42:11+08:00"
   ],
   [
    "读档重打",
@@ -179,14 +194,28 @@
   ],
   [
    "摧毁",
-   "最近岛礁基地的 4 部雷达（+400）",
-   "41:42",
+   "10 个设施：最近基地的 4 部雷达、一个小礁的全部 6 个设施（+1000）",
+   "44:16",
    "Destroyed",
-   "4 radars at the nearest island base (+400)",
-   "2026-12-30T11:57:13+08:00"
+   "10 facilities: 4 radars at the nearest base and all 6 on one small reef (+1000)",
+   "2026-12-30T12:42:52+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "45:09",
+   "tag": "RSI",
+   "text": "学到一点：大岛礁基地的防空很强，64 枚集中打第二个基地也没能摧毁一个；小礁几乎不设防，16 枚就打掉 6 个。剩下的火力先打小礁，大基地用隐身导弹。",
+   "en": "Learned: the big island bases are heavily defended (64 missiles massed on the second one destroyed nothing), while the small reefs hardly defend themselves (16 missiles took out 6 facilities). The remaining weapons go to the small reefs first; the big bases get the stealth missiles.",
+   "at": "2026-12-30T12:42:52+08:00"
+  },
+  {
+   "t": "44:16",
+   "tag": "战况",
+   "text": "一个小礁上的 6 个设施（车辆、雷达、情报掩体）全部被摧毁，+600，得分 -700。",
+   "en": "All 6 facilities on one small reef (vehicles, radars, a signals bunker) are destroyed: +600, score -700.",
+   "at": "2026-12-30T12:42:52+08:00"
+  },
   {
    "t": "42:52",
    "tag": "决策",
