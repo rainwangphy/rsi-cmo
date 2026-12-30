@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T18:23:10+08:00",
+ "updated": "2026-12-30T18:24:00+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "87:48",
-  "score": 600,
-  "scoreAt": "86:58",
+  "now": "89:31",
+  "score": 350,
+  "scoreAt": "89:31",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T18:23:10+08:00"
+  "at": "2026-12-30T18:24:00+08:00"
  },
  "thresholds": [
   4500
@@ -196,6 +196,11 @@
    "87:48",
    600,
    "2026-12-30T17:04:32+08:00"
+  ],
+  [
+   "89:31",
+   350,
+   "2026-12-30T18:24:00+08:00"
   ]
  ],
  "shot": {
@@ -248,11 +253,11 @@
   ],
   [
    "得分",
-   "600（表盘满分 4500）",
-   "87:48",
+   "350（表盘满分 4500）",
+   "89:31",
    "Score",
-   "600 (dial maximum 4500)",
-   "2026-12-30T17:04:32+08:00"
+   "350 (dial maximum 4500)",
+   "2026-12-30T18:24:00+08:00"
   ],
   [
    "读档重打",
@@ -272,6 +277,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "89:31",
+   "tag": "战况",
+   "text": "一艘掉队、没有护航的油船被击沉（-250，读档后仍然如此，接受），得分 350。",
+   "en": "A straggling oiler with no escort is sunk (-250; it happened again after reloading, so it stands). Score 350.",
+   "at": "2026-12-30T18:24:00+08:00"
+  },
+  {
+   "t": "87:49",
+   "tag": "决策",
+   "text": "西侧水道附近潜艇和反舰导弹太密，又读了 5 次档（本关累计 16 次）。改为：已过水道的两栖编队继续走西线，另外三个编队走东线，绕大岛南面和东面，从东边的海峡进指定海域，大约多走一天，时间够用。",
+   "en": "Submarines and anti-ship missiles make the western passage too dangerous; five more reloads (16 in this mission). New plan: the amphibious group already through keeps the western route, the other three go the long way round to the east and enter through the eastern strait. About a day longer, within the time limit.",
+   "at": "2026-12-30T18:24:00+08:00"
+  },
   {
    "t": "87:48",
    "tag": "战况",
