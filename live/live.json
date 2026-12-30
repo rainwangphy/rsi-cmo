@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T04:42:18+08:00",
+ "updated": "2026-12-31T04:46:36+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T04:42:18+08:00"
+  "at": "2026-12-31T04:46:36+08:00"
  },
  "thresholds": [
   4500
@@ -327,11 +327,11 @@
   ],
   [
    "损失",
-   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、2 架轰炸机、5 架反潜直升机、2 架无人直升机",
-   "46:46",
+   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、3 艘补给舰、3 架轰炸机、5 架反潜直升机、2 架无人直升机（−2750）",
+   "148:23",
    "Losses",
-   "2 destroyers, 1 frigate, 1 littoral combat ship, 2 bombers, 5 anti-submarine helicopters, 2 drone helicopters",
-   "2026-12-30T12:58:39+08:00"
+   "2 destroyers, 1 frigate, 1 littoral combat ship, 3 supply ships, 3 bombers, 5 anti-submarine helicopters, 2 drone helicopters (−2750)",
+   "2026-12-31T04:46:36+08:00"
   ],
   [
    "战果",
@@ -359,11 +359,11 @@
   ],
   [
    "摧毁",
-   "25 个设施（+2500）：雷达为主，另有机库、塔台、弹药掩体、油库",
-   "87:48",
+   "30 个设施（+3000）：雷达为主，另有机库、飞机掩体、指挥掩体、塔台、油库",
+   "148:23",
    "Destroyed",
-   "25 facilities (+2500): mostly radars, plus hangars, control towers, ammunition shelters and a fuel tank",
-   "2026-12-30T17:05:50+08:00"
+   "30 facilities (+3000): mostly radars, plus hangars, hardened shelters, command bunkers, control towers and fuel tanks",
+   "2026-12-31T04:46:36+08:00"
   ],
   [
    "进入指定海域",
@@ -375,6 +375,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "148:23",
+   "tag": "战况",
+   "text": "第二架轰炸机在约 28 海里外接到目标分配，24 枚钻地炸弹全部投出：摧毁 2 个飞机掩体和 1 个指挥掩体（+300），当前 2250，而且它活着出来了。8 个露天停机坪各分了 2 枚，一个都没毁——钻地弹打不了露天水泥地。",
+   "en": "The second bomber took its targets about 28 nm out and released all 24 penetrating bombs: 2 aircraft shelters and 1 command bunker destroyed (+300), score 2250, and it got away. Eight open aprons were given 2 bombs each and all survived: penetrators are the wrong weapon for open concrete.",
+   "at": "2026-12-31T04:46:36+08:00"
+  },
+  {
+   "t": "148:17",
+   "tag": "战况",
+   "text": "读档后换了时机：两架轰炸机飞到目标上空时对方远程防空迟迟没开火，我以为它打光了——判断错了，长机刚到头顶就被击落（投出的 2 枚仍摧毁 1 处设施）。",
+   "en": "After the reload the two bombers reached the target without being fired on, and I took the long-range air defence to be out of missiles. Wrong: the lead aircraft was shot down right overhead (the 2 bombs it released still destroyed one facility).",
+   "at": "2026-12-31T04:46:36+08:00"
+  },
   {
    "t": "147:10",
    "tag": "决策",
