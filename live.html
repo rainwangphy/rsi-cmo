@@ -44,8 +44,8 @@ h1{font-size:clamp(25px,2.3vw,30px);margin:6px 0;word-break:keep-all;overflow-wr
 .rail em:last-child{transform:translateX(-100%)}
 .fic{font-size:13.5px;margin-top:6px}
 
-.report{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px 36px;align-items:start}
-.chart{position:relative;height:214px}
+.report{display:grid;grid-template-columns:minmax(0,1fr);gap:20px}
+.chart{position:relative;height:170px}
 .chart svg{display:block;touch-action:pan-y}
 .chart text{fill:var(--dim);font:400 13px var(--sans)}
 .chart .val{fill:var(--ink);font-weight:700;font-size:20px}
@@ -71,7 +71,7 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 .plan b{font-weight:600}
 .plan small{grid-column:2;font-size:12.5px;color:var(--dim)}
 
-.log{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 36px;align-items:start}
+.log{display:grid;grid-template-columns:minmax(0,1fr)}
 .log .sub{color:var(--dim);margin-bottom:10px;font-size:14px}
 .feed li{display:grid;grid-template-columns:82px minmax(0,1fr) 128px;gap:4px 14px;padding-block:10px;border-top:1px solid #c6cbc6}
 .feed time{font-weight:600}
@@ -127,13 +127,13 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 .next li{padding-top:6px;border-top:1px solid var(--line)}
 
 @media(max-width:980px){
-.hero .wrap,.report,.log{grid-template-columns:minmax(0,1fr)}
+.hero .wrap{grid-template-columns:minmax(0,1fr)}
 .cycle{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:22px}
 }
 @media(max-width:700px){
 .hero{padding-top:0}
 .map.main{margin-inline:-18px}
-.chart{height:200px}
+.chart{height:170px}
 .sit>div{grid-template-columns:minmax(0,1fr) auto}
 .sit dd{grid-column:1/-1;grid-row:2}
 .sit dd.at{grid-column:2;grid-row:1}
@@ -208,17 +208,18 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 <ol class="plan num" id="plan"></ol>
 </div>
 <div class="log">
+<aside class="changes">
+<h3><t-zh>这一局里它改了什么</t-zh><t-en>What it changed this game</t-en></h3>
+<p class="sub"><t-zh>出错、找原因、改脚本，当场生效。</t-zh><t-en>Something breaks, it finds the cause and fixes the script on the spot.</t-en></p>
+<ol class="feed num" id="rsiFeed"></ol>
+</aside>
 <div>
 <h3 class="h"><t-zh>播报</t-zh><t-en>Feed</t-en></h3>
 <p class="sub"><t-zh>按游戏时间，新的在上。点图片放到上面看。</t-zh><t-en>By game time, newest first. Click a picture to view it above.</t-en></p>
 <ol class="feed num" id="feed"></ol>
 <details id="older" hidden><summary><t-zh>更早的播报</t-zh><t-en>Earlier entries</t-en></summary><ol class="feed num" id="feedOld" style="margin-top:8px"></ol></details>
 </div>
-<aside class="changes">
-<h3><t-zh>这一局里它改了什么</t-zh><t-en>What it changed this game</t-en></h3>
-<p class="sub"><t-zh>出错、找原因、改脚本，当场生效。</t-zh><t-en>Something breaks, it finds the cause and fixes the script on the spot.</t-en></p>
-<ol class="feed num" id="rsiFeed"></ol>
-</aside>
+
 </div>
 </div></section>
 
@@ -456,10 +457,11 @@ function render(){
  $("tally").innerHTML=data.tally.map(([k,v,t,ke,ve,at])=>`<div><dt>${E(k,ke)}</dt><dd>${E(v,ve)}</dd><dd class="at">${TL(t)}<small>${RL(at)}</small></dd></div>`).join("");
  const plan=data.plan||[];$("planBox").hidden=!plan.length;$("planNote").innerHTML=data.plan_note?E(...data.plan_note):"";
  $("plan").innerHTML=plan.map(([n,ne,v,ve,w,we])=>`<li><b>${E(n,ne)}</b><span>${E(v,ve)}</span>${w?`<small>${E(w,we)}</small>`:""}</li>`).join("");
- const news=data.feed.filter(e=>e.tag!=="RSI");
+ const mine=data.feed.filter(e=>!data.game.began||!e.at||new Date(e.at)>=new Date(data.game.began));
+ const news=mine.filter(e=>e.tag!=="RSI"),changed=mine.filter(e=>e.tag==="RSI");
  $("feed").innerHTML=news.slice(0,10).map(item).join("");
  $("feedOld").innerHTML=news.slice(10).map(item).join("");$("older").hidden=news.length<=10;
- $("rsiFeed").innerHTML=data.feed.filter(e=>e.tag==="RSI").map(item).join("");
+ $("rsiFeed").innerHTML=changed.map(item).join("");$("rsiFeed").closest("aside").hidden=!changed.length;
  $("seriesTable").innerHTML=`<tr><td>${T("游戏时间","Game time")}</td><td>${T("现实时间","Real time")}</td><td>${T("得分","Score")}</td></tr>`+data.series.map(([t,v,at])=>`<tr><td>${TL(t)}</td><td>${RL(at)}</td><td>${T(+v+" 分",+v+" points")}</td></tr>`).join("");
  record();know();review();shot();chart();
 }
