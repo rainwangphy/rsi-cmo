@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T09:49:52+08:00",
+ "updated": "2026-12-30T09:51:31+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -632,9 +632,9 @@
  ],
  "plan_note": null,
  "clip": {
-  "src": "live/clips/m10.mp4?v=1",
-  "poster": "live/clips/m10.jpg?v=1",
-  "cap": "回顾视频：第 10 关从开局到击沉航母（最近的里程碑）",
-  "cap_en": "Recap: mission 10 from the start to the sinking (the latest milestone)"
+  "src": "live/clips/m11.mp4?v=1",
+  "poster": "live/clips/m11.jpg?v=1",
+  "cap": "视频：第 11 关打到哪了（开局、试探打击、弹道导弹之夜）",
+  "cap_en": "Video: mission 11 so far (the opening, the probing strike, the night of ballistic missiles)"
  }
 }
