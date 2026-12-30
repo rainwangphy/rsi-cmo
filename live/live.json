@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-30T16:38:42+08:00",
+ "updated": "2026-12-30T16:49:25+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "80:02",
+  "now": "84:28",
   "score": 200,
   "scoreAt": "57:50",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T16:38:42+08:00"
+  "at": "2026-12-30T16:49:25+08:00"
  },
  "thresholds": [
   4500
@@ -181,6 +181,11 @@
    "80:02",
    200,
    "2026-12-30T16:25:24+08:00"
+  ],
+  [
+   "84:28",
+   200,
+   "2026-12-30T16:40:17+08:00"
   ]
  ],
  "shot": {
@@ -234,10 +239,10 @@
   [
    "得分",
    "200（表盘满分 4500）",
-   "80:02",
+   "84:28",
    "Score",
    "200 (dial maximum 4500)",
-   "2026-12-30T16:25:24+08:00"
+   "2026-12-30T16:40:17+08:00"
   ],
   [
    "读档重打",
@@ -257,6 +262,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "84:28",
+   "tag": "决策",
+   "text": "两栖编队开到射程内，把剩下的 152 枚战斧全部打向还没被大规模打过的最远那个基地：18 个软目标（机位、机库、弹药库），每个 8 到 10 枚。飞行大约两小时。",
+   "en": "The amphibious group is now in range: the last 152 Tomahawks go to the farthest base, not yet hit by a mass salvo, on 18 soft targets (parking spots, hangars, ammunition shelters), 8 to 10 each. About two hours' flight.",
+   "at": "2026-12-30T16:49:25+08:00"
+  },
   {
    "t": "80:02",
    "tag": "战况",
