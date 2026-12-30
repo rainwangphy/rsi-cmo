@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T19:37:47+08:00",
+ "updated": "2026-12-30T19:43:19+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T19:37:47+08:00"
+  "at": "2026-12-30T19:43:19+08:00"
  },
  "thresholds": [
   4500
@@ -249,11 +249,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_193358.jpg",
-  "t": "114:38",
-  "cap": "第 11 关第 5 天傍晚：三个编队沿东线北上，距目标海域约 16 小时；得分 600。",
-  "cap_en": "Mission 11, day 5, dusk: three groups heading north on the eastern route, about 16 hours out; score 600.",
-  "at": "2026-12-30T19:33:58+08:00"
+  "src": "live/shots/auto_194318.jpg",
+  "t": "126:06",
+  "cap": "第 11 关第 6 天清晨：三个编队接近海峡；得分 350。",
+  "cap_en": "Mission 11, day 6, early morning: the three groups near the strait; score 350.",
+  "at": "2026-12-30T19:43:19+08:00"
  },
  "tally": [
   [
