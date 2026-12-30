@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-30T22:07:19+08:00",
+ "updated": "2026-12-30T22:12:55+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-30T22:07:19+08:00"
+  "at": "2026-12-30T22:12:55+08:00"
  },
  "thresholds": [
   4500
@@ -289,11 +289,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_220719.jpg",
+  "src": "live/shots/auto_221255.jpg",
   "t": "157:43",
   "cap": "第 11 关最后一天：驱逐舰穿过北水道逼近岛礁；当前 1950。",
   "cap_en": "Mission 11, last day: the destroyer is through the northern channel and closing on the outposts; score 1950.",
-  "at": "2026-12-30T22:07:19+08:00"
+  "at": "2026-12-30T22:12:55+08:00"
  },
  "tally": [
   [
