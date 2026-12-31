@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T03:50:11+08:00",
+ "updated": "2027-01-01T03:55:47+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "16:05",
-  "score": 20700,
-  "scoreAt": "15:44",
+  "now": "16:06",
+  "score": 15700,
+  "scoreAt": "16:06",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T03:50:11+08:00"
+  "at": "2027-01-01T03:55:47+08:00"
  },
  "thresholds": [
   150000
@@ -71,14 +71,19 @@
    "15:44",
    20700,
    "2027-01-01T03:41:17+08:00"
+  ],
+  [
+   "16:06",
+   15700,
+   "2027-01-01T03:50:33+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_035011.jpg",
-  "t": "16:05",
+  "src": "live/shots/auto_035547.jpg",
+  "t": "16:06",
   "cap": "第 12 关：第二批进攻上路。三艘驱逐舰向海南方向齐射近百枚巡航导弹；隐身轰炸机从外海逼近长三角方向。一架轰炸机在冲绳附近被击落。",
   "cap_en": "Mission 12: the second wave is under way. Three destroyers fired almost a hundred cruise missiles toward Hainan, and stealth bombers are closing on the Yangtze delta from offshore. One bomber was shot down near Okinawa.",
-  "at": "2027-01-01T03:50:11+08:00"
+  "at": "2027-01-01T03:55:47+08:00"
  },
  "tally": [
   [
@@ -123,11 +128,11 @@
   ],
   [
    "得分",
-   "20700（表盘满分 150000），评级 Disaster",
-   "15:44",
+   "15700（表盘满分 150000），评级 Disaster",
+   "16:06",
    "Score",
-   "20700 (dial maximum 150000), rated Disaster",
-   "2027-01-01T03:41:17+08:00"
+   "15700 (dial maximum 150000), rated Disaster",
+   "2027-01-01T03:50:33+08:00"
   ]
  ],
  "feed": [
