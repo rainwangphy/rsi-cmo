@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T14:33:44+08:00",
+ "updated": "2026-12-31T14:39:19+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T14:33:44+08:00"
+  "at": "2026-12-31T14:39:19+08:00"
  },
  "thresholds": [
   4500
@@ -449,11 +449,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_143343.jpg",
+  "src": "live/shots/auto_143918.jpg",
   "t": "163:21",
   "cap": "第 11 关：第三波 19 架带 58 枚防区外武器出发，目标雷达、防空车辆、指挥掩体和弹药库，投弹还要约半小时到四十五分钟（游戏时间）。",
   "cap_en": "Mission 11: a third wave of 19 jets with 58 stand-off weapons is on the way to radars, air-defence vehicles, a command bunker and ammo stores; releases are 30 to 45 game minutes away.",
-  "at": "2026-12-31T14:33:44+08:00"
+  "at": "2026-12-31T14:39:19+08:00"
  },
  "tally": [
   [
