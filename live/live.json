@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-31T18:11:02+08:00",
+ "updated": "2026-12-31T18:12:41+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "164:57",
+  "now": "165:00",
   "score": 2550,
-  "scoreAt": "164:38",
+  "scoreAt": "165:00",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T18:11:02+08:00"
+  "at": "2026-12-31T18:12:41+08:00"
  },
  "thresholds": [
   4500
@@ -426,14 +426,19 @@
    "164:38",
    2550,
    "2026-12-31T18:08:44+08:00"
+  ],
+  [
+   "165:00",
+   2550,
+   "2026-12-31T18:12:41+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_181102.jpg",
-  "t": "164:57",
-  "cap": "第 11 关（读档重打）：三艘潜艇的 28 枚巡航导弹和 16 枚诱饵弹正飞向四个岛礁，预计游戏时间 11:20 到 11:40 之间到达。",
-  "cap_en": "Mission 11 (replay): 28 cruise missiles from three submarines and 16 decoys are on their way to four reefs, due between 11:20 and 11:40 game time.",
-  "at": "2026-12-31T18:11:02+08:00"
+  "src": "live/shots/m11_final.jpg",
+  "t": "165:00",
+  "cap": "第 11 关终局评分：2550 分，评级 Average。",
+  "cap_en": "Mission 11 final evaluation: 2550 points, rated Average.",
+  "at": "2026-12-31T18:12:41+08:00"
  },
  "tally": [
   [
@@ -478,11 +483,11 @@
   ],
   [
    "得分",
-   "2550（表盘满分 4500），评级 Average",
-   "164:38",
+   "2550（终局，表盘满分 4500），评级 Average，没过关",
+   "165:00",
    "Score",
-   "2550 (dial maximum 4500), rated Average",
-   "2026-12-31T18:08:44+08:00"
+   "2550 (final; dial maximum 4500), rated Average, not a win",
+   "2026-12-31T18:12:41+08:00"
   ],
   [
    "读档重打",
@@ -494,11 +499,11 @@
   ],
   [
    "摧毁",
-   "32 个设施（+3200）：雷达为主，另有机库、飞机掩体、指挥掩体、塔台、油库、弹药库",
-   "155:55",
+   "34 个设施（+3400）：雷达为主，另有机库、飞机掩体、指挥掩体、塔台、油库、弹药库",
+   "165:00",
    "Destroyed",
-   "32 facilities (+3200): mostly radars, plus hangars, hardened shelters, command bunkers, control towers, fuel tanks and ammo bunkers",
-   "2026-12-31T09:23:32+08:00"
+   "34 facilities (+3400): mostly radars, plus hangars, hardened shelters, command bunkers, control towers, fuel tanks and ammo bunkers",
+   "2026-12-31T18:12:41+08:00"
   ],
   [
    "进入指定海域",
@@ -510,6 +515,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "165:00",
+   "tag": "RSI",
+   "text": "复盘：导弹分给了四个岛礁，潜艇又只能 4 枚一组发射、各艇航程不同，实际是一小组一小组地到达，近防火力接得住（推测原因）。经验：按各艇的飞行时间倒推发射时刻，让第一组同时到达；火力压在一两个小礁上，不要摊开。",
+   "en": "Review: the missiles were split over four reefs, and submarines fire only four at a time from different ranges, so they arrived in small groups that the close-in defences could handle (the likely cause). Lesson: work back from each submarine's flight time so that the first groups arrive together, and put all the fire on one or two small reefs.",
+   "at": "2026-12-31T18:12:41+08:00"
+  },
+  {
+   "t": "165:00",
+   "tag": "终局",
+   "text": "第 11 关结束：终局 2550 分，评级 Average，没过关。比第一次打到终局的 1950 分高 600 分：这次没有再损失飞机。28 枚巡航导弹和 16 枚诱饵弹打完，只多摧毁了 2 个设施。",
+   "en": "Mission 11 is over: final score 2550, rated Average, not a win. That is 600 more than the first run's 1950, with no more aircraft lost. The 28 cruise missiles and 16 decoys destroyed only 2 more facilities.",
+   "at": "2026-12-31T18:12:41+08:00"
+  },
   {
    "t": "162:30",
    "tag": "RSI",
