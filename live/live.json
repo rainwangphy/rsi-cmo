@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T01:08:10+08:00",
+ "updated": "2027-01-01T01:20:11+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T01:08:10+08:00"
+  "at": "2027-01-01T01:20:11+08:00"
  },
  "thresholds": [
   150000
@@ -29,11 +29,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_010810.jpg",
+  "src": "live/shots/auto_012011.jpg",
   "t": "11:03",
   "cap": "第 12 关：12 枚试射全部被防空拦下，改为全舰队巡航导弹同时齐射，先打海南和广东沿海。",
   "cap_en": "Mission 12: all 12 probe missiles were intercepted, so the whole fleet now fires at once, starting with the southern coastal bases.",
-  "at": "2027-01-01T01:08:10+08:00"
+  "at": "2027-01-01T01:20:11+08:00"
  },
  "tally": [
   [
