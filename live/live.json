@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T14:07:53+08:00",
+ "updated": "2026-12-31T14:08:28+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T14:07:53+08:00"
+  "at": "2026-12-31T14:08:28+08:00"
  },
  "thresholds": [
   4500
@@ -520,6 +520,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "162:57",
+   "tag": "决策",
+   "text": "第三波出发：19 架战斗机带 58 枚防区外炸弹和导弹，目标是三个岛礁上的雷达、防空车辆、指挥掩体和弹药库。这次每架单独下航线、单独分目标，并核对过航向。",
+   "en": "Third wave under way: 19 jets carrying 58 stand-off bombs and missiles against radars, air-defence vehicles, a command bunker and ammo stores on three reefs. This time every jet got its own course and targets, and the headings were checked.",
+   "at": "2026-12-31T14:08:28+08:00"
+  },
+  {
+   "t": "162:20",
+   "tag": "RSI",
+   "text": "第二波的集束炸弹一枚没投：几个机队飞出去又原路返航，分数停在 2350。原因还没完全查清，很可能是整队下命令时有飞机还没起飞；下航线的代码已改成逐架下达。",
+   "en": "The second wave never released its cluster bombs: several flights flew out and came straight back, leaving the score at 2350. The cause is not fully pinned down, most likely orders given to whole flights with jets still on deck; the course-plotting code now orders each jet by itself.",
+   "at": "2026-12-31T14:08:28+08:00"
+  },
   {
    "t": "155:55",
    "tag": "战况",
