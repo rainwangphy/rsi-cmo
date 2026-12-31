@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2026-12-31T09:18:03+08:00",
+ "updated": "2026-12-31T09:23:32+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
-  "now": "155:49",
+  "now": "155:55",
   "score": 2350,
-  "scoreAt": "155:33",
+  "scoreAt": "155:55",
   "rating": "Average",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T09:18:03+08:00"
+  "at": "2026-12-31T09:23:32+08:00"
  },
  "thresholds": [
   4500
@@ -328,6 +328,11 @@
    "2026-12-31T08:12:43+08:00"
   ],
   [
+   "153:56",
+   2450,
+   "2026-12-31T09:23:32+08:00"
+  ],
+  [
    "153:59",
    2450,
    "2026-12-31T08:24:44+08:00"
@@ -387,11 +392,11 @@
   ],
   [
    "损失",
-   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、3 艘补给舰、3 架轰炸机、5 架反潜直升机、2 架无人直升机（−2750）",
-   "148:23",
+   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、3 艘补给舰、3 架轰炸机、1 架战斗机、5 架反潜直升机、2 架无人直升机（−2850）",
+   "155:55",
    "Losses",
-   "2 destroyers, 1 frigate, 1 littoral combat ship, 3 supply ships, 3 bombers, 5 anti-submarine helicopters, 2 drone helicopters (−2750)",
-   "2026-12-31T04:46:36+08:00"
+   "2 destroyers, 1 frigate, 1 littoral combat ship, 3 supply ships, 3 bombers, 1 strike fighter, 5 anti-submarine helicopters, 2 drone helicopters (−2850)",
+   "2026-12-31T09:23:32+08:00"
   ],
   [
    "战果",
@@ -419,11 +424,11 @@
   ],
   [
    "摧毁",
-   "30 个设施（+3000）：雷达为主，另有机库、飞机掩体、指挥掩体、塔台、油库",
-   "148:23",
+   "32 个设施（+3200）：雷达为主，另有机库、飞机掩体、指挥掩体、塔台、油库、弹药库",
+   "155:55",
    "Destroyed",
-   "30 facilities (+3000): mostly radars, plus hangars, hardened shelters, command bunkers, control towers and fuel tanks",
-   "2026-12-31T04:46:36+08:00"
+   "32 facilities (+3200): mostly radars, plus hangars, hardened shelters, command bunkers, control towers, fuel tanks and ammo bunkers",
+   "2026-12-31T09:23:32+08:00"
   ],
   [
    "进入指定海域",
@@ -435,6 +440,27 @@
   ]
  ],
  "feed": [
+  {
+   "t": "155:55",
+   "tag": "战况",
+   "text": "28 枚集束滑翔炸弹落地：停机坪上停着的 4 架敌机和 1 架无人机被炸毁，停机坪本身一块没倒。只有设施算分，所以分数不动。结论：露天停机坪基本打不掉，下一波改打雷达、防空车辆和弹药库。",
+   "en": "The 28 cluster glide bombs landed: 4 parked enemy fighters and 1 drone destroyed, not a single apron. Only facilities score, so no points. Conclusion: open concrete is practically indestructible; the next wave goes for radars, air-defence vehicles and ammo bunkers.",
+   "at": "2026-12-31T09:23:32+08:00"
+  },
+  {
+   "t": "155:33",
+   "tag": "战况",
+   "text": "第二波（诱饵弹在前、集束炸弹在后）投弹时，一架战斗机被远程防空击落（−100），现 2350。",
+   "en": "Second wave (decoys first, cluster bombs behind): one strike fighter was shot down by long-range air defence while releasing (−100). Score 2350.",
+   "at": "2026-12-31T09:23:32+08:00"
+  },
+  {
+   "t": "153:56",
+   "tag": "战况",
+   "text": "第一波：24 枚防区外导弹打第一个岛礁，只摧毁 2 个设施（+200）。另一队 10 架大多一枚没射就返航——我把航点画到了作战半径以外，油量到线自动回家。",
+   "en": "First wave: 24 stand-off missiles at the first island destroyed only 2 facilities (+200). A second group of 10 jets mostly turned back without firing: I had plotted their waypoint beyond combat radius and they headed home at minimum fuel.",
+   "at": "2026-12-31T09:23:32+08:00"
+  },
   {
    "t": "148:23",
    "tag": "战况",
