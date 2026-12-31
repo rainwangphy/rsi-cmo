@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T17:23:41+08:00",
+ "updated": "2026-12-31T17:39:21+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T17:23:41+08:00"
+  "at": "2026-12-31T17:39:21+08:00"
  },
  "thresholds": [
   4500
@@ -469,11 +469,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_172341.jpg",
+  "src": "live/shots/auto_173921.jpg",
   "t": "162:29",
   "cap": "第 11 关：潜艇弹舱里剩下的 12 枚巡航导弹已全部打出，目标雷达、防空阵地、高炮和一栋建筑，预计游戏时间 12:20 前后到达；本关 13:00 结束。",
   "cap_en": "Mission 11: the last 12 cruise missiles, found in a submarine's magazine, are flying to radars, air-defence sites, gun positions and a building, due around 12:20 game time; the mission ends at 13:00.",
-  "at": "2026-12-31T17:23:41+08:00"
+  "at": "2026-12-31T17:39:21+08:00"
  },
  "tally": [
   [
