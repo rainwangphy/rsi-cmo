@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T00:13:25+08:00",
+ "updated": "2027-01-01T00:19:00+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "10:01",
+  "now": "10:28",
   "score": 0,
   "scoreAt": "10:00",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T00:13:25+08:00"
+  "at": "2027-01-01T00:19:00+08:00"
  },
  "thresholds": [
   150000
@@ -24,11 +24,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_001324.jpg",
-  "t": "10:01",
-  "cap": "第 12 关进行中。",
-  "cap_en": "Mission 12 in progress.",
-  "at": "2027-01-01T00:13:25+08:00"
+  "src": "live/shots/auto_001900.jpg",
+  "t": "10:28",
+  "cap": "第 12 关：开场先用 12 枚巡航导弹试打一个机场，测出各类目标的分值；全军雷达开机。",
+  "cap_en": "Mission 12: a 12-missile probe on one airfield first, to learn what each kind of target scores; all radars are on.",
+  "at": "2027-01-01T00:19:00+08:00"
  },
  "tally": [
   [
