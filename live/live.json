@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T03:12:02+08:00",
+ "updated": "2027-01-01T03:17:38+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "15:22",
-  "score": 16000,
-  "scoreAt": "14:40",
+  "now": "15:31",
+  "score": 20800,
+  "scoreAt": "15:31",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T03:12:02+08:00"
+  "at": "2027-01-01T03:17:38+08:00"
  },
  "thresholds": [
   150000
@@ -61,14 +61,19 @@
    "14:40",
    16000,
    "2027-01-01T03:02:07+08:00"
+  ],
+  [
+   "15:31",
+   20800,
+   "2027-01-01T03:12:51+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_031201.jpg",
-  "t": "15:22",
+  "src": "live/shots/auto_031738.jpg",
+  "t": "15:31",
   "cap": "第 12 关：首波齐射命中后得分快速上涨；隐身轰炸机与远程轰炸机起飞，前往内陆和南部目标；航母编队向东北转移。",
   "cap_en": "Mission 12: the first salvo is scoring; stealth and long-range bombers are on their way to inland and southern targets, and the carrier groups are moving north-east.",
-  "at": "2027-01-01T03:12:02+08:00"
+  "at": "2027-01-01T03:17:38+08:00"
  },
  "tally": [
   [
@@ -113,11 +118,11 @@
   ],
   [
    "得分",
-   "16000（表盘满分 150000），评级 Disaster",
-   "14:40",
+   "20800（表盘满分 150000），评级 Disaster",
+   "15:31",
    "Score",
-   "16000 (dial maximum 150000), rated Disaster",
-   "2027-01-01T03:02:07+08:00"
+   "20800 (dial maximum 150000), rated Disaster",
+   "2027-01-01T03:12:51+08:00"
   ]
  ],
  "feed": [
