@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T05:16:44+08:00",
+ "updated": "2027-01-01T05:22:19+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "17:10",
-  "score": 10600,
-  "scoreAt": "16:33",
+  "now": "17:14",
+  "score": 11900,
+  "scoreAt": "17:14",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T05:16:44+08:00"
+  "at": "2027-01-01T05:22:19+08:00"
  },
  "thresholds": [
   150000
@@ -86,14 +86,19 @@
    "16:33",
    10600,
    "2027-01-01T04:12:04+08:00"
+  ],
+  [
+   "17:14",
+   11900,
+   "2027-01-01T05:18:02+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_051643.jpg",
-  "t": "17:10",
-  "cap": "第 12 关：隐身轰炸机向丹阳机场齐射 64 枚巡航导弹后返航。补给舰和登陆舰撤出危险区，航母编队开往菲律宾海，准备发动舰载机攻势。",
-  "cap_en": "Mission 12: the stealth bombers fired 64 cruise missiles at Danyang airfield and turned for home. Supply and landing ships are pulling out of danger while the carriers head for the Philippine Sea to launch their air wings.",
-  "at": "2027-01-01T05:16:44+08:00"
+  "src": "live/shots/auto_052219.jpg",
+  "t": "17:14",
+  "cap": "第 12 关：导弹陆续命中，得分回升到一万一千多。重型轰炸机进入南海发射阵位。下一步是让两个航母编队进入菲律宾海。",
+  "cap_en": "Mission 12: missiles are arriving and the score is climbing again, past 11,000. The heavy bombers are reaching their launch area in the South China Sea. Next: get both carrier groups into the Philippine Sea.",
+  "at": "2027-01-01T05:22:19+08:00"
  },
  "tally": [
   [
@@ -138,11 +143,11 @@
   ],
   [
    "得分",
-   "10600（表盘满分 150000），评级 Disaster",
-   "16:33",
+   "11900（表盘满分 150000），评级 Disaster",
+   "17:14",
    "Score",
-   "10600 (dial maximum 150000), rated Disaster",
-   "2027-01-01T04:12:04+08:00"
+   "11900 (dial maximum 150000), rated Disaster",
+   "2027-01-01T05:18:02+08:00"
   ]
  ],
  "feed": [
