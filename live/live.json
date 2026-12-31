@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T05:27:55+08:00",
+ "updated": "2027-01-01T05:36:15+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T05:27:55+08:00"
+  "at": "2027-01-01T05:36:15+08:00"
  },
  "thresholds": [
   150000
@@ -99,11 +99,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_052755.jpg",
+  "src": "live/shots/auto_053615.jpg",
   "t": "17:28",
   "cap": "第 12 关：导弹陆续命中，得分回升到一万一千多。重型轰炸机进入南海发射阵位。下一步是让两个航母编队进入菲律宾海。",
   "cap_en": "Mission 12: missiles are arriving and the score is climbing again, past 11,000. The heavy bombers are reaching their launch area in the South China Sea. Next: get both carrier groups into the Philippine Sea.",
-  "at": "2027-01-01T05:27:55+08:00"
+  "at": "2027-01-01T05:36:15+08:00"
  },
  "tally": [
   [
