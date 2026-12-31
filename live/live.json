@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T04:59:56+08:00",
+ "updated": "2027-01-01T05:05:32+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T04:59:56+08:00"
+  "at": "2027-01-01T05:05:32+08:00"
  },
  "thresholds": [
   150000
@@ -89,11 +89,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_045956.jpg",
+  "src": "live/shots/auto_050532.jpg",
   "t": "16:33",
   "cap": "第 12 关：隐身轰炸机向丹阳机场齐射 64 枚巡航导弹后返航。补给舰和登陆舰撤出危险区，航母编队开往菲律宾海，准备发动舰载机攻势。",
   "cap_en": "Mission 12: the stealth bombers fired 64 cruise missiles at Danyang airfield and turned for home. Supply and landing ships are pulling out of danger while the carriers head for the Philippine Sea to launch their air wings.",
-  "at": "2027-01-01T04:59:56+08:00"
+  "at": "2027-01-01T05:05:32+08:00"
  },
  "tally": [
   [
