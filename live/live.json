@@ -1,520 +1,99 @@
 {
- "status": "paused",
- "updated": "2026-12-31T18:16:30+08:00",
+ "status": "live",
+ "updated": "2026-12-31T23:35:29+08:00",
  "game": {
-  "start": "21:00",
-  "end": "165:00",
-  "now": "165:00",
-  "score": 2550,
-  "scoreAt": "165:00",
-  "rating": "Average",
+  "start": "10:00",
+  "end": "130:00",
+  "now": "10:01",
+  "score": 0,
+  "scoreAt": "10:00",
+  "rating": "Disaster",
   "zulu_offset": 8,
-  "zulu_day0": "2018-07-24",
-  "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T18:12:41+08:00"
+  "zulu_day0": "2018-07-30",
+  "began": "2026-12-31T23:35:29+08:00"
  },
  "thresholds": [
-  4500
+  150000
  ],
  "series": [
   [
-   "21:00",
+   "10:00",
    0,
-   "2026-12-30T07:23:32+08:00"
-  ],
-  [
-   "22:47",
-   0,
-   "2026-12-30T07:23:32+08:00"
-  ],
-  [
-   "24:54",
-   0,
-   "2026-12-30T08:07:48+08:00"
-  ],
-  [
-   "29:46",
-   0,
-   "2026-12-30T11:00:52+08:00"
-  ],
-  [
-   "29:47",
-   -450,
-   "2026-12-30T11:00:52+08:00"
-  ],
-  [
-   "30:09",
-   -450,
-   "2026-12-30T11:00:52+08:00"
-  ],
-  [
-   "30:10",
-   -900,
-   "2026-12-30T11:00:52+08:00"
-  ],
-  [
-   "32:59",
-   -900,
-   "2026-12-30T09:53:59+08:00"
-  ],
-  [
-   "37:20",
-   -900,
-   "2026-12-30T11:28:48+08:00"
-  ],
-  [
-   "37:21",
-   -1350,
-   "2026-12-30T11:28:48+08:00"
-  ],
-  [
-   "37:26",
-   -1350,
-   "2026-12-30T11:24:07+08:00"
-  ],
-  [
-   "38:07",
-   -1350,
-   "2026-12-30T11:38:40+08:00"
-  ],
-  [
-   "38:08",
-   -1700,
-   "2026-12-30T11:38:40+08:00"
-  ],
-  [
-   "40:04",
-   -1700,
-   "2026-12-30T11:34:09+08:00"
-  ],
-  [
-   "40:16",
-   -1700,
-   "2026-12-30T11:49:58+08:00"
-  ],
-  [
-   "41:41",
-   -1700,
-   "2026-12-30T11:57:13+08:00"
-  ],
-  [
-   "41:42",
-   -1300,
-   "2026-12-30T11:57:13+08:00"
-  ],
-  [
-   "42:03",
-   -1300,
-   "2026-12-30T11:54:50+08:00"
-  ],
-  [
-   "42:52",
-   -1300,
-   "2026-12-30T12:38:55+08:00"
-  ],
-  [
-   "44:15",
-   -1300,
-   "2026-12-30T12:42:52+08:00"
-  ],
-  [
-   "44:16",
-   -700,
-   "2026-12-30T12:42:52+08:00"
-  ],
-  [
-   "45:09",
-   -700,
-   "2026-12-30T12:42:11+08:00"
-  ],
-  [
-   "46:44",
-   -700,
-   "2026-12-30T12:58:39+08:00"
-  ],
-  [
-   "46:46",
-   -900,
-   "2026-12-30T12:58:39+08:00"
-  ],
-  [
-   "46:49",
-   -400,
-   "2026-12-30T12:58:39+08:00"
-  ],
-  [
-   "47:16",
-   -400,
-   "2026-12-30T12:55:44+08:00"
-  ],
-  [
-   "51:36",
-   -400,
-   "2026-12-30T13:29:32+08:00"
-  ],
-  [
-   "53:19",
-   0,
-   "2026-12-30T13:29:32+08:00"
-  ],
-  [
-   "54:23",
-   0,
-   "2026-12-30T13:22:14+08:00"
-  ],
-  [
-   "57:50",
-   200,
-   "2026-12-30T14:15:43+08:00"
-  ],
-  [
-   "58:37",
-   200,
-   "2026-12-30T13:49:31+08:00"
-  ],
-  [
-   "68:56",
-   200,
-   "2026-12-30T14:43:51+08:00"
-  ],
-  [
-   "80:02",
-   200,
-   "2026-12-30T16:25:24+08:00"
-  ],
-  [
-   "84:28",
-   200,
-   "2026-12-30T16:40:17+08:00"
-  ],
-  [
-   "87:05",
-   600,
-   "2026-12-30T17:05:50+08:00"
-  ],
-  [
-   "87:48",
-   600,
-   "2026-12-30T17:04:32+08:00"
-  ],
-  [
-   "89:31",
-   350,
-   "2026-12-30T18:24:00+08:00"
-  ],
-  [
-   "90:10",
-   100,
-   "2026-12-30T18:41:15+08:00"
-  ],
-  [
-   "96:16",
-   100,
-   "2026-12-30T18:41:15+08:00"
-  ],
-  [
-   "102:10",
-   100,
-   "2026-12-30T19:00:47+08:00"
-  ],
-  [
-   "104:22",
-   100,
-   "2026-12-30T19:00:47+08:00"
-  ],
-  [
-   "108:32",
-   600,
-   "2026-12-30T19:05:30+08:00"
-  ],
-  [
-   "114:38",
-   600,
-   "2026-12-30T19:22:43+08:00"
-  ],
-  [
-   "120:23",
-   600,
-   "2026-12-30T19:37:47+08:00"
-  ],
-  [
-   "121:38",
-   350,
-   "2026-12-30T19:37:47+08:00"
-  ],
-  [
-   "126:06",
-   350,
-   "2026-12-30T19:37:47+08:00"
-  ],
-  [
-   "131:41",
-   850,
-   "2026-12-30T19:45:36+08:00"
-  ],
-  [
-   "132:21",
-   1350,
-   "2026-12-30T19:45:36+08:00"
-  ],
-  [
-   "132:38",
-   1850,
-   "2026-12-30T19:45:36+08:00"
-  ],
-  [
-   "135:46",
-   1850,
-   "2026-12-30T19:43:00+08:00"
-  ],
-  [
-   "141:09",
-   1850,
-   "2026-12-30T20:20:54+08:00"
-  ],
-  [
-   "144:18",
-   1950,
-   "2026-12-30T21:00:14+08:00"
-  ],
-  [
-   "147:10",
-   1950,
-   "2026-12-31T04:05:55+08:00"
-  ],
-  [
-   "148:17",
-   1950,
-   "2026-12-31T04:33:20+08:00"
-  ],
-  [
-   "148:23",
-   2250,
-   "2026-12-31T04:42:02+08:00"
-  ],
-  [
-   "149:26",
-   2250,
-   "2026-12-31T05:01:20+08:00"
-  ],
-  [
-   "149:56",
-   2150,
-   "2026-12-31T05:04:54+08:00"
-  ],
-  [
-   "151:00",
-   2150,
-   "2026-12-31T05:24:11+08:00"
-  ],
-  [
-   "152:04",
-   2150,
-   "2026-12-31T05:31:18+08:00"
-  ],
-  [
-   "153:08",
-   1900,
-   "2026-12-31T05:38:56+08:00"
-  ],
-  [
-   "153:24",
-   2250,
-   "2026-12-31T07:57:11+08:00"
-  ],
-  [
-   "153:36",
-   2250,
-   "2026-12-31T08:12:43+08:00"
-  ],
-  [
-   "153:56",
-   2450,
-   "2026-12-31T09:23:32+08:00"
-  ],
-  [
-   "153:59",
-   2450,
-   "2026-12-31T08:24:44+08:00"
-  ],
-  [
-   "154:17",
-   2450,
-   "2026-12-31T08:27:51+08:00"
-  ],
-  [
-   "154:34",
-   2450,
-   "2026-12-31T08:33:40+08:00"
-  ],
-  [
-   "154:40",
-   2450,
-   "2026-12-31T08:41:31+08:00"
-  ],
-  [
-   "155:33",
-   2350,
-   "2026-12-31T09:15:06+08:00"
-  ],
-  [
-   "155:55",
-   2350,
-   "2026-12-31T09:21:44+08:00"
-  ],
-  [
-   "157:03",
-   2350,
-   "2026-12-31T09:52:59+08:00"
-  ],
-  [
-   "158:11",
-   2350,
-   "2026-12-31T09:59:57+08:00"
-  ],
-  [
-   "159:51",
-   2350,
-   "2026-12-31T10:51:07+08:00"
-  ],
-  [
-   "159:59",
-   2350,
-   "2026-12-31T10:57:00+08:00"
-  ],
-  [
-   "160:42",
-   2350,
-   "2026-12-31T11:05:26+08:00"
-  ],
-  [
-   "160:51",
-   2350,
-   "2026-12-31T11:13:22+08:00"
-  ],
-  [
-   "161:02",
-   2350,
-   "2026-12-31T11:50:37+08:00"
-  ],
-  [
-   "161:36",
-   2350,
-   "2026-12-31T12:16:03+08:00"
-  ],
-  [
-   "161:42",
-   2350,
-   "2026-12-31T12:19:52+08:00"
-  ],
-  [
-   "162:48",
-   2350,
-   "2026-12-31T17:42:25+08:00"
-  ],
-  [
-   "163:18",
-   2350,
-   "2026-12-31T17:53:10+08:00"
-  ],
-  [
-   "163:48",
-   2550,
-   "2026-12-31T17:58:02+08:00"
-  ],
-  [
-   "164:38",
-   2550,
-   "2026-12-31T18:08:44+08:00"
-  ],
-  [
-   "165:00",
-   2550,
-   "2026-12-31T18:12:41+08:00"
+   "2026-12-31T23:35:29+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/m11_final.jpg",
-  "t": "165:00",
-  "cap": "第 11 关终局评分：2550 分，评级 Average。",
-  "cap_en": "Mission 11 final evaluation: 2550 points, rated Average.",
-  "at": "2026-12-31T18:12:41+08:00"
+  "src": "live/shots/m12_open.jpg",
+  "t": "10:01",
+  "cap": "第 12 关开局：红色是已知的对方基地和雷达（其中 16 处是指定目标），蓝色是己方舰艇、潜艇和基地。",
+  "cap_en": "Mission 12 opens: known enemy bases and radars in red (16 of them are marked targets); our ships, submarines and bases in blue.",
+  "at": "2026-12-31T23:35:29+08:00"
  },
  "tally": [
   [
    "任务目标",
-   "6 天内清除南海岛礁上的对方基地和舰机；两艘航母、两艘两栖舰进入棉兰老海；尽量少损失",
-   "21:00",
+   "5 天内打击对方的 16 处指定目标（空军基地、远程雷达、通信和航天设施），尽量少损失",
+   "10:00",
    "Objective",
-   "Within 6 days, knock out the opposing bases, ships and aircraft on the islands; two carriers and two assault ships into the Mindanao Sea; keep losses low",
-   "2026-12-30T07:23:32+08:00"
+   "Within 5 days, strike 16 marked targets (air bases, an over-the-horizon radar, communications and space-launch sites) and keep losses low",
+   "2026-12-31T23:35:29+08:00"
   ],
   [
    "我方兵力",
-   "2 艘航母、2 艘两栖攻击舰和护航舰艇；陆基轰炸机、战斗机、巡逻机、加油机；5 艘潜艇",
-   "21:00",
+   "2 艘航母、2 艘两栖攻击舰及护航舰艇、12 艘潜艇（含巡航导弹核潜艇）、B-2 / B-1B / B-52 轰炸机、战斗机、预警机、加油机",
+   "10:00",
    "Own forces",
-   "2 carriers and 2 assault ships with escorts; land-based bombers, fighters, patrol aircraft and tankers; 5 submarines",
-   "2026-12-30T07:23:32+08:00"
+   "2 carriers and 2 assault ships with escorts, 12 submarines (cruise-missile boats among them), B-2, B-1B and B-52 bombers, fighters, AEW aircraft and tankers",
+   "2026-12-31T23:35:29+08:00"
   ],
   [
    "敌情",
-   "岛礁机场上的战斗机、防空和反舰导弹；水面舰艇和潜艇；远程反舰弹道导弹",
-   "21:00",
+   "本土防空很强：远程防空导弹、战斗机（含隐身战斗机）、预警机；反舰弹道导弹和轰炸机发射的巡航导弹威胁舰队和基地",
+   "10:00",
    "Threat",
-   "Fighters, SAMs and anti-ship missiles on the island airfields; surface ships and submarines; long-range anti-ship ballistic missiles",
-   "2026-12-30T07:23:32+08:00"
+   "Very strong homeland air defences: long-range SAMs, fighters including stealth fighters, AEW; anti-ship ballistic missiles and bomber-launched cruise missiles threaten the fleet and bases",
+   "2026-12-31T23:35:29+08:00"
   ],
   [
    "损失",
-   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、3 艘补给舰、3 架轰炸机、1 架战斗机、5 架反潜直升机、2 架无人直升机（−2850）",
-   "162:48",
+   "无",
+   "10:00",
    "Losses",
-   "2 destroyers, 1 frigate, 1 littoral combat ship, 3 supply ships, 3 bombers, 1 strike fighter, 5 anti-submarine helicopters, 2 drone helicopters (−2850)",
-   "2026-12-31T17:42:59+08:00"
+   "none",
+   "2026-12-31T23:35:29+08:00"
   ],
   [
    "战果",
    "无",
-   "24:54",
+   "10:00",
    "Results",
    "none",
-   "2026-12-30T08:19:26+08:00"
+   "2026-12-31T23:35:29+08:00"
   ],
   [
    "得分",
-   "2550（终局，表盘满分 4500），评级 Average，没过关",
-   "165:00",
+   "0（表盘满分 150000），评级 Disaster",
+   "10:00",
    "Score",
-   "2550 (final; dial maximum 4500), rated Average, not a win",
-   "2026-12-31T18:12:41+08:00"
-  ],
-  [
-   "读档重打",
-   "本关读档 20 多次（最近一次：第一次打到终局只有 1950 分，回到 30 日 09:42 重打最后三小时）",
-   "162:48",
-   "Reloads",
-   "more than 20 in this mission (the latest: the first run ended on 1950, so the last three hours are replayed from 09:42 on the 30th)",
-   "2026-12-31T17:42:59+08:00"
-  ],
-  [
-   "摧毁",
-   "34 个设施（+3400）：雷达为主，另有机库、飞机掩体、指挥掩体、塔台、油库、弹药库",
-   "165:00",
-   "Destroyed",
-   "34 facilities (+3400): mostly radars, plus hangars, hardened shelters, command bunkers, control towers, fuel tanks and ammo bunkers",
-   "2026-12-31T18:12:41+08:00"
-  ],
-  [
-   "进入指定海域",
-   "4 艘主力舰全部到达（+2000）",
-   "132:38",
-   "In the target area",
-   "all four capital ships arrived (+2000)",
-   "2026-12-30T19:45:36+08:00"
+   "0 (dial maximum 150000), rated Disaster",
+   "2026-12-31T23:35:29+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "10:01",
+   "tag": "决策",
+   "text": "开局先存档，读兵力清单和接触列表：16 处指定目标一开始就在图上，游戏时间还停在第 1 天 10:01。",
+   "en": "First a save, then the order of battle and the contact list: all 16 marked targets are on the map from the start; the clock stands at 10:01 on day 1.",
+   "at": "2026-12-31T23:35:29+08:00"
+  },
+  {
+   "t": "10:00",
+   "tag": "RSI",
+   "text": "第 12 关开局（先重启了游戏，内存降下来了）。沿用第 11 关的教训：先把兵力和目标看全；打击要集中，让导弹同时到达；水面舰艇离反舰弹道导弹远一点。",
+   "en": "Mission 12 begins, after a game restart to free memory. Lessons carried over from mission 11: read all forces and targets first; mass the strikes so the missiles arrive together; keep surface ships away from anti-ship ballistic missiles.",
+   "at": "2026-12-31T23:35:29+08:00"
+  },
   {
    "t": "165:00",
    "tag": "决策",
@@ -1246,10 +825,10 @@
   }
  ],
  "head": {
-  "h1": "Air Sea Battle：南海空海战（虚构想定）",
-  "h1_en": "Air Sea Battle: the South China Sea (fiction)",
-  "lede": "扩展包 Chains of War 第 11 关。RSI Agent 指挥蓝方两个航母打击群、两个两栖编队和陆基航空兵：6 天内拔掉南海岛礁上的对方基地和舰机，让 4 艘大型舰艇开进菲律宾南部的棉兰老海，并尽量少损失。只看屏幕，只用键盘鼠标。",
-  "lede_en": "Mission 11 of the Chains of War expansion. The RSI Agent commands two carrier groups, two amphibious groups and land-based air. In 6 days it must knock out the opposing bases, ships and aircraft on the South China Sea islands, bring four capital ships into the Mindanao Sea in the southern Philippines, and keep losses low. It sees only the screen and uses only the keyboard and mouse."
+  "h1": "Hail Mary：西太平洋决战（虚构想定）",
+  "h1_en": "Hail Mary: the decisive battle in the Western Pacific (fiction)",
+  "lede": "扩展包 Chains of War 第 12 关，战役最后一关。RSI Agent 指挥蓝方两个航母打击群、两个两栖编队、十余艘潜艇和远程轰炸机：5 天内打击对方本土和岛屿上的 16 处指定目标。只看屏幕，只用键盘鼠标。",
+  "lede_en": "Mission 12 of the Chains of War expansion, the last of the campaign. The RSI Agent commands two carrier groups, two amphibious groups, a dozen submarines and long-range bombers: within 5 days, strike 16 marked targets on the opposing mainland and islands. It sees only the screen and uses only the keyboard and mouse."
  },
  "review": {
   "title": [
@@ -1492,41 +1071,36 @@
   [
    "第一步",
    "Step 1",
-   "舰队出发（进行中）",
-   "The fleet sets out (under way)",
-   "四个编队分散开，经望加锡海峡和苏拉威西海北上棉兰老海。",
-   "The four groups spread out and go north by the Makassar Strait and the Celebes Sea to the Mindanao Sea."
+   "摸清兵力和目标（进行中）",
+   "Read forces and targets (under way)",
+   "16 处指定目标开局就标在图上；清点巡航导弹和轰炸机挂载。",
+   "All 16 marked targets are on the map from the start; count the cruise missiles and bomber loads."
   ],
   [
    "第二步",
    "Step 2",
-   "防空和反潜警戒（已排班）",
-   "Air and submarine screen (scheduled)",
-   "预警机、反潜巡逻机和舰载战斗机轮班起飞，潜艇在前面。",
-   "Radar planes, patrol aircraft and carrier fighters fly in shifts, with submarines out ahead."
+   "保住舰队和基地",
+   "Protect the fleet and bases",
+   "舰艇开防空雷达，离反舰弹道导弹远一点。",
+   "Ships' radars on, and keep them away from anti-ship ballistic missiles."
   ],
   [
    "第三步",
    "Step 3",
-   "远程打击岛礁基地（三路齐发）",
-   "Long-range strikes on the island bases (three strikes at once)",
-   "驱逐舰 64 枚战斧打第二个基地、16 枚打一个小礁；2 架轰炸机带 48 枚隐身巡航导弹飞向最大的基地。",
-   "Destroyers: 64 Tomahawks on a second base, 16 on a small reef; 2 bombers with 48 stealthy cruise missiles head for the largest base."
+   "远程集中打击",
+   "Massed long-range strikes",
+   "潜艇和舰艇的巡航导弹、轰炸机的隐身导弹，按到达时间对齐。",
+   "Cruise missiles from submarines and ships, stealth missiles from bombers, timed to arrive together."
   ],
   [
    "第四步",
    "Step 4",
-   "清扫并抵达",
-   "Mop up and arrive",
-   "清掉剩下的舰艇、飞机和基地，4 艘大型舰艇驶进指定海域。",
-   "Clear the remaining ships, aircraft and bases; bring the four capital ships into the area."
+   "补打和收尾",
+   "Follow up",
+   "按计分记录和侦察结果补打。",
+   "Finish what remains, guided by the scoring log and reconnaissance."
   ]
  ],
  "plan_note": null,
- "clip": {
-  "src": "live/clips/m11.mp4?v=1",
-  "poster": "live/clips/m11.jpg?v=1",
-  "cap": "视频：第 11 关打到哪了（开局、试探打击、弹道导弹之夜）",
-  "cap_en": "Video: mission 11 so far (the opening, the probing strike, the night of ballistic missiles)"
- }
+ "clip": null
 }
