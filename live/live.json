@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T06:07:46+08:00",
+ "updated": "2027-01-01T06:16:07+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T06:07:46+08:00"
+  "at": "2027-01-01T06:16:07+08:00"
  },
  "thresholds": [
   150000
@@ -104,11 +104,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_060746.jpg",
+  "src": "live/shots/auto_061607.jpg",
   "t": "18:01",
   "cap": "第 12 关：重型轰炸机发射 64 枚巡航导弹后返航，得分超过一万六。两个航母编队正穿过海峡开往菲律宾海。",
   "cap_en": "Mission 12: the heavy bombers launched 64 cruise missiles and are heading home; the score has passed 16,000. Both carrier groups are threading the straits toward the Philippine Sea.",
-  "at": "2027-01-01T06:07:46+08:00"
+  "at": "2027-01-01T06:16:07+08:00"
  },
  "tally": [
   [
