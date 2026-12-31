@@ -278,6 +278,7 @@ function clocks(){
 
 // earlier games, newest first; the game under way joins when it ends: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
 const RECORD=[
+ ["Air Sea Battle", "Chains of War 第 11 关", "Chains of War 11", "1950，Average", "1950, Average", "2550，Average，还没赢", "2550, Average, not won", 0, "途中被打沉 7 艘舰（−1750，多数是弹道导弹）；4 艘大型舰艇全部开进指定海域（+2000）；最后用潜艇巡航导弹打设施，分散在四个岛礁，多数被拦。", "Seven ships were lost on the way (−1750, mostly to ballistic missiles); all four capital ships reached the target area (+2000); the last submarine missiles were spread over four reefs and mostly stopped."],
  ["Showpieces", "Chains of War 第 10 关", "Chains of War 10", "首局即赢", "won first time", "500，Triumph（满分）", "500, Triumph (maximum)", 1, "两波远程导弹、两次鱼雷齐射都没成；最后一艘潜艇静音摸到约 5 海里，16 条重型鱼雷击沉航母。", "Two missile waves and two torpedo salvos failed; then a quiet submarine crept to about 5 nm and sank the carrier with 16 heavy torpedoes."],
  ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","−3200，90 分钟丢 25 架","−3200, 25 aircraft lost in 90 minutes","2820，Major Victory（第 3 次）","2820, Major Victory (3rd try)",1,"地面巡逻区直飞打掩体；阿帕奇从 13:57 起半小时把分数从 380 打到 1780；最后全部返航保分。","A ground patrol flew straight to the shelters; from 13:57 the Apaches took the score from 380 to 1780 in half an hour; at the end everything was recalled to keep it."],
  ["Taiwan Blitz","Chains of War 第 8 关","Chains of War 8","首局即赢","won first time","3085，Major Victory","3085, Major Victory",1,"开局电磁脉冲和弹道导弹打掉雷达、防空和地面上的飞机；32 枚反辐射导弹一次击沉 3 艘护卫舰。","EMP and ballistic missiles first took out radars, air defences and parked aircraft; later 32 anti-radiation missiles sank three frigates at once."],
@@ -304,6 +305,8 @@ function record(){
 // what was learned, by subject: [tag zh, en, [[lesson zh, en, mission], ...]]; shown by mission, newest first
 const KNOW=[
  ["空战","Air",[
+  ["掉头回家的战斗机只剩返航的油：不要再改航线（两架 F-35C 因此坠毁）。", "A jet that has turned for home has fuel for that only: never re-route it (two F-35Cs were lost that way).", "11"],
+  ["整队下命令时还没起飞的飞机收不到：逐架下航线、分目标，再核对航向。", "Orders to a whole flight miss the aircraft still on deck: give courses and targets jet by jet and check headings.", "11"],
   ["长途出击先把加油机安排好：带炸弹的战机半路油量不够返航，没有打成。", "Arrange tankers before a long sortie: the bomb-carrying fighters turned back short of fuel and never attacked.", "10"],
   ["起飞的编队要记得召回：3 架 F-22 派出去后没人管，油尽坠毁。", "Call flights home: three F-22s were sent up, forgotten and ran dry.", "10"],
   ["没有当前目标位置、没有护航，就不进对方战斗机的活动范围：第二波 7 架巡逻机损失 6 架。", "No current fix and no escort means no entry into enemy fighter range: 6 of 7 patrol aircraft were lost.", "10"],
@@ -317,6 +320,8 @@ const KNOW=[
   ["运输机、运输直升机每被击落一架扣 200 分：防空和敌机压住前不出动。","Each transport shot down costs 200 points: hold them until air defences and fighters are down.","7"],
  ]],
  ["打击","Strikes",[
+  ["潜艇弹舱里可能还有对陆巡航导弹：在武器窗口把鱼雷管的装填优先改成导弹，就能打出去。", "A submarine may carry land-attack missiles in its magazine: set its torpedo tubes to reload with them in the weapons window.", "11"],
+  ["潜艇一次只能打 4 枚：按各艇飞行时间倒推发射时刻让第一组同时到达，并把火力压在一两个小礁上。", "A submarine fires four at a time: work back from flight times so the first groups land together, and put all the fire on one or two small reefs.", "11"],
   ["反舰导弹分批到达会被护航舰一批批拦下：要让它们同时到。", "Anti-ship missiles that arrive in batches are shot down batch by batch: make them arrive together.", "10"],
   ["每个单位只给够得着的目标，否则它开过去而不开火。","Give each unit only targets within reach, or it drives there instead of firing.","4"],
   ["巡航导弹一次齐射，防空更难逐个拦。","Cruise missiles as one salvo are harder to intercept.","5"],
@@ -362,7 +367,7 @@ const KNOW=[
   ["弹窗按钮的位置随消息长短变化：按图标认按钮，不按固定坐标。","Pop-up buttons move with the message length: find them by their icon, not by fixed position.","9"],
  ]],
 ];
-const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces",11:"Air Sea Battle"},UNDER_WAY=11;
+const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces",11:"Air Sea Battle",12:"Hail Mary"},UNDER_WAY=12;
 function know(){
  const all=KNOW.flatMap(([sz,se,list])=>list.map(([z,e,m])=>({sz,se,z,e,m:+m})));
  $("know").innerHTML=[...new Set(all.map(l=>l.m))].sort((a,b)=>b-a).map(m=>`<li><h3>${T("第 "+m+" 关","Mission "+m)}<small>${MISSION[m]||""}${m===UNDER_WAY?T("，进行中",", in progress"):""}</small></h3><ul>${all.filter(l=>l.m===m).map(l=>`<li>${T(l.z,l.e)}<small>${T(l.sz,l.se)}</small></li>`).join("")}</ul></li>`).join("");
