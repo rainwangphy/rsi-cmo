@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T09:23:32+08:00",
+ "updated": "2026-12-31T09:29:09+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T09:23:32+08:00"
+  "at": "2026-12-31T09:29:09+08:00"
  },
  "thresholds": [
   4500
@@ -356,14 +356,19 @@
    "155:33",
    2350,
    "2026-12-31T09:15:06+08:00"
+  ],
+  [
+   "155:55",
+   2350,
+   "2026-12-31T09:21:44+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_091803.jpg",
-  "t": "155:49",
-  "cap": "第 11 关：轰炸机补了一轮（+300，现 2250）；下一步是两艘航母的防区外导弹齐射。",
-  "cap_en": "Mission 11: a bomber run added 300 (now 2250); next, a stand-off missile salvo from both carriers.",
-  "at": "2026-12-31T09:18:03+08:00"
+  "src": "live/shots/auto_092909.jpg",
+  "t": "155:55",
+  "cap": "第 11 关：两波空袭后 2350 分。露天停机坪打不掉，下一波改打雷达和防空车辆。",
+  "cap_en": "Mission 11: 2350 after two strike waves. Open aprons survive everything, so the next wave goes after radars and air defence.",
+  "at": "2026-12-31T09:29:09+08:00"
  },
  "tally": [
   [
@@ -409,10 +414,10 @@
   [
    "得分",
    "2350（表盘满分 4500），评级 Average",
-   "155:33",
+   "155:55",
    "Score",
    "2350 (dial maximum 4500), rated Average",
-   "2026-12-31T09:15:06+08:00"
+   "2026-12-31T09:21:44+08:00"
   ],
   [
    "读档重打",
