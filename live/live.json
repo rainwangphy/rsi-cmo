@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T01:36:58+08:00",
+ "updated": "2027-01-01T01:44:24+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "11:03",
+  "now": "11:11",
   "score": 0,
   "scoreAt": "11:03",
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T01:36:58+08:00"
+  "at": "2027-01-01T01:44:24+08:00"
  },
  "thresholds": [
   150000
@@ -29,11 +29,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_013658.jpg",
-  "t": "11:03",
-  "cap": "第 12 关：12 枚试射全部被防空拦下，改为全舰队巡航导弹同时齐射，先打海南和广东沿海。",
-  "cap_en": "Mission 12: all 12 probe missiles were intercepted, so the whole fleet now fires at once, starting with the southern coastal bases.",
-  "at": "2027-01-01T01:36:58+08:00"
+  "src": "live/shots/auto_014424.jpg",
+  "t": "11:11",
+  "cap": "第 12 关第一波：舰队与潜艇数百枚巡航导弹同时出击，打南部沿海各基地和冲绳方向。",
+  "cap_en": "Mission 12, first wave: several hundred cruise missiles from ships and submarines, at southern coastal bases and Okinawa.",
+  "at": "2027-01-01T01:44:24+08:00"
  },
  "tally": [
   [
