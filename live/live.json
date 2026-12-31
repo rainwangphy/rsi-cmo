@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T04:06:58+08:00",
+ "updated": "2027-01-01T04:12:34+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "16:28",
+  "now": "16:33",
   "score": 10600,
-  "scoreAt": "16:28",
+  "scoreAt": "16:33",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T04:06:58+08:00"
+  "at": "2027-01-01T04:12:34+08:00"
  },
  "thresholds": [
   150000
@@ -81,14 +81,19 @@
    "16:28",
    10600,
    "2027-01-01T03:59:42+08:00"
+  ],
+  [
+   "16:33",
+   10600,
+   "2027-01-01T04:12:04+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_040658.jpg",
-  "t": "16:28",
+  "src": "live/shots/auto_041233.jpg",
+  "t": "16:33",
   "cap": "第 12 关：一艘驱逐舰被弹道导弹击沉，扣了 5000 分。舰队转向菲律宾海，准备让航母舰载机接手。隐身轰炸机即将开火。",
   "cap_en": "Mission 12: a destroyer was sunk by a ballistic missile, costing 5000 points. The fleet is heading for the Philippine Sea so the carrier air wings can take over. The stealth bombers are about to fire.",
-  "at": "2027-01-01T04:06:58+08:00"
+  "at": "2027-01-01T04:12:34+08:00"
  },
  "tally": [
   [
@@ -134,10 +139,10 @@
   [
    "得分",
    "10600（表盘满分 150000），评级 Disaster",
-   "16:28",
+   "16:33",
    "Score",
    "10600 (dial maximum 150000), rated Disaster",
-   "2027-01-01T03:59:42+08:00"
+   "2027-01-01T04:12:04+08:00"
   ]
  ],
  "feed": [
