@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T16:01:52+08:00",
+ "updated": "2026-12-31T16:01:58+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T16:01:52+08:00"
+  "at": "2026-12-31T16:01:58+08:00"
  },
  "thresholds": [
   4500
@@ -492,11 +492,11 @@
   ],
   [
    "损失",
-   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、3 艘补给舰、3 架轰炸机、1 架战斗机、5 架反潜直升机、2 架无人直升机（−2850）",
-   "155:55",
+   "2 艘驱逐舰、1 艘护卫舰、1 艘濒海战斗舰、3 艘补给舰、3 架轰炸机、3 架战斗机、5 架反潜直升机、2 架无人直升机（−3050）",
+   "163:21",
    "Losses",
-   "2 destroyers, 1 frigate, 1 littoral combat ship, 3 supply ships, 3 bombers, 1 strike fighter, 5 anti-submarine helicopters, 2 drone helicopters (−2850)",
-   "2026-12-31T09:23:32+08:00"
+   "2 destroyers, 1 frigate, 1 littoral combat ship, 3 supply ships, 3 bombers, 3 strike fighters, 5 anti-submarine helicopters, 2 drone helicopters (−3050)",
+   "2026-12-31T16:01:58+08:00"
   ],
   [
    "战果",
@@ -540,6 +540,20 @@
   ]
  ],
  "feed": [
+  {
+   "t": "163:32",
+   "tag": "决策",
+   "text": "一艘潜艇的弹舱里还有 12 枚巡航导弹没用上。把鱼雷管的装填优先改成导弹，装好后 12 枚全部打出，目标是雷达、防空阵地、高炮和一栋大型建筑，预计游戏时间 12:20 前后到达。",
+   "en": "A submarine still had 12 cruise missiles in its magazine. After setting its torpedo tubes to reload with missiles, all 12 were fired at radars, air-defence sites, gun positions and a large building; they are due around 12:20 game time.",
+   "at": "2026-12-31T16:01:58+08:00"
+  },
+  {
+   "t": "163:21",
+   "tag": "RSI",
+   "text": "教训：为了让第三波飞到投弹点，11:12 把几架已经掉头回家的战斗机重新派了出去。它们掉头是因为油量只够返航，结果两架 F-35C 燃油耗尽坠毁，扣 200 分。其余飞机已下令返航；以后掉头返航的飞机一律不改航线。",
+   "en": "Lesson: at 11:12 I sent several fighters that had already turned for home back out, so the third wave could reach its release points. They had turned because their fuel was only enough to get home: two F-35Cs ran dry and crashed (−200). The rest were ordered back; from now on a jet that turns for home is never re-routed.",
+   "at": "2026-12-31T16:01:58+08:00"
+  },
   {
    "t": "162:57",
    "tag": "决策",
