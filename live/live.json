@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T02:39:29+08:00",
+ "updated": "2027-01-01T02:45:05+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "14:04",
+  "now": "14:25",
   "score": 16050,
   "scoreAt": "14:04",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T02:39:29+08:00"
+  "at": "2027-01-01T02:45:05+08:00"
  },
  "thresholds": [
   150000
@@ -54,11 +54,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_023929.jpg",
-  "t": "14:04",
+  "src": "live/shots/auto_024504.jpg",
+  "t": "14:25",
   "cap": "第 12 关：首波齐射命中后得分快速上涨；隐身轰炸机与远程轰炸机起飞，前往内陆和南部目标；航母编队向东北转移。",
   "cap_en": "Mission 12: the first salvo is scoring; stealth and long-range bombers are on their way to inland and southern targets, and the carrier groups are moving north-east.",
-  "at": "2027-01-01T02:39:29+08:00"
+  "at": "2027-01-01T02:45:05+08:00"
  },
  "tally": [
   [
