@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T09:29:09+08:00",
+ "updated": "2026-12-31T09:35:39+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-24",
   "began": "2026-12-30T07:23:32+08:00",
-  "at": "2026-12-31T09:29:09+08:00"
+  "at": "2026-12-31T09:35:39+08:00"
  },
  "thresholds": [
   4500
@@ -364,11 +364,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_092909.jpg",
+  "src": "live/shots/auto_093539.jpg",
   "t": "155:55",
   "cap": "第 11 关：两波空袭后 2350 分。露天停机坪打不掉，下一波改打雷达和防空车辆。",
   "cap_en": "Mission 11: 2350 after two strike waves. Open aprons survive everything, so the next wave goes after radars and air defence.",
-  "at": "2026-12-31T09:29:09+08:00"
+  "at": "2026-12-31T09:35:39+08:00"
  },
  "tally": [
   [
