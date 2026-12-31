@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2026-12-31T23:35:29+08:00",
+ "updated": "2026-12-31T23:46:38+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -10,7 +10,8 @@
   "rating": "Disaster",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
-  "began": "2026-12-31T23:35:29+08:00"
+  "began": "2026-12-31T23:35:29+08:00",
+  "at": "2026-12-31T23:46:38+08:00"
  },
  "thresholds": [
   150000
@@ -23,11 +24,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/m12_open.jpg",
+  "src": "live/shots/auto_234638.jpg",
   "t": "10:01",
-  "cap": "第 12 关开局：红色是已知的对方基地和雷达（其中 16 处是指定目标），蓝色是己方舰艇、潜艇和基地。",
-  "cap_en": "Mission 12 opens: known enemy bases and radars in red (16 of them are marked targets); our ships, submarines and bases in blue.",
-  "at": "2026-12-31T23:35:29+08:00"
+  "cap": "第 12 关进行中。",
+  "cap_en": "Mission 12 in progress.",
+  "at": "2026-12-31T23:46:38+08:00"
  },
  "tally": [
   [
