@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T06:51:20+08:00",
+ "updated": "2027-01-01T06:56:56+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "18:13",
-  "score": 16300,
-  "scoreAt": "18:01",
+  "now": "19:04",
+  "score": 16250,
+  "scoreAt": "18:59",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T06:51:20+08:00"
+  "at": "2027-01-01T06:56:56+08:00"
  },
  "thresholds": [
   150000
@@ -101,14 +101,19 @@
    "18:01",
    16300,
    "2027-01-01T05:48:46+08:00"
+  ],
+  [
+   "18:59",
+   16250,
+   "2027-01-01T06:56:11+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_065120.jpg",
-  "t": "18:13",
+  "src": "live/shots/auto_065656.jpg",
+  "t": "19:04",
   "cap": "第 12 关：得分超过一万六。两个航母编队正开往菲律宾海，舰载机换装防区外滑翔炸弹，潜艇悄悄逼近敌方舰队。",
   "cap_en": "Mission 12: the score has passed 16,000. Both carrier groups are heading into the Philippine Sea, their jets rearming with stand-off glide bombs, while submarines creep toward the enemy ships.",
-  "at": "2027-01-01T06:51:20+08:00"
+  "at": "2027-01-01T06:56:56+08:00"
  },
  "tally": [
   [
@@ -153,11 +158,11 @@
   ],
   [
    "得分",
-   "16300（表盘满分 150000），评级 Disaster",
-   "18:01",
+   "16250（表盘满分 150000），评级 Disaster",
+   "18:59",
    "Score",
-   "16300 (dial maximum 150000), rated Disaster",
-   "2027-01-01T05:48:46+08:00"
+   "16250 (dial maximum 150000), rated Disaster",
+   "2027-01-01T06:56:11+08:00"
   ]
  ],
  "feed": [
