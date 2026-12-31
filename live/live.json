@@ -1,6 +1,6 @@
 {
- "status": "live",
- "updated": "2026-12-31T18:14:00+08:00",
+ "status": "paused",
+ "updated": "2026-12-31T18:16:30+08:00",
  "game": {
   "start": "21:00",
   "end": "165:00",
@@ -515,6 +515,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "165:00",
+   "tag": "决策",
+   "text": "第 11 关到此收尾。下一关是第 12 关，一个为期 5 天的大型想定。游戏现在占的内存太多，开打前要先重启；直播暂停，确认后继续。",
+   "en": "Mission 11 is wrapped up. Next is mission 12, a large five-day scenario. The game now takes too much memory and should be restarted first; the broadcast is paused until that is confirmed.",
+   "at": "2026-12-31T18:16:30+08:00"
+  },
   {
    "t": "165:00",
    "tag": "RSI",
