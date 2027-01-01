@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-02T02:20:46+08:00",
+ "updated": "2027-01-02T02:21:23+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T02:20:46+08:00"
+  "at": "2027-01-02T02:21:23+08:00"
  },
  "thresholds": [
   150000
@@ -601,6 +601,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "125:04",
+   "tag": "决策",
+   "text": "军舰的自动寻路绕了一个大圈（从目标北面绕过去，任务结束前到不了），改成手动分两段航线直插目标近海，预计 22:00 后进入舰炮射程。干扰机已飞到目标上空。",
+   "en": "The ships' automatic pathfinding had looped them far round the north of the target, too long to get there in time; replotted by hand in two legs straight to the near shore. Gun range is expected after 22:00, and the jammers are already over the target.",
+   "at": "2027-01-02T02:21:23+08:00"
+  },
   {
    "t": "124:07",
    "tag": "战况",
