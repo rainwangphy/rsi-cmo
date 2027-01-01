@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-02T03:49:15+08:00",
+ "updated": "2027-01-02T03:54:55+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "129:08",
+  "now": "129:18",
   "score": 33950,
   "scoreAt": "129:08",
   "rating": "Minor Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T03:49:15+08:00"
+  "at": "2027-01-02T03:54:55+08:00"
  },
  "thresholds": [
   150000
@@ -604,11 +604,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_034229.jpg",
-  "t": "128:43",
+  "src": "live/shots/auto_035454.jpg",
+  "t": "129:18",
   "cap": "第 12 关：约 26700 分。五艘军舰已抵近目标海域，用舰炮轰击被占岛屿上的机场；主力的约 37 架舰载攻击机在游戏内 00:20–01:15 出动，每个目标投一枚制导炸弹。离结束不到 3 小时（游戏时间）。",
   "cap_en": "Mission 12: about 26,700 points. Five warships are now close in, shelling the occupied island airbases with their guns; the main wave of about 37 carrier strike jets takes off 00:20–01:15 game time, one guided bomb per target. Less than 3 game hours remain.",
-  "at": "2027-01-02T03:42:29+08:00"
+  "at": "2027-01-02T03:54:55+08:00"
  },
  "tally": [
   [
