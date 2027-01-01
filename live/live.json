@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T14:04:13+08:00",
+ "updated": "2027-01-01T14:09:49+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T14:04:13+08:00"
+  "at": "2027-01-01T14:09:49+08:00"
  },
  "thresholds": [
   150000
@@ -279,11 +279,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_140413.jpg",
+  "src": "live/shots/auto_140948.jpg",
   "t": "56:04",
   "cap": "第 12 关：第三波舰载机正在打冲绳，得分回升。同时水面舰艇向两座没发现防空掩护的内陆机场齐射了全部 152 枚巡航导弹，预计约 1 小时内命中。",
   "cap_en": "Mission 12: the third carrier wave is over Okinawa and the score is climbing again. Surface ships have also fired all 152 of their cruise missiles at two inland airfields with no air defences seen; impact expected within about an hour.",
-  "at": "2027-01-01T14:04:13+08:00"
+  "at": "2027-01-01T14:09:49+08:00"
  },
  "tally": [
   [
