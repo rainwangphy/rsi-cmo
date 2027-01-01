@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T18:15:03+08:00",
+ "updated": "2027-01-01T18:16:54+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "88:28",
-  "score": 20900,
-  "scoreAt": "86:50",
+  "now": "88:30",
+  "score": 21650,
+  "scoreAt": "88:30",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T18:15:03+08:00"
+  "at": "2027-01-01T18:16:54+08:00"
  },
  "thresholds": [
   150000
@@ -366,6 +366,11 @@
    "86:50",
    20900,
    "2027-01-01T18:07:24+08:00"
+  ],
+  [
+   "88:30",
+   21650,
+   "2027-01-01T18:15:30+08:00"
   ]
  ],
  "shot": {
@@ -418,14 +423,21 @@
   ],
   [
    "得分",
-   "20900（表盘满分 150000），评级 Major Defeat",
-   "86:50",
+   "21650（表盘满分 150000），评级 Major Defeat",
+   "88:30",
    "Score",
-   "20900 (dial maximum 150000), rated Major Defeat",
-   "2027-01-01T18:07:24+08:00"
+   "21650 (dial maximum 150000), rated Major Defeat",
+   "2027-01-01T18:15:30+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "88:30",
+   "tag": "战况",
+   "text": "大波的滑翔炸弹到达：露天设施和建筑接连中弹，护航击落 3 架飞机，得分 2.17 万（比上一条多 750 分）。",
+   "en": "The wave's glide bombs arrive: open structures and buildings are hit and the escorts down 3 aircraft; 21,650 points (750 more than the last entry).",
+   "at": "2027-01-01T18:16:54+08:00"
+  },
   {
    "t": "85:05",
    "tag": "战况",
