@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T17:56:01+08:00",
+ "updated": "2027-01-01T17:58:13+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "84:56",
+  "now": "85:05",
   "score": 20900,
-  "scoreAt": "84:00",
+  "scoreAt": "85:05",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T17:56:01+08:00"
+  "at": "2027-01-01T17:58:13+08:00"
  },
  "thresholds": [
   150000
@@ -356,6 +356,11 @@
    "84:00",
    20900,
    "2027-01-01T17:48:21+08:00"
+  ],
+  [
+   "85:05",
+   20900,
+   "2027-01-01T17:56:55+08:00"
   ]
  ],
  "shot": {
@@ -409,13 +414,20 @@
   [
    "得分",
    "20900（表盘满分 150000），评级 Major Defeat",
-   "84:00",
+   "85:05",
    "Score",
    "20900 (dial maximum 150000), rated Major Defeat",
-   "2027-01-01T17:48:21+08:00"
+   "2027-01-01T17:56:55+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "85:05",
+   "tag": "战况",
+   "text": "换装后的大波出击了：几十架舰载机带滑翔炸弹和反辐射导弹北上，电子战飞机随队干扰，先头已在岛上空域开打。",
+   "en": "The re-armed wave is airborne: dozens of carrier jets with glide bombs and anti-radiation missiles head north with jamming aircraft; the leaders are already attacking around the island.",
+   "at": "2027-01-01T17:58:13+08:00"
+  },
   {
    "t": "82:22",
    "tag": "战况",
