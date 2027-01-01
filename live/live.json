@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T08:46:41+08:00",
+ "updated": "2027-01-01T08:52:17+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "26:38",
+  "now": "28:14",
   "score": 16250,
   "scoreAt": "26:17",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T08:46:41+08:00"
+  "at": "2027-01-01T08:52:17+08:00"
  },
  "thresholds": [
   150000
@@ -139,11 +139,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_084641.jpg",
-  "t": "26:38",
+  "src": "live/shots/auto_085217.jpg",
+  "t": "28:14",
   "cap": "第 12 关：航母编队全速驶向菲律宾海；重型轰炸机在后方基地换装新弹药。下一波打击要集中火力，一齐到达。",
   "cap_en": "Mission 12: the carrier groups are steaming at full speed into the Philippine Sea while the heavy bombers rearm at their rear bases. The next wave is meant to arrive all at once.",
-  "at": "2027-01-01T08:46:41+08:00"
+  "at": "2027-01-01T08:52:17+08:00"
  },
  "tally": [
   [
