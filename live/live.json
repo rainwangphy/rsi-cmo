@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T17:34:44+08:00",
+ "updated": "2027-01-01T17:39:05+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
   "now": "82:22",
-  "score": 20450,
-  "scoreAt": "80:42",
+  "score": 20900,
+  "scoreAt": "82:22",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T17:34:44+08:00"
+  "at": "2027-01-01T17:39:05+08:00"
  },
  "thresholds": [
   150000
@@ -346,6 +346,11 @@
    "80:42",
    20450,
    "2027-01-01T16:40:12+08:00"
+  ],
+  [
+   "82:22",
+   20900,
+   "2027-01-01T17:37:28+08:00"
   ]
  ],
  "shot": {
@@ -382,30 +387,156 @@
   ],
   [
    "损失",
-   "无",
-   "10:00",
+   "2 艘军舰、24 架飞机（含 4 架 B-2、2 架 B-1B）和一些基地设施",
+   "80:42",
    "Losses",
-   "none",
-   "2026-12-31T23:35:29+08:00"
+   "2 ships, 24 aircraft (4 B-2s and 2 B-1Bs among them) and some base facilities",
+   "2027-01-01T17:39:05+08:00"
   ],
   [
    "战果",
-   "无",
-   "10:00",
+   "对方 41 架飞机、护卫舰和潜艇各 1 艘、70 多处机场设施、20 多辆防空车、3 部雷达",
+   "80:42",
    "Results",
-   "none",
-   "2026-12-31T23:35:29+08:00"
+   "41 enemy aircraft, 1 frigate, 1 submarine, over 70 airfield facilities, over 20 air-defence vehicles, 3 radars",
+   "2027-01-01T17:39:05+08:00"
   ],
   [
    "得分",
-   "20450（表盘满分 150000），评级 Disaster",
-   "80:42",
+   "20900（表盘满分 150000），评级 Major Defeat",
+   "82:22",
    "Score",
-   "20450 (dial maximum 150000), rated Disaster",
-   "2027-01-01T16:40:12+08:00"
+   "20900 (dial maximum 150000), rated Major Defeat",
+   "2027-01-01T17:39:05+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "82:22",
+   "tag": "战况",
+   "text": "最后 4 枚导弹命中，得分 2.09 万。离第 5 天结束还有不到两天。",
+   "en": "The last 4 missiles hit: 20,900 points. Less than two of the five days remain.",
+   "at": "2027-01-01T17:32:00+08:00"
+  },
+  {
+   "t": "80:42",
+   "tag": "决策",
+   "text": "两艘航母约 50 架攻击机和电子战机全部换装防区外弹药，几小时内陆续出动；潜艇刚装好的最后 4 枚导弹也打了出去。",
+   "en": "About 50 strike and jamming aircraft of both carriers are re-armed with stand-off weapons and launch over the next hours; the submarine's last 4 missiles, just reloaded, are fired too.",
+   "at": "2027-01-01T17:15:00+08:00"
+  },
+  {
+   "t": "71:30",
+   "tag": "战况",
+   "text": "16 枚到达，拿下 13 处建筑，得分 2.05 万。这是目前最划算的打法。",
+   "en": "The 16 missiles arrive and destroy 13 buildings: 20,450 points. The most efficient strike so far.",
+   "at": "2027-01-01T15:53:00+08:00"
+  },
+  {
+   "t": "69:53",
+   "tag": "决策",
+   "text": "一艘潜艇还剩 16 枚巡航导弹，直接打岛上主机场。",
+   "en": "One submarine still has 16 cruise missiles; all go to the main island airbase.",
+   "at": "2027-01-01T15:43:00+08:00"
+  },
+  {
+   "t": "64:26",
+   "tag": "战况",
+   "text": "又两波舰载机出击，得分到 1.87 万。",
+   "en": "Two more carrier waves: 18,700 points.",
+   "at": "2027-01-01T15:11:00+08:00"
+  },
+  {
+   "t": "56:24",
+   "tag": "战况",
+   "text": "换成防区外滑翔炸弹和反辐射导弹，配电子战飞机和护航：这一波见效，打中跑道入口、露天设施和建筑，护航击落多架战斗机，得分 1.7 万。",
+   "en": "With stand-off glide bombs and anti-radiation missiles, jamming aircraft and escorts, this wave works: runway access points, open structures and buildings are hit, the escorts down several fighters, 17,000 points.",
+   "at": "2027-01-01T14:12:00+08:00"
+  },
+  {
+   "t": "55:56",
+   "tag": "RSI",
+   "text": "152 枚一分未得（推测全被战斗机和沿海防空拦下）。改法：导弹和飞机都集中打打得到的岛上机场。",
+   "en": "The 152 missiles score nothing (probably all stopped by fighters and coastal air defences). Change: missiles and jets now go only for the island airbases they can reach.",
+   "at": "2027-01-01T13:55:00+08:00"
+  },
+  {
+   "t": "53:56",
+   "tag": "决策",
+   "text": "改用舰艇的巡航导弹：向对方大陆纵深的两处目标齐射 152 枚。",
+   "en": "Switching to the ships' cruise missiles: 152 are fired at two targets deep on the mainland.",
+   "at": "2027-01-01T13:24:00+08:00"
+  },
+  {
+   "t": "50:58",
+   "tag": "战况",
+   "text": "又损失两架舰载战斗机。",
+   "en": "Two more carrier fighters are lost.",
+   "at": "2027-01-01T12:46:00+08:00"
+  },
+  {
+   "t": "47:40",
+   "tag": "战况",
+   "text": "舰载机第二波也失败了：在岛上防空火力下反复机动规避，加上空中加油已经关闭，多架战机油尽坠海。",
+   "en": "The second carrier strike fails too: dodging the island air defences again and again, with air refuelling switched off, several jets run out of fuel and crash.",
+   "at": "2027-01-01T12:26:00+08:00"
+  },
+  {
+   "t": "43:49",
+   "tag": "RSI",
+   "text": "改法：没有护航就不让轰炸机直闯纵深，停掉那个任务；剩下的两架 B-1B 留在后方。",
+   "en": "Change: no more unescorted bombers straight into the interior; that mission is switched off and the two remaining B-1Bs stay back.",
+   "at": "2027-01-01T11:25:00+08:00"
+  },
+  {
+   "t": "43:48",
+   "tag": "战况",
+   "text": "损失：一架停在前进机场的 B-1B 被导弹炸毁（我们忘了把它撤走）；四架 B-2 组队直飞对方沿海，没来得及投弹就全部被击落。",
+   "en": "Losses: a B-1B left parked at a forward airfield is destroyed by a missile (our oversight), and four B-2s sent straight in over the enemy coast are all shot down before releasing.",
+   "at": "2027-01-01T11:24:00+08:00"
+  },
+  {
+   "t": "41:42",
+   "tag": "战况",
+   "text": "接下来整整一个游戏日几乎没有进账，得分停在 1.62 万：舰载机第一波一弹未投就返航了。之后把空中加油设为“从不”，再派第二波。",
+   "en": "For a full game day the score hardly moves (16,200): the first carrier strike comes home without releasing anything. Air refuelling is then set to never and a second strike is sent.",
+   "at": "2027-01-01T10:58:00+08:00"
+  },
+  {
+   "t": "17:15",
+   "tag": "战况",
+   "text": "又一批打击命中，得分回到 1.6 万。",
+   "en": "Another strike wave lands and the score is back to 16,000.",
+   "at": "2027-01-01T05:20:00+08:00"
+  },
+  {
+   "t": "16:16",
+   "tag": "RSI",
+   "text": "教训：沉一艘军舰抵得上打掉几十个目标，开局的防护没有挡住弹道导弹。",
+   "en": "Lesson: one ship lost costs as much as dozens of targets destroyed, and the precautions taken at the start did not stop the ballistic missiles.",
+   "at": "2027-01-01T03:54:00+08:00"
+  },
+  {
+   "t": "16:15",
+   "tag": "战况",
+   "text": "舰队遭弹道导弹攻击，两艘军舰十分钟内先后沉没，各扣 5000 分，得分掉到 1.06 万。这是本局最大的一次损失。",
+   "en": "Ballistic missiles hit the fleet: two ships sink ten minutes apart, 5,000 points each, and the score falls to 10,600. The biggest loss of the game.",
+   "at": "2027-01-01T03:53:00+08:00"
+  },
+  {
+   "t": "14:45",
+   "tag": "战况",
+   "text": "第二波远程打击命中，得分到 2.08 万。",
+   "en": "The second long-range strike wave lands: 20,800 points.",
+   "at": "2027-01-01T03:04:00+08:00"
+  },
+  {
+   "t": "12:48",
+   "tag": "战况",
+   "text": "开局发射的巡航导弹打到对方的岛上机场。开打后两三个小时，得分从 0 涨到约 1.6 万：露天设施、掩体、建筑和跑道入口接连被击中，还打掉约 9 架飞机。",
+   "en": "The cruise missiles fired at the start reach the opposing island airbases. Within three hours the score climbs from 0 to about 16,000: open facilities, shelters, buildings and runway access points are hit, and about 9 aircraft are destroyed.",
+   "at": "2027-01-01T02:05:00+08:00"
+  },
   {
    "t": "10:01",
    "tag": "决策",
@@ -1397,34 +1528,34 @@
   [
    "第一步",
    "Step 1",
-   "摸清兵力和目标（进行中）",
-   "Read forces and targets (under way)",
-   "16 处指定目标开局就标在图上；清点巡航导弹和轰炸机挂载。",
-   "All 16 marked targets are on the map from the start; count the cruise missiles and bomber loads."
+   "摸清兵力和目标（完成）",
+   "Read forces and targets (done)",
+   "16 处指定目标开局就标在图上。",
+   "All 16 marked targets were on the map from the start."
   ],
   [
    "第二步",
    "Step 2",
-   "保住舰队和基地",
-   "Protect the fleet and bases",
-   "舰艇开防空雷达，离反舰弹道导弹远一点。",
-   "Ships' radars on, and keep them away from anti-ship ballistic missiles."
+   "保住舰队和基地（没守住）",
+   "Protect the fleet and bases (not held)",
+   "两艘军舰被弹道导弹击沉。",
+   "Two ships were sunk by ballistic missiles."
   ],
   [
    "第三步",
    "Step 3",
-   "远程集中打击",
-   "Massed long-range strikes",
-   "潜艇和舰艇的巡航导弹、轰炸机的隐身导弹，按到达时间对齐。",
-   "Cruise missiles from submarines and ships, stealth missiles from bombers, timed to arrive together."
+   "打岛上机场（进行中）",
+   "Strike the island airbases (under way)",
+   "防区外弹药为主，配电子干扰和护航；飞机不进防空圈。",
+   "Mostly stand-off weapons with jamming and escorts; the jets stay out of the air-defence rings."
   ],
   [
    "第四步",
    "Step 4",
-   "补打和收尾",
-   "Follow up",
-   "按计分记录和侦察结果补打。",
-   "Finish what remains, guided by the scoring log and reconnaissance."
+   "收尾",
+   "Finish",
+   "第 5 天结束时结算（游戏时间 130:00）。",
+   "Scored when day 5 ends (game time 130:00)."
   ]
  ],
  "plan_note": null,
