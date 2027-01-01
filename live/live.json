@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T18:51:16+08:00",
+ "updated": "2027-01-01T18:51:35+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -449,8 +449,8 @@
   {
    "t": "93:11",
    "tag": "战况",
-   "text": "零星战果：打沉对方 1 艘军舰，打掉 1 座建筑、1 处跑道入口和 1 架飞机，得分 2.2 万。下一波大约在游戏时间第 4 天凌晨（约 2 小时游戏时间后）陆续出动。",
-   "en": "A few more hits: an enemy warship is sunk, plus a building, a runway access point and an aircraft; 22,000 points. The next wave starts launching in about two game hours.",
+   "text": "零星战果：打沉对方 1 艘军舰，打掉 1 座建筑、1 处跑道入口和 1 架飞机，得分 2.2 万。换装的飞机正陆续出动。",
+   "en": "A few more hits: an enemy warship is sunk, plus a building, a runway access point and an aircraft; 22,000 points. The re-armed jets are launching in turn.",
    "at": "2027-01-01T18:51:16+08:00"
   },
   {
