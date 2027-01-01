@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-02T02:54:55+08:00",
+ "updated": "2027-01-02T02:59:22+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "126:46",
-  "score": 25850,
-  "scoreAt": "126:44",
+  "now": "126:56",
+  "score": 26250,
+  "scoreAt": "126:56",
   "rating": "Minor Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T02:54:55+08:00"
+  "at": "2027-01-02T02:59:22+08:00"
  },
  "thresholds": [
   150000
@@ -571,6 +571,11 @@
    "126:44",
    25850,
    "2027-01-02T02:51:35+08:00"
+  ],
+  [
+   "126:56",
+   26250,
+   "2027-01-02T02:57:58+08:00"
   ]
  ],
  "shot": {
@@ -623,14 +628,21 @@
   ],
   [
    "得分",
-   "25850（表盘满分 150000），评级 Minor Defeat",
-   "126:44",
+   "26250（表盘满分 150000），评级 Minor Defeat",
+   "126:56",
    "Score",
-   "25850 (dial maximum 150000), rated Minor Defeat",
-   "2027-01-02T02:51:35+08:00"
+   "26250 (dial maximum 150000), rated Minor Defeat",
+   "2027-01-02T02:57:58+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "126:56",
+   "tag": "RSI",
+   "text": "舰炮先打的是对空破片弹，打在建筑上几乎没效果（22:04 到 22:44 只得 100 分）。查到弹舱里还有几百发触发高爆弹没动，就改交战规则把破片弹快速打光，让舰炮换装高爆弹。",
+   "en": "The guns started with airburst fragmentation rounds that barely mark buildings (only 100 points from 22:04 to 22:44). Hundreds of point-detonating high-explosive rounds sat unused in the magazines, so the release rules were changed to burn off the airburst rounds and let the guns reload with the high explosive.",
+   "at": "2027-01-02T02:59:22+08:00"
+  },
   {
    "t": "126:31",
    "tag": "战况",
