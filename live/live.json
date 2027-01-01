@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T10:01:57+08:00",
+ "updated": "2027-01-01T10:07:32+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "34:29",
+  "now": "35:43",
   "score": 16250,
   "scoreAt": "33:32",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T10:01:57+08:00"
+  "at": "2027-01-01T10:07:32+08:00"
  },
  "thresholds": [
   150000
@@ -154,11 +154,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_100156.jpg",
-  "t": "34:29",
-  "cap": "第 12 关：下达总攻部署。64 架舰载机编入冲绳对地巡逻，六架轰炸机直插内陆，六架同温层堡垒飞向海南；一切按时刻表自动起飞。",
-  "cap_en": "Mission 12: the big strike plan is set. Sixty-four carrier jets are on a ground patrol over Okinawa, six bombers head deep inland and six heavy bombers fly toward Hainan, each launching on schedule.",
-  "at": "2027-01-01T10:01:57+08:00"
+  "src": "live/shots/auto_100732.jpg",
+  "t": "35:43",
+  "cap": "第 12 关：第 2 天上午。航母编队继续北上，即将进入舰载机打击冲绳的航程；潜艇已在冲绳两侧待命。轰炸机正在装弹。",
+  "cap_en": "Mission 12, morning of day 2: the carrier groups are closing to within their jets' reach of Okinawa, submarines wait on both sides of the island, and the bombers are loading.",
+  "at": "2027-01-01T10:07:32+08:00"
  },
  "tally": [
   [
