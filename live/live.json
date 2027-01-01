@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T18:49:03+08:00",
+ "updated": "2027-01-01T18:51:16+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "93:02",
+  "now": "93:11",
   "score": 22000,
-  "scoreAt": "91:32",
+  "scoreAt": "93:11",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T18:49:03+08:00"
+  "at": "2027-01-01T18:51:16+08:00"
  },
  "thresholds": [
   150000
@@ -381,6 +381,11 @@
    "91:32",
    22000,
    "2027-01-01T18:41:01+08:00"
+  ],
+  [
+   "93:11",
+   22000,
+   "2027-01-01T18:49:51+08:00"
   ]
  ],
  "shot": {
@@ -434,13 +439,20 @@
   [
    "得分",
    "22000（表盘满分 150000），评级 Major Defeat",
-   "91:32",
+   "93:11",
    "Score",
    "22000 (dial maximum 150000), rated Major Defeat",
-   "2027-01-01T18:41:01+08:00"
+   "2027-01-01T18:49:51+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "93:11",
+   "tag": "战况",
+   "text": "零星战果：打沉对方 1 艘军舰，打掉 1 座建筑、1 处跑道入口和 1 架飞机，得分 2.2 万。下一波大约在游戏时间第 4 天凌晨（约 2 小时游戏时间后）陆续出动。",
+   "en": "A few more hits: an enemy warship is sunk, plus a building, a runway access point and an aircraft; 22,000 points. The next wave starts launching in about two game hours.",
+   "at": "2027-01-01T18:51:16+08:00"
+  },
   {
    "t": "90:11",
    "tag": "决策",
