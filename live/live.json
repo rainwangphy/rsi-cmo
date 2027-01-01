@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T11:51:48+08:00",
+ "updated": "2027-01-01T11:57:24+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "46:04",
-  "score": 15950,
-  "scoreAt": "46:04",
+  "now": "46:10",
+  "score": 15900,
+  "scoreAt": "46:10",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T11:51:48+08:00"
+  "at": "2027-01-01T11:57:24+08:00"
  },
  "thresholds": [
   150000
@@ -206,14 +206,19 @@
    "46:04",
    15950,
    "2027-01-01T11:42:27+08:00"
+  ],
+  [
+   "46:10",
+   15900,
+   "2027-01-01T11:55:29+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_115148.jpg",
-  "t": "46:04",
-  "cap": "第 12 关：4 架隐形轰炸机直穿沿海防空网，全部被击落、一弹未投，是这一关最大的失误。第二波舰载机下午出发，重型轰炸机正从南面接近海南。",
-  "cap_en": "Mission 12: all four stealth bombers were shot down flying straight through the coastal air defences, without releasing a bomb — the biggest mistake of this mission. The second carrier wave goes this afternoon; heavy bombers are approaching Hainan from the south.",
-  "at": "2027-01-01T11:51:48+08:00"
+  "src": "live/shots/auto_115724.jpg",
+  "t": "46:10",
+  "cap": "第 12 关：第二波舰载机已升空扑向冲绳。潜艇刚向海南一座机场齐射 32 枚巡航导弹，配合从南面接近的重型轰炸机。4 架隐形轰炸机此前全部损失、一弹未投。",
+  "cap_en": "Mission 12: the second carrier wave is on its way to Okinawa. Submarines have just fired 32 cruise missiles at an airfield on Hainan, timed with the heavy bombers coming from the south. All four stealth bombers were lost earlier without releasing.",
+  "at": "2027-01-01T11:57:24+08:00"
  },
  "tally": [
   [
@@ -258,11 +263,11 @@
   ],
   [
    "得分",
-   "15950（表盘满分 150000），评级 Disaster",
-   "46:04",
+   "15900（表盘满分 150000），评级 Disaster",
+   "46:10",
    "Score",
-   "15950 (dial maximum 150000), rated Disaster",
-   "2027-01-01T11:42:27+08:00"
+   "15900 (dial maximum 150000), rated Disaster",
+   "2027-01-01T11:55:29+08:00"
   ]
  ],
  "feed": [
