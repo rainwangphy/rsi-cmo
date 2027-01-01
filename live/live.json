@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T23:27:51+08:00",
+ "updated": "2027-01-01T23:33:06+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T23:27:51+08:00"
+  "at": "2027-01-01T23:33:06+08:00"
  },
  "thresholds": [
   150000
@@ -551,6 +551,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "115:35",
+   "tag": "决策",
+   "text": "周边敌舰清掉后，目标改为被占岛屿上的三座机场：37 架舰载机换挂制导炸弹（每架 10 枚），5 艘军舰北上准备舰炮射击——一处设施被打坏就得 100 分。",
+   "en": "With the nearby warships sunk, the target is now the three occupied island airbases: 37 carrier jets re-arm with guided bombs (10 each) and 5 warships move up to shell them — every damaged facility is worth 100 points.",
+   "at": "2027-01-01T23:33:06+08:00"
+  },
   {
    "t": "115:35",
    "tag": "战况",
