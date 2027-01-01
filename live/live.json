@@ -1,6 +1,6 @@
 {
  "status": "ended",
- "updated": "2027-01-02T04:16:19+08:00",
+ "updated": "2027-01-02T04:20:24+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -2028,5 +2028,10 @@
   ]
  ],
  "plan_note": null,
- "clip": null
+ "clip": {
+  "src": "live/clips/m12.mp4?v=1",
+  "poster": "live/clips/m12.jpg?v=1",
+  "cap": "视频：第 12 关回顾（开局、两艘军舰被击沉、潜艇和舰炮、舰载机总攻、结算）",
+  "cap_en": "Video: mission 12 recap (the opening, two ships lost, submarines and guns, the carrier jets, the result)"
+ }
 }
