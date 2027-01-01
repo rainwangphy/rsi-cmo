@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T19:02:44+08:00",
+ "updated": "2027-01-01T19:08:21+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "95:03",
+  "now": "96:26",
   "score": 22000,
   "scoreAt": "94:48",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T19:02:44+08:00"
+  "at": "2027-01-01T19:08:21+08:00"
  },
  "thresholds": [
   150000
@@ -394,11 +394,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_190244.jpg",
-  "t": "95:03",
+  "src": "live/shots/auto_190820.jpg",
+  "t": "96:26",
   "cap": "第 12 关：约 2.1 万分。两艘航母约 50 架攻击机正在换装防区外弹药，几小时内陆续出动。剩余游戏时间不到两天。",
   "cap_en": "Mission 12: about 21,000 points. About 50 strike aircraft of both carriers are re-arming with stand-off weapons and launch over the next hours. Less than two game days remain.",
-  "at": "2027-01-01T19:02:44+08:00"
+  "at": "2027-01-01T19:08:21+08:00"
  },
  "tally": [
   [
