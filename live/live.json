@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T10:58:43+08:00",
+ "updated": "2027-01-01T11:04:19+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "41:44",
-  "score": 16250,
-  "scoreAt": "41:42",
+  "now": "42:31",
+  "score": 16150,
+  "scoreAt": "42:31",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T10:58:43+08:00"
+  "at": "2027-01-01T11:04:19+08:00"
  },
  "thresholds": [
   150000
@@ -181,14 +181,19 @@
    "41:42",
    16250,
    "2027-01-01T10:58:08+08:00"
+  ],
+  [
+   "42:31",
+   16150,
+   "2027-01-01T11:02:21+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_105843.jpg",
-  "t": "41:44",
+  "src": "live/shots/auto_110419.jpg",
+  "t": "42:31",
   "cap": "第 12 关：第一波舰载机因空中加油设置半路返航、一弹未投，设置已改正，第二波下午出发。隐形轰炸机和重型轰炸机正飞向内陆和海南。",
   "cap_en": "Mission 12: the first carrier wave turned back halfway without releasing, because of a refuelling setting. It is fixed and the second wave goes this afternoon, while the bombers fly inland and toward Hainan.",
-  "at": "2027-01-01T10:58:43+08:00"
+  "at": "2027-01-01T11:04:19+08:00"
  },
  "tally": [
   [
@@ -233,11 +238,11 @@
   ],
   [
    "得分",
-   "16250（表盘满分 150000），评级 Disaster",
-   "41:42",
+   "16150（表盘满分 150000），评级 Disaster",
+   "42:31",
    "Score",
-   "16250 (dial maximum 150000), rated Disaster",
-   "2027-01-01T10:58:08+08:00"
+   "16150 (dial maximum 150000), rated Disaster",
+   "2027-01-01T11:02:21+08:00"
   ]
  ],
  "feed": [
