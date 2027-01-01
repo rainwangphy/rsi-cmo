@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T13:16:27+08:00",
+ "updated": "2027-01-01T13:22:03+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "53:01",
+  "now": "53:32",
   "score": 15750,
   "scoreAt": "53:01",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T13:16:27+08:00"
+  "at": "2027-01-01T13:22:03+08:00"
  },
  "thresholds": [
   150000
@@ -254,11 +254,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_131627.jpg",
-  "t": "53:01",
+  "src": "live/shots/auto_132202.jpg",
+  "t": "53:32",
   "cap": "第 12 关：第二波舰载机已升空扑向冲绳。潜艇刚向海南一座机场齐射 32 枚巡航导弹，配合从南面接近的重型轰炸机。4 架隐形轰炸机此前全部损失、一弹未投。",
   "cap_en": "Mission 12: the second carrier wave is on its way to Okinawa. Submarines have just fired 32 cruise missiles at an airfield on Hainan, timed with the heavy bombers coming from the south. All four stealth bombers were lost earlier without releasing.",
-  "at": "2027-01-01T13:16:27+08:00"
+  "at": "2027-01-01T13:22:03+08:00"
  },
  "tally": [
   [
