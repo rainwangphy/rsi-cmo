@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-02T00:17:26+08:00",
+ "updated": "2027-01-02T00:27:05+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T00:17:26+08:00"
+  "at": "2027-01-02T00:27:05+08:00"
  },
  "thresholds": [
   150000
@@ -566,6 +566,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "119:22",
+   "tag": "RSI",
+   "text": "复盘第一波：6 架隐身战机一枚未投就因“油量到线”返航——返航线设在 60% 太保守。改为 30%，并让打击机群不再做规避动作专心投弹（丢一架扣 50 分，一枚命中得 100 分）。",
+   "en": "First wave review: the 6 stealth jets turned back on 'bingo fuel' without dropping anything - the turn-back line was a timid 60%. Now set to 30%, and the strikers no longer break off to evade, so they press on to release (a lost jet costs 50 points, one hit earns 100).",
+   "at": "2027-01-02T00:27:05+08:00"
+  },
   {
    "t": "118:42",
    "tag": "战况",
