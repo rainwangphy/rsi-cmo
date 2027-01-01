@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T08:23:23+08:00",
+ "updated": "2027-01-01T08:28:59+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "24:00",
+  "now": "24:21",
   "score": 16250,
-  "scoreAt": "24:00",
+  "scoreAt": "24:06",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T08:23:23+08:00"
+  "at": "2027-01-01T08:28:59+08:00"
  },
  "thresholds": [
   150000
@@ -126,14 +126,19 @@
    "24:00",
    16250,
    "2027-01-01T07:58:22+08:00"
+  ],
+  [
+   "24:06",
+   16250,
+   "2027-01-01T08:25:11+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_082323.jpg",
-  "t": "24:00",
-  "cap": "第 12 关：得分超过一万六。两个航母编队正开往菲律宾海，舰载机换装防区外滑翔炸弹，潜艇悄悄逼近敌方舰队。",
-  "cap_en": "Mission 12: the score has passed 16,000. Both carrier groups are heading into the Philippine Sea, their jets rearming with stand-off glide bombs, while submarines creep toward the enemy ships.",
-  "at": "2027-01-01T08:23:23+08:00"
+  "src": "live/shots/auto_082859.jpg",
+  "t": "24:21",
+  "cap": "第 12 关：航母编队全速驶向菲律宾海；重型轰炸机在后方基地换装新弹药。下一波打击要集中火力，一齐到达。",
+  "cap_en": "Mission 12: the carrier groups are steaming at full speed into the Philippine Sea while the heavy bombers rearm at their rear bases. The next wave is meant to arrive all at once.",
+  "at": "2027-01-01T08:28:59+08:00"
  },
  "tally": [
   [
@@ -179,10 +184,10 @@
   [
    "得分",
    "16250（表盘满分 150000），评级 Disaster",
-   "24:00",
+   "24:06",
    "Score",
    "16250 (dial maximum 150000), rated Disaster",
-   "2027-01-01T07:58:22+08:00"
+   "2027-01-01T08:25:11+08:00"
   ]
  ],
  "feed": [
