@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T10:13:08+08:00",
+ "updated": "2027-01-01T10:18:44+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "37:20",
+  "now": "38:23",
   "score": 16250,
-  "scoreAt": "33:32",
+  "scoreAt": "37:58",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T10:13:08+08:00"
+  "at": "2027-01-01T10:18:44+08:00"
  },
  "thresholds": [
   150000
@@ -151,14 +151,19 @@
    "33:32",
    16250,
    "2027-01-01T09:58:32+08:00"
+  ],
+  [
+   "37:58",
+   16250,
+   "2027-01-01T10:15:26+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_101308.jpg",
-  "t": "37:20",
-  "cap": "第 12 关：第 2 天上午。航母编队继续北上，即将进入舰载机打击冲绳的航程；潜艇已在冲绳两侧待命。轰炸机正在装弹。",
-  "cap_en": "Mission 12, morning of day 2: the carrier groups are closing to within their jets' reach of Okinawa, submarines wait on both sides of the island, and the bombers are loading.",
-  "at": "2027-01-01T10:13:08+08:00"
+  "src": "live/shots/auto_101843.jpg",
+  "t": "38:23",
+  "cap": "第 12 关：总攻开始。两艘航母的 64 架战机起飞扑向冲绳；随后隐形轰炸机和重型轰炸机将分别深入内陆和海南。",
+  "cap_en": "Mission 12: the main strike begins. Sixty-four jets are launching from two carriers toward Okinawa; stealth and heavy bombers follow, heading deep inland and to Hainan.",
+  "at": "2027-01-01T10:18:44+08:00"
  },
  "tally": [
   [
@@ -204,10 +209,10 @@
   [
    "得分",
    "16250（表盘满分 150000），评级 Disaster",
-   "33:32",
+   "37:58",
    "Score",
    "16250 (dial maximum 150000), rated Disaster",
-   "2027-01-01T09:58:32+08:00"
+   "2027-01-01T10:15:26+08:00"
   ]
  ],
  "feed": [
