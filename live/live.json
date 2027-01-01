@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-02T01:05:06+08:00",
+ "updated": "2027-01-02T01:09:14+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "122:52",
+  "now": "123:12",
   "score": 22550,
-  "scoreAt": "122:23",
+  "scoreAt": "123:12",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T01:05:06+08:00"
+  "at": "2027-01-02T01:09:14+08:00"
  },
  "thresholds": [
   150000
@@ -521,6 +521,11 @@
    "122:23",
    22550,
    "2027-01-02T00:49:18+08:00"
+  ],
+  [
+   "123:12",
+   22550,
+   "2027-01-02T01:07:49+08:00"
   ]
  ],
  "shot": {
@@ -574,13 +579,20 @@
   [
    "得分",
    "22550（表盘满分 150000），评级 Major Defeat",
-   "122:23",
+   "123:12",
    "Score",
    "22550 (dial maximum 150000), rated Major Defeat",
-   "2027-01-02T00:49:18+08:00"
+   "2027-01-02T01:07:49+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "123:12",
+   "tag": "RSI",
+   "text": "查到真正原因：两支航母编队一直停在原地，离目标 300 多海里，挂 10 枚炸弹的战机够不着，起飞后只能原路返航。现在航母以 30 节北上，返航的战机约 00:00–01:00 再次装好起飞；舰炮预计 22:00 左右到位。",
+   "en": "Found the real cause: both carriers had been sitting still, over 300 nm from the target, out of reach for a jet carrying 10 bombs, so the wave came straight home. The carriers now steam north at 30 knots; the returned jets are ready again around 00:00–01:00 game time, and the guns arrive around 22:00.",
+   "at": "2027-01-02T01:09:14+08:00"
+  },
   {
    "t": "121:34",
    "tag": "战况",
