@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T17:29:09+08:00",
+ "updated": "2027-01-01T17:34:44+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "82:02",
+  "now": "82:22",
   "score": 20450,
   "scoreAt": "80:42",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T17:29:09+08:00"
+  "at": "2027-01-01T17:34:44+08:00"
  },
  "thresholds": [
   150000
@@ -349,11 +349,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_172908.jpg",
-  "t": "82:02",
+  "src": "live/shots/auto_173444.jpg",
+  "t": "82:22",
   "cap": "第 12 关：两万分出头。潜艇的巡航导弹打机场很见效，一轮就拿下十几个建筑。两艘航母的攻击机正在集中换装远程滑翔炸弹，几小时后出动一大波。剩余游戏时间约两天。",
   "cap_en": "Mission 12: just past 20,000 points. Cruise missiles from the submarines work well against the airbases — one salvo took more than a dozen buildings. The strike jets of both carriers are re-arming with stand-off glide bombs for a large wave in a few hours. About two game days remain.",
-  "at": "2027-01-01T17:29:09+08:00"
+  "at": "2027-01-01T17:34:44+08:00"
  },
  "tally": [
   [
