@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T14:39:37+08:00",
+ "updated": "2027-01-01T14:45:13+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "59:40",
-  "score": 16800,
-  "scoreAt": "56:24",
+  "now": "60:39",
+  "score": 17100,
+  "scoreAt": "60:03",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T14:39:37+08:00"
+  "at": "2027-01-01T14:45:13+08:00"
  },
  "thresholds": [
   150000
@@ -281,14 +281,19 @@
    "56:24",
    16800,
    "2027-01-01T14:12:16+08:00"
+  ],
+  [
+   "60:03",
+   17100,
+   "2027-01-01T14:42:30+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_143937.jpg",
-  "t": "59:40",
+  "src": "live/shots/auto_144513.jpg",
+  "t": "60:39",
   "cap": "第 12 关：第三波舰载机在冲绳拿到近 1000 分；齐射出去的 152 枚巡航导弹却一分没拿到，大概率在沿海就被拦掉了。现在趁返航装弹，把原来挂近距离炸弹的战机改挂防区外滑翔炸弹。",
   "cap_en": "Mission 12: the third carrier wave scored nearly 1,000 points at Okinawa, but the 152 cruise missiles scored nothing, most likely intercepted near the coast. While the jets rearm, those carrying short-range bombs are being switched to stand-off glide bombs.",
-  "at": "2027-01-01T14:39:37+08:00"
+  "at": "2027-01-01T14:45:13+08:00"
  },
  "tally": [
   [
@@ -333,11 +338,11 @@
   ],
   [
    "得分",
-   "16800（表盘满分 150000），评级 Disaster",
-   "56:24",
+   "17100（表盘满分 150000），评级 Disaster",
+   "60:03",
    "Score",
-   "16800 (dial maximum 150000), rated Disaster",
-   "2027-01-01T14:12:16+08:00"
+   "17100 (dial maximum 150000), rated Disaster",
+   "2027-01-01T14:42:30+08:00"
   ]
  ],
  "feed": [
