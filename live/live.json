@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T18:03:52+08:00",
+ "updated": "2027-01-01T18:09:28+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "86:19",
+  "now": "87:06",
   "score": 20900,
-  "scoreAt": "85:05",
+  "scoreAt": "86:50",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T18:03:52+08:00"
+  "at": "2027-01-01T18:09:28+08:00"
  },
  "thresholds": [
   150000
@@ -361,14 +361,19 @@
    "85:05",
    20900,
    "2027-01-01T17:56:55+08:00"
+  ],
+  [
+   "86:50",
+   20900,
+   "2027-01-01T18:07:24+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_180351.jpg",
-  "t": "86:19",
+  "src": "live/shots/auto_180928.jpg",
+  "t": "87:06",
   "cap": "第 12 关：约 2.1 万分。两艘航母约 50 架攻击机正在换装防区外弹药，几小时内陆续出动。剩余游戏时间不到两天。",
   "cap_en": "Mission 12: about 21,000 points. About 50 strike aircraft of both carriers are re-arming with stand-off weapons and launch over the next hours. Less than two game days remain.",
-  "at": "2027-01-01T18:03:52+08:00"
+  "at": "2027-01-01T18:09:28+08:00"
  },
  "tally": [
   [
@@ -414,10 +419,10 @@
   [
    "得分",
    "20900（表盘满分 150000），评级 Major Defeat",
-   "85:05",
+   "86:50",
    "Score",
    "20900 (dial maximum 150000), rated Major Defeat",
-   "2027-01-01T17:56:55+08:00"
+   "2027-01-01T18:07:24+08:00"
   ]
  ],
  "feed": [
