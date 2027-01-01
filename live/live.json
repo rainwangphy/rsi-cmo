@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T13:41:34+08:00",
+ "updated": "2027-01-01T13:47:17+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "54:29",
-  "score": 16350,
-  "scoreAt": "54:27",
+  "now": "55:03",
+  "score": 16700,
+  "scoreAt": "55:00",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T13:41:34+08:00"
+  "at": "2027-01-01T13:47:17+08:00"
  },
  "thresholds": [
   150000
@@ -261,14 +261,19 @@
    "54:27",
    16350,
    "2027-01-01T13:41:01+08:00"
+  ],
+  [
+   "55:00",
+   16700,
+   "2027-01-01T13:44:47+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_134134.jpg",
-  "t": "54:29",
-  "cap": "第 12 关：第二波舰载机已升空扑向冲绳。潜艇刚向海南一座机场齐射 32 枚巡航导弹，配合从南面接近的重型轰炸机。4 架隐形轰炸机此前全部损失、一弹未投。",
-  "cap_en": "Mission 12: the second carrier wave is on its way to Okinawa. Submarines have just fired 32 cruise missiles at an airfield on Hainan, timed with the heavy bombers coming from the south. All four stealth bombers were lost earlier without releasing.",
-  "at": "2027-01-01T13:41:34+08:00"
+  "src": "live/shots/auto_134717.jpg",
+  "t": "55:03",
+  "cap": "第 12 关：第三波舰载机正在打冲绳，得分回升。同时水面舰艇向两座没发现防空掩护的内陆机场齐射了全部 152 枚巡航导弹，预计约 1 小时内命中。",
+  "cap_en": "Mission 12: the third carrier wave is over Okinawa and the score is climbing again. Surface ships have also fired all 152 of their cruise missiles at two inland airfields with no air defences seen; impact expected within about an hour.",
+  "at": "2027-01-01T13:47:17+08:00"
  },
  "tally": [
   [
@@ -313,11 +318,11 @@
   ],
   [
    "得分",
-   "16350（表盘满分 150000），评级 Disaster",
-   "54:27",
+   "16700（表盘满分 150000），评级 Disaster",
+   "55:00",
    "Score",
-   "16350 (dial maximum 150000), rated Disaster",
-   "2027-01-01T13:41:01+08:00"
+   "16700 (dial maximum 150000), rated Disaster",
+   "2027-01-01T13:44:47+08:00"
   ]
  ],
  "feed": [
