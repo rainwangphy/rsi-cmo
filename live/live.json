@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T11:09:55+08:00",
+ "updated": "2027-01-01T11:15:30+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "42:40",
+  "now": "43:38",
   "score": 16150,
   "scoreAt": "42:31",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T11:09:55+08:00"
+  "at": "2027-01-01T11:15:30+08:00"
  },
  "thresholds": [
   150000
@@ -189,11 +189,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_110955.jpg",
-  "t": "42:40",
+  "src": "live/shots/auto_111530.jpg",
+  "t": "43:38",
   "cap": "第 12 关：隐形轰炸机和重型轰炸机已升空，分别飞向内陆和海南。第一波舰载机一弹未投就返航（很可能是出击太远加空中加油设置），已调整，第二波下午出发。",
   "cap_en": "Mission 12: the stealth and heavy bombers are airborne, heading inland and to Hainan. The first carrier wave came back without releasing (probably launched too far out, with aerial refuelling enabled). Fixed; the second wave goes this afternoon.",
-  "at": "2027-01-01T11:09:55+08:00"
+  "at": "2027-01-01T11:15:30+08:00"
  },
  "tally": [
   [
