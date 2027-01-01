@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T16:44:31+08:00",
+ "updated": "2027-01-01T16:50:07+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T16:44:31+08:00"
+  "at": "2027-01-01T16:50:07+08:00"
  },
  "thresholds": [
   150000
@@ -349,11 +349,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_164431.jpg",
+  "src": "live/shots/auto_165006.jpg",
   "t": "80:42",
   "cap": "第 12 关：现在 1.9 万分左右。潜艇刚向冲绳主机场打出 16 枚巡航导弹，舰载机换装后的下一波预计几小时内出击。剩余游戏时间约两天半。",
   "cap_en": "Mission 12: around 19,000 points. A submarine has just fired 16 cruise missiles at the main airbase on Okinawa; the next carrier wave should launch within a few hours once rearmed. About two and a half game days remain.",
-  "at": "2027-01-01T16:44:31+08:00"
+  "at": "2027-01-01T16:50:07+08:00"
  },
  "tally": [
   [
