@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T13:58:38+08:00",
+ "updated": "2027-01-01T14:04:13+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
   "now": "56:04",
   "score": 16800,
-  "scoreAt": "55:18",
+  "scoreAt": "56:04",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T13:58:38+08:00"
+  "at": "2027-01-01T14:04:13+08:00"
  },
  "thresholds": [
   150000
@@ -271,14 +271,19 @@
    "55:18",
    16800,
    "2027-01-01T13:53:45+08:00"
+  ],
+  [
+   "56:04",
+   16800,
+   "2027-01-01T13:58:51+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_135838.jpg",
+  "src": "live/shots/auto_140413.jpg",
   "t": "56:04",
   "cap": "第 12 关：第三波舰载机正在打冲绳，得分回升。同时水面舰艇向两座没发现防空掩护的内陆机场齐射了全部 152 枚巡航导弹，预计约 1 小时内命中。",
   "cap_en": "Mission 12: the third carrier wave is over Okinawa and the score is climbing again. Surface ships have also fired all 152 of their cruise missiles at two inland airfields with no air defences seen; impact expected within about an hour.",
-  "at": "2027-01-01T13:58:38+08:00"
+  "at": "2027-01-01T14:04:13+08:00"
  },
  "tally": [
   [
@@ -324,10 +329,10 @@
   [
    "得分",
    "16800（表盘满分 150000），评级 Disaster",
-   "55:18",
+   "56:04",
    "Score",
    "16800 (dial maximum 150000), rated Disaster",
-   "2027-01-01T13:53:45+08:00"
+   "2027-01-01T13:58:51+08:00"
   ]
  ],
  "feed": [
