@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T19:57:55+08:00",
+ "updated": "2027-01-01T20:02:11+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T19:57:55+08:00"
+  "at": "2027-01-01T20:02:11+08:00"
  },
  "thresholds": [
   150000
@@ -471,6 +471,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "100:13",
+   "tag": "决策",
+   "text": "发现后方基地还有没动用的轰炸机：2 架远程轰炸机立即起飞，48 枚卫星制导炸弹逐个分给对方南部岛屿两个机场的机库、掩体和停机位，约 4 个游戏小时后到达；另 6 架重型轰炸机开始装弹，约 20 小时后可出动。炸弹射程短，轰炸机得飞进防空圈，损失一架只扣 50 分，打中一处加 100 分。",
+   "en": "Unused bombers turn up at a rear base: two long-range bombers take off at once with 48 satellite-guided bombs, assigned one by one to hangars, shelters and parking spots at two airfields on the enemy's southern island, about four game hours away. Six heavy bombers start loading and can go in about 20 hours. The bombs are short-ranged, so the bombers must fly into air defences; losing one costs 50 points, each hit earns 100.",
+   "at": "2027-01-01T20:02:11+08:00"
+  },
   {
    "t": "99:53",
    "tag": "战况",
