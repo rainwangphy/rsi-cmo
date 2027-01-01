@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T09:50:46+08:00",
+ "updated": "2027-01-01T09:56:21+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "31:35",
+  "now": "33:01",
   "score": 16250,
   "scoreAt": "31:14",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T09:50:46+08:00"
+  "at": "2027-01-01T09:56:21+08:00"
  },
  "thresholds": [
   150000
@@ -149,11 +149,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_095046.jpg",
-  "t": "31:35",
+  "src": "live/shots/auto_095621.jpg",
+  "t": "33:01",
   "cap": "第 12 关：下达总攻部署。64 架舰载机编入冲绳对地巡逻，六架轰炸机直插内陆，六架同温层堡垒飞向海南；一切按时刻表自动起飞。",
   "cap_en": "Mission 12: the big strike plan is set. Sixty-four carrier jets are on a ground patrol over Okinawa, six bombers head deep inland and six heavy bombers fly toward Hainan, each launching on schedule.",
-  "at": "2027-01-01T09:50:46+08:00"
+  "at": "2027-01-01T09:56:21+08:00"
  },
  "tally": [
   [
