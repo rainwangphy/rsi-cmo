@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T11:44:23+08:00",
+ "updated": "2027-01-01T11:51:48+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T11:44:23+08:00"
+  "at": "2027-01-01T11:51:48+08:00"
  },
  "thresholds": [
   150000
@@ -209,11 +209,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_114423.jpg",
+  "src": "live/shots/auto_115148.jpg",
   "t": "46:04",
   "cap": "第 12 关：4 架隐形轰炸机直穿沿海防空网，全部被击落、一弹未投，是这一关最大的失误。第二波舰载机下午出发，重型轰炸机正从南面接近海南。",
   "cap_en": "Mission 12: all four stealth bombers were shot down flying straight through the coastal air defences, without releasing a bomb — the biggest mistake of this mission. The second carrier wave goes this afternoon; heavy bombers are approaching Hainan from the south.",
-  "at": "2027-01-01T11:44:23+08:00"
+  "at": "2027-01-01T11:51:48+08:00"
  },
  "tally": [
   [
