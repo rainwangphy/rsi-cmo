@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T10:18:44+08:00",
+ "updated": "2027-01-01T10:24:19+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "38:23",
+  "now": "39:13",
   "score": 16250,
-  "scoreAt": "37:58",
+  "scoreAt": "38:23",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T10:18:44+08:00"
+  "at": "2027-01-01T10:24:19+08:00"
  },
  "thresholds": [
   150000
@@ -156,14 +156,19 @@
    "37:58",
    16250,
    "2027-01-01T10:15:26+08:00"
+  ],
+  [
+   "38:23",
+   16250,
+   "2027-01-01T10:18:52+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_101843.jpg",
-  "t": "38:23",
+  "src": "live/shots/auto_102419.jpg",
+  "t": "39:13",
   "cap": "第 12 关：总攻开始。两艘航母的 64 架战机起飞扑向冲绳；随后隐形轰炸机和重型轰炸机将分别深入内陆和海南。",
   "cap_en": "Mission 12: the main strike begins. Sixty-four jets are launching from two carriers toward Okinawa; stealth and heavy bombers follow, heading deep inland and to Hainan.",
-  "at": "2027-01-01T10:18:44+08:00"
+  "at": "2027-01-01T10:24:19+08:00"
  },
  "tally": [
   [
@@ -209,10 +214,10 @@
   [
    "得分",
    "16250（表盘满分 150000），评级 Disaster",
-   "37:58",
+   "38:23",
    "Score",
    "16250 (dial maximum 150000), rated Disaster",
-   "2027-01-01T10:15:26+08:00"
+   "2027-01-01T10:18:52+08:00"
   ]
  ],
  "feed": [
