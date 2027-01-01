@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T10:53:08+08:00",
+ "updated": "2027-01-01T10:58:43+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "40:48",
+  "now": "41:44",
   "score": 16250,
-  "scoreAt": "40:48",
+  "scoreAt": "41:42",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T10:53:08+08:00"
+  "at": "2027-01-01T10:58:43+08:00"
  },
  "thresholds": [
   150000
@@ -176,14 +176,19 @@
    "40:48",
    16250,
    "2027-01-01T10:46:44+08:00"
+  ],
+  [
+   "41:42",
+   16250,
+   "2027-01-01T10:58:08+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_105308.jpg",
-  "t": "40:48",
-  "cap": "第 12 关：总攻开始。两艘航母的 64 架战机起飞扑向冲绳；随后隐形轰炸机和重型轰炸机将分别深入内陆和海南。",
-  "cap_en": "Mission 12: the main strike begins. Sixty-four jets are launching from two carriers toward Okinawa; stealth and heavy bombers follow, heading deep inland and to Hainan.",
-  "at": "2027-01-01T10:53:08+08:00"
+  "src": "live/shots/auto_105843.jpg",
+  "t": "41:44",
+  "cap": "第 12 关：第一波舰载机因空中加油设置半路返航、一弹未投，设置已改正，第二波下午出发。隐形轰炸机和重型轰炸机正飞向内陆和海南。",
+  "cap_en": "Mission 12: the first carrier wave turned back halfway without releasing, because of a refuelling setting. It is fixed and the second wave goes this afternoon, while the bombers fly inland and toward Hainan.",
+  "at": "2027-01-01T10:58:43+08:00"
  },
  "tally": [
   [
@@ -229,10 +234,10 @@
   [
    "得分",
    "16250（表盘满分 150000），评级 Disaster",
-   "40:48",
+   "41:42",
    "Score",
    "16250 (dial maximum 150000), rated Disaster",
-   "2027-01-01T10:46:44+08:00"
+   "2027-01-01T10:58:08+08:00"
   ]
  ],
  "feed": [
