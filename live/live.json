@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T21:44:14+08:00",
+ "updated": "2027-01-01T21:44:35+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T21:44:14+08:00"
+  "at": "2027-01-01T21:44:35+08:00"
  },
  "thresholds": [
   150000
@@ -521,6 +521,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "111:59",
+   "tag": "决策",
+   "text": "飞机直接攻击已打不进对方防空圈，改用潜艇当主力：手动给一艘攻击型潜艇分配 4 枚鱼雷，击沉一艘驱逐舰。附近还有敌舰，两艘潜艇正分头靠过去，每沉一艘加 100 分。",
+   "en": "Direct air attacks no longer get through the air defences, so the submarines take over: one attack submarine was given 4 torpedoes by hand and sank a destroyer. More enemy warships are nearby and two submarines are closing on them, 100 points each.",
+   "at": "2027-01-01T21:44:35+08:00"
+  },
   {
    "t": "111:59",
    "tag": "战况",
