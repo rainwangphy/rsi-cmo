@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T08:34:35+08:00",
+ "updated": "2027-01-01T08:41:06+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "26:02",
+  "now": "26:17",
   "score": 16250,
-  "scoreAt": "24:06",
+  "scoreAt": "26:17",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T08:34:35+08:00"
+  "at": "2027-01-01T08:41:06+08:00"
  },
  "thresholds": [
   150000
@@ -131,14 +131,19 @@
    "24:06",
    16250,
    "2027-01-01T08:25:11+08:00"
+  ],
+  [
+   "26:17",
+   16250,
+   "2027-01-01T08:35:33+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_083435.jpg",
-  "t": "26:02",
+  "src": "live/shots/auto_084105.jpg",
+  "t": "26:17",
   "cap": "第 12 关：航母编队全速驶向菲律宾海；重型轰炸机在后方基地换装新弹药。下一波打击要集中火力，一齐到达。",
   "cap_en": "Mission 12: the carrier groups are steaming at full speed into the Philippine Sea while the heavy bombers rearm at their rear bases. The next wave is meant to arrive all at once.",
-  "at": "2027-01-01T08:34:35+08:00"
+  "at": "2027-01-01T08:41:06+08:00"
  },
  "tally": [
   [
@@ -184,10 +189,10 @@
   [
    "得分",
    "16250（表盘满分 150000），评级 Disaster",
-   "24:06",
+   "26:17",
    "Score",
    "16250 (dial maximum 150000), rated Disaster",
-   "2027-01-01T08:25:11+08:00"
+   "2027-01-01T08:35:33+08:00"
   ]
  ],
  "feed": [
