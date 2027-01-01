@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-02T00:00:03+08:00",
+ "updated": "2027-01-02T00:06:09+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "117:48",
+  "now": "118:42",
   "score": 22500,
-  "scoreAt": "116:30",
+  "scoreAt": "118:42",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T00:00:03+08:00"
+  "at": "2027-01-02T00:06:09+08:00"
  },
  "thresholds": [
   150000
@@ -496,6 +496,11 @@
    "116:30",
    22500,
    "2027-01-01T23:52:38+08:00"
+  ],
+  [
+   "118:42",
+   22500,
+   "2027-01-02T00:05:23+08:00"
   ]
  ],
  "shot": {
@@ -549,13 +554,20 @@
   [
    "得分",
    "22500（表盘满分 150000），评级 Major Defeat",
-   "116:30",
+   "118:42",
    "Score",
    "22500 (dial maximum 150000), rated Major Defeat",
-   "2027-01-01T23:52:38+08:00"
+   "2027-01-02T00:05:23+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "118:42",
+   "tag": "战况",
+   "text": "第一波出击：6 架舰载隐身战机（每架 2 枚制导炸弹）和电子干扰机群已飞向被占岛屿。其余 40 多架舰载机还在换挂弹药，军舰继续北上。得分 22500。",
+   "en": "First wave away: 6 carrier stealth jets (2 guided bombs each) and the jamming aircraft are heading for the occupied island. 40-odd more carrier jets are still re-arming and the warships keep moving north. Score 22500.",
+   "at": "2027-01-02T00:06:09+08:00"
+  },
   {
    "t": "115:35",
    "tag": "决策",
