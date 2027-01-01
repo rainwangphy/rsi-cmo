@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-02T01:20:32+08:00",
+ "updated": "2027-01-02T01:23:16+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "123:52",
+  "now": "124:07",
   "score": 22550,
-  "scoreAt": "123:12",
+  "scoreAt": "124:07",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T01:20:32+08:00"
+  "at": "2027-01-02T01:23:16+08:00"
  },
  "thresholds": [
   150000
@@ -526,6 +526,11 @@
    "123:12",
    22550,
    "2027-01-02T01:07:49+08:00"
+  ],
+  [
+   "124:07",
+   22550,
+   "2027-01-02T01:21:50+08:00"
   ]
  ],
  "shot": {
@@ -579,13 +584,20 @@
   [
    "得分",
    "22550（表盘满分 150000），评级 Major Defeat",
-   "123:12",
+   "124:07",
    "Score",
    "22550 (dial maximum 150000), rated Major Defeat",
-   "2027-01-02T01:07:49+08:00"
+   "2027-01-02T01:21:50+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "124:07",
+   "tag": "战况",
+   "text": "五艘军舰正从南面靠近，距目标约 60 海里，预计 22:00 左右进入舰炮射程；六架重型轰炸机也从南面飞来，预计先一步到达投弹。当前 22550 分，剩约 6 小时。",
+   "en": "Five warships are closing from the south, about 60 nm out, and should be within gun range around 22:00; six heavy bombers are also coming up from the south and should get there a little earlier. Score 22,550, about 6 hours left.",
+   "at": "2027-01-02T01:23:16+08:00"
+  },
   {
    "t": "123:12",
    "tag": "RSI",
