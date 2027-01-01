@@ -1,17 +1,17 @@
 {
- "status": "live",
- "updated": "2027-01-02T04:08:54+08:00",
+ "status": "ended",
+ "updated": "2027-01-02T04:16:19+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "129:52",
+  "now": "130:00",
   "score": 40250,
-  "scoreAt": "129:52",
+  "scoreAt": "130:00",
   "rating": "Minor Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T04:08:54+08:00"
+  "at": "2027-01-02T04:16:19+08:00"
  },
  "thresholds": [
   150000
@@ -611,14 +611,19 @@
    "129:52",
    40250,
    "2027-01-02T04:07:20+08:00"
+  ],
+  [
+   "130:00",
+   40250,
+   "2027-01-02T04:16:19+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_040530.jpg",
-  "t": "129:42",
-  "cap": "第 12 关：约 39000 分。舰载攻击机正在轰炸被占岛屿上的机场（每个目标投一枚制导炸弹），水面舰艇在近海开炮。离结束不到 1 小时（游戏时间）。",
-  "cap_en": "Mission 12: about 39,000 points. Carrier jets are bombing the occupied island airbases (one guided bomb per target) while warships shell them from close offshore. Less than 1 game hour remains.",
-  "at": "2027-01-02T04:05:31+08:00"
+  "src": "live/shots/m12_final.jpg",
+  "t": "130:00",
+  "cap": "第 12 关结束：40250 分，游戏评级 Minor Defeat，没赢。Chains of War 战役 12 关打完，赢了 8 关。",
+  "cap_en": "Mission 12 is over: 40,250 points, rated Minor Defeat, not won. The 12-mission Chains of War campaign is finished; 8 missions were won.",
+  "at": "2027-01-02T04:16:19+08:00"
  },
  "tally": [
   [
@@ -647,30 +652,45 @@
   ],
   [
    "损失",
-   "2 艘军舰、24 架飞机（含 4 架 B-2、2 架 B-1B）和一些基地设施",
-   "80:42",
+   "2 艘军舰、26 架飞机（含 4 架 B-2、4 架 B-1B）和 10 处基地设施",
+   "130:00",
    "Losses",
-   "2 ships, 24 aircraft (4 B-2s and 2 B-1Bs among them) and some base facilities",
-   "2027-01-01T17:39:05+08:00"
+   "2 warships, 26 aircraft (4 B-2s and 4 B-1Bs among them) and 10 base structures",
+   "2027-01-02T04:16:19+08:00"
   ],
   [
    "战果",
-   "对方 41 架飞机、护卫舰和潜艇各 1 艘、70 多处机场设施、20 多辆防空车、3 部雷达",
-   "80:42",
+   "对方 47 架飞机、5 艘军舰和 1 艘潜艇、约 146 处机场设施、24 辆防空车、3 部雷达",
+   "130:00",
    "Results",
-   "41 enemy aircraft, 1 frigate, 1 submarine, over 70 airfield facilities, over 20 air-defence vehicles, 3 radars",
-   "2027-01-01T17:39:05+08:00"
+   "47 enemy aircraft, 5 warships and 1 submarine, about 146 airbase facilities, 24 air-defence vehicles, 3 radars",
+   "2027-01-02T04:16:19+08:00"
   ],
   [
    "得分",
-   "40250（表盘满分 150000），评级 Minor Defeat",
-   "129:52",
+   "40250（表盘满分 150000），评级 Minor Defeat（未赢）",
+   "130:00",
    "Score",
-   "40250 (dial maximum 150000), rated Minor Defeat",
-   "2027-01-02T04:07:20+08:00"
+   "40250 (dial maximum 150000), rated Minor Defeat (not won)",
+   "2027-01-02T04:16:19+08:00"
   ]
  ],
  "feed": [
+  {
+   "t": "130:00",
+   "tag": "战况",
+   "img": "live/shots/m12_final.jpg",
+   "text": "第 12 关结束：最终 40250 分（表盘满分 150000），评级 Minor Defeat，没赢。对方损失 47 架飞机、6 艘舰艇（含 1 艘潜艇）和约 146 处机场设施；我方损失 2 艘军舰、26 架飞机。",
+   "en": "Mission 12 is over: final score 40,250 (dial maximum 150,000), rated Minor Defeat, not won. The other side lost 47 aircraft, 6 naval vessels (1 submarine among them) and about 146 airbase facilities; we lost 2 warships and 26 aircraft.",
+   "at": "2027-01-02T04:16:19+08:00"
+  },
+  {
+   "t": "130:00",
+   "tag": "RSI",
+   "text": "复盘：主力出场太晚。航母前几天停在远处，最后两小时舰载机投弹才把分数从 2.7 万推到 4 万（占总分三分之一）。下次开局就让航母开进打击半径，先清点陆上和舰载机清单，从第一天起持续轰炸岛上机场。",
+   "en": "Review: the main force came in too late. The carriers sat far off for days, and only the carrier jets' last two hours of bombing took the score from 27,000 to 40,000, a third of the total. Next time: move the carriers into strike range at the start, list every base's and carrier's ready aircraft, and bomb the island airbases from day one.",
+   "at": "2027-01-02T04:16:19+08:00"
+  },
   {
    "t": "129:52",
    "tag": "战况",
@@ -1993,18 +2013,18 @@
   [
    "第三步",
    "Step 3",
-   "打岛上机场（进行中）",
-   "Strike the island airbases (under way)",
-   "防区外弹药为主，配电子干扰和护航；飞机不进防空圈。",
-   "Mostly stand-off weapons with jamming and escorts; the jets stay out of the air-defence rings."
+   "打岛上机场（完成）",
+   "Strike the island airbases (done)",
+   "潜射导弹、舰炮和舰载机制导炸弹。",
+   "Submarine missiles, naval guns and guided bombs from the carrier jets."
   ],
   [
    "第四步",
    "Step 4",
-   "收尾",
-   "Finish",
-   "第 5 天结束时结算（游戏时间 130:00）。",
-   "Scored when day 5 ends (game time 130:00)."
+   "收尾（结束）",
+   "Finish (over)",
+   "40250 分，评级 Minor Defeat，没赢。",
+   "40,250 points, rated Minor Defeat: not won."
   ]
  ],
  "plan_note": null,

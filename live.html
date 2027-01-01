@@ -278,7 +278,8 @@ function clocks(){
 
 // earlier games, newest first; the game under way joins when it ends: [mission, sub zh, sub en, first try zh, en, best zh, en, won, what decided it zh, en]
 const RECORD=[
- ["Air Sea Battle", "Chains of War 第 11 关", "Chains of War 11", "1950，Average", "1950, Average", "2550，Average，还没赢", "2550, Average, not won", 0, "途中被打沉 7 艘舰（−1750，多数是弹道导弹）；4 艘大型舰艇全部开进指定海域（+2000）；最后用潜艇巡航导弹打设施，分散在四个岛礁，多数被拦。", "Seven ships were lost on the way (−1750, mostly to ballistic missiles); all four capital ships reached the target area (+2000); the last submarine missiles were spread over four reefs and mostly stopped."],
+ ["Hail Mary", "Chains of War 第 12 关", "Chains of War 12", "只打了一局", "one game only", "40250，Minor Defeat，还没赢", "40250, Minor Defeat, not won", 0, "两艘军舰被弹道导弹击沉（−10000）；152 枚远程导弹打纵深目标一分没得；最后两小时舰载机主力轰炸岛上机场，拿到约三分之一的分数。", "Two warships were sunk by ballistic missiles (−10,000); 152 long-range missiles on deep targets scored nothing; the carrier jets' late strikes on the island airbases made about a third of the points."],
+ ["Air Sea Battle","Chains of War 第 11 关", "Chains of War 11", "1950，Average", "1950, Average", "2550，Average，还没赢", "2550, Average, not won", 0, "途中被打沉 7 艘舰（−1750，多数是弹道导弹）；4 艘大型舰艇全部开进指定海域（+2000）；最后用潜艇巡航导弹打设施，分散在四个岛礁，多数被拦。", "Seven ships were lost on the way (−1750, mostly to ballistic missiles); all four capital ships reached the target area (+2000); the last submarine missiles were spread over four reefs and mostly stopped."],
  ["Showpieces", "Chains of War 第 10 关", "Chains of War 10", "首局即赢", "won first time", "500，Triumph（满分）", "500, Triumph (maximum)", 1, "两波远程导弹、两次鱼雷齐射都没成；最后一艘潜艇静音摸到约 5 海里，16 条重型鱼雷击沉航母。", "Two missile waves and two torpedo salvos failed; then a quiet submarine crept to about 5 nm and sank the carrier with 16 heavy torpedoes."],
  ["Korean Ground Game","Chains of War 第 9 关","Chains of War 9","−3200，90 分钟丢 25 架","−3200, 25 aircraft lost in 90 minutes","2820，Major Victory（第 3 次）","2820, Major Victory (3rd try)",1,"地面巡逻区直飞打掩体；阿帕奇从 13:57 起半小时把分数从 380 打到 1780；最后全部返航保分。","A ground patrol flew straight to the shelters; from 13:57 the Apaches took the score from 380 to 1780 in half an hour; at the end everything was recalled to keep it."],
  ["Taiwan Blitz","Chains of War 第 8 关","Chains of War 8","首局即赢","won first time","3085，Major Victory","3085, Major Victory",1,"开局电磁脉冲和弹道导弹打掉雷达、防空和地面上的飞机；32 枚反辐射导弹一次击沉 3 艘护卫舰。","EMP and ballistic missiles first took out radars, air defences and parked aircraft; later 32 anti-radiation missiles sank three frigates at once."],
@@ -376,7 +377,7 @@ const KNOW=[
   ["弹窗按钮的位置随消息长短变化：按图标认按钮，不按固定坐标。","Pop-up buttons move with the message length: find them by their icon, not by fixed position.","9"],
  ]],
 ];
-const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces",11:"Air Sea Battle",12:"Hail Mary"},UNDER_WAY=12;
+const MISSION={1:"Blue Dawn",2:"God of War",3:"Push",4:"Salvo",5:"Nightmares",6:"The One Two Punch",7:"Okinawa Bound",8:"Taiwan Blitz",9:"Korean Ground Game",10:"Showpieces",11:"Air Sea Battle",12:"Hail Mary"},UNDER_WAY=0;
 function know(){
  const all=KNOW.flatMap(([sz,se,list])=>list.map(([z,e,m])=>({sz,se,z,e,m:+m})));
  $("know").innerHTML=[...new Set(all.map(l=>l.m))].sort((a,b)=>b-a).map(m=>`<li><h3>${T("第 "+m+" 关","Mission "+m)}<small>${MISSION[m]||""}${m===UNDER_WAY?T("，进行中",", in progress"):""}</small></h3><ul>${all.filter(l=>l.m===m).map(l=>`<li>${T(l.z,l.e)}<small>${T(l.sz,l.se)}</small></li>`).join("")}</ul></li>`).join("");
