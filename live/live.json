@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T21:16:55+08:00",
+ "updated": "2027-01-01T21:17:21+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -514,8 +514,8 @@
   {
    "t": "110:32",
    "tag": "战况",
-   "text": "打掉或打伤露天设施和掩体 2 处。己方损失飞机 2 架。得分 22200（+100）。",
-   "en": "Hit 2 open or revetted structures. Own losses: 2 aircraft. Score 22200 (+100).",
+   "text": "补记：两架轰炸机被击落之前，舰载机的弹药打中了露天设施和掩体 2 处。扣掉轰炸机的 100 分，得分 22200。",
+   "en": "For the record: before the two bombers were shot down, carrier weapons hit 2 open or revetted structures. With the 100 points lost for the bombers, the score is 22,200.",
    "at": "2027-01-01T21:16:55+08:00"
   },
   {
