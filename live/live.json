@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-02T00:27:05+08:00",
+ "updated": "2027-01-02T00:32:36+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "119:22",
+  "now": "120:18",
   "score": 22500,
-  "scoreAt": "119:22",
+  "scoreAt": "120:18",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-02T00:27:05+08:00"
+  "at": "2027-01-02T00:32:36+08:00"
  },
  "thresholds": [
   150000
@@ -506,14 +506,19 @@
    "119:22",
    22500,
    "2027-01-02T00:10:01+08:00"
+  ],
+  [
+   "120:18",
+   22500,
+   "2027-01-02T00:31:33+08:00"
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_001725.jpg",
-  "t": "119:22",
+  "src": "live/shots/auto_003236.jpg",
+  "t": "120:18",
   "cap": "第 12 关：22500 分。周边敌舰已清掉，现在改打被占岛屿上的机场：舰载机换挂制导炸弹（每架最多 10 枚），水面舰艇北上准备用舰炮射击。游戏时间还剩约 14.5 小时。",
   "cap_en": "Mission 12: 22,500 points. The nearby enemy warships are sunk; now striking the occupied island airbases: carrier jets are re-arming with guided bombs (up to 10 each) and surface ships are moving up to shell them. About 14.5 game hours remain.",
-  "at": "2027-01-02T00:17:26+08:00"
+  "at": "2027-01-02T00:32:36+08:00"
  },
  "tally": [
   [
@@ -559,10 +564,10 @@
   [
    "得分",
    "22500（表盘满分 150000），评级 Major Defeat",
-   "119:22",
+   "120:18",
    "Score",
    "22500 (dial maximum 150000), rated Major Defeat",
-   "2027-01-02T00:10:01+08:00"
+   "2027-01-02T00:31:33+08:00"
   ]
  ],
  "feed": [
