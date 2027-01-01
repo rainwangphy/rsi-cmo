@@ -1,6 +1,6 @@
 {
  "status": "live",
- "updated": "2027-01-01T20:53:27+08:00",
+ "updated": "2027-01-01T20:54:07+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
@@ -11,7 +11,7 @@
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T20:53:27+08:00"
+  "at": "2027-01-01T20:54:07+08:00"
  },
  "thresholds": [
   150000
@@ -501,6 +501,13 @@
   ]
  ],
  "feed": [
+  {
+   "t": "106:52",
+   "tag": "战况",
+   "text": "两架远程轰炸机在南部岛屿近海先后被击落，炸弹一枚也没投出（对方军舰和防空导弹守在岛南面）。得分 22200（-100）。结论：短程炸弹进不了防空圈，待命的 6 架重型轰炸机不再出动，免得白扣分。剩下约 23 小时交给舰载机的防区外弹药。",
+   "en": "Both long-range bombers are shot down off the southern island before releasing a single bomb (enemy warships and air-defence missiles guard its south side). Score 22,200 (-100). Lesson: short-range bombs cannot get inside these defences, so the six waiting heavy bombers stay home rather than lose points for nothing. The remaining 23 hours go to the carriers' stand-off weapons.",
+   "at": "2027-01-01T20:54:07+08:00"
+  },
   {
    "t": "100:13",
    "tag": "决策",
