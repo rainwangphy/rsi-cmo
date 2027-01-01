@@ -1,17 +1,17 @@
 {
  "status": "live",
- "updated": "2027-01-01T15:26:13+08:00",
+ "updated": "2027-01-01T15:31:48+08:00",
  "game": {
   "start": "10:00",
   "end": "130:00",
-  "now": "66:46",
+  "now": "67:59",
   "score": 18750,
   "scoreAt": "66:35",
   "rating": "Major Defeat",
   "zulu_offset": 8,
   "zulu_day0": "2018-07-30",
   "began": "2026-12-31T23:35:29+08:00",
-  "at": "2027-01-01T15:26:13+08:00"
+  "at": "2027-01-01T15:31:48+08:00"
  },
  "thresholds": [
   150000
@@ -309,11 +309,11 @@
   ]
  ],
  "shot": {
-  "src": "live/shots/auto_152612.jpg",
-  "t": "66:46",
+  "src": "live/shots/auto_153148.jpg",
+  "t": "67:59",
   "cap": "第 12 关：换挂滑翔炸弹后见效了。这一波在冲绳打中跑道入口、露天设施和建筑，护航战机又击落多架敌机，得分升到 1.8 万左右。第二批换挂的战机正在出击。",
   "cap_en": "Mission 12: switching to stand-off glide bombs paid off. This wave hit runway access points, open structures and buildings at Okinawa, the escorts shot down several fighters, and the score is near 18,000. The second batch of re-armed jets is launching now.",
-  "at": "2027-01-01T15:26:13+08:00"
+  "at": "2027-01-01T15:31:48+08:00"
  },
  "tally": [
   [
