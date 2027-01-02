@@ -94,6 +94,10 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 .record .r.ok{color:var(--good)}
 .record .lab{display:none}
 
+.gist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px;counter-reset:gist;border-top:3px solid var(--ink)}
+.gist li{list-style:none;counter-increment:gist;border-bottom:1px solid #c6cbc6;padding:10px 0;font-size:14px;line-height:1.65}
+.gist b{display:block;font-size:15px}
+.gist b::before{content:counter(gist) ". "}
 .know>li{display:grid;grid-template-columns:170px minmax(0,1fr);gap:0 24px;border-top:1px solid #9aa29a;padding:10px 0 4px}
 .know>li:first-child{border-top:3px solid var(--ink)}
 .know h3{margin:0;font-size:15px;line-height:1.5}
@@ -142,7 +146,7 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 .feed li{grid-template-columns:76px minmax(0,1fr) 82px;gap:4px 10px}
 .changes li{grid-template-columns:76px minmax(0,1fr)}
 .changes{margin-inline:-18px;padding-inline:18px}
-.cycle,.know>li,.know ul{grid-template-columns:minmax(0,1fr)}
+.cycle,.know>li,.know ul,.gist{grid-template-columns:minmax(0,1fr)}
 .know h3 small{display:inline;margin-left:7px}
 .record,.record tbody,.record tr,.record td{display:block}
 .record thead{display:none}
@@ -227,7 +231,16 @@ time small,.at small{display:block;font-size:12px;font-weight:400;color:var(--di
 <div class="top"><h2><t-zh>过往战绩与经验</t-zh><t-en>Past results and lessons</t-en></h2>
 <p><t-zh>按时间排列，新的在上。战役各关是现场指挥，没有重复评测；历史复盘和教程由自动打法程序打。</t-zh><t-en>Newest first. Campaign missions are commanded live and not repeated; the historical replays and tutorials are played by automatic programs.</t-en></p></div>
 <table class="record num" id="record"></table>
-<h3 class="h"><t-zh>记下的经验</t-zh><t-en>Lessons kept</t-en></h3>
+<h3 class="h"><t-zh>打完 12 关的几条心得</t-zh><t-en>What twelve missions taught</t-en></h3>
+<ol class="gist">
+<li><b><t-zh>防空是有容量的</t-zh><t-en>Air defences have a capacity</t-en></b><t-zh>要么让导弹同时到、一次压垮，要么挑没有互相掩护的目标，分批送基本等于白送。第 11 关对互相掩护的目标打 72 枚，一处设施也没打掉；对孤立的目标打 16 枚，6 处全打掉。</t-zh><t-en>Make the missiles arrive together and swamp them, or pick targets that do not cover each other; salvos that trickle in are wasted. Mission 11: 72 missiles at mutually covering sites destroyed nothing; 16 at an isolated one destroyed all 6 facilities.</t-en></li>
+<li><b><t-zh>胜负在开打前定了一大半</t-zh><t-en>Much is decided before the first shot</t-en></b><t-zh>射程、油量和换挂时间决定够不够得着。换一次挂载要 6～20 小时，想打的那一波得提前半天安排；第 12 关航母停得太远，飞机再多也够不着。</t-zh><t-en>Range, fuel and arming time decide what can be reached. A new loadout takes 6 to 20 hours, so a strike is planned half a day ahead; in mission 12 the carriers sat too far away for their jets to matter.</t-en></li>
+<li><b><t-zh>找得到、藏得住比火力大更要紧</t-zh><t-en>Finding and hiding beat firepower</t-en></b><t-zh>第 10 关两波远程导弹、两次鱼雷齐射都没拿下航母，最后是一艘静音摸到约 5 海里的潜艇打沉的。</t-zh><t-en>In mission 10 two long-range missile waves and two torpedo salvos failed against a carrier; a quiet submarine that crept to about 5 nm sank it.</t-en></li>
+<li><b><t-zh>再强的兵器，单独上也很脆</t-zh><t-en>The strongest weapon is fragile alone</t-en></b><t-zh>隐身轰炸机不带护航进去，很快就被打光（第 5、12 关）；配上干扰、护航和防区外弹药，原来打不进去的地方就打得动了。</t-zh><t-en>Stealth bombers sent in without escorts were soon gone (missions 5 and 12); with jamming, escorts and stand-off weapons, defences that had held began to give way.</t-en></li>
+<li><b><t-zh>计分决定什么叫打赢</t-zh><t-en>The scoring decides what winning means</t-en></b><t-zh>第 10 关损失了很多飞机和潜艇照样满分，因为只看航母；第 12 关丢一艘军舰，等于白打 50 处设施。AI 优化的就是这个分：分怎么定，打法就怎么变。</t-zh><t-en>Mission 10 got full marks despite heavy losses of aircraft and submarines, because only the carrier counted; in mission 12 one lost warship cancelled 50 damaged facilities. An AI optimises exactly that score: change the scoring and the play changes.</t-en></li>
+</ol>
+<p class="foot"><t-zh>多半来自只打过一次的对局，还没有做过对照验证。</t-zh><t-en>Mostly from games played once; not yet checked by controlled comparison.</t-en></p>
+<h3 class="h"><t-zh>逐关记下的经验</t-zh><t-en>Lessons kept, mission by mission</t-en></h3>
 <ol class="know" id="know"></ol>
 <details class="review" id="review" hidden><summary id="rvTitle"></summary>
 <p class="foot" id="rvNote"></p>
